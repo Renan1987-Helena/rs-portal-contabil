@@ -159,6 +159,31 @@ tr.best td{background:#F2FBF6;font-weight:600}
 .cal-day{background:var(--navy);color:#fff;border-radius:10px;text-align:center;padding:8px 4px;font-weight:700;font-family:"Plus Jakarta Sans Variable",sans-serif;line-height:1.1}
 .cal-day small{display:block;font-size:.65rem;font-weight:500;opacity:.8}
 .cal-chips{display:flex;flex-wrap:wrap;gap:6px}
+.enq-h{font-size:1rem;margin:4px 0 12px}
+.cnae-box{margin-top:10px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:12px 14px;background:#FBFCFE;display:flex;flex-direction:column;gap:8px}
+.cnae-box.duv{border-left-color:#E0A100}.cnae-box.ved{border-left-color:#C0392B}
+.cnae-box .t{font-weight:600;color:var(--navy);font-size:.92rem}
+.cnae-box .chips{display:flex;flex-wrap:wrap;gap:6px}
+.cnae-box .obs{font-size:.82rem;color:var(--muted)}
+.enq-h:not(:first-child){margin-top:22px}
+.enq-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.enq-col{border:1px solid var(--line);border-radius:12px;padding:16px;background:#FBFCFE;border-top:4px solid var(--blue);display:flex;flex-direction:column;gap:12px;min-width:0}
+.enq-col.sn{border-top-color:var(--accent)}.enq-col.lr{border-top-color:#7A4FD0}
+.enq-col h4{font-size:1rem;margin:0}
+.enq-col ul{margin:0 0 0 18px;font-size:.86rem;color:var(--muted);display:flex;flex-direction:column;gap:6px}
+.enq-ok{font-weight:600;color:#1E6B3A;font-size:.9rem}
+#fEnq [hidden]{display:none!important}
+.enq-sub{display:flex;flex-direction:column;gap:12px;padding:12px;border-radius:10px;background:#F2F6FB}
+.enq-calc{font-size:.85rem;background:#EAF6EF;color:#1E6B3A;border-radius:8px;padding:8px 10px}
+.enq-col .field label{font-size:.85rem}
+#fEnq .actions{margin-top:20px}
+@media (max-width:860px){.enq-cols{grid-template-columns:1fr}}
+.money-wrap{position:relative;display:block}
+.money-wrap::before{content:"R$";position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--muted);font-weight:600;font-size:.92rem;pointer-events:none}
+.money-wrap input{padding-left:42px}
+.pct-wrap{position:relative;display:block}
+.pct-wrap::after{content:"%";position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--muted);font-weight:600;pointer-events:none}
+.pct-wrap input{padding-right:34px}
 .app-card{display:flex;gap:14px;align-items:flex-start}.app-card img{border-radius:12px;flex:none}.app-card .hint{margin:4px 0 10px}.app-card .btn{padding:9px 14px;font-size:.85rem}
 .app-banner{position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:60;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 30px rgba(11,37,69,.18);padding:10px 12px;display:flex;align-items:center;gap:10px;animation:subir .35s ease}
 .app-banner[hidden],.app-modal[hidden],.app-card[hidden]{display:none}
@@ -389,7 +414,7 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
       </div></div>
     <div class="mm"><button type="button" class="mm-t">Ferramentas <span>▾</span></button>
       <div class="mm-p">
-        <div><h5>Calculadoras</h5><a href="#enquadramento">Enquadramento tributário</a><a href="#fator-r">Fator R</a><a href="#clt-pj">CLT x PJ</a><a href="#rat-fap">RAT e FAP</a><a href="#reforma">Simulador da reforma</a><a href="#mei">DAS-MEI e verificador</a></div>
+        <div><h5>Calculadoras</h5><a href="#enquadramento">Enquadramento tributário</a><a href="#fator-r">Fator R - Simples Nacional</a><a href="#clt-pj">CLT x PJ</a><a href="#rat-fap">RAT e FAP</a><a href="#reforma">Simulador da reforma</a><a href="#mei">DAS-MEI e verificador</a></div>
         <div><h5>Consultas</h5><a href="#cnae">Consulta de CNAE</a><a href="#cnpj">Consulta de CNPJ</a><a href="#tabelas">Anexos do Simples Nacional</a><a href="#links">Portais oficiais</a></div>
       </div></div>
     <a href="#links">Links úteis</a>
@@ -466,24 +491,64 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
 <section class="page" id="enquadramento">
   <div class="page-head"><span class="eyebrow">Calculadora</span><h1>Calculadora de enquadramento tributário</h1><p>Compare a carga mensal estimada no Simples Nacional, Lucro Presumido e Lucro Real.</p></div>
   <div class="card">
-    <form id="fEnq" class="form-grid" onsubmit="event.preventDefault();calcEnq()">
-      <div class="field full"><label for="eAtiv">Tipo de atividade</label>
-        <select id="eAtiv">
-          <option value="comercio">Comércio (Anexo I · ICMS)</option>
-          <option value="industria">Indústria (Anexo II · ICMS)</option>
-          <option value="servFR" selected>Serviço sujeito ao fator R (Anexo III ou V · ISS)</option>
-          <option value="servIII">Serviço Anexo III (ISS)</option>
-          <option value="servIV">Serviço Anexo IV (ISS · CPP fora do DAS)</option>
-        </select></div>
-      <div class="field"><label for="eRec">Receita bruta mensal (R$)</label><input id="eRec" type="number" inputmode="decimal" min="0" step="0.01" value="50000" required></div>
-      <div class="field"><label for="eRbt">Receita dos últimos 12 meses (R$) <span class="hint">vazio = mensal × 12</span></label><input id="eRbt" type="number" inputmode="decimal" min="0" step="0.01"></div>
-      <div class="field"><label for="eFol">Folha mensal com pró-labore (R$)</label><input id="eFol" type="number" inputmode="decimal" min="0" step="0.01" value="12000"></div>
-      <div class="field"><label for="eEnc">Encargos patronais fora do Simples (%) <span class="hint">INSS + RAT + terceiros</span></label><input id="eEnc" type="number" inputmode="decimal" min="0" step="0.1" value="27.8"></div>
-      <div class="field"><label for="eIss">ISS no município (%)</label><input id="eIss" type="number" inputmode="decimal" min="0" max="5" step="0.1" value="5"></div>
-      <div class="field"><label for="eIcms">ICMS efetivo estimado (% da receita)</label><input id="eIcms" type="number" inputmode="decimal" min="0" step="0.1" value="4"></div>
-      <div class="field"><label for="eMarg">Margem de lucro estimada (%) <span class="hint">para o Lucro Real</span></label><input id="eMarg" type="number" inputmode="decimal" step="0.1" value="20"></div>
-      <div class="field"><label for="eCred">Compras/despesas com crédito de PIS/Cofins (R$/mês)</label><input id="eCred" type="number" inputmode="decimal" min="0" step="0.01" value="5000"></div>
-      <div class="actions field full"><button class="btn btn-primary" type="submit">Calcular</button><button class="btn btn-ghost" type="reset" onclick="hide('rEnq')">Limpar</button></div>
+    <form id="fEnq" onsubmit="event.preventDefault();calcEnq()">
+      <h3 class="enq-h">1. Dados da empresa</h3>
+      <div class="form-grid">
+        <div class="field full"><label for="eCnae">Atividade principal (CNAE) <span class="hint">opcional · código ou descrição</span></label>
+          <input id="eCnae" type="text" autocomplete="off" placeholder="Ex.: 6920-6/01, restaurante, desenvolvimento de software" oninput="enqCnaeSug()">
+          <div class="rat-sug" id="eCnaeSug" hidden></div>
+          <div id="eCnaeInfo"></div></div>
+        <div class="field full"><label for="eAtiv">Tipo de atividade <span class="hint" id="eAtivHint">ou escolha direto</span></label>
+          <select id="eAtiv" onchange="enqAtiv()">
+            <option value="comercio">Comércio (Anexo I · ICMS)</option>
+            <option value="industria">Indústria (Anexo II · ICMS)</option>
+            <option value="servFR" selected>Serviço sujeito ao fator R (Anexo III ou V · ISS)</option>
+            <option value="servIII">Serviço Anexo III (ISS)</option>
+            <option value="servIV">Serviço Anexo IV (ISS · INSS fora do DAS)</option>
+          </select></div>
+        <div class="field"><label for="eRec">Receita bruta por mês</label><input id="eRec" class="money" value="50000" required oninput="enqIcmsInfo()"></div>
+        <div class="field"><label for="eRbt">Receita dos últimos 12 meses <span class="hint">em branco = mensal × 12</span></label><input id="eRbt" class="money" placeholder="0,00"></div>
+        <div class="field"><label for="eSal">Salários dos empregados por mês</label><input id="eSal" class="money" value="9000"></div>
+        <div class="field"><label for="ePro">Pró-labore dos sócios por mês</label><input id="ePro" class="money" value="3000"></div>
+      </div>
+      <h3 class="enq-h">2. Informações de cada regime</h3>
+      <div class="enq-cols">
+        <div class="enq-col sn"><h4>Simples Nacional</h4>
+          <p class="enq-ok">Não precisa preencher nada.</p>
+          <ul><li>O anexo e a alíquota saem da receita dos últimos 12 meses.</li><li id="enqFrNota">O Fator R é calculado pela folha (salários, FGTS e pró-labore).</li><li>IRPJ, CSLL, PIS, Cofins, INSS patronal e <span class="enqLocNome">ISS</span> já estão dentro do DAS.</li><li id="enqIVNota" hidden>No Anexo IV, o INSS patronal (20% + RAT) é pago à parte. Usamos o RAT informado no Lucro Presumido.</li></ul>
+        </div>
+        <div class="enq-col lp"><h4>Lucro Presumido</h4>
+          <div class="field" id="eIcmsBox" hidden><label for="eIcmsModo">Como a empresa paga o ICMS?</label>
+            <select id="eIcmsModo" onchange="enqIcmsModo()">
+              <option value="dc">Débito e crédito (regime normal)</option>
+              <option value="rest">Bar ou restaurante, regime especial RJ (4%)</option>
+              <option value="st">Mercadorias com substituição tributária</option>
+              <option value="manual">Informar o percentual</option>
+            </select></div>
+          <div id="eDcBox" class="enq-sub" hidden>
+            <div class="field"><label for="eCmp">Compras de mercadorias por mês</label><input id="eCmp" class="money" value="30000" oninput="enqIcmsInfo()"></div>
+            <div class="field"><label for="eOrig">De onde vêm as compras? <span class="hint">crédito de ICMS</span></label>
+              <select id="eOrig" onchange="enqIcmsInfo()">
+                <option value="22">Rio de Janeiro (22%)</option>
+                <option value="12">Outros estados (12%)</option>
+                <option value="17">Metade RJ, metade fora (17%)</option>
+                <option value="4">Importadas (4%)</option>
+              </select></div>
+            <div class="field"><label for="eAliqV">Alíquota nas vendas <span class="hint">20% + 2% FECP no RJ</span></label><input id="eAliqV" class="pct" type="text" inputmode="decimal" value="22" oninput="enqIcmsInfo()"></div>
+          </div>
+          <div class="field" id="eLocBox"><label for="eLoc"><span class="enqLocLbl">ISS do município</span> <span class="hint">sobre a receita</span></label><input id="eLoc" class="pct" type="text" inputmode="decimal" value="5" oninput="enqIcmsInfo()"></div>
+          <p class="enq-calc" id="eIcmsInfo" hidden></p>
+          <div class="field"><label for="eRat">RAT da atividade <a class="hint" href="#rat-fap">descobrir pelo CNAE</a></label><select id="eRat"><option value="1">1% · risco leve</option><option value="2" selected>2% · risco médio</option><option value="3">3% · risco grave</option></select></div>
+          <div class="field"><label for="eTer">Terceiros <span class="hint">Sistema S, Incra e salário-educação</span></label><input id="eTer" class="pct" type="text" inputmode="decimal" value="5,8"></div>
+          <p class="hint">INSS patronal de 20% sobre salários e pró-labore entra automaticamente. RAT e terceiros incidem só sobre os salários.</p>
+        </div>
+        <div class="enq-col lr"><h4>Lucro Real</h4>
+          <div class="field"><label for="eMarg">Margem de lucro estimada <span class="hint">sobre a receita</span></label><input id="eMarg" class="pct" type="text" inputmode="decimal" value="20"></div>
+          <div class="field"><label for="eCred">Compras e despesas com crédito de PIS/Cofins por mês</label><input id="eCred" class="money" value="5000"></div>
+          <p class="hint"><span class="enqLocNome">ISS</span>, RAT e terceiros iguais aos do Lucro Presumido.</p>
+        </div>
+      </div>
+      <div class="actions"><button class="btn btn-primary" type="submit">Comparar regimes</button><button class="btn btn-ghost" type="reset" onclick="hide('rEnq');setTimeout(()=>{formatarMoedas();enqAtiv();$('eCnaeInfo').innerHTML='';$('eAtivHint').textContent='ou escolha direto';},0)">Limpar</button></div>
     </form>
     <div class="result" id="rEnq"></div>
   </div>
@@ -491,12 +556,12 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
 
 <!-- FATOR R -->
 <section class="page" id="fator-r">
-  <div class="page-head"><span class="eyebrow">Calculadora</span><h1>Calculadora de Fator R</h1><p>Fator R = folha de salários dos últimos 12 meses ÷ receita bruta dos últimos 12 meses. Com resultado igual ou acima de 28%, a atividade vai para o Anexo III. Abaixo disso, Anexo V.</p></div>
+  <div class="page-head"><span class="eyebrow">Calculadora</span><h1>Calculadora de Fator R - Simples Nacional</h1><p>Fator R = folha de salários dos últimos 12 meses ÷ receita bruta dos últimos 12 meses. Com resultado igual ou acima de 28%, a atividade vai para o Anexo III. Abaixo disso, Anexo V.</p></div>
   <div class="card">
     <form class="form-grid" onsubmit="event.preventDefault();calcFR()">
-      <div class="field"><label for="rFol">Folha dos últimos 12 meses (R$) <span class="hint">salários, pró-labore, 13º, férias, FGTS, CPP</span></label><input id="rFol" type="number" inputmode="decimal" min="0" step="0.01" value="120000" required></div>
-      <div class="field"><label for="rRbt">Receita bruta dos últimos 12 meses (R$)</label><input id="rRbt" type="number" inputmode="decimal" min="0" step="0.01" value="600000" required></div>
-      <div class="field"><label for="rMes">Receita do mês a tributar (R$)</label><input id="rMes" type="number" inputmode="decimal" min="0" step="0.01" value="50000" required></div>
+      <div class="field"><label for="rFol">Folha dos últimos 12 meses <span class="hint">salários, pró-labore, 13º, férias, FGTS, CPP</span></label><input id="rFol" class="money" value="120000" required></div>
+      <div class="field"><label for="rRbt">Receita bruta dos últimos 12 meses</label><input id="rRbt" class="money" value="600000" required></div>
+      <div class="field"><label for="rMes">Receita do mês a tributar</label><input id="rMes" class="money" value="50000" required></div>
       <div class="actions field full"><button class="btn btn-primary" type="submit">Calcular fator R</button></div>
     </form>
     <div class="result" id="rFR"></div>
@@ -511,8 +576,8 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
     <form class="form-grid" onsubmit="event.preventDefault();calcRef()">
       <div class="field"><label for="fRegime">Regime atual</label>
         <select id="fRegime"><option value="presumido">Lucro Presumido</option><option value="real">Lucro Real</option><option value="simples">Simples Nacional</option></select></div>
-      <div class="field"><label for="fRec">Receita anual (R$)</label><input id="fRec" type="number" inputmode="decimal" min="0" step="0.01" value="1200000"></div>
-      <div class="field"><label for="fCompras">Compras e insumos com crédito (R$/ano)</label><input id="fCompras" type="number" inputmode="decimal" min="0" step="0.01" value="300000"></div>
+      <div class="field"><label for="fRec">Receita anual</label><input id="fRec" class="money" value="1200000"></div>
+      <div class="field"><label for="fCompras">Compras e insumos com crédito por ano</label><input id="fCompras" class="money" value="300000"></div>
       <div class="field"><label for="fLoc">ICMS ou ISS atual (% da receita)</label><input id="fLoc" type="number" inputmode="decimal" min="0" step="0.1" value="5"></div>
       <div class="field"><label for="fRed">Tratamento da atividade</label>
         <select id="fRed"><option value="0">Alíquota cheia</option><option value="0.3">Redução de 30% (profissões regulamentadas)</option><option value="0.6">Redução de 60% (saúde, educação e outros)</option><option value="1">Alíquota zero</option></select></div>
@@ -552,7 +617,7 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
         <div class="field"><label for="mInicio">Quando a empresa começou ou vai começar?</label>
           <select id="mInicio"></select>
           <span class="hint">No ano de abertura, o limite é proporcional: R$ 6.750 por mês de atividade.</span></div>
-        <div class="field"><label for="mFat">Quanto você fatura (ou espera faturar) por mês, em média?</label><input id="mFat" type="number" inputmode="decimal" min="0" value="5000"></div>
+        <div class="field"><label for="mFat">Quanto você fatura (ou espera faturar) por mês, em média?</label><input id="mFat" class="money" value="5000"></div>
         <div class="field"><label for="mSocio">Vai ter sócio?</label><select id="mSocio"><option value="nao">Não</option><option value="sim">Sim</option></select></div>
         <div class="field"><label for="mOutra">Você já é sócio, dono ou administrador de outra empresa?</label><select id="mOutra"><option value="nao">Não</option><option value="sim">Sim</option></select></div>
         <div class="field"><label for="mEmp">Quantos empregados vai ter?</label><input id="mEmp" type="number" inputmode="numeric" min="0" value="0"><span class="hint">O MEI pode ter 1 empregado, ganhando o salário mínimo ou o piso da categoria.</span></div>
@@ -589,20 +654,20 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
   <div class="card">
     <form id="fCltPj" class="form-grid" onsubmit="event.preventDefault();calcCltPj()">
       <div class="field full"><h3 style="font-size:1rem">👔 Proposta CLT</h3></div>
-      <div class="field"><label for="cSal">Salário bruto mensal (R$)</label><input id="cSal" type="number" inputmode="decimal" min="0" step="0.01" value="8000" required></div>
-      <div class="field"><label for="cBen">Benefícios mensais (R$) <span class="hint">VR, VA, plano de saúde pago pela empresa</span></label><input id="cBen" type="number" inputmode="decimal" min="0" step="0.01" value="800"></div>
+      <div class="field"><label for="cSal">Salário bruto mensal</label><input id="cSal" class="money" value="8000" required></div>
+      <div class="field"><label for="cBen">Benefícios mensais <span class="hint">VR, VA, plano de saúde pago pela empresa</span></label><input id="cBen" class="money" value="800"></div>
       <div class="field"><label for="cDep">Dependentes para o IR</label><input id="cDep" type="number" inputmode="numeric" min="0" step="1" value="0"></div>
       <div class="field"><label for="cFgts">Contar o FGTS no líquido?</label><select id="cFgts"><option value="sim">Sim, como patrimônio</option><option value="nao">Não, mostrar à parte</option></select></div>
       <div class="field full"><h3 style="font-size:1rem;margin-top:8px">💼 Proposta PJ</h3></div>
-      <div class="field"><label for="pFat">Valor mensal da nota como PJ (R$)</label><input id="pFat" type="number" inputmode="decimal" min="0" step="0.01" value="11000" required></div>
+      <div class="field"><label for="pFat">Valor mensal da nota como PJ</label><input id="pFat" class="money" value="11000" required></div>
       <div class="field"><label for="pTipo">Tipo de serviço</label>
         <select id="pTipo">
           <option value="fr" selected>Intelectual/técnico com fator R (TI, engenharia, consultoria, saúde)</option>
           <option value="iii">Serviço do Anexo III direto</option>
           <option value="v">Intelectual sem ajuste de pró-labore (Anexo V)</option>
         </select></div>
-      <div class="field"><label for="pCont">Contador e custos fixos da empresa (R$/mês)</label><input id="pCont" type="number" inputmode="decimal" min="0" step="0.01" value="450"></div>
-      <div class="field"><label for="pBen">Gastos que o PJ paga sozinho (R$/mês) <span class="hint">plano de saúde, alimentação</span></label><input id="pBen" type="number" inputmode="decimal" min="0" step="0.01" value="800"></div>
+      <div class="field"><label for="pCont">Contador e custos fixos da empresa por mês</label><input id="pCont" class="money" value="450"></div>
+      <div class="field"><label for="pBen">Gastos que o PJ paga sozinho por mês <span class="hint">plano de saúde, alimentação</span></label><input id="pBen" class="money" value="800"></div>
       <div class="actions field full"><button class="btn btn-primary" type="submit">Comparar CLT x PJ</button></div>
     </form>
     <div class="result" id="rCltPj"></div>
@@ -619,7 +684,7 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
         <div class="rat-sug" id="rfSug" hidden></div>
         <span class="hint">É a atividade com o maior número de empregados, que nem sempre é o CNAE principal do cartão CNPJ.</span></div>
       <div class="field"><label for="rfFap">FAP do estabelecimento <span class="hint">de 0,5000 a 2,0000</span></label><input id="rfFap" type="text" inputmode="decimal" value="1,0000"></div>
-      <div class="field"><label for="rfFolha">Folha mensal dos empregados (R$)</label><input id="rfFolha" type="number" inputmode="decimal" min="0" step="0.01" value="20000"></div>
+      <div class="field"><label for="rfFolha">Folha mensal dos empregados</label><input id="rfFolha" class="money" value="20000"></div>
       <div class="field full"><label for="rfReg">Regime tributário</label>
         <select id="rfReg">
           <option value="pj">Lucro Presumido ou Lucro Real</option>
@@ -687,7 +752,7 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
     <div class="foot-grid4">
       <div><h4>RS Portal Contábil</h4><p>Notícias, ferramentas e tabelas para contadores e empresários do Rio de Janeiro. Os cálculos são estimativas e não substituem a análise de um profissional.</p><div class="social" id="social"></div></div>
       <div><h4>Conteúdo</h4><p id="footCats"></p></div>
-      <div><h4>Ferramentas</h4><p><a href="#enquadramento">Enquadramento</a><br><a href="#fator-r">Fator R</a><br><a href="#clt-pj">CLT x PJ</a><br><a href="#rat-fap">RAT e FAP</a><br><a href="#cnpj">Consulta CNPJ</a><br><a href="#reforma">Reforma tributária</a><br><a href="#cnae">Consulta CNAE</a><br><a href="#mei">MEI</a><br><a href="#tabelas">Tabelas e índices</a></p></div>
+      <div><h4>Ferramentas</h4><p><a href="#enquadramento">Enquadramento</a><br><a href="#fator-r">Fator R - Simples Nacional</a><br><a href="#clt-pj">CLT x PJ</a><br><a href="#rat-fap">RAT e FAP</a><br><a href="#cnpj">Consulta CNPJ</a><br><a href="#reforma">Reforma tributária</a><br><a href="#cnae">Consulta CNAE</a><br><a href="#mei">MEI</a><br><a href="#tabelas">Tabelas e índices</a></p></div>
       <div><h4>Portal</h4><p><a href="#termos">Termos contábeis</a><br><a href="#links">Links úteis</a><br><a href="#calendario">Agenda</a><br><a href="#contato">Contato</a><br><a href="#" onclick="event.preventDefault();openCookies()">Preferências de cookies</a></p></div>
     </div>
     <div class="foot-bottom" id="footBottom"></div>
@@ -900,7 +965,35 @@ const CAL = [
 
 /* ===================== UTILITÁRIOS ===================== */
 const $ = id => document.getElementById(id);
-const num = id => parseFloat(($(id).value||"0").replace(",", ".")) || 0;
+function lerMoeda(v){ v=String(v||"").replace(/[R$\s]/g,""); if(!v) return 0;
+  if(v.includes(",")) v=v.replace(/\./g,"").replace(",",".");
+  else if((v.match(/\./g)||[]).length>1||/\.\d{3}$/.test(v)) v=v.replace(/\./g,"");
+  return parseFloat(v)||0; }
+const num = id => { const el=$(id); if(el.classList.contains("money")) return lerMoeda(el.value); let v=(el.value||"0").trim(); if(v.includes(",")) v=v.replace(/\./g,"").replace(",","."); return parseFloat(v) || 0; };
+const fmtMoeda = v => v.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
+function digitarMoeda(el){ // agrupa milhares enquanto digita, aceita vírgula para centavos
+  const pos=el.value.length-el.selectionStart;
+  let v=el.value.replace(/[^\d,]/g,""); const i=v.indexOf(",");
+  let int=i>=0?v.slice(0,i):v, dec=i>=0?v.slice(i+1).replace(/,/g,"").slice(0,2):null;
+  int=int.replace(/^0+(?=\d)/,"");
+  const grp=int.replace(/\B(?=(\d{3})+(?!\d))/g,".");
+  el.value=grp+(dec!==null?","+dec:"");
+  const np=Math.max(0,el.value.length-pos); try{el.setSelectionRange(np,np);}catch(e){}
+}
+function formatarMoedas(){ document.querySelectorAll("input.money").forEach(el=>{ if(el.value!=="") el.value=fmtMoeda(lerMoeda(el.value)); }); }
+function prepararMoedas(){
+  document.querySelectorAll("input.money").forEach(el=>{
+    el.type="text"; el.inputMode="decimal"; el.autocomplete="off"; if(!el.placeholder) el.placeholder="0,00";
+    if(!el.parentElement.classList.contains("money-wrap")){ const w=document.createElement("span"); w.className="money-wrap"; el.parentNode.insertBefore(w,el); w.appendChild(el); }
+    el.addEventListener("input",()=>digitarMoeda(el));
+    el.addEventListener("blur",()=>{ if(el.value!=="") el.value=fmtMoeda(lerMoeda(el.value)); });
+    el.addEventListener("focus",()=>{ if(lerMoeda(el.value)===0) el.select(); });
+  });
+  formatarMoedas();
+  document.querySelectorAll("input.pct").forEach(el=>{ if(!el.parentElement.classList.contains("pct-wrap")){ const w=document.createElement("span"); w.className="pct-wrap"; el.parentNode.insertBefore(w,el); w.appendChild(el); }
+    el.addEventListener("input",()=>{ el.value=el.value.replace(/[^\d,.]/g,"").replace(".",","); });
+    el.addEventListener("blur",()=>{ if(el.value!=="") el.value=(parseFloat(el.value.replace(",","."))||0).toLocaleString("pt-BR",{maximumFractionDigits:2}); }); });
+}
 const brl = v => v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
 const pct = (v,d=2) => (v*100).toLocaleString("pt-BR",{minimumFractionDigits:d,maximumFractionDigits:d})+"%";
 const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
@@ -919,37 +1012,128 @@ function bars(items,maiorMelhor){
 }
 
 /* ===================== ENQUADRAMENTO ===================== */
+/* Anexo do Simples por CNAE: anotação revisada quando existe; senão, regra geral do setor (LC 123/2006, art. 17 e art. 18) */
+const ANEXO_REGRAS=[
+ // [prefixo, anexo, observação]  anexo: I, II, III, IV, FR (III ou V pelo Fator R), VED (não pode optar), null (análise caso a caso)
+ ["4520","III"],["4543","III"],["45","I"],["46","I"],["47","I"],["56","I"],
+ ["12","VED","Fabricação de cigarros e derivados do fumo é vedada no Simples."],["255","VED","Fabricação de armas e munições é vedada no Simples."],
+ ["111","II","Bebidas alcoólicas: só micro e pequenas cervejarias, vinícolas, destilarias e produtores de licores podem optar, com registro no MAPA."],
+ ["33","III"],["0","II"],["1","II"],["2","II"],["30","II"],["31","II"],["32","II"],
+ ["016","III"],["023","III"],["09","III"],["01",null,"Atividade rural: o enquadramento depende de como a produção é vendida."],["02",null,"Atividade rural: o enquadramento depende de como a produção é vendida."],["03",null,"Atividade rural: o enquadramento depende de como a produção é vendida."],
+ ["35","VED","Geração, transmissão e distribuição de energia elétrica são vedadas no Simples."],["36","III"],["37","III"],["38","III"],["39","III"],
+ ["432","IV","Instalações ligadas a obra vão para o Anexo IV. Se for só manutenção ou reparo, pode ser Anexo III."],["433","IV","Acabamentos ligados a obra vão para o Anexo IV. Serviços avulsos de reparo podem ser Anexo III."],["41","IV"],["42","IV"],["43","IV"],
+ ["4922",null,"Transporte intermunicipal ou interestadual de passageiros só pode optar em casos específicos (fretamento contínuo, características urbanas ou fluvial)."],["4929",null,"Transporte intermunicipal ou interestadual de passageiros só pode optar em casos específicos."],["49","III"],["50","III"],["51","III"],["52","III"],["53","III"],
+ ["55","III"],["59","III"],["62","FR"],["631","FR"],
+ ["6622","III"],["64","VED","Atividades financeiras (bancos, crédito, factoring) são vedadas no Simples."],["65","VED","Seguradoras e previdência complementar são vedadas no Simples."],["66",null,"Atividades auxiliares financeiras têm várias vedações no Simples (corretoras de valores, câmbio, gestão de recursos). Corretagem de seguros pode optar."],
+ ["681","VED","Compra, venda, incorporação e aluguel de imóveis próprios são vedados no Simples."],["682","III"],
+ ["6911","IV"],["6920","III"],["702","FR"],["711","FR"],["712","FR"],["72","FR"],["73","FR"],["741","FR"],["742","III"],["75","FR"],
+ ["77","III"],["78",null,"Cessão ou locação de mão de obra é vedada no Simples. Seleção e agenciamento de pessoal podem optar."],["79","III"],["80","IV"],["812","IV"],["813","IV"],["811","III"],["82","III"],
+ ["85","III"],["865","FR"],["86","FR"],["87","III"],["88","III"],["90","III"],["91","III"],["92",null,"Jogos de azar e loterias têm restrições. Confirme com um especialista."],["93","III"],["95","III"],["96","III"],
+ ["84","NA","Administração pública não opta pelo Simples."],["94","NA","Associações e entidades sem fins lucrativos não optam pelo Simples."],["97","NA","Serviços domésticos não se aplicam."],["99","NA","Organismos internacionais não se aplicam."]
+];
+ANEXO_REGRAS.sort((x,y)=>y[0].length-x[0].length);
+const ANEXO_EXATO={"8650004":"III","8650003":"FR","8650006":"FR","8650007":"FR","8690901":"FR"};
+function anexoCnae(c){
+  const a=ANOT[c.code]; if(a&&a.anexo) return {anexo:a.anexo==="III/V"?"FR":a.anexo, conf:true, obs:""};
+  if(ANEXO_EXATO[c.dig]) return {anexo:ANEXO_EXATO[c.dig], conf:false, obs:""};
+  const r=ANEXO_REGRAS.find(x=>c.dig.startsWith(x[0]));
+  return r?{anexo:r[1], conf:false, obs:r[2]||""}:{anexo:null,conf:false,obs:""};
+}
+const ANEXO_TXT={I:"Anexo I",II:"Anexo II",III:"Anexo III",IV:"Anexo IV",FR:"Anexo III ou V (Fator R)",VED:"Não pode optar pelo Simples",NA:"Não se aplica"};
+const ANEXO_ATIV={I:"comercio",II:"industria",III:"servIII",IV:"servIV",FR:"servFR"};
+function enqCnaeSug(){
+  const raw=$("eCnae").value.trim(), q=norm(raw), d=q.replace(/\D/g,""), box=$("eCnaeSug");
+  if(d.length===7){ const c=CNAE_IDX.find(x=>x.dig===d); if(c){ box.hidden=true; enqCnaeEscolher(c.code); return; } }
+  if(q.length<2){box.hidden=true;return;}
+  const w=q.replace(/[\d\-\/\.]/g," ").split(/\s+/).filter(x=>x.length>1);
+  const l=CNAE_IDX.filter(c=>(d.length>=2&&c.dig.startsWith(d))||(w.length&&w.every(x=>c.key.includes(x)))).slice(0,12);
+  box.innerHTML=l.map(c=>{const ax=anexoCnae(c);return `<button type="button" onclick="enqCnaeEscolher('${c.code}')"><b>${c.code}</b> ${c.desc}${ax.anexo&&ax.anexo!=="NA"?` · <span class="hint">${ANEXO_TXT[ax.anexo]}</span>`:""}</button>`;}).join("")||'<p class="hint" style="padding:10px">Nenhuma atividade encontrada.</p>';
+  box.hidden=false;
+}
+function enqCnaeEscolher(code){
+  const c=CNAE_IDX.find(x=>x.code===code); if(!c) return;
+  $("eCnae").value=c.code+" · "+c.desc; $("eCnaeSug").hidden=true;
+  const ax=anexoCnae(c), mei=MEI_SET.has(c.code);
+  const cls=ax.anexo==="VED"||ax.anexo==="NA"?"ved":(!ax.anexo||!ax.conf&&ax.obs)?"duv":"";
+  let chips=ax.anexo?`<span class="pill ${ax.anexo==="VED"||ax.anexo==="NA"?"no":"mid"}">${ANEXO_TXT[ax.anexo]}</span>`:`<span class="pill mid">Anexo a confirmar</span>`;
+  chips+=`<span class="pill rat${c.rat}">RAT ${c.rat}%</span>`+(mei?`<span class="pill ok">Permitida ao MEI</span>`:`<span class="pill no">Não é MEI</span>`);
+  const fonte=ax.conf?"Anexo conferido para esta atividade.":ax.anexo?"Pela regra geral do setor na LC 123/2006.":"Esta atividade precisa de análise caso a caso.";
+  const pergunta=wa(`Olá! Vim pelo portal e gostaria de falar com um contador.\nQuero confirmar o anexo do Simples da atividade ${c.code} (${c.desc}).`);
+  $("eCnaeInfo").innerHTML=`<div class="cnae-box ${cls}"><div class="t">${c.code} · ${c.desc}</div><div class="chips">${chips}</div>
+    <div class="obs">${ax.obs?ax.obs+" ":""}${fonte} <a href="${pergunta}" target="_blank" rel="noopener">Confirmar com um especialista ↗</a></div></div>`;
+  const at=ANEXO_ATIV[ax.anexo];
+  if(at){ $("eAtiv").value=at; $("eAtivHint").textContent="preenchido pelo CNAE"; enqAtiv(); }
+  if(c.dig.startsWith("56")){ $("eIcmsModo").value="rest"; enqIcmsModo(); } else if(at==="comercio"||at==="industria"){ if($("eIcmsModo").value==="rest"){ $("eIcmsModo").value="dc"; enqIcmsModo(); } }
+  $("eRat").value=String(c.rat);
+}
+
+function enqIcmsTaxa(){
+  const modo=$("eIcmsModo").value, rec=num("eRec");
+  if(modo==="rest") return {t:.04, nome:"ICMS (regime especial de bares e restaurantes)"};
+  if(modo==="st") return {t:0, nome:"ICMS (substituição tributária)"};
+  if(modo==="manual") return {t:num("eLoc")/100, nome:"ICMS"};
+  const deb=rec*num("eAliqV")/100, cred=num("eCmp")*num("eOrig")/100;
+  return {t:rec>0?Math.max(0,deb-cred)/rec:0, nome:"ICMS (débito e crédito)", deb, cred};
+}
+function enqIcmsInfo(){
+  const box=$("eIcmsInfo"); if($("eIcmsBox").hidden){box.hidden=true;return;}
+  const m=$("eIcmsModo").value, r=enqIcmsTaxa();
+  box.hidden=m==="manual";
+  if(m==="dc") box.innerHTML=`Débito ${brl(r.deb)} − crédito ${brl(r.cred)} = <b>${brl(Math.max(0,r.deb-r.cred))}</b> por mês, ou <b>${pct(r.t)}</b> da receita.`;
+  if(m==="rest") box.innerHTML=`<b>4% sobre a receita</b>, sem créditos (Decreto RJ 46.680/2019). Vale para quem fez a opção pelo regime especial.`;
+  if(m==="st") box.innerHTML=`O ICMS já foi pago pelo fornecedor. Na revenda fica <b>perto de 0%</b>. Se só parte das vendas tem ST, use "Informar o percentual".`;
+}
+function enqIcmsModo(){
+  const m=$("eIcmsModo").value;
+  $("eDcBox").hidden=m!=="dc"; $("eLocBox").hidden=m!=="manual";
+  if(m==="manual"&&!$("eLoc").value) $("eLoc").value="4";
+  enqIcmsInfo();
+}
+function enqAtiv(){
+  const a=$("eAtiv").value, iss=ATIV[a].loc==="iss";
+  document.querySelectorAll(".enqLocNome").forEach(e=>e.textContent=iss?"ISS":"ICMS");
+  document.querySelectorAll(".enqLocLbl").forEach(e=>e.textContent=iss?"ISS do município":"ICMS efetivo estimado");
+  const el=$("eLoc"); if(el.dataset.tipo!==(iss?"iss":"icms")){ el.value=iss?"5":"4"; el.dataset.tipo=iss?"iss":"icms"; }
+  $("eIcmsBox").hidden=iss; $("eDcBox").hidden=true; $("eLocBox").hidden=!iss;
+  if(!iss){ $("eLoc").closest(".field").querySelector(".enqLocLbl").textContent="ICMS efetivo"; enqIcmsModo(); } else $("eIcmsInfo").hidden=true;
+  $("enqFrNota").hidden=a!=="servFR"; $("enqIVNota").hidden=a!=="servIV";
+}
 function calcEnq(){
   const a=$("eAtiv").value, at=ATIV[a];
-  const rec=num("eRec"), rbt=num("eRbt")||rec*12, fol=num("eFol");
-  const enc=num("eEnc")/100, iss=num("eIss")/100, icms=num("eIcms")/100, marg=num("eMarg")/100, cred=num("eCred");
-  const locRate = at.loc==="iss"?iss:icms;
+  const rec=num("eRec"), rbt=num("eRbt")||rec*12, sal=num("eSal"), pro=num("ePro"), fol=sal+pro;
+  const rat=num("eRat")/100, ter=num("eTer")/100, marg=num("eMarg")/100, cred=num("eCred");
+  const icmsR=ATIV[a].loc==="iss"?null:enqIcmsTaxa();
+  const locRate=icmsR?icmsR.t:num("eLoc")/100;
+  if(rec<=0){show("rEnq",`<div class="disclaimer">Informe a receita bruta por mês.</div>`);return;}
   const warn=[];
+  const cSel=CNAE_IDX.find(x=>$("eCnae").value.startsWith(x.code)), axSel=cSel?anexoCnae(cSel):null;
+  if(axSel&&axSel.anexo==="VED") warn.push("A atividade "+cSel.code+" é vedada no Simples Nacional. O valor do Simples aparece só como referência.");
   if(rbt>4800000) warn.push("Receita acima de R$ 4,8 milhões: a empresa não pode optar pelo Simples Nacional.");
   else if(rbt>3600000) warn.push("Receita acima do sublimite de R$ 3,6 milhões: ICMS e ISS passam a ser recolhidos fora do DAS.");
 
   // Simples
   let anexo={comercio:"I",industria:"II",servIII:"III",servIV:"IV"}[a], fr=null;
-  if(a==="servFR"){ fr=rbt>0?(fol*12)/rbt:0; anexo=fr>=.28?"III":"V"; }
+  if(a==="servFR"){ fr=rbt>0?((sal*1.08+pro)*12)/rbt:0; anexo=fr>=.28?"III":"V"; }
   const aSN=aliqEf(anexo,rbt);
-  let sn=rec*aSN; const cppIV = anexo==="IV"? fol*0.22 : 0; sn+=cppIV;
+  let sn=rec*aSN; const cppIV = anexo==="IV"? sal*(0.20+rat)+pro*0.20 : 0; sn+=cppIV;
 
   // Presumido
   const baseIR=rec*at.pIR, irP=baseIR*.15+Math.max(0,baseIR-20000)*.10, csP=rec*at.pCS*.09;
-  const pisP=rec*.0065, cofP=rec*.03, locP=rec*locRate, cppP=fol*enc;
+  const encF=sal*(0.20+rat+ter)+pro*0.20;
+  const pisP=rec*.0065, cofP=rec*.03, locP=rec*locRate, cppP=encF;
   const pres=irP+csP+pisP+cofP+locP+cppP;
 
   // Real
   const lucro=rec*marg, irR=Math.max(0,lucro)*.15+Math.max(0,lucro-20000)*.10, csR=Math.max(0,lucro)*.09;
-  const baseNC=Math.max(0,rec-cred), pisR=baseNC*.0165, cofR=baseNC*.076, locR=rec*locRate, cppR=fol*enc;
+  const baseNC=Math.max(0,rec-cred), pisR=baseNC*.0165, cofR=baseNC*.076, locR=rec*locRate, cppR=encF;
   const real=irR+csR+pisR+cofR+locR+cppR;
 
   const regs=[{n:"Simples Nacional",v:sn},{n:"Lucro Presumido",v:pres},{n:"Lucro Real",v:real}];
-  if(rbt>4800000) regs.shift();
+  if(rbt>4800000||(axSel&&axSel.anexo==="VED")) regs.shift();
   const best=regs.reduce((m,r)=>r.v<m.v?r:m), worst=regs.reduce((m,r)=>r.v>m.v?r:m);
 
   const row=(n,s,p,r)=>`<tr><td>${n}</td><td>${s}</td><td>${p}</td><td>${r}</td></tr>`;
-  const locNome=at.loc==="iss"?"ISS":"ICMS";
+  const locNome=at.loc==="iss"?"ISS":icmsR.nome;
   let html=`<div class="highlight">Menor carga estimada: <strong>${best.n}</strong><br>${brl(best.v)} por mês (${pct(best.v/rec)} da receita). Economia de ${brl((worst.v-best.v)*12)} por ano em relação ao regime mais caro.</div>`;
   if(fr!==null) html+=`<p style="margin-bottom:10px">Fator R calculado: <b>${pct(fr)}</b> → Anexo <b>${anexo}</b>. <a href="#fator-r">Simular fator R</a></p>`;
   warn.forEach(w=>html+=`<div class="disclaimer" style="margin:0 0 12px">${w}</div>`);
@@ -961,7 +1145,7 @@ function calcEnq(){
   ${row("PIS","no DAS",brl(pisP),brl(pisR))}
   ${row("Cofins","no DAS",brl(cofP),brl(cofR))}
   ${row(locNome,"no DAS",brl(locP),brl(locR))}
-  ${row("INSS patronal",anexo==="IV"?brl(cppIV):"no DAS",brl(cppP),brl(cppR))}
+  ${row("INSS patronal, RAT e terceiros",anexo==="IV"?brl(cppIV):"no DAS",brl(cppP),brl(cppR))}
   <tr class="best"><td>Total</td><td>${brl(sn)}</td><td>${brl(pres)}</td><td>${brl(real)}</td></tr>
   </tbody></table></div>
   <div class="actions"><button class="btn btn-ghost" onclick="window.print()">Imprimir / salvar PDF</button><a class="btn btn-accent" target="_blank" rel="noopener" href="${wa('Olá! Fiz a simulação de enquadramento no portal e quero conversar sobre o regime da minha empresa.')}">Falar com um especialista</a></div>`;
@@ -1032,11 +1216,10 @@ const RAT_DB="332333333322332232333222333331323333233333333333333323333233333322
 const CNAE_IDX = CNAE_DB.c.map((c,i)=>({code:c[0],desc:c[1],sec:c[2],key:norm(c[1]),dig:c[0].replace(/\D/g,""),rat:+RAT_DB[i]}));
 let cnaeLimit=40;
 function cnaeTags(c){
-  const a=ANOT[c.code]; let t="";
-  if(a&&a.anexo) t+=`<span class="pill mid">Anexo ${a.anexo}</span>`;
-  else if(c.sec==="G") t+=`<span class="pill mid" title="Regra geral para comércio">Em regra Anexo I</span>`;
-  else if(c.sec==="C") t+=`<span class="pill mid" title="Regra geral para indústria">Em regra Anexo II</span>`;
-  if(a&&a.fr) t+=`<span class="pill mid">Fator R</span>`;
+  const a=ANOT[c.code], ax=anexoCnae(c); let t="";
+  if(ax.anexo==="VED") t+=`<span class="pill no" title="${ax.obs}">Vedada no Simples</span>`;
+  else if(ax.anexo&&ax.anexo!=="NA") t+=`<span class="pill mid" title="${ax.conf?"Conferido":"Regra geral do setor"}${ax.obs?": "+ax.obs:""}">${ax.anexo==="FR"?"Anexo III ou V":(ax.conf?"":"Em regra ")+"Anexo "+ax.anexo}</span>`;
+  if(ax.anexo==="FR") t+=`<span class="pill mid">Fator R</span>`;
   t+=`<a class="pill rat${c.rat}" href="#rat-fap" onclick="setTimeout(()=>{$('rfCnae').value='${c.code}';calcRat()},60)" title="Com o FAP, a alíquota fica entre ${fmtP(c.rat*0.5)} e ${fmtP(c.rat*2)}">RAT ${c.rat}%</a>`;
   if(MEI_SET.has(c.code)) t+=`<a class="pill ok" href="#mei" onclick="setTimeout(()=>{$('meiQ').value='${c.code}';meiFil='';renderMeiList();$('meiOcup').scrollIntoView({behavior:'smooth'})},80)">Tem ocupação MEI</a>`;
   else t+=`<span class="pill no">Não é MEI</span>`;
@@ -1360,7 +1543,7 @@ function renderHome(){
   const f=NEWS.slice(0,3);
   $("featured").innerHTML=f.map((n,i)=>{const k=catOf(n.cat);return `<div class="feat ${i===0?'big':''}" data-ico="${k.i}" style="background:linear-gradient(150deg,${k.c} 0%,#0B2545 120%)" onclick="openNews(${NEWS.indexOf(n)})" role="link" tabindex="0"><span class="badge">${n.cat}</span><h3>${n.t}</h3>${i===0?`<p>${n.r}</p>`:""}</div>`;}).join("");
   $("mostRead").innerHTML=NEWS.slice(3,8).map(n=>`<li onclick="openNews(${NEWS.indexOf(n)})"><span><small style="color:${catOf(n.cat).c}">${n.cat}</small><b>${n.t}</b></span></li>`).join("");
-  const TOOLS={"Tributário":[["Enquadramento","#enquadramento"],["Tabelas","#tabelas"]],"Reforma Tributária":[["Simulador da reforma","#reforma"],["Cronograma","#tabelas"]],"Simples Nacional":[["Fator R","#fator-r"],["Anexos do Simples","#tabelas"]],"MEI":[["DAS-MEI","#mei"],["Posso ser MEI?","#mei"]],"Trabalhista":[["CLT x PJ","#clt-pj"],["RAT e FAP","#rat-fap"],["Agenda de obrigações","#calendario"],["eSocial e FGTS","#links"]],"Legalização":[["Consulta CNPJ","#cnpj"],["Consulta CNAE","#cnae"],["Portais de abertura","#links"]],"Contabilidade":[["Termos contábeis","#termos"],["Agenda","#calendario"]]};
+  const TOOLS={"Tributário":[["Enquadramento","#enquadramento"],["Tabelas","#tabelas"]],"Reforma Tributária":[["Simulador da reforma","#reforma"],["Cronograma","#tabelas"]],"Simples Nacional":[["Fator R - Simples Nacional","#fator-r"],["Anexos do Simples","#tabelas"]],"MEI":[["DAS-MEI","#mei"],["Posso ser MEI?","#mei"]],"Trabalhista":[["CLT x PJ","#clt-pj"],["RAT e FAP","#rat-fap"],["Agenda de obrigações","#calendario"],["eSocial e FGTS","#links"]],"Legalização":[["Consulta CNPJ","#cnpj"],["Consulta CNAE","#cnae"],["Portais de abertura","#links"]],"Contabilidade":[["Termos contábeis","#termos"],["Agenda","#calendario"]]};
   $("catBlocks").innerHTML=CATS.map(k=>{
     const ns=NEWS.filter(n=>n.cat===k.n).slice(0,2), ts=GLOSS.filter(g=>g[2]===k.n).slice(0,2);
     if(!ns.length&&!ts.length) return "";
@@ -1384,7 +1567,7 @@ function siteSearch(q){
   q=(q||"").trim(); if(!q) return; const n=norm(q);
   const news=NEWS.filter(x=>norm(x.t+" "+x.r).includes(n));
   const terms=GLOSS.filter(g=>norm(g[0]+" "+g[1]).includes(n));
-  const tools=[["Calculadora de enquadramento","#enquadramento","simples presumido real regime imposto enquadramento"],["CLT x PJ","#clt-pj","clt pj salario liquido pessoa juridica carteira assinada"],["RAT e FAP","#rat-fap","rat fap sat gilrat acidente trabalho grau risco aliquota folha"],["Consulta de CNPJ","#cnpj","cnpj empresa razao social situacao cadastral socios"],["Fator R","#fator-r","fator r anexo iii v folha pro-labore"],["Simulador da reforma tributária","#reforma","reforma cbs ibs iva"],["Consulta de CNAE","#cnae","cnae atividade codigo"],["MEI","#mei","mei das microempreendedor"],["Tabelas e índices","#tabelas","tabela anexo aliquota presuncao"],["Agenda de obrigações","#calendario","agenda vencimento prazo obrigacao"]].filter(t=>norm(t[0]+" "+t[2]).includes(n));
+  const tools=[["Calculadora de enquadramento","#enquadramento","simples presumido real regime imposto enquadramento"],["CLT x PJ","#clt-pj","clt pj salario liquido pessoa juridica carteira assinada"],["RAT e FAP","#rat-fap","rat fap sat gilrat acidente trabalho grau risco aliquota folha"],["Consulta de CNPJ","#cnpj","cnpj empresa razao social situacao cadastral socios"],["Fator R - Simples Nacional","#fator-r","fator r simples nacional anexo iii v folha pro-labore"],["Simulador da reforma tributária","#reforma","reforma cbs ibs iva"],["Consulta de CNAE","#cnae","cnae atividade codigo"],["MEI","#mei","mei das microempreendedor"],["Tabelas e índices","#tabelas","tabela anexo aliquota presuncao"],["Agenda de obrigações","#calendario","agenda vencimento prazo obrigacao"]].filter(t=>norm(t[0]+" "+t[2]).includes(n));
   const qd=n.replace(/\D/g,""), words=n.split(/\s+/).filter(w=>w.length>1&&!/\d/.test(w));
   const cn=CNAE_IDX.filter(c=>(qd.length>=3&&c.dig.startsWith(qd))||(words.length&&words.every(w=>c.key.includes(w)))).slice(0,8);
   $("buscaTit").textContent=`Resultados para "${q}"`;
@@ -1588,7 +1771,7 @@ function ligarFormularios(){
 }
 /* ===================== INIT ===================== */
 (function init(){
-  ligarFormularios(); iniciarApp(); iniciarEstatistica();
+  prepararMoedas(); enqAtiv(); ligarFormularios(); iniciarApp(); iniciarEstatistica();
   const w=wa("Olá! Vim pelo portal e gostaria de falar com um contador.");
   ["fab","mbWhats"].forEach(id=>{const el=$(id);el.style.cursor="pointer";el.addEventListener("click",abrirAssistente);el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" ")abrirAssistente(e);});});
   document.addEventListener("keydown",e=>{if(e.key==="Escape")fecharAssistente();});
