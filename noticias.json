@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T21:28:26.951200+00:00",
+ "atualizado": "2026-12-13T21:57:16.562809+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -75,8 +75,8 @@
   }
  },
  "categorias": {
-  "Contabilidade": 14,
-  "Trabalhista": 8,
+  "Contabilidade": 13,
+  "Trabalhista": 9,
   "MEI": 4,
   "Tributário": 9,
   "Reforma Tributária": 7,
@@ -140,6 +140,15 @@
    "principal": true
   },
   {
+   "titulo": "Dino vota para que implementação da 5×2 comece em 16 de dezembro",
+   "link": "https://www.jota.info/stf/do-supremo/dino-vota-para-que-implementacao-da-5x2-comece-em-16-de-dezembro",
+   "resumo": "As empresas podem dividir as horas em cinco dias (jornada diária de 8h24) sem necessidade de convenção coletiva",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-13T21:28:21+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
    "titulo": "Dino se antecipa a julgamento no STF e vota para não adiar o fim da escala 6x1",
    "link": "https://valor.globo.com/brasil/noticia/2026/12/13/dino-se-antecipa-a-julgamento-no-stf-e-vota-para-nao-adiar-o-fim-da-escala-6x1.ghtml",
    "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF) antecipou neste domingo (13) seu voto nas ações que questionam a implementação da escala 5x2 e se manifestou contra o adiamento da…",
@@ -190,15 +199,6 @@
    "resumo": "Novo cronograma do Senado para o PL 4/2025 pode ser usado para aprimorar regras sobre contratos e obrigações",
    "fonte": "JOTA Tributos",
    "data": "2026-12-13T08:30:50+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Como responsabilizar sem paralisar a inovação no setor público",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/gestao-politica-sociedade/como-responsabilizar-sem-paralisar-a-inovacao-no-setor-publico",
-   "resumo": "Sem tolerância qualificada ao erro, receio de punição trava decisões e paralisa experimentos",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-13T08:30:12+00:00",
    "categoria": "Contabilidade",
    "principal": false
   },
@@ -591,7 +591,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-13T21:28:54.026462+00:00",
+  "atualizado": "2026-12-13T21:57:38.953216+00:00",
   "meses": [
    {
     "ano": 2026,
