@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T19:59:17.468368+00:00",
+ "atualizado": "2026-12-13T21:03:13.224573+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -63,13 +63,13 @@
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 8,
+   "no_tema": 7,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 6
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 21,
+   "no_tema": 22,
    "origem": "https://pox.globo.com/rss/valor/",
    "publicadas": 10
   }
@@ -140,6 +140,15 @@
    "principal": true
   },
   {
+   "titulo": "Dino se antecipa a julgamento no STF e vota para não adiar o fim da escala 6x1",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/13/dino-se-antecipa-a-julgamento-no-stf-e-vota-para-nao-adiar-o-fim-da-escala-6x1.ghtml",
+   "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF) antecipou neste domingo (13) seu voto nas ações que questionam a implementação da escala 5x2 e se manifestou contra o adiamento da…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-13T20:55:08+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
    "titulo": "O que ainda falta ser definido na reforma tributária. Entenda",
    "link": "https://valor.globo.com/legislacao/noticia/2026/12/13/o-que-ainda-falta-ser-definido-na-reforma-tributaria-entenda.ghtml",
    "resumo": "O Senado Federal aprovou na semana passada a alíquota de referência para a Contribuição sobre Bens e Serviços (CBS), de 10,5%, tornando ainda mais concreta a cobrança que terá inicio em janeiro de…",
@@ -191,15 +200,6 @@
    "fonte": "JOTA Tributos",
    "data": "2026-12-13T08:30:12+00:00",
    "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "AGU defende que STF mantenha data de entrada em vigor da escala 5x2",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/12/agu-defende-que-stf-mantenha-data-de-entrada-em-vigor-da-escala-5x2.ghtml",
-   "resumo": "A Advocacia-Geral da União (AGU) defendeu neste sábado (12) que o Supremo Tribunal Federal (STF) mantenha a data de entrada em vigor da emenda constitucional que estabeleceu a escala de trabalho 5x2…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-13T00:45:36+00:00",
-   "categoria": "Trabalhista",
    "principal": false
   },
   {
