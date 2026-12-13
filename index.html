@@ -597,7 +597,7 @@ const ATIV = {
 /* ===================== DADOS ===================== */
 const CATS = [
   {n:"Tributário",c:"#1F5FAD",i:"🏛️"},{n:"Reforma Tributária",c:"#7A3EB1",i:"🧾"},{n:"Simples Nacional",c:"#0E8A6A",i:"📊"},
-  {n:"MEI",c:"#D9822B",i:"👤"},{n:"Trabalhista",c:"#C2410C",i:"👥"},{n:"Legalização",c:"#0B7285",i:"🏢"},{n:"Contabilidade",c:"#0B2545",i:"📒"}
+  {n:"MEI",c:"#D9822B",i:"👤"},{n:"Trabalhista",c:"#C2410C",i:"👥"},{n:"Legalização",c:"#0B7285",i:"🏢"},{n:"Contabilidade",c:"#0B2545",i:"📒"},{n:"Economia",c:"#5B6678",i:"📈"}
 ];
 const catOf = n => CATS.find(c=>c.n===n)||{n,c:"#0B2545",i:"📰"};
 const NEWS = [
@@ -1083,8 +1083,17 @@ function route(){
 $("menuBtn").addEventListener("click",()=>{const o=$("menu").classList.toggle("open");$("menuBtn").setAttribute("aria-expanded",o);});
 window.addEventListener("hashchange",route);
 
+/* Botões funcionam mesmo em ambientes que bloqueiam o envio de formulários (ex.: prévias) */
+function ligarFormularios(){
+  document.querySelectorAll("form[onsubmit]").forEach(f=>{
+    const enviar=()=>{ if(f.reportValidity()) f.onsubmit(new Event("submit",{cancelable:true})); };
+    f.querySelectorAll('button[type=submit], button:not([type])').forEach(b=>{ b.type="button"; b.addEventListener("click",enviar); });
+    f.querySelectorAll("input").forEach(i=>i.addEventListener("keydown",e=>{ if(e.key==="Enter"){ e.preventDefault(); enviar(); } }));
+  });
+}
 /* ===================== INIT ===================== */
 (function init(){
+  ligarFormularios();
   const w=wa("Olá! Vim pelo portal e gostaria de falar com um contador.");
   $("fab").href=w; $("mbWhats").href=w;
   $("ctInfo").innerHTML=`<b>${CONFIG.escritorio}</b><br>${CONFIG.responsavel}<br>${CONFIG.endereco}<br>${CONFIG.horario}<br><a href="mailto:${CONFIG.email}">${CONFIG.email}</a><br><br><a class="btn btn-accent" href="${w}" target="_blank" rel="noopener">Chamar no WhatsApp</a>`;
