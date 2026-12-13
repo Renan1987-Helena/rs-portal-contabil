@@ -294,6 +294,27 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
   .cookie{left:10px;right:10px;bottom:84px;max-width:none}
 }
 .mobile-search{display:none;margin:0 0 8px;padding:0 12px}
+
+/* Atendente virtual */
+.assist{position:fixed;right:22px;bottom:96px;z-index:95;width:360px;max-width:calc(100vw - 24px);max-height:min(620px,calc(100vh - 130px));background:#fff;border-radius:18px;box-shadow:0 18px 50px rgba(11,37,69,.28);display:none;flex-direction:column;overflow:hidden;border:1px solid var(--line)}
+.assist.open{display:flex;animation:fade .2s ease}
+.assist-head{display:flex;align-items:center;gap:10px;padding:14px 16px;background:var(--navy);color:#fff}
+.assist-head b{display:block;font-size:.95rem}
+.assist-head small{display:flex;align-items:center;gap:6px;font-size:.75rem;color:#C9D6EA}
+.assist-head small::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--dot,#1FA971)}
+.assist-av{width:38px;height:38px;border-radius:50%;background:var(--accent);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+.assist-x{margin-left:auto;background:none;border:none;color:#fff;font-size:1.1rem;cursor:pointer;padding:4px 6px}
+.assist-body{padding:14px;overflow-y:auto;background:#EEF2F7;display:flex;flex-direction:column;gap:10px}
+.bub{background:#fff;border-radius:14px 14px 14px 4px;padding:10px 13px;font-size:.9rem;max-width:88%;box-shadow:0 1px 2px rgba(11,37,69,.08);line-height:1.45}
+.bub.me{align-self:flex-end;background:#DCF8E8;border-radius:14px 14px 4px 14px}
+.assist-opts{display:flex;flex-direction:column;gap:7px}
+.assist-opts a,.assist-opts button{display:block;text-align:left;background:#fff;border:1px solid #C7D3E6;color:var(--navy);border-radius:12px;padding:10px 12px;font-size:.88rem;font-weight:600;cursor:pointer;font-family:inherit}
+.assist-opts a:hover,.assist-opts button:hover{border-color:var(--accent);background:#F2FBF6;text-decoration:none}
+.assist-name{display:flex;gap:6px}
+.assist-name input{padding:10px 12px;font-size:.9rem;border-radius:12px}
+.assist-name button{background:var(--accent);color:#fff;border:none;border-radius:12px;padding:0 14px;font-weight:700;cursor:pointer}
+.assist-foot{font-size:.72rem;color:var(--muted);text-align:center}
+@media (max-width:768px){.assist{right:12px;left:12px;bottom:84px;width:auto;max-height:calc(100vh - 110px)}}
 </style>
 </head>
 <body>
@@ -605,6 +626,14 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
 </div>
 
 <a class="fab" id="fab" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8a11.6 11.6 0 0 1-4.4-4c-.3-.5-1-1.5-1-2.8s.7-2 1-2.3a1 1 0 0 1 .7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6a8.5 8.5 0 0 0 3.9 3.4c.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2Z"/></svg>Fale com o contador</a>
+<div class="assist" id="assist" role="dialog" aria-label="Atendente virtual" aria-hidden="true">
+  <div class="assist-head">
+    <div class="assist-av">RS</div>
+    <div><b>Atendimento RS Portal Contábil</b><small id="assistStatus"></small></div>
+    <button type="button" class="assist-x" onclick="fecharAssistente()" aria-label="Fechar">✕</button>
+  </div>
+  <div class="assist-body" id="assistBody"></div>
+</div>
 <div class="mobile-bar">
   <a class="btn btn-accent" id="mbWhats" target="_blank" rel="noopener">WhatsApp</a>
   <a class="btn btn-primary" href="#enquadramento">Simular impostos</a>
@@ -1233,6 +1262,45 @@ async function newsletter(f){
 function openCookies(){$("cookie").classList.add("show");}
 function setCookies(stats){try{localStorage.setItem("rs_cookies",JSON.stringify({stats,quando:new Date().toISOString()}));}catch(e){} $("cookie").classList.remove("show");}
 
+
+/* ===================== ATENDENTE VIRTUAL (antes de abrir o WhatsApp) ===================== */
+const ASSUNTOS=["Abrir sua empresa","Imposto de Renda Pessoa Física","Microempreendedor (MEI)","Alterar sua empresa","Baixar sua empresa","Departamento pessoal","Planejamento tributário","Outros"];
+let assistNome="";
+function noHorario(){
+  const agora=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Sao_Paulo"}));
+  const d=agora.getDay(), h=agora.getHours()+agora.getMinutes()/60;
+  return (d>=1&&d<=5&&h>=8&&h<18)||(d===6&&h>=9&&h<14);
+}
+function saudacao(){const h=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Sao_Paulo"})).getHours();return h<12?"Bom dia":h<18?"Boa tarde":"Boa noite";}
+function abrirAssistente(e){
+  if(e) e.preventDefault();
+  const on=noHorario();
+  $("assistStatus").textContent=on?"Online agora":"Fora do horário · respondemos em breve";
+  $("assistStatus").style.setProperty("--dot",on?"#1FA971":"#E0A100");
+  assistNome="";
+  $("assistBody").innerHTML=`<div class="bub">${saudacao()}! 👋 Sou o atendente virtual da <b>${CONFIG.escritorio}</b>.</div>
+    <div class="bub">Para te direcionar melhor, como posso te chamar?</div>
+    <form class="assist-name" onsubmit="event.preventDefault();assistPasso2()"><input id="assistNomeIn" placeholder="Seu nome" autocomplete="given-name" maxlength="40"><button type="submit">OK</button></form>
+    <div class="assist-opts"><button type="button" onclick="assistPasso2(true)">Prefiro não informar</button></div>`;
+  $("assist").classList.add("open"); $("assist").setAttribute("aria-hidden","false");
+  const i=$("assistNomeIn"); i.addEventListener("keydown",ev=>{if(ev.key==="Enter"){ev.preventDefault();assistPasso2();}});
+  $("assistBody").querySelector(".assist-name button").type="button";
+  $("assistBody").querySelector(".assist-name button").onclick=()=>assistPasso2();
+  setTimeout(()=>i.focus(),150);
+}
+function fecharAssistente(){$("assist").classList.remove("open");$("assist").setAttribute("aria-hidden","true");}
+function assistPasso2(pular){
+  const v=pular?"":($("assistNomeIn")||{}).value||"";
+  assistNome=v.trim().replace(/[<>]/g,"").split(/\s+/).map(p=>p?p[0].toUpperCase()+p.slice(1).toLowerCase():"").join(" ");
+  const ola=assistNome?`Prazer, ${assistNome.split(" ")[0]}!`:"Sem problemas!";
+  const hor=noHorario()?"":`<div class="bub">⏰ Estamos fora do horário agora (${CONFIG.horario}). Deixe sua mensagem que respondemos assim que voltarmos.</div>`;
+  $("assistBody").innerHTML=(assistNome?`<div class="bub me">${assistNome}</div>`:"")+`<div class="bub">${ola} Sobre qual assunto você quer falar?</div>${hor}
+    <div class="assist-opts">${ASSUNTOS.map(a=>`<a href="${wa(msgAssist(a))}" target="_blank" rel="noopener" onclick="assistFim('${a}')">${a}</a>`).join("")}</div>
+    <div class="assist-foot">Ao escolher, o WhatsApp abre com a mensagem pronta. É só enviar.</div>`;
+}
+function msgAssist(assunto){return `Olá! ${assistNome?`Me chamo ${assistNome}. `:""}Vim pelo site RS Portal Contábil e quero falar sobre: *${assunto}*.`;}
+function assistFim(a){setTimeout(()=>{$("assistBody").insertAdjacentHTML("beforeend",`<div class="bub me">${a}</div><div class="bub">Pronto! Abrimos o WhatsApp com sua mensagem. Se não abriu, <a href="${wa(msgAssist(a))}" target="_blank" rel="noopener">clique aqui</a>.</div>`);$("assistBody").scrollTop=1e6;},300);}
+
 /* ===================== ROTEAMENTO ===================== */
 function route(){
   const id=(location.hash||"#inicio").slice(1);
@@ -1259,7 +1327,9 @@ function ligarFormularios(){
   ligarFormularios();
   const w=wa("Olá! Vim pelo portal e gostaria de falar com um contador.");
   $("fab").href=w; $("mbWhats").href=w;
-  $("ctInfo").innerHTML=`<b>${CONFIG.escritorio}</b><br>${CONFIG.responsavel}<br>${CONFIG.endereco}<br>${CONFIG.horario}<br><a href="mailto:${CONFIG.email}">${CONFIG.email}</a><br><br><a class="btn btn-accent" href="${w}" target="_blank" rel="noopener">Chamar no WhatsApp</a>`;
+  ["fab","mbWhats"].forEach(id=>$(id).addEventListener("click",abrirAssistente));
+  document.addEventListener("keydown",e=>{if(e.key==="Escape")fecharAssistente();});
+  $("ctInfo").innerHTML=`<b>${CONFIG.escritorio}</b><br>${CONFIG.responsavel}<br>${CONFIG.endereco}<br>${CONFIG.horario}<br><a href="mailto:${CONFIG.email}">${CONFIG.email}</a><br><br><a class="btn btn-accent" href="${w}" target="_blank" rel="noopener" onclick="abrirAssistente(event)">Chamar no WhatsApp</a>`;
   $("footBottom").innerHTML=`© ${new Date().getFullYear()} ${CONFIG.escritorio} · ${CONFIG.responsavel} · Tabelas de referência: ${CONFIG.dataTabelas}`;
   $("cnaeSec").innerHTML+=Object.entries(CNAE_DB.s).map(([k,v])=>`<option value="${k}">${k} · ${v}</option>`).join("");
   $("hoje").textContent=new Date().toLocaleDateString("pt-BR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
