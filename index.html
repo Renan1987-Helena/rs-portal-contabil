@@ -152,6 +152,16 @@ tr.best td{background:#F2FBF6;font-weight:600}
 .cal-day{background:var(--navy);color:#fff;border-radius:10px;text-align:center;padding:8px 4px;font-weight:700;font-family:"Plus Jakarta Sans Variable",sans-serif;line-height:1.1}
 .cal-day small{display:block;font-size:.65rem;font-weight:500;opacity:.8}
 .cal-chips{display:flex;flex-wrap:wrap;gap:6px}
+.pill.rat1{background:#E6F4EA;color:#1E6B3A}.pill.rat2{background:#FFF4D6;color:#8A5A00}.pill.rat3{background:#FDE7E7;color:#A12626}
+.rat-sug{border:1px solid var(--line);border-radius:10px;margin-top:6px;max-height:240px;overflow:auto;background:#fff}
+.rat-sug button{display:block;width:100%;text-align:left;padding:9px 12px;border:0;border-bottom:1px solid var(--line);background:none;font:inherit;font-size:.85rem;cursor:pointer}
+.rat-sug button:hover{background:#F2F6FB}
+.rat-big{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}
+.rat-big>div{background:#F5F8FC;border-radius:12px;padding:14px}
+.rat-big b{display:block;font-size:1.5rem;color:var(--navy);margin-top:4px}
+.rat-scale{position:relative;height:12px;border-radius:8px;background:linear-gradient(90deg,#3BA55C,#F2C94C 33%,#E5533D);margin:26px 0 8px}
+.rat-scale i{position:absolute;top:-8px;width:4px;height:28px;background:var(--navy);border-radius:2px;transform:translateX(-2px)}
+.rat-scale-l{display:flex;justify-content:space-between;font-size:.75rem;color:var(--muted)}
 .cal-det{margin-top:8px;font-size:.85rem}
 .cal-det summary{cursor:pointer;color:var(--blue);font-weight:600;font-size:.8rem}
 .cal-det ul{margin:8px 0 8px 18px;display:flex;flex-direction:column;gap:4px}
@@ -350,7 +360,7 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
       </div></div>
     <div class="mm"><button type="button" class="mm-t">Ferramentas <span>▾</span></button>
       <div class="mm-p">
-        <div><h5>Calculadoras</h5><a href="#enquadramento">Enquadramento tributário</a><a href="#fator-r">Fator R</a><a href="#clt-pj">CLT x PJ</a><a href="#reforma">Simulador da reforma</a><a href="#mei">DAS-MEI e verificador</a></div>
+        <div><h5>Calculadoras</h5><a href="#enquadramento">Enquadramento tributário</a><a href="#fator-r">Fator R</a><a href="#clt-pj">CLT x PJ</a><a href="#rat-fap">RAT e FAP</a><a href="#reforma">Simulador da reforma</a><a href="#mei">DAS-MEI e verificador</a></div>
         <div><h5>Consultas</h5><a href="#cnae">Consulta de CNAE</a><a href="#cnpj">Consulta de CNPJ</a><a href="#tabelas">Anexos do Simples Nacional</a><a href="#links">Portais oficiais</a></div>
       </div></div>
     <a href="#links">Links úteis</a>
@@ -487,7 +497,7 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
 
 <!-- CNAE -->
 <section class="page" id="cnae">
-  <div class="page-head"><span class="eyebrow">Consulta</span><h1>Consulta de CNAE</h1><p>Todas as 1.332 subclasses da CNAE 2.3. Busque por código ou palavra e veja o anexo do Simples, o fator R e a permissão para MEI.</p></div>
+  <div class="page-head"><span class="eyebrow">Consulta</span><h1>Consulta de CNAE</h1><p>Todas as 1.332 subclasses da CNAE 2.3. Busque por código ou palavra e veja o anexo do Simples, o fator R, o RAT e a permissão para MEI.</p></div>
   <div class="card">
     <div class="form-grid cnae-search">
       <input id="cnaeQ" placeholder="Ex.: contabilidade, 5611, cabeleireiro, software" oninput="renderCnae()" aria-label="Buscar CNAE">
@@ -495,7 +505,7 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
     </div>
     <p class="hint" id="cnaeCount" style="margin-top:10px"></p>
     <div id="cnaeList"></div>
-    <div class="disclaimer">Base completa da CNAE-Subclasses 2.3 do IBGE (1.332 atividades). Anexo, fator R e MEI aparecem nas atividades já revisadas; nas demais, confira na LC 123/2006, na Resolução CGSN 140/2018 e nas notas do IBGE.</div>
+    <div class="disclaimer">CNAE-Subclasses 2.3 do IBGE. RAT e MEI conforme a legislação vigente para todas as atividades. O anexo do Simples é indicativo: confirme na LC 123/2006 antes de abrir ou alterar a empresa.</div>
   </div>
 </section>
 
@@ -570,6 +580,36 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
   </div>
 </section>
 
+<!-- RAT e FAP -->
+<section class="page" id="rat-fap">
+  <div class="page-head"><span class="eyebrow">Calculadora</span><h1>RAT e FAP: alíquota do seguro de acidente</h1><p>Descubra o RAT pela atividade (CNAE), aplique o FAP da sua empresa e veja quanto isso custa por mês sobre a folha.</p></div>
+  <div class="card">
+    <form id="fRat" class="form-grid" onsubmit="event.preventDefault();calcRat()">
+      <div class="field full"><label for="rfCnae">Atividade preponderante (código CNAE ou descrição)</label>
+        <input id="rfCnae" type="text" autocomplete="off" placeholder="Ex.: 5611-2/01 ou restaurante" value="5611-2/01" oninput="ratSug()">
+        <div class="rat-sug" id="rfSug" hidden></div>
+        <span class="hint">É a atividade com o maior número de empregados, que nem sempre é o CNAE principal do cartão CNPJ.</span></div>
+      <div class="field"><label for="rfFap">FAP do estabelecimento <span class="hint">de 0,5000 a 2,0000</span></label><input id="rfFap" type="text" inputmode="decimal" value="1,0000"></div>
+      <div class="field"><label for="rfFolha">Folha mensal dos empregados (R$)</label><input id="rfFolha" type="number" inputmode="decimal" min="0" step="0.01" value="20000"></div>
+      <div class="field full"><label for="rfReg">Regime tributário</label>
+        <select id="rfReg">
+          <option value="pj">Lucro Presumido ou Lucro Real</option>
+          <option value="s4">Simples Nacional, Anexo IV (construção, vigilância, limpeza, advocacia)</option>
+          <option value="s">Simples Nacional, Anexos I, II, III ou V</option>
+          <option value="mei">MEI com empregado</option>
+        </select></div>
+      <div class="actions field full"><button class="btn btn-primary" type="submit">Calcular RAT ajustado</button>
+        <a class="btn btn-ghost" href="https://fap.dataprev.gov.br/" target="_blank" rel="noopener">Consultar meu FAP no FAPWeb ↗</a></div>
+    </form>
+    <div class="result" id="rRat"></div>
+  </div>
+  <div class="grid g2" style="margin-top:18px">
+    <div class="card"><h3>O que é o RAT</h3><p>Contribuição da empresa que custeia benefícios por acidente de trabalho e aposentadoria especial. A alíquota depende do grau de risco da atividade: 1% para risco leve, 2% para médio e 3% para grave. A tabela está no Anexo V do Regulamento da Previdência Social.</p></div>
+    <div class="card"><h3>O que é o FAP</h3><p>Multiplicador calculado todo ano pela Previdência para cada estabelecimento, de 0,5 a 2,0, conforme os acidentes e afastamentos registrados. Ele não é público: a empresa ou o contador consulta no FAPWeb com conta gov.br ou certificado digital. O índice com vigência em 2027 foi divulgado em 30/09/2026.</p></div>
+  </div>
+  <div class="disclaimer" style="margin-top:18px">Tabela de RAT conforme o <a href="https://www.planalto.gov.br/ccivil_03/decreto/D3048anexov-vol1.htm" target="_blank" rel="noopener">Anexo V do Decreto 3.048/1999 ↗</a>, na redação do Decreto 10.410/2020. Atividades com aposentadoria especial têm adicional de 6, 9 ou 12 pontos sobre a remuneração dos expostos, que esta calculadora não inclui.</div>
+</section>
+
 <!-- CNPJ -->
 <section class="page" id="cnpj">
   <div class="page-head"><span class="eyebrow">Consulta</span><h1>Consulta de CNPJ</h1><p>Situação cadastral, atividades, endereço, regime e quadro de sócios, com dados públicos da Receita Federal.</p></div>
@@ -618,7 +658,7 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
     <div class="foot-grid4">
       <div><h4>RS Portal Contábil</h4><p>Notícias, ferramentas e tabelas para contadores e empresários do Rio de Janeiro. Os cálculos são estimativas e não substituem a análise de um profissional.</p><div class="social" id="social"></div></div>
       <div><h4>Conteúdo</h4><p id="footCats"></p></div>
-      <div><h4>Ferramentas</h4><p><a href="#enquadramento">Enquadramento</a><br><a href="#fator-r">Fator R</a><br><a href="#clt-pj">CLT x PJ</a><br><a href="#cnpj">Consulta CNPJ</a><br><a href="#reforma">Reforma tributária</a><br><a href="#cnae">Consulta CNAE</a><br><a href="#mei">MEI</a><br><a href="#tabelas">Tabelas e índices</a></p></div>
+      <div><h4>Ferramentas</h4><p><a href="#enquadramento">Enquadramento</a><br><a href="#fator-r">Fator R</a><br><a href="#clt-pj">CLT x PJ</a><br><a href="#rat-fap">RAT e FAP</a><br><a href="#cnpj">Consulta CNPJ</a><br><a href="#reforma">Reforma tributária</a><br><a href="#cnae">Consulta CNAE</a><br><a href="#mei">MEI</a><br><a href="#tabelas">Tabelas e índices</a></p></div>
       <div><h4>Portal</h4><p><a href="#termos">Termos contábeis</a><br><a href="#links">Links úteis</a><br><a href="#calendario">Agenda</a><br><a href="#contato">Contato</a><br><a href="#" onclick="event.preventDefault();openCookies()">Preferências de cookies</a></p></div>
     </div>
     <div class="foot-bottom" id="footBottom"></div>
@@ -946,7 +986,9 @@ function calcRef(){
 /* ===================== CNAE ===================== */
 const ANOT = Object.fromEntries(CNAES.map(c=>[c[0],{anexo:c[2],fr:c[3],mei:c[4]}]));
 const MEI_SET = new Set(MEI_OC.map(o=>o[1]));
-const CNAE_IDX = CNAE_DB.c.map(c=>({code:c[0],desc:c[1],sec:c[2],key:norm(c[1]),dig:c[0].replace(/\D/g,"")}));
+/* RAT por subclasse, na mesma ordem de CNAE_DB: Anexo V do Decreto 3.048/1999, redação do Decreto 10.410/2020 */
+const RAT_DB="332333333322332232333222333331323333233333333333333323333233333322323112333323333133332333233231333333322112223222322233233333333333333333333323323233331333333333333333333333333333323333323323333333333333332333333333213333333333333333323333333333333333333313232223333232322333333333331333333233333332323222213333333232223233232333233333333233123332231333333333333333323333333333333333313232233323223333333333333333333333333323332233322223333333333333333332233332333333222233333333333333333333233333333333333332223333333322233322232322323333322233333213323132323333333332333323333213233333331322232333233333332333333333333333333333332333322233333333333333332322312333323333222222233333122323221322322333323232333333332233323333323222323333233122122122222323332213212111232222233222332333322322333233332222223322322233233122322333323333222222222322221121211122213212221123232313322122333333333333333323333133232332231333113332132333331332332332313333323322231222333332332223222222131221132133322232311323322112122212312321121112111111111323211113211111112212112111211112212111211122323222111112233232121211323322333322223333232222332323313333113331332111323332323333213331233122222221211121121111111212211111131112222221211122222122132221112131121122212222213221222221221313113211212122122213132333222122323131322333322322233311222221";
+const CNAE_IDX = CNAE_DB.c.map((c,i)=>({code:c[0],desc:c[1],sec:c[2],key:norm(c[1]),dig:c[0].replace(/\D/g,""),rat:+RAT_DB[i]}));
 let cnaeLimit=40;
 function cnaeTags(c){
   const a=ANOT[c.code]; let t="";
@@ -954,6 +996,7 @@ function cnaeTags(c){
   else if(c.sec==="G") t+=`<span class="pill mid" title="Regra geral para comércio">Em regra Anexo I</span>`;
   else if(c.sec==="C") t+=`<span class="pill mid" title="Regra geral para indústria">Em regra Anexo II</span>`;
   if(a&&a.fr) t+=`<span class="pill mid">Fator R</span>`;
+  t+=`<a class="pill rat${c.rat}" href="#rat-fap" onclick="setTimeout(()=>{$('rfCnae').value='${c.code}';calcRat()},60)" title="Com o FAP, a alíquota fica entre ${fmtP(c.rat*0.5)} e ${fmtP(c.rat*2)}">RAT ${c.rat}%</a>`;
   if(MEI_SET.has(c.code)) t+=`<a class="pill ok" href="#mei" onclick="setTimeout(()=>{$('meiQ').value='${c.code}';meiFil='';renderMeiList();$('meiOcup').scrollIntoView({behavior:'smooth'})},80)">Tem ocupação MEI</a>`;
   else t+=`<span class="pill no">Não é MEI</span>`;
   t+=`<a class="pill mid" href="https://concla.ibge.gov.br/busca-online-cnae.html?subclasse=${encodeURIComponent(c.code)}&view=subclasse" target="_blank" rel="noopener">IBGE ↗</a>`;
@@ -971,6 +1014,51 @@ function renderCnae(reset){
     : `<p style="padding:16px 0;color:var(--muted)">Nenhuma atividade encontrada. Tente outra palavra.</p>`;
 }
 function goCnae(q){location.hash="#cnae";$("cnaeQ").value=q;renderCnae();}
+
+/* ===================== RAT e FAP ===================== */
+const fmtP=v=>v.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:4})+"%";
+function ratAchar(q){
+  const d=q.replace(/\D/g,"");
+  if(d.length===7) return CNAE_IDX.find(c=>c.dig===d)||null;
+  return null;
+}
+function ratSug(){
+  const q=norm($("rfCnae").value.trim()), d=q.replace(/\D/g,""), box=$("rfSug");
+  if(ratAchar(q)||q.length<2){box.hidden=true;calcRat(true);return;}
+  const w=q.replace(/[\d\-\/\.]/g," ").split(/\s+/).filter(x=>x.length>1);
+  const l=CNAE_IDX.filter(c=>(d.length>=2&&c.dig.startsWith(d))||(w.length&&w.every(x=>c.key.includes(x)))).slice(0,12);
+  box.innerHTML=l.map(c=>`<button type="button" onclick="$('rfCnae').value='${c.code}';$('rfSug').hidden=true;calcRat()"><b>${c.code}</b> ${c.desc} · <span class="pill rat${c.rat}">RAT ${c.rat}%</span></button>`).join("")||'<p class="hint" style="padding:10px">Nenhuma atividade encontrada.</p>';
+  box.hidden=false;
+}
+function calcRat(silencio){
+  const c=ratAchar($("rfCnae").value), out=$("rRat");
+  if(!c){ if(!silencio) out.innerHTML='<p class="hint">Escolha uma atividade da lista ou digite o código completo, como 5611-2/01.</p>'; out.classList.add("show"); return; }
+  let fap=parseFloat(($("rfFap").value||"1").replace(",","."));
+  const avisoFap=(isNaN(fap)||fap<0.5||fap>2)?'<p class="hint" style="color:#A12626">O FAP vai de 0,5000 a 2,0000. Ajustei para o limite mais próximo.</p>':"";
+  fap=isNaN(fap)?1:Math.min(2,Math.max(0.5,fap));
+  const folha=num("rfFolha"), reg=$("rfReg").value, aj=c.rat*fap, valor=folha*aj/100;
+  const grau=["","leve","médio","grave"][c.rat];
+  const pos=(aj-0.5)/(6-0.5)*100;
+  let regime="";
+  if(reg==="s") regime=`<div class="disclaimer" style="margin-top:12px"><b>No Simples Nacional (Anexos I, II, III e V) o RAT não é pago à parte.</b> A contribuição patronal, RAT incluído, já está dentro do DAS. A alíquota abaixo serve de referência para o eSocial e para o dia em que a empresa sair do Simples.</div>`;
+  if(reg==="mei") regime=`<div class="disclaimer" style="margin-top:12px"><b>O MEI com empregado não paga RAT.</b> Recolhe 3% de INSS patronal e 8% de FGTS sobre o salário do empregado.</div>`;
+  if(reg==="s4") regime=`<div class="disclaimer" style="margin-top:12px"><b>No Anexo IV o RAT é pago à parte</b>, junto com os 20% de INSS patronal, pela DCTFWeb.</div>`;
+  const paga=reg==="pj"||reg==="s4";
+  out.innerHTML=`<h3>${c.code} · ${c.desc}</h3>
+    <p class="hint">Grau de risco ${grau} pelo Anexo V do Decreto 3.048/1999</p>
+    <div class="rat-big">
+      <div>RAT da atividade<b>${c.rat}%</b></div>
+      <div>FAP informado<b>${fap.toLocaleString("pt-BR",{minimumFractionDigits:4})}</b></div>
+      <div>RAT ajustado (RAT × FAP)<b>${fmtP(aj)}</b></div>
+      <div>${paga?"Custo mensal sobre a folha":"Valor de referência por mês"}<b>${brl(valor)}</b></div>
+    </div>
+    <div class="rat-scale"><i style="left:${pos}%"></i></div>
+    <div class="rat-scale-l"><span>0,5% (mínimo possível)</span><span>6% (máximo possível)</span></div>
+    <p style="margin-top:12px">Para esta atividade o RAT ajustado pode ir de <b>${fmtP(c.rat*0.5)}</b> (FAP 0,5) a <b>${fmtP(c.rat*2)}</b> (FAP 2,0). Por ano, sem contar o 13º, dá ${brl(valor*12)}${paga?"":" de referência"}.</p>
+    ${avisoFap}${regime}
+    <p style="margin-top:12px"><a href="#contato">Quer que a gente confira o enquadramento e o FAP da sua empresa? Fale com a equipe →</a></p>`;
+  out.classList.add("show");
+}
 
 /* ===================== MEI ===================== */
 function fillMeiInicio(){
@@ -1231,7 +1319,7 @@ function renderHome(){
   const f=NEWS.slice(0,3);
   $("featured").innerHTML=f.map((n,i)=>{const k=catOf(n.cat);return `<div class="feat ${i===0?'big':''}" data-ico="${k.i}" style="background:linear-gradient(150deg,${k.c} 0%,#0B2545 120%)" onclick="openNews(${NEWS.indexOf(n)})" role="link" tabindex="0"><span class="badge">${n.cat}</span><h3>${n.t}</h3>${i===0?`<p>${n.r}</p>`:""}</div>`;}).join("");
   $("mostRead").innerHTML=NEWS.slice(3,8).map(n=>`<li onclick="openNews(${NEWS.indexOf(n)})"><span><small style="color:${catOf(n.cat).c}">${n.cat}</small><b>${n.t}</b></span></li>`).join("");
-  const TOOLS={"Tributário":[["Enquadramento","#enquadramento"],["Tabelas","#tabelas"]],"Reforma Tributária":[["Simulador da reforma","#reforma"],["Cronograma","#tabelas"]],"Simples Nacional":[["Fator R","#fator-r"],["Anexos do Simples","#tabelas"]],"MEI":[["DAS-MEI","#mei"],["Posso ser MEI?","#mei"]],"Trabalhista":[["CLT x PJ","#clt-pj"],["Agenda de obrigações","#calendario"],["eSocial e FGTS","#links"]],"Legalização":[["Consulta CNPJ","#cnpj"],["Consulta CNAE","#cnae"],["Portais de abertura","#links"]],"Contabilidade":[["Termos contábeis","#termos"],["Agenda","#calendario"]]};
+  const TOOLS={"Tributário":[["Enquadramento","#enquadramento"],["Tabelas","#tabelas"]],"Reforma Tributária":[["Simulador da reforma","#reforma"],["Cronograma","#tabelas"]],"Simples Nacional":[["Fator R","#fator-r"],["Anexos do Simples","#tabelas"]],"MEI":[["DAS-MEI","#mei"],["Posso ser MEI?","#mei"]],"Trabalhista":[["CLT x PJ","#clt-pj"],["RAT e FAP","#rat-fap"],["Agenda de obrigações","#calendario"],["eSocial e FGTS","#links"]],"Legalização":[["Consulta CNPJ","#cnpj"],["Consulta CNAE","#cnae"],["Portais de abertura","#links"]],"Contabilidade":[["Termos contábeis","#termos"],["Agenda","#calendario"]]};
   $("catBlocks").innerHTML=CATS.map(k=>{
     const ns=NEWS.filter(n=>n.cat===k.n).slice(0,2), ts=GLOSS.filter(g=>g[2]===k.n).slice(0,2);
     if(!ns.length&&!ts.length) return "";
@@ -1255,7 +1343,7 @@ function siteSearch(q){
   q=(q||"").trim(); if(!q) return; const n=norm(q);
   const news=NEWS.filter(x=>norm(x.t+" "+x.r).includes(n));
   const terms=GLOSS.filter(g=>norm(g[0]+" "+g[1]).includes(n));
-  const tools=[["Calculadora de enquadramento","#enquadramento","simples presumido real regime imposto enquadramento"],["CLT x PJ","#clt-pj","clt pj salario liquido pessoa juridica carteira assinada"],["Consulta de CNPJ","#cnpj","cnpj empresa razao social situacao cadastral socios"],["Fator R","#fator-r","fator r anexo iii v folha pro-labore"],["Simulador da reforma tributária","#reforma","reforma cbs ibs iva"],["Consulta de CNAE","#cnae","cnae atividade codigo"],["MEI","#mei","mei das microempreendedor"],["Tabelas e índices","#tabelas","tabela anexo aliquota presuncao"],["Agenda de obrigações","#calendario","agenda vencimento prazo obrigacao"]].filter(t=>norm(t[0]+" "+t[2]).includes(n));
+  const tools=[["Calculadora de enquadramento","#enquadramento","simples presumido real regime imposto enquadramento"],["CLT x PJ","#clt-pj","clt pj salario liquido pessoa juridica carteira assinada"],["RAT e FAP","#rat-fap","rat fap sat gilrat acidente trabalho grau risco aliquota folha"],["Consulta de CNPJ","#cnpj","cnpj empresa razao social situacao cadastral socios"],["Fator R","#fator-r","fator r anexo iii v folha pro-labore"],["Simulador da reforma tributária","#reforma","reforma cbs ibs iva"],["Consulta de CNAE","#cnae","cnae atividade codigo"],["MEI","#mei","mei das microempreendedor"],["Tabelas e índices","#tabelas","tabela anexo aliquota presuncao"],["Agenda de obrigações","#calendario","agenda vencimento prazo obrigacao"]].filter(t=>norm(t[0]+" "+t[2]).includes(n));
   const qd=n.replace(/\D/g,""), words=n.split(/\s+/).filter(w=>w.length>1&&!/\d/.test(w));
   const cn=CNAE_IDX.filter(c=>(qd.length>=3&&c.dig.startsWith(qd))||(words.length&&words.every(w=>c.key.includes(w)))).slice(0,8);
   $("buscaTit").textContent=`Resultados para "${q}"`;
@@ -1390,7 +1478,7 @@ function ligarFormularios(){
   $("hoje").textContent=new Date().toLocaleDateString("pt-BR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
   $("social").innerHTML=[[CONFIG.instagram,"Instagram"],[CONFIG.linkedin,"LinkedIn"],[w,"WhatsApp"],["mailto:"+CONFIG.email,"E-mail"]].filter(x=>x[0]).map(x=>`<a href="${x[0]}" target="_blank" rel="noopener">${x[1]}</a>`).join("");
   let ck=null; try{ck=localStorage.getItem("rs_cookies");}catch(e){} if(!ck) openCookies();
-  renderTL(); renderCats(); renderNews(); loadNews(); renderTermos(); renderTabelas(); fillMeiInicio(); calcMei(); renderLinks(); renderCal(); renderCnae(); calcDas();
+  renderTL(); renderCats(); renderNews(); loadNews(); renderTermos(); renderTabelas(); fillMeiInicio(); calcMei(); renderLinks(); renderCal(); renderCnae(); calcDas(); calcRat();
   renderMeiList();
   route();
 })();
