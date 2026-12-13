@@ -171,7 +171,7 @@ tr.best td{background:#F2FBF6;font-weight:600}
 .app-modal h3{margin:10px 0 12px}.app-modal ol{text-align:left;margin:0 0 4px 20px;display:flex;flex-direction:column;gap:8px}
 @keyframes subir{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
 @media(min-width:861px){.app-banner{left:auto;right:24px;bottom:100px;max-width:380px}}
-@media(display-mode:standalone){.app-banner,.app-card{display:none!important}}
+@media(display-mode:standalone){.app-banner,.head-app{display:none!important}}
 .pill.rat1{background:#E6F4EA;color:#1E6B3A}.pill.rat2{background:#FFF4D6;color:#8A5A00}.pill.rat3{background:#FDE7E7;color:#A12626}
 .rat-sug{border:1px solid var(--line);border-radius:10px;margin-top:6px;max-height:240px;overflow:auto;background:#fff}
 .rat-sug button{display:block;width:100%;text-align:left;padding:9px 12px;border:0;border-bottom:1px solid var(--line);background:none;font:inherit;font-size:.85rem;cursor:pointer}
@@ -239,6 +239,11 @@ header .nav{gap:18px}
 .head-search input{border:none;border-radius:0;padding:10px 12px;font-size:.92rem}
 .head-search button{border:none;background:#F1F4F9;padding:0 14px;cursor:pointer;font-size:1rem}
 .head-cta{padding:10px 16px;font-size:.88rem;white-space:nowrap}
+.head-app{padding:9px 14px;font-size:.88rem;white-space:nowrap;border-color:#CBD5E3;gap:6px;margin-left:auto}
+.head-app:hover{border-color:var(--navy);background:#F5F8FC}
+.head-app svg{color:var(--accent)} .head-app .ha-s{display:none} .head-app[hidden]{display:none}
+@media (max-width:480px){header .nav{gap:10px}.head-app{width:42px;height:42px;padding:0;border-radius:10px;border-color:var(--line)}.head-app .ha-s{display:none!important}.head-app svg{width:20px;height:20px}}
+@media (max-width:400px){.logo{min-width:0}.logo small{white-space:nowrap;font-size:.64rem}.logo-mark{flex:none}}
 nav.menu{border-top:1px solid var(--line);background:#fff}
 .menu-in{display:flex;gap:2px;align-items:center;height:46px}
 nav.menu a,.mm-t{color:var(--text);font-size:.9rem;font-weight:600;padding:8px 12px;border-radius:8px;background:none;border:none;cursor:pointer;font-family:inherit}
@@ -313,6 +318,7 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
   .home-aside{position:static}
   .quick{grid-template-columns:repeat(3,1fr)}
   .head-cta{display:none}
+  .head-app{padding:8px 11px}.head-app .ha-l{display:none}.head-app .ha-s{display:inline}
   .foot-grid4{grid-template-columns:1fr 1fr}
 }
 @media (max-width:768px){
@@ -370,6 +376,7 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
       <input name="q" placeholder="Buscar notícias, CNAE, termos e ferramentas" aria-label="Buscar no portal">
       <button type="submit" aria-label="Buscar">🔍</button>
     </form>
+    <button type="button" class="btn btn-ghost head-app" id="appCard" hidden onclick="instalarApp()" aria-label="Baixe o app RS Portal"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M12 7v7m-3-3 3 3 3-3"/><path d="M10.5 18.5h3"/></svg><span class="ha-l">Baixe o app</span><span class="ha-s">App</span></button>
     <a class="btn btn-accent head-cta" href="#contato">Fale com um especialista</a>
     <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" id="menuBtn"><span></span><span></span><span></span></button>
   </div>
@@ -424,7 +431,6 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
       <div class="card news-letter"><h3 class="blk">✉️ Newsletter</h3><p class="hint" style="margin-bottom:12px">Receba as principais notícias contábeis e os vencimentos da semana.</p>
         <form onsubmit="event.preventDefault();newsletter(this)"><input name="nome" placeholder="Seu nome" required autocomplete="name" style="margin-bottom:8px"><input name="email" type="email" placeholder="Seu e-mail" required autocomplete="email" style="margin-bottom:8px"><label style="font-weight:400;font-size:.78rem;display:flex;gap:8px;align-items:flex-start;margin-bottom:10px"><input type="checkbox" required style="width:auto;margin-top:3px"> Aceito receber e-mails, conforme a LGPD. Posso cancelar quando quiser.</label><button class="btn btn-primary" style="width:100%">Quero receber</button></form></div>
       <div class="card"><h3 class="blk">Acesso rápido</h3><ul class="link-list" id="quickLinks"></ul><a href="#links" class="more">Todos os portais →</a></div>
-      <div class="card app-card" id="appCard" hidden><img src="icons/icon-192.png" alt="" width="52" height="52"><div><h3 class="blk" style="margin:0">RS Portal no celular</h3><p class="hint">Agenda, notícias e calculadoras com um toque, direto da tela inicial.</p><button type="button" class="btn btn-primary" onclick="instalarApp()">Instalar o app</button></div></div>
       <div class="card cta-card"><h3>Precisa de um contador?</h3><p>Abertura de empresa, planejamento tributário e contabilidade mensal no Rio de Janeiro.</p><a class="btn btn-accent" href="#contato">Falar agora</a></div>
     </aside>
   </div>
