@@ -1,61 +1,88 @@
 {
- "atualizado": "2026-12-13T18:05:22.976532+00:00",
+ "atualizado": "2026-12-13T19:44:20.605820+00:00",
  "fontes": {
   "Contábeis": {
-   "lidas": 30,
-   "publicadas": 12,
-   "origem": "https://www.contabeis.com.br/rss/noticias/"
+   "lidas": 70,
+   "no_tema": 40,
+   "origem": "https://www.contabeis.com.br/rss/noticias/ + legislacao (40)",
+   "publicadas": 12
   },
   "Notícias IOB": {
    "lidas": 0,
-   "publicadas": 0,
-   "origem": "falhou (HTTPError)"
+   "no_tema": 0,
+   "origem": "falhou (HTTPError)",
+   "publicadas": 0
   },
   "LegisWeb": {
    "lidas": 0,
-   "publicadas": 0,
-   "origem": "nenhum feed encontrado"
+   "no_tema": 0,
+   "origem": "nenhum feed encontrado",
+   "publicadas": 0
   },
   "ContNews": {
    "lidas": 3,
-   "publicadas": 1,
-   "origem": "https://www.contnews.com.br/feed/"
+   "no_tema": 0,
+   "origem": "https://www.contnews.com.br/feed/",
+   "publicadas": 0
   },
   "Jornal Contábil": {
-   "lidas": 10,
-   "publicadas": 10,
-   "origem": "https://jornalcontabil.com.br/feed/"
+   "lidas": 50,
+   "no_tema": 40,
+   "origem": "https://jornalcontabil.com.br/feed/ + mei (10) + simples-nacional (10) + abertura-de-empresa (10) + cnpj (10) + falhou: https://jornalcontabil.com.br/tag/baixa-de-empresa/feed/",
+   "publicadas": 12
   },
   "CFC": {
    "lidas": 10,
-   "publicadas": 4,
-   "origem": "https://cfc.org.br/feed/"
+   "no_tema": 10,
+   "origem": "https://cfc.org.br/feed/",
+   "publicadas": 4
   },
   "JOTA Tributos": {
    "lidas": 25,
-   "publicadas": 4,
-   "origem": "https://www.jota.info/feed"
+   "no_tema": 25,
+   "origem": "https://www.jota.info/feed",
+   "publicadas": 4
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
-   "publicadas": 0,
-   "origem": "falhou (URLError)"
+   "no_tema": 0,
+   "origem": "falhou (URLError)",
+   "publicadas": 0
   },
   "Receita Federal": {
    "lidas": 10,
-   "publicadas": 10,
-   "origem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/atom.xml"
+   "no_tema": 4,
+   "origem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/atom.xml",
+   "publicadas": 4
+  },
+  "Agência Sebrae": {
+   "lidas": 40,
+   "no_tema": 32,
+   "origem": "https://agenciasebrae.com.br/tag/mei/feed/ + simples-nacional (10) + formalizacao (10) + agenciasebrae.com.br (10)",
+   "publicadas": 4
   },
   "Agência Brasil": {
    "lidas": 10,
-   "publicadas": 4,
-   "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml"
+   "no_tema": 8,
+   "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
+   "publicadas": 6
   },
   "Valor Econômico": {
    "lidas": 100,
-   "publicadas": 4,
-   "origem": "https://pox.globo.com/rss/valor/"
+   "no_tema": 21,
+   "origem": "https://pox.globo.com/rss/valor/",
+   "publicadas": 10
   }
+ },
+ "categorias": {
+  "Contabilidade": 14,
+  "Trabalhista": 8,
+  "MEI": 4,
+  "Tributário": 9,
+  "Reforma Tributária": 7,
+  "Economia": 6,
+  "Legalização": 4,
+  "Simples Nacional": 4
  },
  "itens": [
   {
@@ -100,7 +127,7 @@
    "resumo": "O Pix MEI deu mais um passo rumo à prática. O governo federal anunciou o programa em outubro de 2026, com incentivos financeiros de até R$ 5 mil para microempreendedores individuais. Agora, a…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-12T19:34:16+00:00",
-   "categoria": "Reforma Tributária",
+   "categoria": "MEI",
    "principal": true
   },
   {
@@ -127,16 +154,7 @@
    "resumo": "O processo teve origem em uma ação movida por um trabalhador contra a Petrobras",
    "fonte": "JOTA Tributos",
    "data": "2026-12-13T13:00:45+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Exposições que inauguram museu de 10,5 mil m² em Fortaleza reúnem de Picasso e Monet a Tarsila",
-   "link": "https://valor.globo.com/eu-e/noticia/2026/12/13/exposicoes-que-inauguram-museu-de-105-mil-m-em-fortaleza-reunem-de-picasso-e-monet-a-tarsila.ghtml",
-   "resumo": "“Tetraedros”, escultura em aço pintado de Sérvulo Esmeraldo que faz parte de uma das quatro exposições inaugurais do Museu da Fundação Edson Queiroz Jacilio Saraiva Quando o empresário cearense Edson…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-13T11:00:00+00:00",
-   "categoria": "Reforma Tributária",
+   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -154,7 +172,7 @@
    "resumo": "Pais e responsáveis devem redobrar os cuidados na escolha de brinquedos para as crianças com a proximidade do Natal. Produtos sem certificação ou inadequados à idade podem causar acidentes, como…",
    "fonte": "Agência Brasil",
    "data": "2026-12-13T09:40:00-03:00",
-   "categoria": "Reforma Tributária",
+   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -163,7 +181,7 @@
    "resumo": "Novo cronograma do Senado para o PL 4/2025 pode ser usado para aprimorar regras sobre contratos e obrigações",
    "fonte": "JOTA Tributos",
    "data": "2026-12-13T08:30:50+00:00",
-   "categoria": "Economia",
+   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -172,7 +190,7 @@
    "resumo": "Sem tolerância qualificada ao erro, receio de punição trava decisões e paralisa experimentos",
    "fonte": "JOTA Tributos",
    "data": "2026-12-13T08:30:12+00:00",
-   "categoria": "Economia",
+   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -181,7 +199,7 @@
    "resumo": "A Advocacia-Geral da União (AGU) defendeu neste sábado (12) que o Supremo Tribunal Federal (STF) mantenha a data de entrada em vigor da emenda constitucional que estabeleceu a escala de trabalho 5x2…",
    "fonte": "Valor Econômico",
    "data": "2026-12-13T00:45:36+00:00",
-   "categoria": "Reforma Tributária",
+   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -194,12 +212,57 @@
    "principal": false
   },
   {
+   "titulo": "Presidente inaugura estilo 'Lulinha sem freio' e expõe Camilo Santana na live",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/12/presidente-inaugura-estilo-lulinha-sem-freio-e-expoe-camilo-santana-na-live.ghtml",
+   "resumo": "Ao adiar o anúncio de uma leva de ministros prometida para a ‘live’ semanal com o deputado federal André Janones (Rede-MG), o presidente Luiz Inácio Lula da Silva disse que preferia fazê-lo quando…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-12T19:17:31+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Em anticlímax, Lula adia anúncio de ministros para a próxima semana, na volta da viagem aos Estados Unidos",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/12/em-anticlmax-lula-adia-anncio-de-ministros-para-a-prxima-semana-na-volta-da-viagem-aos-estados-unidos.ghtml",
+   "resumo": "O presidente Luiz Inácio Lula da Silva gerou um anticlímax no mundo político ao comunicar na live deste sábado (12) que o anúncio dos novos ministros ficará para o retorno dele da viagem aos Estados…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-12T16:46:09+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
    "titulo": "Compras de Natal de última hora exigem atenção contra golpes online",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
    "resumo": "Faltam poucos dias para o Natal mas não são poucos os que deixam para comprar os presentes de última hora. A urgência, a quantidade e a busca por preços imperdíveis são alguns dos ingredientes para…",
    "fonte": "Agência Brasil",
    "data": "2026-12-12T16:25:00-03:00",
+   "categoria": "Legalização",
+   "principal": false
+  },
+  {
+   "titulo": "Inflação deve se manter pressionada em 2027, avaliam economistas",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/12/inflao-acelera-em-novembro-e-deve-se-manter-pressionada-em-2027-avaliam-economistas.ghtml",
+   "resumo": "Um conjunto de choques inflacionários explicam a aceleração dos preços em novembro e devem seguir pressionando o indicador no início de 2027, avaliam economistas consultados pelo Valor. Entre os…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-12T13:46:09+00:00",
    "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Governo planeja sobretaxa de 25% a importadores de veículos e preocupa montadoras",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/12/governo-planeja-sobretaxa-de-25-pontos-percentuais-a-importadores-de-veculos-e-preocupa-montadoras.ghtml",
+   "resumo": "Passados 15 anos da sobretaxa que travou a vinda de carros chineses e sul-coreanos ao Brasil, os importadores de veículos enfrentam problema semelhante. Na próxima semana, o Ministério do…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-12T13:18:23+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Análise: Saldo da votação do pacote fiscal aumenta pressão sobre Trabuco",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/12/anlise-saldo-da-votao-do-pacote-fiscal-aumenta-presso-sobre-trabuco.ghtml",
+   "resumo": "A “desidratação” que o pacote de ajuste fiscal sofreu esta semana no Congresso Nacional mostra que nem o Legislativo, nem o Executivo querem adotar as medidas que o mercado considera essenciais para…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-12T11:08:20+00:00",
+   "categoria": "Economia",
    "principal": false
   },
   {
@@ -235,7 +298,7 @@
    "resumo": "O município de Maricá (RJ) recebeu a pedra fundamental da primeira fábrica de tratores dedicada à agricultura familiar no Brasil no início do mês. A ideia é que o novo maquinário seja ajustado às…",
    "fonte": "Agência Brasil",
    "data": "2026-12-12T09:15:00-03:00",
-   "categoria": "Reforma Tributária",
+   "categoria": "Legalização",
    "principal": false
   },
   {
@@ -246,6 +309,24 @@
    "data": "2026-12-12T09:00:01-03:00",
    "categoria": "Reforma Tributária",
    "principal": true
+  },
+  {
+   "titulo": "CMN eleva em R$ 1 bi limite de crédito para Estados e municípios em 2026",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/11/cmn-eleva-em-r-1-bi-limite-de-crdito-para-estados-e-municpios-em-2026.ghtml",
+   "resumo": "O Conselho Monetário Nacional (CMN) ampliou em R$ 1 bilhão o limite global anual para a contratação de operações de crédito por Estados, Distrito Federal e municípios, em 2026. Com a decisão do…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-11T22:24:26+00:00",
+   "categoria": "Simples Nacional",
+   "principal": false
+  },
+  {
+   "titulo": "Ibovespa destoa e cede com tombo das ações da Petrobras; índice recua 3% na semana",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/11/ibovespa-destoa-e-cede-com-tombo-das-acoes-da-petrobras-indice-recua-3percent-na-semana.ghtml",
+   "resumo": "O tombo das ações da Petrobras e o recuo de bancos fizeram o Ibovespa se firmar em queda na reta final da sessão desta sexta-feira (11), após oscilar entre perdas e ganhos durante o dia. Assim, o…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-11T21:35:44+00:00",
+   "categoria": "Economia",
+   "principal": false
   },
   {
    "titulo": "Split payment: prepare sistemas e capital de giro",
@@ -266,13 +347,31 @@
    "principal": true
   },
   {
+   "titulo": "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
+   "resumo": "O dólar fechou em queda nesta sexta-feira (11), acompanhando o enfraquecimento da moeda estadunidense no exterior e a aprovação do pacote de ajuste fiscal no Brasil. A bolsa encerrou em leve baixa,…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-11T19:49:00-03:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
    "titulo": "Aposentadoria 2027: pedágio 100% continua valendo. Veja quem pode",
    "link": "https://jornalcontabil.com.br/noticia/aposentadoria-2027-pedagio-100-continua-valendo-veja-quem-pode/",
    "resumo": "Regra de transição não sofre alterações anuais e permite que segurados completem o dobro do tempo que faltava para aposentar O post Aposentadoria 2027: pedágio 100% continua valendo. Veja quem pode…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-11T19:32:17+00:00",
-   "categoria": "Economia",
+   "categoria": "Contabilidade",
    "principal": true
+  },
+  {
+   "titulo": "CMN amplia limite de crédito a estados e municípios em R$ 1 bilhão",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao",
+   "resumo": "Os estados, os municípios e o Distrito Federal terão R$ 1 bilhão a mais para pegarem emprestados no sistema financeiro até o fim do ano. Em reunião extraordinária, o Conselho Monetário Nacional (CMN)…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-11T18:32:00-03:00",
+   "categoria": "Simples Nacional",
+   "principal": false
   },
   {
    "titulo": "Fundo DI ou Tesouro Selic: onde deixar a reserva de emergência para não perder rentabilidade",
@@ -289,7 +388,7 @@
    "resumo": "Contagem física ajuda empresas a identificar perdas, mercadorias danificadas e divergências nos registros antes do encerramento do exercício O post Inventário de fim de ano exige atenção a estoques e…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-11T18:22:56+00:00",
-   "categoria": "Economia",
+   "categoria": "Contabilidade",
    "principal": true
   },
   {
@@ -298,25 +397,25 @@
    "resumo": "Contribuintes podem utilizar as versões 1.3.0 e 1.4.0 da Tabela 11, mas precisam observar regras para atualizar o plano de contas O post DeRE atualiza tabela de códigos e aceita versão anterior…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-11T17:07:28+00:00",
-   "categoria": "Economia",
-   "principal": true
-  },
-  {
-   "titulo": "Gasolina e etanol seguem com tributos federais reduzidos",
-   "link": "https://www.contabeis.com.br/noticias/81734/gasolina-e-etanol-seguem-com-tributos-federais-reduzidos/",
-   "resumo": "Foto: engin akyurt / Unsplash · Licença Unsplash Decreto 13.200/2026 estende até 31 de dezembro a redução de PIS / Cofins e Cide sobre combustíveis e mantém subvenção ao etanol. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-11T17:00:01-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "MS dispensa multa por EFD atrasada entregue até 15 de dezembro",
-   "link": "https://www.contabeis.com.br/noticias/81733/ms-dispensa-multa-por-efd-atrasada-entregue-ate-15-de-dezembro/",
-   "resumo": "Refis 2026 de Mato Grosso do Sul permite regularizar EFD e outras obrigações fiscais sem multa por atraso, conforme condições do decreto. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-11T16:30:02-03:00",
    "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "STF confirma dispensa de alvará para atividades de baixo risco",
+   "link": "https://www.contabeis.com.br/noticias/81732/stf-confirma-dispensa-de-alvara-para-atividades-de-baixo-risco/",
+   "resumo": "Decisão valida regras da Lei de Liberdade Econômica; escritórios, consultorias e lojas podem ser dispensados, conforme CNAE e normas locais. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-11T16:00:01-03:00",
+   "categoria": "Legalização",
+   "principal": true
+  },
+  {
+   "titulo": "SEFAZ-SE: prazo da malha fiscal termina dia 15",
+   "link": "https://www.contabeis.com.br/noticias/81728/sefaz-se-prazo-da-malha-fiscal-termina-dia-15/",
+   "resumo": "Cerca de 1.750 contribuintes devem corrigir divergências entre DIMP e PGDAS até 15 de dezembro. Leia mais em https://www.contabeis.com.br/noticias/81728/sefaz-se-prazo-da-malha-fiscal-termina-dia-15/",
+   "fonte": "Contábeis",
+   "data": "2026-12-11T15:30:02-03:00",
+   "categoria": "Simples Nacional",
    "principal": true
   },
   {
@@ -325,7 +424,7 @@
    "resumo": "Novos limites de trabalho exigem atenção dos departamentos pessoais aos saldos acumulados, às convenções coletivas e ao pagamento de horas extras O post Empresas precisam revisar bancos de horas e…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-11T14:44:28+00:00",
-   "categoria": "Reforma Tributária",
+   "categoria": "Trabalhista",
    "principal": true
   },
   {
@@ -343,8 +442,17 @@
    "resumo": "Proposta estabelece limites para despesas públicas, reduz recursos de emendas e prevê mecanismos de contenção de gastos O post Câmara aprova texto-base da PEC do ajuste fiscal. Veja o que mudou…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-11T13:30:11+00:00",
-   "categoria": "Economia",
+   "categoria": "Contabilidade",
    "principal": true
+  },
+  {
+   "titulo": "Demanda por cuidados com pets nas férias abre oportunidades para empreendedores",
+   "link": "https://agenciasebrae.com.br/cultura-empreendedora/demanda-por-cuidados-com-pets-nas-ferias-abre-oportunidades-para-empreendedores/",
+   "resumo": "Malas prontas, passagens compradas, roteiro definido. Mas, antes de viajar, uma pergunta mobiliza muitas famílias brasileiras: com quem deixar os animais de estimação? A preocupação em garantir o…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-11T13:03:24+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
   },
   {
    "titulo": "INSS permite perícia médica em casa ou no hospital. Veja como solicitar",
@@ -356,13 +464,22 @@
    "principal": true
   },
   {
-   "titulo": "Nota fiscal precisa discriminar materiais para reduzir retenção de IR",
-   "link": "https://jornalcontabil.com.br/noticia/nota-fiscal-precisa-discriminar-materiais-para-reduzir-retencao-de-ir/",
-   "resumo": "Receita esclarece que o fornecimento efetivo de materiais e o registro no contrato e na nota fiscal permitem aplicar tratamento diferenciado na retenção do imposto O post Nota fiscal precisa…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-11T12:16:43+00:00",
-   "categoria": "Tributário",
-   "principal": true
+   "titulo": "Bioeconomia: 80 produtos brasileiros chegam à China",
+   "link": "https://agenciasebrae.com.br/inovacao-e-tecnologia/bioeconomia-80-produtos-brasileiros-chegam-a-china/",
+   "resumo": "Os pequenos negócios brasileiros terão uma nova oportunidade de conquistar espaço no mercado internacional. Entre os dias 14 e 18 de dezembro, o Sebrae e a Agência Brasileira de Promoção…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-11T12:31:32+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Em diplomação, Lula se compromete a governar para toda a população, destacando pequenos negócios",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/em-diplomacao-lula-se-compromete-a-governar-para-toda-a-populacao-destacando-pequenos-negocios/",
+   "resumo": "Com a garantia de que irá governar para todos os brasileiros, citando como exemplo empreendedores de pequenos negócios, o presidente da República, Luiz Inácio Lula da Silva, e o vice-presidente,…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-10T23:41:25+00:00",
+   "categoria": "Economia",
+   "principal": false
   },
   {
    "titulo": "No Senado, presidente do CFC defende qualidade do gasto público e protagonismo da contabilidade nas decisões do país",
@@ -372,15 +489,6 @@
    "data": "2026-12-10T21:58:21+00:00",
    "categoria": "Contabilidade",
    "principal": false
-  },
-  {
-   "titulo": "Valor do salário mínimo 2027 pode surpreender. Veja a nova previsão",
-   "link": "https://jornalcontabil.com.br/noticia/salario-minimo-2027-pode-surpreender-veja-a-nova-previsao/",
-   "resumo": "Reajuste previsto supera o valor inicialmente apresentado no Orçamento e terá reflexos na folha de pagamento O post Valor do salário mínimo 2027 pode surpreender. Veja a nova previsão apareceu…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-10T20:17:10+00:00",
-   "categoria": "Trabalhista",
-   "principal": true
   },
   {
    "titulo": "RBC estabelece limitações para uso da IA e define prioridades para 2027",
@@ -410,12 +518,75 @@
    "principal": true
   },
   {
-   "titulo": "Carrossel",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/carrossel",
-   "resumo": "Notícias em destaque",
+   "titulo": "Brasil está a um passo de bater o recorde de abertura de pequenos negócios",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/brasil-esta-a-um-passo-de-bater-o-recorde-de-abertura-de-pequenos-negocios/",
+   "resumo": "O Brasil está perto de bater um novo recorde anual de abertura de pequenos negócios. Segundo levantamento do Sebrae realizado com base no Cadastro Nacional da Pessoa Jurídica (CNPJ) da Receita…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-09T11:59:26+00:00",
+   "categoria": "MEI",
+   "principal": false
+  },
+  {
+   "titulo": "MEI: novas regras começam em janeiro",
+   "link": "https://jornalcontabil.com.br/noticia/mei-novas-regras-comecam-em-janeiro/",
+   "resumo": "Teto de faturamento sobe para R$ 110 mil, contratação de dois empregados será permitida e novas condições exigem revisão do enquadramento em 2027 O post MEI: novas regras começam em janeiro apareceu…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-07T20:18:45+00:00",
+   "categoria": "MEI",
+   "principal": true
+  },
+  {
+   "titulo": "Perdeu o prazo de dezembro? Empresas ainda podem sair do regime híbrido em 2027",
+   "link": "https://jornalcontabil.com.br/noticia/perdeu-o-prazo-de-dezembro-empresas-ainda-podem-sair-do-regime-hibrido-em-2027/",
+   "resumo": "Simples Nacional terá duas janelas de renúncia no próximo ano, mas a escolha exige atenção aos créditos tributários O post Perdeu o prazo de dezembro? Empresas ainda podem sair do regime híbrido em…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-07T17:36:43+00:00",
+   "categoria": "Simples Nacional",
+   "principal": true
+  },
+  {
+   "titulo": "MEI precisa cumprir exigência para manter dívida perdoada em 2027",
+   "link": "https://jornalcontabil.com.br/noticia/mei-precisa-cumprir-exigencia-para-manter-divida-perdoada-em-2027/",
+   "resumo": "Microempreendedor precisa cumprir uma condição para manter o benefício. Veja o que será perdoado e quais cuidados tomar. O post MEI precisa cumprir exigência para manter dívida perdoada em 2027…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-04T18:05:27+00:00",
+   "categoria": "MEI",
+   "principal": true
+  },
+  {
+   "titulo": "Nanoempreendedor poderá ficar sem CNPJ e nota fiscal. Veja quem tem direito à dispensa",
+   "link": "https://jornalcontabil.com.br/noticia/nanoempreendedor-podera-ficar-sem-cnpj-e-nota-fiscal-veja-quem-tem-direito-a-dispensa/",
+   "resumo": "Decreto nº 13.140/2026 estabelece regras para pequenos trabalhadores por conta própria, enquanto MEIs poderão utilizar a declaração anual como documento fiscal O post Nanoempreendedor poderá ficar…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-10-22T17:40:17+00:00",
+   "categoria": "Legalização",
+   "principal": true
+  },
+  {
+   "titulo": "Notícias da Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
+   "resumo": "Últimas notícias da Receita Federal.",
    "fonte": "Receita Federal",
-   "data": "2026-12-02T10:26:56-03:00",
-   "categoria": "Economia",
+   "data": "2026-09-02T22:40:02-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "Receita Federal disponibilizará a versão web da DITR 2026",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-disponibilizara-a-versao-web-da-ditr-2026",
+   "resumo": "Serviço permite preencher, transmitir, retificar e consultar a Declaração do Imposto sobre a Propriedade Territorial Rural de forma on-line.",
+   "fonte": "Receita Federal",
+   "data": "2026-07-22T13:51:56-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "Receita Federal informa parada programada do Sistema de Leilão Eletrônico",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-informa-parada-programada-do-sistema-de-leilao-eletronico",
+   "resumo": "Serviço ficará indisponível no dia 23 de julho de 2026, das 6h às 16h, para implantação do CNPJ Alfanumérico",
+   "fonte": "Receita Federal",
+   "data": "2026-07-20T16:54:16-03:00",
+   "categoria": "Tributário",
    "principal": true
   }
  ]
