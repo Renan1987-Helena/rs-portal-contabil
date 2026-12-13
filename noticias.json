@@ -1,5 +1,62 @@
 {
- "atualizado": "2026-12-13T17:50:34.137023+00:00",
+ "atualizado": "2026-12-13T18:05:22.976532+00:00",
+ "fontes": {
+  "Contábeis": {
+   "lidas": 30,
+   "publicadas": 12,
+   "origem": "https://www.contabeis.com.br/rss/noticias/"
+  },
+  "Notícias IOB": {
+   "lidas": 0,
+   "publicadas": 0,
+   "origem": "falhou (HTTPError)"
+  },
+  "LegisWeb": {
+   "lidas": 0,
+   "publicadas": 0,
+   "origem": "nenhum feed encontrado"
+  },
+  "ContNews": {
+   "lidas": 3,
+   "publicadas": 1,
+   "origem": "https://www.contnews.com.br/feed/"
+  },
+  "Jornal Contábil": {
+   "lidas": 10,
+   "publicadas": 10,
+   "origem": "https://jornalcontabil.com.br/feed/"
+  },
+  "CFC": {
+   "lidas": 10,
+   "publicadas": 4,
+   "origem": "https://cfc.org.br/feed/"
+  },
+  "JOTA Tributos": {
+   "lidas": 25,
+   "publicadas": 4,
+   "origem": "https://www.jota.info/feed"
+  },
+  "Portal da Reforma Tributária": {
+   "lidas": 0,
+   "publicadas": 0,
+   "origem": "falhou (URLError)"
+  },
+  "Receita Federal": {
+   "lidas": 10,
+   "publicadas": 10,
+   "origem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/atom.xml"
+  },
+  "Agência Brasil": {
+   "lidas": 10,
+   "publicadas": 4,
+   "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml"
+  },
+  "Valor Econômico": {
+   "lidas": 100,
+   "publicadas": 4,
+   "origem": "https://pox.globo.com/rss/valor/"
+  }
+ },
  "itens": [
   {
    "titulo": "Agentes de IA assumem rotinas operacionais durante o recesso",
@@ -7,7 +64,8 @@
    "resumo": "Soluções autônomas mantêm triagem de chamados, faturamento e emissão de relatórios em operação contínua enquanto equipes reduzem o ritmo entre dezembro e janeiro Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-13T12:00:01-03:00",
-   "categoria": "Tributário"
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Guia salarial 2027: melhores salários devem ir para especialistas em IA",
@@ -15,7 +73,8 @@
    "resumo": "Guia salarial 2027 reúne faixas por cargo, diferenças por porte da empresa e tendências de remuneração para profissionais e empregadores. Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-13T11:00:01-03:00",
-   "categoria": "Trabalhista"
+   "categoria": "Trabalhista",
+   "principal": true
   },
   {
    "titulo": "IA no trabalho: o que sindicatos podem negociar?",
@@ -23,23 +82,8 @@
    "resumo": "Uso de inteligência artificial nas empresas amplia o debate sobre transparência de algoritmos, revisão humana de decisões e requalificação profissional. Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-13T10:00:01-03:00",
-   "categoria": "Tributário"
-  },
-  {
-   "titulo": "Saiba como escolher brinquedos seguros para as crianças neste Natal",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
-   "resumo": "Pais e responsáveis devem redobrar os cuidados na escolha de brinquedos para as crianças com a proximidade do Natal. Produtos sem certificação ou inadequados à idade podem causar acidentes, como…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-13T09:40:00-03:00",
-   "categoria": "Tributário"
-  },
-  {
-   "titulo": "Funttel destina R$ 1,43 bilhão à inovação em telecomunicações",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/funttel-destina-r-143-bilhao-inovacao-em-telecomunicacoes",
-   "resumo": "Projetos de telemedicina, aportes em data centers (centros de dados) e investimento na comunicação direta entre objetos pela internet. Essas são algumas das iniciativas beneficiadas pelos…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-13T09:30:00-03:00",
-   "categoria": "MEI"
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Escala 6x1 acaba: empresas têm prazo para se adequar",
@@ -47,7 +91,8 @@
    "resumo": "Foto: Malvestida / Unsplash · Licença Unsplash Empresas devem atualizar jornadas dos empregados no eSocial até 15 de janeiro de 2027. Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-13T09:00:01-03:00",
-   "categoria": "Trabalhista"
+   "categoria": "Trabalhista",
+   "principal": true
   },
   {
    "titulo": "Pix MEI 5 mil reais: veja quem terá direito e quando começam os pagamentos",
@@ -55,15 +100,8 @@
    "resumo": "O Pix MEI deu mais um passo rumo à prática. O governo federal anunciou o programa em outubro de 2026, com incentivos financeiros de até R$ 5 mil para microempreendedores individuais. Agora, a…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-12T19:34:16+00:00",
-   "categoria": "MEI"
-  },
-  {
-   "titulo": "Compras de Natal de última hora exigem atenção contra golpes online",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
-   "resumo": "Faltam poucos dias para o Natal mas não são poucos os que deixam para comprar os presentes de última hora. A urgência, a quantidade e a busca por preços imperdíveis são alguns dos ingredientes para…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-12T16:25:00-03:00",
-   "categoria": "MEI"
+   "categoria": "Reforma Tributária",
+   "principal": true
   },
   {
    "titulo": "Como pagar prestadores PJ: nota fiscal, impostos e prazos",
@@ -71,7 +109,98 @@
    "resumo": "Foto: FIN / Unsplash · Licença Unsplash Veja como conferir a nota fiscal , identificar retenções, calcular o valor líquido e organizar os prazos de pagamento de prestadores de serviços PJ. Leia mais…",
    "fonte": "Contábeis",
    "data": "2026-12-12T12:00:01-03:00",
-   "categoria": "Tributário"
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "O que ainda falta ser definido na reforma tributária. Entenda",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/13/o-que-ainda-falta-ser-definido-na-reforma-tributaria-entenda.ghtml",
+   "resumo": "O Senado Federal aprovou na semana passada a alíquota de referência para a Contribuição sobre Bens e Serviços (CBS), de 10,5%, tornando ainda mais concreta a cobrança que terá inicio em janeiro de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-13T13:54:37+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "TST mantém exclusão do pagamento de horas in itinere a petroleiros em regime administrativo",
+   "link": "https://www.jota.info/trabalho/tst-mantem-exclusao-do-pagamento-de-horas-in-itinere-a-petroleiros-em-regime-administrativo",
+   "resumo": "O processo teve origem em uma ação movida por um trabalhador contra a Petrobras",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-13T13:00:45+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Exposições que inauguram museu de 10,5 mil m² em Fortaleza reúnem de Picasso e Monet a Tarsila",
+   "link": "https://valor.globo.com/eu-e/noticia/2026/12/13/exposicoes-que-inauguram-museu-de-105-mil-m-em-fortaleza-reunem-de-picasso-e-monet-a-tarsila.ghtml",
+   "resumo": "“Tetraedros”, escultura em aço pintado de Sérvulo Esmeraldo que faz parte de uma das quatro exposições inaugurais do Museu da Fundação Edson Queiroz Jacilio Saraiva Quando o empresário cearense Edson…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-13T11:00:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "STJ nega crédito de PIS/Cofins por insumos comprados com alíquota zero",
+   "link": "https://www.jota.info/tributos/stj-nega-credito-de-pis-cofins-por-insumos-comprados-com-aliquota-zero",
+   "resumo": "Venceu a maioria, conduzida pelo voto de Paulo Sérgio Domingues, que entendeu que não há previsão legal para o creditamento",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-13T10:20:40+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Saiba como escolher brinquedos seguros para as crianças neste Natal",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
+   "resumo": "Pais e responsáveis devem redobrar os cuidados na escolha de brinquedos para as crianças com a proximidade do Natal. Produtos sem certificação ou inadequados à idade podem causar acidentes, como…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-13T09:40:00-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Reforma do Código Civil: o adiamento como oportunidade",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/reforma-do-codigo-civil-o-adiamento-como-oportunidade",
+   "resumo": "Novo cronograma do Senado para o PL 4/2025 pode ser usado para aprimorar regras sobre contratos e obrigações",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-13T08:30:50+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Como responsabilizar sem paralisar a inovação no setor público",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/gestao-politica-sociedade/como-responsabilizar-sem-paralisar-a-inovacao-no-setor-publico",
+   "resumo": "Sem tolerância qualificada ao erro, receio de punição trava decisões e paralisa experimentos",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-13T08:30:12+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "AGU defende que STF mantenha data de entrada em vigor da escala 5x2",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/12/agu-defende-que-stf-mantenha-data-de-entrada-em-vigor-da-escala-5x2.ghtml",
+   "resumo": "A Advocacia-Geral da União (AGU) defendeu neste sábado (12) que o Supremo Tribunal Federal (STF) mantenha a data de entrada em vigor da emenda constitucional que estabeleceu a escala de trabalho 5x2…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-13T00:45:36+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Canadá e Índia se aproximam de fechar acordo amplo de comércio",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/12/canad-e-ndia-se-aproximam-de-fechar-acordo-amplo-de-comrcio.ghtml",
+   "resumo": "A Índia concordou em comprar produtos agrícolas canadenses, como lentilhas e ervilhas amarelas, até um determinado volume, sem impor tarifas, disse o ministro do Comércio Internacional do Canadá…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-12T23:36:21+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Compras de Natal de última hora exigem atenção contra golpes online",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
+   "resumo": "Faltam poucos dias para o Natal mas não são poucos os que deixam para comprar os presentes de última hora. A urgência, a quantidade e a busca por preços imperdíveis são alguns dos ingredientes para…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-12T16:25:00-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
   },
   {
    "titulo": "Exame CFC 2026.3 será aplicado neste domingo (13)",
@@ -79,7 +208,8 @@
    "resumo": "Foto: Nguyen Dang Hoang Nhu / Unsplash · Licença Unsplash Confira horários, regras, documentos permitidos e datas do cronograma do Exame de Suficiência. Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-12T11:00:01-03:00",
-   "categoria": "Contabilidade"
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "13º de afastados pelo INSS: quem paga o benefício?",
@@ -87,7 +217,8 @@
    "resumo": "Empresa e INSS dividem o pagamento do 13º salário conforme o período trabalhado e o tempo de afastamento. Entenda as regras. Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-12T10:00:31-03:00",
-   "categoria": "Trabalhista"
+   "categoria": "Trabalhista",
+   "principal": true
   },
   {
    "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
@@ -95,7 +226,8 @@
    "resumo": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143/2026 , que estabelece mecanismos de contenção de despesas públicas quando a dívida aumenta em relação ao Produto…",
    "fonte": "Agência Brasil",
    "data": "2026-12-12T10:00:00-03:00",
-   "categoria": "Reforma Tributária"
+   "categoria": "Reforma Tributária",
+   "principal": false
   },
   {
    "titulo": "Primeira fábrica de tratores da agricultura familiar ficará em Maricá",
@@ -103,7 +235,8 @@
    "resumo": "O município de Maricá (RJ) recebeu a pedra fundamental da primeira fábrica de tratores dedicada à agricultura familiar no Brasil no início do mês. A ideia é que o novo maquinário seja ajustado às…",
    "fonte": "Agência Brasil",
    "data": "2026-12-12T09:15:00-03:00",
-   "categoria": "MEI"
+   "categoria": "Reforma Tributária",
+   "principal": false
   },
   {
    "titulo": "Reforma tributária: menos de 12% das empresas concluíram a análise de impacto financeiro",
@@ -111,7 +244,8 @@
    "resumo": "Estudos apontam avanços e desafios na preparação para a Reforma Tributária , com contratos, créditos e sistemas entre as prioridades. Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-12T09:00:01-03:00",
-   "categoria": "Reforma Tributária"
+   "categoria": "Reforma Tributária",
+   "principal": true
   },
   {
    "titulo": "Split payment: prepare sistemas e capital de giro",
@@ -119,7 +253,8 @@
    "resumo": "O split payment poderá ser usado de forma opcional em 2027. Veja como antecipar ajustes de sistemas, simulações e decisões sobre capital de giro. Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-11T20:30:01-03:00",
-   "categoria": "Reforma Tributária"
+   "categoria": "Reforma Tributária",
+   "principal": true
   },
   {
    "titulo": "Dirbi 2027 terá 38 novos itens a partir de janeiro",
@@ -127,15 +262,8 @@
    "resumo": "Dirbi 2027 terá 38 novos itens obrigatórios, incluindo incentivos regionais, benefícios à inovação e regimes especiais adaptados à CBS . Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-11T20:00:02-03:00",
-   "categoria": "Reforma Tributária"
-  },
-  {
-   "titulo": "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
-   "resumo": "O dólar fechou em queda nesta sexta-feira (11), acompanhando o enfraquecimento da moeda estadunidense no exterior e a aprovação do pacote de ajuste fiscal no Brasil. A bolsa encerrou em leve baixa,…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-11T19:49:00-03:00",
-   "categoria": "MEI"
+   "categoria": "Reforma Tributária",
+   "principal": true
   },
   {
    "titulo": "Aposentadoria 2027: pedágio 100% continua valendo. Veja quem pode",
@@ -143,23 +271,8 @@
    "resumo": "Regra de transição não sofre alterações anuais e permite que segurados completem o dobro do tempo que faltava para aposentar O post Aposentadoria 2027: pedágio 100% continua valendo. Veja quem pode…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-11T19:32:17+00:00",
-   "categoria": "MEI"
-  },
-  {
-   "titulo": "Escala 5x2: portaria estende compensação de folgas a mais categorias",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias",
-   "resumo": "A cinco dias do fim da escala 6x1, o Ministério do Trabalho e Emprego (MTE) publicou nesta sexta-feira (11) a Portaria 2.184/2026 , que altera as regras de implementação da escala 5 por 2, prevista…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-11T19:30:00-03:00",
-   "categoria": "MEI"
-  },
-  {
-   "titulo": "CMN amplia limite de crédito a estados e municípios em R$ 1 bilhão",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao",
-   "resumo": "Os estados, os municípios e o Distrito Federal terão R$ 1 bilhão a mais para pegarem emprestados no sistema financeiro até o fim do ano. Em reunião extraordinária, o Conselho Monetário Nacional (CMN)…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-11T18:32:00-03:00",
-   "categoria": "MEI"
+   "categoria": "Economia",
+   "principal": true
   },
   {
    "titulo": "Fundo DI ou Tesouro Selic: onde deixar a reserva de emergência para não perder rentabilidade",
@@ -167,7 +280,8 @@
    "resumo": "Compare rentabilidade, taxas, impostos e liquidez entre Fundo DI e Tesouro Selic para escolher o melhor destino para sua reserva de emergência com segurança O post Fundo DI ou Tesouro Selic: onde…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-11T18:27:08+00:00",
-   "categoria": "MEI"
+   "categoria": "Tributário",
+   "principal": true
   },
   {
    "titulo": "Inventário de fim de ano exige atenção a estoques e documentos fiscais",
@@ -175,23 +289,8 @@
    "resumo": "Contagem física ajuda empresas a identificar perdas, mercadorias danificadas e divergências nos registros antes do encerramento do exercício O post Inventário de fim de ano exige atenção a estoques e…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-11T18:22:56+00:00",
-   "categoria": "MEI"
-  },
-  {
-   "titulo": "Aneel aprova tarifa por horário para unidades com alto consumo",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo",
-   "resumo": "A Agência Nacional da Energia Elétrica (Aneel) aprovou nesta sexta-feira (11) a Tarifa Hora Certa, em que o valor da energia é calculado em razão do horário do dia. A nova tarifa será implantada a…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-11T18:16:00-03:00",
-   "categoria": "Tributário"
-  },
-  {
-   "titulo": "Confiança da indústria sobe 2 pontos em dezembro, mas segue baixa",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa",
-   "resumo": "Em meio aos juros altos e à desaceleração da economia, a indústria brasileira encerra 2026 acumulando dois anos de falta de confiança entre os empresários. É o que mostra o Índice de Confiança do…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-11T17:31:00-03:00",
-   "categoria": "MEI"
+   "categoria": "Economia",
+   "principal": true
   },
   {
    "titulo": "DeRE atualiza tabela de códigos e aceita versão anterior",
@@ -199,7 +298,8 @@
    "resumo": "Contribuintes podem utilizar as versões 1.3.0 e 1.4.0 da Tabela 11, mas precisam observar regras para atualizar o plano de contas O post DeRE atualiza tabela de códigos e aceita versão anterior…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-11T17:07:28+00:00",
-   "categoria": "MEI"
+   "categoria": "Economia",
+   "principal": true
   },
   {
    "titulo": "Gasolina e etanol seguem com tributos federais reduzidos",
@@ -207,7 +307,8 @@
    "resumo": "Foto: engin akyurt / Unsplash · Licença Unsplash Decreto 13.200/2026 estende até 31 de dezembro a redução de PIS / Cofins e Cide sobre combustíveis e mantém subvenção ao etanol. Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-11T17:00:01-03:00",
-   "categoria": "Tributário"
+   "categoria": "Tributário",
+   "principal": true
   },
   {
    "titulo": "MS dispensa multa por EFD atrasada entregue até 15 de dezembro",
@@ -215,31 +316,107 @@
    "resumo": "Refis 2026 de Mato Grosso do Sul permite regularizar EFD e outras obrigações fiscais sem multa por atraso, conforme condições do decreto. Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-11T16:30:02-03:00",
-   "categoria": "Contabilidade"
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
-   "titulo": "MS sanciona Refis 2026 para ICMS e ITCD",
-   "link": "https://www.contabeis.com.br/noticias/81739/ms-sanciona-refis-2026-para-icms-e-itcd/",
-   "resumo": "Programa oferece descontos de até 90% em multas e juros e permite parcelamento de débitos em até 60 vezes. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-11T16:15:01-03:00",
-   "categoria": "Tributário"
+   "titulo": "Empresas precisam revisar bancos de horas e acordos trabalhistas após mudança na jornada",
+   "link": "https://jornalcontabil.com.br/noticia/empresas-precisam-revisar-bancos-de-horas-e-acordos-trabalhistas-apos-mudanca-na-jornada/",
+   "resumo": "Novos limites de trabalho exigem atenção dos departamentos pessoais aos saldos acumulados, às convenções coletivas e ao pagamento de horas extras O post Empresas precisam revisar bancos de horas e…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-11T14:44:28+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
   },
   {
-   "titulo": "STF confirma dispensa de alvará para atividades de baixo risco",
-   "link": "https://www.contabeis.com.br/noticias/81732/stf-confirma-dispensa-de-alvara-para-atividades-de-baixo-risco/",
-   "resumo": "Decisão valida regras da Lei de Liberdade Econômica; escritórios, consultorias e lojas podem ser dispensados, conforme CNAE e normas locais. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-11T16:00:01-03:00",
-   "categoria": "Legalização"
+   "titulo": "3º Exame de Suficiência de 2026 será aplicado neste domingo",
+   "link": "https://cfc.org.br/noticias/3o-exame-de-suficiencia/",
+   "resumo": "Atenção, futuros profissionais da contabilidade! A terceira edição do Exame de Suficiência de 2026 do Conselho Federal de Contabilidade (CFC) será realizada neste domingo (13), das 10h às 14h,…",
+   "fonte": "CFC",
+   "data": "2026-12-11T14:04:24+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
   },
   {
-   "titulo": "SEFAZ-SE: prazo da malha fiscal termina dia 15",
-   "link": "https://www.contabeis.com.br/noticias/81728/sefaz-se-prazo-da-malha-fiscal-termina-dia-15/",
-   "resumo": "Cerca de 1.750 contribuintes devem corrigir divergências entre DIMP e PGDAS até 15 de dezembro. Leia mais em https://www.contabeis.com.br/noticias/81728/sefaz-se-prazo-da-malha-fiscal-termina-dia-15/",
-   "fonte": "Contábeis",
-   "data": "2026-12-11T15:30:02-03:00",
-   "categoria": "Simples Nacional"
+   "titulo": "Câmara aprova texto-base da PEC do ajuste fiscal. Veja o que mudou",
+   "link": "https://jornalcontabil.com.br/noticia/camara-aprova-texto-base-da-pec-do-ajuste-fiscal-veja-o-que-mudou/",
+   "resumo": "Proposta estabelece limites para despesas públicas, reduz recursos de emendas e prevê mecanismos de contenção de gastos O post Câmara aprova texto-base da PEC do ajuste fiscal. Veja o que mudou…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-11T13:30:11+00:00",
+   "categoria": "Economia",
+   "principal": true
+  },
+  {
+   "titulo": "INSS permite perícia médica em casa ou no hospital. Veja como solicitar",
+   "link": "https://jornalcontabil.com.br/noticia/inss-permite-pericia-medica-em-casa-ou-no-hospital-veja-como-solicitar/",
+   "resumo": "Nova modalidade atende segurados com dificuldade de locomoção e problemas de acessibilidade O post INSS permite perícia médica em casa ou no hospital. Veja como solicitar apareceu primeiro em Jornal…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-11T12:53:10+00:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "Nota fiscal precisa discriminar materiais para reduzir retenção de IR",
+   "link": "https://jornalcontabil.com.br/noticia/nota-fiscal-precisa-discriminar-materiais-para-reduzir-retencao-de-ir/",
+   "resumo": "Receita esclarece que o fornecimento efetivo de materiais e o registro no contrato e na nota fiscal permitem aplicar tratamento diferenciado na retenção do imposto O post Nota fiscal precisa…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-11T12:16:43+00:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "No Senado, presidente do CFC defende qualidade do gasto público e protagonismo da contabilidade nas decisões do país",
+   "link": "https://cfc.org.br/noticias/no-senado-presidente-do-cfc-defende-qualidade-do-gasto-publico-e-protagonismo-da-contabilidade-nas-decisoes-do-pais/",
+   "resumo": "A qualidade do gasto público, a eficiência na aplicação dos recursos e o protagonismo dos profissionais da contabilidade nas decisões estratégicas do Brasil marcaram o pronunciamento do presidente do…",
+   "fonte": "CFC",
+   "data": "2026-12-10T21:58:21+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Valor do salário mínimo 2027 pode surpreender. Veja a nova previsão",
+   "link": "https://jornalcontabil.com.br/noticia/salario-minimo-2027-pode-surpreender-veja-a-nova-previsao/",
+   "resumo": "Reajuste previsto supera o valor inicialmente apresentado no Orçamento e terá reflexos na folha de pagamento O post Valor do salário mínimo 2027 pode surpreender. Veja a nova previsão apareceu…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-10T20:17:10+00:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "RBC estabelece limitações para uso da IA e define prioridades para 2027",
+   "link": "https://cfc.org.br/noticias/rbc-estabelece-limitacoes-para-uso-da-ia-e-define-prioridades-para-2027/",
+   "resumo": "Em reunião de encerramento das atividades de 2026, Conselho Editorial discute regras para utilização da IA em trabalhos científicos, avalia ações do ano e planeja edição especial sobre cooperativismo…",
+   "fonte": "CFC",
+   "data": "2026-12-10T19:47:56+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "CFC celebra 80 anos com reconhecimento à pesquisa científica e valorização de autores da contabilidade brasileira",
+   "link": "https://cfc.org.br/noticias/cfc-celebra-80-anos-com-reconhecimento-a-pesquisa-cientifica-e-valorizacao-de-autores-da-contabilidade-brasileira/",
+   "resumo": "Programação especial contou com a entrega do Prêmio Olivio Koliver, o lançamento de edição da RBC sobre tecnologia e homenagens a nomes de referência das Ciências Contábeis A valorização do…",
+   "fonte": "CFC",
+   "data": "2026-12-10T19:12:22+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-viabiliza-destinacao-de-mais-de-7-mil-itens-para-acoes-sociais-da-ufpe-em-parceria-com-a-seap",
+   "resumo": "A Receita Federal e a Secretaria de Administração Penitenciária e Ressocialização de Pernambuco (Seap/PE) realizaram ontem (9) a destinação de mais de 7 mil itens à Universidade Federal de Pernambuco…",
+   "fonte": "Receita Federal",
+   "data": "2026-12-10T16:10:40-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "Carrossel",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/carrossel",
+   "resumo": "Notícias em destaque",
+   "fonte": "Receita Federal",
+   "data": "2026-12-02T10:26:56-03:00",
+   "categoria": "Economia",
+   "principal": true
   }
  ]
 }
