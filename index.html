@@ -695,7 +695,7 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
 </footer>
 
 <div class="cookie" id="cookie" role="dialog" aria-label="Preferências de cookies">
-  <p><b>Sua privacidade.</b> Usamos cookies essenciais para o site funcionar. Com sua permissão, usamos também cookies de estatística para entender quais conteúdos são mais úteis.</p>
+  <p><b>Sua privacidade.</b> Usamos só cookies essenciais para o site funcionar. A contagem de visitas é anônima, não usa cookies e não identifica você.</p>
   <div class="cookie-prefs" id="cookiePrefs">
     <label><input type="checkbox" checked disabled> Essenciais (sempre ativos)</label>
     <label><input type="checkbox" id="ckStats"> Estatística de acesso</label>
@@ -743,6 +743,7 @@ const CONFIG = {
   // Newsletter (Brevo): cole aqui o endereço "action" do formulário de inscrição criado no Brevo.
   // Ex.: "https://xxxxxxxx.sibforms.com/serve/MUIFA..." Vazio = o formulário abre um e-mail para você.
   brevoForm: "https://cc6f29b6.sibforms.com/serve/MUIFAEvHNu9wCRaAus5JQKzsSyf_u0GHUC2v8UGN3zGhO5XWQe7HiYqwQaQ8ylfvcUrM1LE4II7wpVSc_F72IGO32bnSPD56RAm5Gc0LRsm5qmN5ncx79ot_hrLkkZOuezumbUFc824lOJH6hYhe1dv-Uefcp2Fu0gku00Tqlc2agDuSaWx5Da08r34QLHZn9Rp-RMl0z8abA6h2LA==",
+  umamiId: "c5a00fe0-78d5-4761-9e47-1fd354a4411b",            // Website ID do Umami (cloud.umami.is). Vazio = estatística desligada
   brevoCampoNome: "NOME",   // nome do atributo do contato no Brevo
   instagram: "",   // ex.: "https://instagram.com/seuperfil"
   linkedin: ""      // ex.: "https://linkedin.com/in/seuperfil"
@@ -1513,6 +1514,56 @@ function iniciarApp(){
   if(celular && Date.now()-fechado>14*864e5) setTimeout(()=>{ if(!ehApp() && $("assist").getAttribute("aria-hidden")!=="false") $("appBanner").hidden=false; },8000);
 }
 
+/* ===================== ESTATÍSTICA (Umami, anônima e sem cookies) ===================== */
+let _ultimaAcao=0, _paginaAtual="";
+const _usados=new Set();
+["pointerdown","keydown","input"].forEach(t=>document.addEventListener(t,()=>{_ultimaAcao=Date.now();},true));
+const acaoDoUsuario=()=>Date.now()-_ultimaAcao<3000;
+function rastrear(nome,dados){ try{ if(window.umami) umami.track(nome,dados); }catch(e){} }
+function usouUmaVez(nome,dados){ const k=nome+"|"+JSON.stringify(dados||{}); if(_usados.has(k)) return; _usados.add(k); rastrear(nome,dados); }
+function contarPagina(page){
+  if(page===_paginaAtual) return; _paginaAtual=page;
+  const titulo=(document.querySelector("#"+page+" h1")||{}).textContent||"Início";
+  try{ if(window.umami) umami.track(p=>({...p,url:"/"+(page==="inicio"?"":page)+(ehApp()?"?origem=app":""),title:titulo.trim()+" | RS Portal"})); }catch(e){}
+}
+function iniciarEstatistica(){
+  if(!CONFIG.umamiId) return;
+  const host=location.hostname.replace(/^www\./,"");
+  if(host!=="rsportalcontabil.com.br") return; // não conta prévias nem testes
+  const sc=document.createElement("script");
+  sc.defer=true; sc.src="https://cloud.umami.is/script.js";
+  sc.dataset.websiteId=CONFIG.umamiId; sc.dataset.autoTrack="false";
+  sc.onload=()=>{ _paginaAtual=""; contarPagina((location.hash||"#inicio").slice(1)||"inicio"); if(ehApp()) usouUmaVez("Aberto pelo app",{sistema:ehIOS()?"iPhone":"Android/PC"}); };
+  document.head.appendChild(sc);
+  // ferramentas: conta uma vez por visita, só quando a pessoa usa
+  const FERR={calcEnq:"Enquadramento",calcFR:"Fator R",calcRef:"Reforma tributária",calcMei:"Posso ser MEI?",calcDas:"DAS-MEI",calcCltPj:"CLT x PJ",calcRat:"RAT e FAP",consultarCnpj:"Consulta CNPJ",renderCnae:"Consulta CNAE",siteSearch:"Busca no site",newsletter:"Newsletter"};
+  Object.entries(FERR).forEach(([fn,nome])=>{
+    const orig=window[fn]; if(typeof orig!=="function") return;
+    window[fn]=function(...a){ if(acaoDoUsuario()) usouUmaVez(nome==="Newsletter"||nome==="Busca no site"?nome:"Ferramenta",nome==="Newsletter"||nome==="Busca no site"?undefined:{nome}); return orig.apply(this,a); };
+  });
+  // cliques
+  document.addEventListener("click",e=>{
+    const a=e.target.closest("a,button"); if(!a) return;
+    const href=a.getAttribute("href")||"";
+    if(href.includes("wa.me")){
+      const opt=a.closest(".assist-opts");
+      rastrear("WhatsApp",opt?{origem:"Atendente",assunto:a.textContent.trim()}:{origem:_paginaAtual||"inicio"});
+    } else if(a.closest(".news-card")&&href.startsWith("http")){
+      const card=a.closest(".news-card"), n=NEWS[+String(card.id).slice(1)]||{};
+      rastrear("Notícia",{fonte:n.fonte||"",categoria:n.cat||""});
+    } else if(a.closest("#linksGrid,#quickLinks")&&href.startsWith("http")){
+      rastrear("Link útil",{nome:(a.querySelector("b")||a).textContent.trim()});
+    } else if(a.id==="appCard"||a.closest("#appBanner")&&a.classList.contains("btn")){
+      rastrear("Baixe o app",{local:a.id==="appCard"?"Topo":"Convite"});
+    } else if(a.id==="fab"||a.id==="mbWhats"){
+      rastrear("Atendente aberto");
+    } else if(href==="https://fap.dataprev.gov.br/"){
+      rastrear("FAPWeb");
+    }
+  },true);
+  window.addEventListener("appinstalled",()=>rastrear("App instalado",{sistema:"Android/PC"}));
+}
+
 /* ===================== ROTEAMENTO ===================== */
 function route(){
   const id=(location.hash||"#inicio").slice(1);
@@ -1522,6 +1573,7 @@ function route(){
   document.querySelectorAll(".mm.open").forEach(m=>m.classList.remove("open"));
   $("menu").classList.remove("open"); $("menuBtn").setAttribute("aria-expanded","false");
   window.scrollTo({top:0,behavior:"instant"});
+  contarPagina(page);
 }
 $("menuBtn").addEventListener("click",()=>{const o=$("menu").classList.toggle("open");$("menuBtn").setAttribute("aria-expanded",o);});
 window.addEventListener("hashchange",route);
@@ -1536,7 +1588,7 @@ function ligarFormularios(){
 }
 /* ===================== INIT ===================== */
 (function init(){
-  ligarFormularios(); iniciarApp();
+  ligarFormularios(); iniciarApp(); iniciarEstatistica();
   const w=wa("Olá! Vim pelo portal e gostaria de falar com um contador.");
   ["fab","mbWhats"].forEach(id=>{const el=$(id);el.style.cursor="pointer";el.addEventListener("click",abrirAssistente);el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" ")abrirAssistente(e);});});
   document.addEventListener("keydown",e=>{if(e.key==="Escape")fecharAssistente();});
