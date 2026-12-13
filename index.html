@@ -118,6 +118,16 @@ tr.best td{background:#F2FBF6;font-weight:600}
 .cnae-code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-weight:600;color:var(--navy)}
 .cnae-tags{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
 .cnae-search{grid-template-columns:2fr 1fr}
+.kv{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 24px;margin:14px 0}
+.kv div{border-bottom:1px solid var(--line);padding-bottom:8px}
+.kv small{display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600}
+.kv b{font-weight:600;color:var(--text)}
+#rCltPj td,#rCltPj th{white-space:normal}
+#rCltPj .table-wrap{overflow:visible}
+#rCltPj table{table-layout:fixed}
+#rCltPj th:first-child,#rCltPj td:first-child{width:30%}
+@media (max-width:768px){#rCltPj th,#rCltPj td{padding:8px 5px;font-size:.78rem}#rCltPj .hint{display:block;font-size:.68rem}}
+@media (max-width:768px){.kv{grid-template-columns:1fr}}
 #rMei .table-wrap{overflow:visible}
 #rMei td{white-space:normal;padding:10px 6px}
 #rMei td:first-child{padding-left:0}
@@ -228,7 +238,7 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
 .mostread li::before{content:counter(mr);font-family:"Plus Jakarta Sans Variable",sans-serif;font-weight:800;font-size:1.4rem;color:#C5D2E6;line-height:1}
 .mostread b{display:block;font-size:.9rem;font-weight:600;line-height:1.35}
 .mostread small{font-size:.7rem;font-weight:700;text-transform:uppercase}
-.quick{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.quick{display:grid;grid-template-columns:repeat(8,1fr);gap:12px}
 .qa{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 10px;text-align:center;font-weight:600;font-size:.86rem;color:var(--navy);display:flex;flex-direction:column;align-items:center;gap:6px}
 .qa span{font-size:1.4rem}
 .qa:hover{border-color:var(--blue);text-decoration:none}
@@ -258,6 +268,7 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
 .cookie-prefs input{width:auto}
 .tab-table th,.tab-table td{font-size:.85rem}
 @media (max-width:960px){
+  .quick{grid-template-columns:repeat(4,1fr) !important}
   .home-top,.home-grid{grid-template-columns:1fr}
   .home-aside{position:static}
   .quick{grid-template-columns:repeat(3,1fr)}
@@ -310,8 +321,8 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
       </div></div>
     <div class="mm"><button type="button" class="mm-t">Ferramentas <span>▾</span></button>
       <div class="mm-p">
-        <div><h5>Calculadoras</h5><a href="#enquadramento">Enquadramento tributário</a><a href="#fator-r">Fator R</a><a href="#reforma">Simulador da reforma</a><a href="#mei">DAS-MEI e verificador</a></div>
-        <div><h5>Consultas</h5><a href="#cnae">Consulta de CNAE</a><a href="#tabelas">Anexos do Simples Nacional</a><a href="#links">Portais oficiais</a></div>
+        <div><h5>Calculadoras</h5><a href="#enquadramento">Enquadramento tributário</a><a href="#fator-r">Fator R</a><a href="#clt-pj">CLT x PJ</a><a href="#reforma">Simulador da reforma</a><a href="#mei">DAS-MEI e verificador</a></div>
+        <div><h5>Consultas</h5><a href="#cnae">Consulta de CNAE</a><a href="#cnpj">Consulta de CNPJ</a><a href="#tabelas">Anexos do Simples Nacional</a><a href="#links">Portais oficiais</a></div>
       </div></div>
     <a href="#links">Links úteis</a>
     <a href="#termos">Termos contábeis</a>
@@ -340,6 +351,8 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
     <a class="qa" href="#reforma"><span>🧾</span>Reforma tributária</a>
     <a class="qa" href="#cnae"><span>🔎</span>Consulta CNAE</a>
     <a class="qa" href="#mei"><span>👤</span>MEI</a>
+    <a class="qa" href="#clt-pj"><span>👔</span>CLT x PJ</a>
+    <a class="qa" href="#cnpj"><span>🏢</span>Consulta CNPJ</a>
     <a class="qa" href="#tabelas"><span>📊</span>Anexos do Simples</a>
   </div>
 
@@ -502,6 +515,45 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
   <div class="grid g2" id="linksGrid"></div>
 </section>
 
+<!-- CLT x PJ -->
+<section class="page" id="clt-pj">
+  <div class="page-head"><span class="eyebrow">Calculadora</span><h1>CLT x PJ: quanto sobra no bolso?</h1><p>Compare o salário líquido com carteira assinada (com 13º, férias e FGTS) e o que sobra trabalhando como PJ no Simples Nacional. Regras de INSS e IR de 2026, com a redução da Lei 15.270/2025.</p></div>
+  <div class="card">
+    <form id="fCltPj" class="form-grid" onsubmit="event.preventDefault();calcCltPj()">
+      <div class="field full"><h3 style="font-size:1rem">👔 Proposta CLT</h3></div>
+      <div class="field"><label for="cSal">Salário bruto mensal (R$)</label><input id="cSal" type="number" inputmode="decimal" min="0" step="0.01" value="8000" required></div>
+      <div class="field"><label for="cBen">Benefícios mensais (R$) <span class="hint">VR, VA, plano de saúde pago pela empresa</span></label><input id="cBen" type="number" inputmode="decimal" min="0" step="0.01" value="800"></div>
+      <div class="field"><label for="cDep">Dependentes para o IR</label><input id="cDep" type="number" inputmode="numeric" min="0" step="1" value="0"></div>
+      <div class="field"><label for="cFgts">Contar o FGTS no líquido?</label><select id="cFgts"><option value="sim">Sim, como patrimônio</option><option value="nao">Não, mostrar à parte</option></select></div>
+      <div class="field full"><h3 style="font-size:1rem;margin-top:8px">💼 Proposta PJ</h3></div>
+      <div class="field"><label for="pFat">Valor mensal da nota como PJ (R$)</label><input id="pFat" type="number" inputmode="decimal" min="0" step="0.01" value="11000" required></div>
+      <div class="field"><label for="pTipo">Tipo de serviço</label>
+        <select id="pTipo">
+          <option value="fr" selected>Intelectual/técnico com fator R (TI, engenharia, consultoria, saúde)</option>
+          <option value="iii">Serviço do Anexo III direto</option>
+          <option value="v">Intelectual sem ajuste de pró-labore (Anexo V)</option>
+        </select></div>
+      <div class="field"><label for="pCont">Contador e custos fixos da empresa (R$/mês)</label><input id="pCont" type="number" inputmode="decimal" min="0" step="0.01" value="450"></div>
+      <div class="field"><label for="pBen">Gastos que o PJ paga sozinho (R$/mês) <span class="hint">plano de saúde, alimentação</span></label><input id="pBen" type="number" inputmode="decimal" min="0" step="0.01" value="800"></div>
+      <div class="actions field full"><button class="btn btn-primary" type="submit">Comparar CLT x PJ</button></div>
+    </form>
+    <div class="result" id="rCltPj"></div>
+  </div>
+</section>
+
+<!-- CNPJ -->
+<section class="page" id="cnpj">
+  <div class="page-head"><span class="eyebrow">Consulta</span><h1>Consulta de CNPJ</h1><p>Situação cadastral, atividades, endereço, regime e quadro de sócios, com dados públicos da Receita Federal.</p></div>
+  <div class="card">
+    <form class="form-grid" style="grid-template-columns:1fr auto" onsubmit="event.preventDefault();consultarCnpj()">
+      <input id="cnpjQ" placeholder="Digite o CNPJ (ex.: 00.000.000/0001-91)" inputmode="text" maxlength="18" aria-label="CNPJ" oninput="this.value=mascaraCnpj(this.value)">
+      <button class="btn btn-primary" type="submit">Consultar</button>
+    </form>
+    <p class="hint" style="margin-top:8px">Aceita também o novo CNPJ alfanumérico. Os dados vêm de bases públicas e podem ter alguns dias de atraso em relação à Receita.</p>
+    <div class="result" id="rCnpj"></div>
+  </div>
+</section>
+
 <!-- CALENDÁRIO -->
 <section class="page" id="calendario">
   <div class="page-head"><span class="eyebrow">Agenda</span><h1>Agenda de obrigações</h1><p>Vencimentos usuais do mês seguinte à competência. Quando caem em fim de semana ou feriado, a regra de antecipação ou prorrogação varia por obrigação.</p></div>
@@ -536,7 +588,7 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
     <div class="foot-grid4">
       <div><h4>RS Portal Contábil</h4><p>Notícias, ferramentas e tabelas para contadores e empresários do Rio de Janeiro. Os cálculos são estimativas e não substituem a análise de um profissional.</p><div class="social" id="social"></div></div>
       <div><h4>Conteúdo</h4><p id="footCats"></p></div>
-      <div><h4>Ferramentas</h4><p><a href="#enquadramento">Enquadramento</a><br><a href="#fator-r">Fator R</a><br><a href="#reforma">Reforma tributária</a><br><a href="#cnae">Consulta CNAE</a><br><a href="#mei">MEI</a><br><a href="#tabelas">Tabelas e índices</a></p></div>
+      <div><h4>Ferramentas</h4><p><a href="#enquadramento">Enquadramento</a><br><a href="#fator-r">Fator R</a><br><a href="#clt-pj">CLT x PJ</a><br><a href="#cnpj">Consulta CNPJ</a><br><a href="#reforma">Reforma tributária</a><br><a href="#cnae">Consulta CNAE</a><br><a href="#mei">MEI</a><br><a href="#tabelas">Tabelas e índices</a></p></div>
       <div><h4>Portal</h4><p><a href="#termos">Termos contábeis</a><br><a href="#links">Links úteis</a><br><a href="#calendario">Agenda</a><br><a href="#contato">Contato</a><br><a href="#" onclick="event.preventDefault();openCookies()">Preferências de cookies</a></p></div>
     </div>
     <div class="foot-bottom" id="footBottom"></div>
@@ -740,8 +792,8 @@ function aliqEf(anexo,rbt){
   const f=t.find(x=>rbt<=x[0])||t[t.length-1];
   return Math.max(0,(rbt*f[1]-f[2])/rbt);
 }
-function bars(items){
-  const max=Math.max(...items.map(i=>i.v),1), min=Math.min(...items.map(i=>i.v));
+function bars(items,maiorMelhor){
+  const max=Math.max(...items.map(i=>i.v),1), min=maiorMelhor?max:Math.min(...items.map(i=>i.v));
   return `<div class="bars">${items.map(i=>`<div class="bar-row"><span>${i.n}</span><div class="bar-track"><div class="bar-fill ${i.v===min?'best':''}" style="width:${(i.v/max*100).toFixed(1)}%"></div></div><b style="text-align:right">${brl(i.v)}</b></div>`).join("")}</div>`;
 }
 
@@ -977,13 +1029,124 @@ function sendContact(f){
 }
 
 
+
+/* ===================== CLT x PJ (regras 2026) ===================== */
+const INSS_EMP=[[1621.00,.075],[2902.84,.09],[4354.27,.12],[8475.55,.14]]; // Portaria Interministerial MPS/MF 13/2026
+const TETO_INSS=8475.55;
+const IRRF=[[2428.80,0,0],[2826.65,.075,182.16],[3751.05,.15,394.16],[4664.68,.225,675.49],[Infinity,.275,908.73]];
+const DED_DEP=189.59, DESC_SIMPL=607.20;
+function inssEmpregado(b){let t=0,ant=0;for(const[l,a]of INSS_EMP){if(b<=ant)break;t+=(Math.min(b,l)-ant)*a;ant=l;}return t;}
+function irrf2026(bruto,inss,dep){ // tabela progressiva + redução da Lei 15.270/2025
+  const base=Math.max(0,bruto-Math.max(inss+dep*DED_DEP,DESC_SIMPL));
+  const f=IRRF.find(x=>base<=x[0]); let ir=Math.max(0,base*f[1]-f[2]);
+  if(bruto<=5000) ir=Math.max(0,ir-312.89);
+  else if(bruto<=7350) ir=Math.max(0,ir-Math.max(0,978.62-0.133145*bruto));
+  return ir;
+}
+function liqClt(b,dep){const i=inssEmpregado(b),r=irrf2026(b,i,dep);return {inss:i,ir:r,liq:b-i-r};}
+function pjMes(fat,tipo,cont,dep){
+  const rbt=fat*12, sm=CONFIG.salarioMinimo;
+  let pro=sm, anexo="III";
+  if(tipo==="fr"){pro=Math.max(sm,fat*0.28);anexo="III";}
+  if(tipo==="v"){anexo="V";}
+  const das=fat*aliqEf(anexo,rbt);
+  const inss=Math.min(pro,TETO_INSS)*0.11, ir=irrf2026(pro,inss,dep);
+  let dist=Math.max(0,fat-das-pro-cont);
+  const irDiv=dist>50000?dist*0.10:0; // retenção de 10% acima de R$ 50 mil/mês (Lei 15.270/2025)
+  return {anexo,aliq:aliqEf(anexo,rbt),das,pro,inss,ir,dist,irDiv,liq:pro-inss-ir+dist-irDiv};
+}
+function calcCltPj(){
+  const sal=num("cSal"),ben=num("cBen"),dep=Math.max(0,Math.floor(num("cDep"))),fgtsNo=$("cFgts").value==="sim";
+  const fat=num("pFat"),tipo=$("pTipo").value,cont=num("pCont"),pben=num("pBen");
+  const m=liqClt(sal,dep), ferias=liqClt(sal*4/3,dep), d13=liqClt(sal,dep);
+  const fgts=sal*0.08*13.3333;
+  const cltAno=m.liq*11+ferias.liq+d13.liq+ben*12+(fgtsNo?fgts:0);
+  const p=pjMes(fat,tipo,cont,dep);
+  const pjAno=(p.liq-pben)*12;
+  // faturamento PJ que empata com o CLT
+  let lo=0,hi=Math.max(fat,sal)*4;for(let k=0;k<60;k++){const mid=(lo+hi)/2;(pjMes(mid,tipo,cont,dep).liq-pben)*12<cltAno?lo=mid:hi=mid;}
+  const empate=hi, melhor=pjAno>cltAno?"PJ":"CLT", dif=Math.abs(pjAno-cltAno);
+  const r=(a,b,c)=>`<tr><td>${a}</td><td>${b}</td><td>${c}</td></tr>`;
+  let html=`<div class="highlight"><strong>${melhor==="PJ"?"Como PJ sobra mais":"Como CLT sobra mais"}</strong>: ${brl(dif)} por ano (${brl(dif/12)} por mês, em média).<br>
+  Para o PJ empatar com essa proposta CLT, a nota precisa ser de pelo menos <b>${brl(empate)}</b> por mês.</div>
+  ${bars([{n:"CLT (ano)",v:cltAno},{n:"PJ (ano)",v:pjAno}],true)}
+  <div class="table-wrap"><table><thead><tr><th>Por ano</th><th>CLT</th><th>PJ</th></tr></thead><tbody>
+  ${r("Bruto",brl(sal*13.3333)+" <span class='hint'>(12 salários + 13º + 1/3 de férias)</span>",brl(fat*12)+" <span class='hint'>(12 notas)</span>")}
+  ${r("INSS",brl(m.inss*11+ferias.inss+d13.inss),brl(p.inss*12)+" <span class='hint'>(11% do pró-labore)</span>")}
+  ${r("Imposto de Renda",brl(m.ir*11+ferias.ir+d13.ir),brl((p.ir+p.irDiv)*12))}
+  ${r("Impostos da empresa (DAS)","–",brl(p.das*12)+` <span class='hint'>(Anexo ${p.anexo}, ${pct(p.aliq)})</span>`)}
+  ${r("Contador e custos fixos","–",brl(cont*12))}
+  ${r("Benefícios",brl(ben*12)+" <span class='hint'>(pagos pela empresa)</span>","− "+brl(pben*12)+" <span class='hint'>(pagos por você)</span>")}
+  ${r("FGTS",brl(fgts)+(fgtsNo?"":" <span class='hint'>(não somado)</span>"),"–")}
+  <tr class="best"><td>Sobra no ano</td><td>${brl(cltAno)}</td><td>${brl(pjAno)}</td></tr>
+  <tr><td>Média por mês</td><td>${brl(cltAno/12)}</td><td>${brl(pjAno/12)}</td></tr>
+  </tbody></table></div>
+  <p class="hint" style="margin-top:10px">PJ: pró-labore de ${brl(p.pro)}/mês${tipo==="fr"?" (28% do faturamento, para ficar no Anexo III pelo fator R)":""}, e o restante (${brl(p.dist)}/mês) sai como lucro distribuído, isento até R$ 50 mil por mês. O PJ não tem 13º, férias remuneradas, FGTS, seguro-desemprego nem estabilidade; se tirar férias, deixa de faturar.</p>
+  <div class="actions"><a class="btn btn-accent" target="_blank" rel="noopener" href="${wa("Olá! Fiz a simulação CLT x PJ no portal e quero ajuda para abrir minha empresa.")}">Quero abrir meu CNPJ</a></div>`;
+  show("rCltPj",html+disclaimer());
+}
+
+/* ===================== CONSULTA CNPJ ===================== */
+function limpaCnpj(v){return (v||"").toUpperCase().replace(/[^0-9A-Z]/g,"");}
+function mascaraCnpj(v){const c=limpaCnpj(v).slice(0,14);return c.replace(/^(\w{2})(\w)/,"$1.$2").replace(/^(\w{2})\.(\w{3})(\w)/,"$1.$2.$3").replace(/\.(\w{3})(\w)/,".$1/$2").replace(/(\w{4})(\d)/,"$1-$2");}
+function cnpjValido(c){ // aceita CNPJ numérico e alfanumérico (dígitos verificadores pelo valor ASCII - 48)
+  if(!/^[0-9A-Z]{12}\d{2}$/.test(c)||/^(\w)\1{13}$/.test(c))return false;
+  const v=ch=>ch.charCodeAt(0)-48;
+  const dv=(base,pesos)=>{const s=base.split("").reduce((t,ch,i)=>t+v(ch)*pesos[i],0)%11;return s<2?0:11-s;};
+  const d1=dv(c.slice(0,12),[5,4,3,2,9,8,7,6,5,4,3,2]), d2=dv(c.slice(0,12)+d1,[6,5,4,3,2,9,8,7,6,5,4,3,2]);
+  return c.slice(12)===`${d1}${d2}`;
+}
+const fmtData=d=>d?new Date(d+"T12:00:00").toLocaleDateString("pt-BR"):"–";
+const fmtCnae=c=>{c=String(c||"").padStart(7,"0");return `${c.slice(0,4)}-${c[4]}/${c.slice(5)}`;};
+async function consultarCnpj(){
+  const c=limpaCnpj($("cnpjQ").value);
+  if(!cnpjValido(c)){show("rCnpj",`<div class="disclaimer" style="background:#FDECEC;color:#A12C2C">CNPJ inválido. Confira os números digitados.</div>`);return;}
+  show("rCnpj",`<p class="hint">Consultando...</p>`);
+  let d=null;
+  try{const r=await fetch(`https://brasilapi.com.br/api/cnpj/v1/${c}`);if(r.ok)d=await r.json();else if(r.status===404){show("rCnpj",`<div class="disclaimer">CNPJ não encontrado na base pública.</div>`);return;}}catch(e){}
+  if(!d){ // segunda fonte pública
+    try{const r=await fetch(`https://publica.cnpj.ws/cnpj/${c}`);if(r.ok){const j=await r.json(),e=j.estabelecimento||{};
+      d={cnpj:c,razao_social:j.razao_social,nome_fantasia:e.nome_fantasia,descricao_situacao_cadastral:e.situacao_cadastral,data_situacao_cadastral:e.data_situacao_cadastral,data_inicio_atividade:e.data_inicio_atividade,
+        cnae_fiscal:(e.atividade_principal||{}).subclasse,cnae_fiscal_descricao:(e.atividade_principal||{}).descricao,cnaes_secundarios:(e.atividades_secundarias||[]).map(a=>({codigo:a.subclasse,descricao:a.descricao})),
+        natureza_juridica:(j.natureza_juridica||{}).descricao,porte:(j.porte||{}).descricao,capital_social:j.capital_social,opcao_pelo_simples:j.simples?j.simples.simples==="Sim":null,opcao_pelo_mei:j.simples?j.simples.mei==="Sim":null,
+        logradouro:(e.tipo_logradouro||"")+" "+(e.logradouro||""),numero:e.numero,complemento:e.complemento,bairro:e.bairro,municipio:(e.cidade||{}).nome,uf:(e.estado||{}).sigla,cep:e.cep,email:e.email,
+        qsa:(j.socios||[]).map(s=>({nome_socio:s.nome,qualificacao_socio:(s.qualificacao_socio||{}).descricao,data_entrada_sociedade:s.data_entrada}))};}}catch(e){}
+  }
+  if(!d){show("rCnpj",`<div class="disclaimer">Não foi possível consultar agora. Tente de novo em instantes ou use o <a href="https://solucoes.receita.fazenda.gov.br/servicos/cnpjreva/cnpjreva_solicitacao.asp" target="_blank" rel="noopener">site da Receita Federal</a>.</div>`);return;}
+  const sit=(d.descricao_situacao_cadastral||"").toUpperCase(), ativa=sit.includes("ATIVA");
+  const sim=v=>v===true?'<span class="pill ok">Sim</span>':v===false?'<span class="pill no">Não</span>':"–";
+  const cp=fmtCnae(d.cnae_fiscal), idx=CNAE_IDX.find(x=>x.code===cp);
+  const end=[d.logradouro,d.numero,d.complemento,d.bairro,d.municipio&&`${d.municipio}/${d.uf}`,d.cep&&`CEP ${String(d.cep).replace(/(\d{5})(\d{3})/,"$1-$2")}`].filter(Boolean).join(", ");
+  let html=`<div class="highlight" style="${ativa?"":"background:#FDECEC;border-color:#F5C2C2"}"><strong style="${ativa?"":"color:#A12C2C"}">${d.razao_social||"–"}</strong>${d.nome_fantasia?`<br>${d.nome_fantasia}`:""}<br><span class="pill ${ativa?"ok":"no"}">${sit||"Situação não informada"}</span> <span class="hint">desde ${fmtData(d.data_situacao_cadastral)}</span></div>
+  <div class="kv">
+    <div><small>CNPJ</small><b>${mascaraCnpj(c)}</b></div>
+    <div><small>Abertura</small><b>${fmtData(d.data_inicio_atividade)}</b></div>
+    <div><small>Natureza jurídica</small><b>${d.natureza_juridica||"–"}</b></div>
+    <div><small>Porte</small><b>${d.porte||"–"}</b></div>
+    <div><small>Optante pelo Simples</small>${sim(d.opcao_pelo_simples)}</div>
+    <div><small>MEI</small>${sim(d.opcao_pelo_mei)}</div>
+    <div><small>Capital social</small><b>${d.capital_social!=null?brl(Number(d.capital_social)):"–"}</b></div>
+    <div><small>E-mail</small><b>${d.email||"–"}</b></div>
+    <div style="grid-column:1/-1"><small>Endereço</small><b>${end||"–"}</b></div>
+  </div>
+  <h3 style="font-size:1rem;margin:18px 0 6px">Atividade principal</h3>
+  <div class="cnae-item"><span class="cnae-code">${cp}</span><span>${d.cnae_fiscal_descricao||""}</span><span class="cnae-tags">${idx?cnaeTags(idx):""}</span></div>`;
+  const sec=d.cnaes_secundarios||[];
+  if(sec.length&&sec[0].codigo) html+=`<details style="margin-top:12px"><summary style="cursor:pointer;color:var(--blue);font-weight:600">Atividades secundárias (${sec.length})</summary>${sec.map(a=>{const k=fmtCnae(a.codigo),i=CNAE_IDX.find(x=>x.code===k);return `<div class="cnae-item"><span class="cnae-code">${k}</span><span>${a.descricao}</span><span class="cnae-tags">${i?cnaeTags(i):""}</span></div>`;}).join("")}</details>`;
+  const qsa=d.qsa||[];
+  if(qsa.length) html+=`<h3 style="font-size:1rem;margin:18px 0 6px">Quadro de sócios</h3><div class="table-wrap"><table><thead><tr><th>Nome</th><th>Qualificação</th><th>Entrada</th></tr></thead><tbody>${qsa.map(s=>`<tr><td style="white-space:normal">${s.nome_socio||"–"}</td><td style="white-space:normal">${s.qualificacao_socio||"–"}</td><td>${fmtData(s.data_entrada_sociedade)}</td></tr>`).join("")}</tbody></table></div>`;
+  html+=`<div class="actions"><a class="btn btn-accent" target="_blank" rel="noopener" href="${wa("Olá! Consultei o CNPJ "+mascaraCnpj(c)+" no portal e quero falar com um contador.")}">Falar com o contador sobre esta empresa</a></div>
+  <p class="hint" style="margin-top:10px">Fonte: dados abertos do CNPJ (Receita Federal), via BrasilAPI. Para documento oficial, emita o comprovante no site da Receita.</p>`;
+  show("rCnpj",html);
+}
+
 /* ===================== PORTAL (home, categorias, busca, glossário, tabelas) ===================== */
 function openNews(i){const n=NEWS[i]; if(n.link){window.open(n.link,"_blank","noopener");return;} newsCat=n.cat; location.hash="#noticias"; renderNews(); setTimeout(()=>{const el=$("n"+i); if(el){el.scrollIntoView({behavior:"smooth",block:"center"}); const d=el.querySelector("details"); if(d) d.open=true;}},80);}
 function renderHome(){
   const f=NEWS.slice(0,3);
   $("featured").innerHTML=f.map((n,i)=>{const k=catOf(n.cat);return `<div class="feat ${i===0?'big':''}" data-ico="${k.i}" style="background:linear-gradient(150deg,${k.c} 0%,#0B2545 120%)" onclick="openNews(${NEWS.indexOf(n)})" role="link" tabindex="0"><span class="badge">${n.cat}</span><h3>${n.t}</h3>${i===0?`<p>${n.r}</p>`:""}</div>`;}).join("");
   $("mostRead").innerHTML=NEWS.slice(3,8).map(n=>`<li onclick="openNews(${NEWS.indexOf(n)})"><span><small style="color:${catOf(n.cat).c}">${n.cat}</small><b>${n.t}</b></span></li>`).join("");
-  const TOOLS={"Tributário":[["Enquadramento","#enquadramento"],["Tabelas","#tabelas"]],"Reforma Tributária":[["Simulador da reforma","#reforma"],["Cronograma","#tabelas"]],"Simples Nacional":[["Fator R","#fator-r"],["Anexos do Simples","#tabelas"]],"MEI":[["DAS-MEI","#mei"],["Posso ser MEI?","#mei"]],"Trabalhista":[["Agenda de obrigações","#calendario"],["eSocial e FGTS","#links"]],"Legalização":[["Consulta CNAE","#cnae"],["Portais de abertura","#links"]],"Contabilidade":[["Termos contábeis","#termos"],["Agenda","#calendario"]]};
+  const TOOLS={"Tributário":[["Enquadramento","#enquadramento"],["Tabelas","#tabelas"]],"Reforma Tributária":[["Simulador da reforma","#reforma"],["Cronograma","#tabelas"]],"Simples Nacional":[["Fator R","#fator-r"],["Anexos do Simples","#tabelas"]],"MEI":[["DAS-MEI","#mei"],["Posso ser MEI?","#mei"]],"Trabalhista":[["CLT x PJ","#clt-pj"],["Agenda de obrigações","#calendario"],["eSocial e FGTS","#links"]],"Legalização":[["Consulta CNPJ","#cnpj"],["Consulta CNAE","#cnae"],["Portais de abertura","#links"]],"Contabilidade":[["Termos contábeis","#termos"],["Agenda","#calendario"]]};
   $("catBlocks").innerHTML=CATS.map(k=>{
     const ns=NEWS.filter(n=>n.cat===k.n).slice(0,2), ts=GLOSS.filter(g=>g[2]===k.n).slice(0,2);
     if(!ns.length&&!ts.length) return "";
@@ -1007,7 +1170,7 @@ function siteSearch(q){
   q=(q||"").trim(); if(!q) return; const n=norm(q);
   const news=NEWS.filter(x=>norm(x.t+" "+x.r).includes(n));
   const terms=GLOSS.filter(g=>norm(g[0]+" "+g[1]).includes(n));
-  const tools=[["Calculadora de enquadramento","#enquadramento","simples presumido real regime imposto enquadramento"],["Fator R","#fator-r","fator r anexo iii v folha pro-labore"],["Simulador da reforma tributária","#reforma","reforma cbs ibs iva"],["Consulta de CNAE","#cnae","cnae atividade codigo"],["MEI","#mei","mei das microempreendedor"],["Tabelas e índices","#tabelas","tabela anexo aliquota presuncao"],["Agenda de obrigações","#calendario","agenda vencimento prazo obrigacao"]].filter(t=>norm(t[0]+" "+t[2]).includes(n));
+  const tools=[["Calculadora de enquadramento","#enquadramento","simples presumido real regime imposto enquadramento"],["CLT x PJ","#clt-pj","clt pj salario liquido pessoa juridica carteira assinada"],["Consulta de CNPJ","#cnpj","cnpj empresa razao social situacao cadastral socios"],["Fator R","#fator-r","fator r anexo iii v folha pro-labore"],["Simulador da reforma tributária","#reforma","reforma cbs ibs iva"],["Consulta de CNAE","#cnae","cnae atividade codigo"],["MEI","#mei","mei das microempreendedor"],["Tabelas e índices","#tabelas","tabela anexo aliquota presuncao"],["Agenda de obrigações","#calendario","agenda vencimento prazo obrigacao"]].filter(t=>norm(t[0]+" "+t[2]).includes(n));
   const qd=n.replace(/\D/g,""), words=n.split(/\s+/).filter(w=>w.length>1&&!/\d/.test(w));
   const cn=CNAE_IDX.filter(c=>(qd.length>=3&&c.dig.startsWith(qd))||(words.length&&words.every(w=>c.key.includes(w)))).slice(0,8);
   $("buscaTit").textContent=`Resultados para "${q}"`;
