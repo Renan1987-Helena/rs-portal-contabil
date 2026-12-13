@@ -6,6 +6,13 @@
 <title>RS Portal Contábil | Notícias, simuladores e ferramentas tributárias</title>
 <meta name="description" content="Notícias contábeis, calculadora de enquadramento tributário, fator R, simulador da reforma tributária, consulta de CNAE, atividades MEI e links oficiais.">
 <meta name="theme-color" content="#0B2545">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="RS Portal">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5/index.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/plus-jakarta-sans@5/index.css">
 <style>
@@ -152,6 +159,19 @@ tr.best td{background:#F2FBF6;font-weight:600}
 .cal-day{background:var(--navy);color:#fff;border-radius:10px;text-align:center;padding:8px 4px;font-weight:700;font-family:"Plus Jakarta Sans Variable",sans-serif;line-height:1.1}
 .cal-day small{display:block;font-size:.65rem;font-weight:500;opacity:.8}
 .cal-chips{display:flex;flex-wrap:wrap;gap:6px}
+.app-card{display:flex;gap:14px;align-items:flex-start}.app-card img{border-radius:12px;flex:none}.app-card .hint{margin:4px 0 10px}.app-card .btn{padding:9px 14px;font-size:.85rem}
+.app-banner{position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:60;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 30px rgba(11,37,69,.18);padding:10px 12px;display:flex;align-items:center;gap:10px;animation:subir .35s ease}
+.app-banner[hidden],.app-modal[hidden],.app-card[hidden]{display:none}
+.app-banner img{border-radius:10px;flex:none}.app-banner div{flex:1;min-width:0;line-height:1.25}.app-banner b{display:block;color:var(--navy);font-size:.9rem}.app-banner span{font-size:.75rem;color:var(--muted)}
+.app-banner .btn{padding:8px 14px;font-size:.85rem}
+.app-x{border:0;background:none;font-size:1.4rem;line-height:1;color:var(--muted);cursor:pointer;padding:4px 6px}
+.app-modal{position:fixed;inset:0;z-index:90;background:rgba(11,37,69,.45);display:grid;place-items:end center;padding:16px}
+.app-modal .card{position:relative;width:100%;max-width:420px;text-align:center;padding:26px 22px}
+.app-modal .app-x{position:absolute;top:10px;right:12px}
+.app-modal h3{margin:10px 0 12px}.app-modal ol{text-align:left;margin:0 0 4px 20px;display:flex;flex-direction:column;gap:8px}
+@keyframes subir{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
+@media(min-width:861px){.app-banner{left:auto;right:24px;bottom:100px;max-width:380px}}
+@media(display-mode:standalone){.app-banner,.app-card{display:none!important}}
 .pill.rat1{background:#E6F4EA;color:#1E6B3A}.pill.rat2{background:#FFF4D6;color:#8A5A00}.pill.rat3{background:#FDE7E7;color:#A12626}
 .rat-sug{border:1px solid var(--line);border-radius:10px;margin-top:6px;max-height:240px;overflow:auto;background:#fff}
 .rat-sug button{display:block;width:100%;text-align:left;padding:9px 12px;border:0;border-bottom:1px solid var(--line);background:none;font:inherit;font-size:.85rem;cursor:pointer}
@@ -404,6 +424,7 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
       <div class="card news-letter"><h3 class="blk">✉️ Newsletter</h3><p class="hint" style="margin-bottom:12px">Receba as principais notícias contábeis e os vencimentos da semana.</p>
         <form onsubmit="event.preventDefault();newsletter(this)"><input name="nome" placeholder="Seu nome" required autocomplete="name" style="margin-bottom:8px"><input name="email" type="email" placeholder="Seu e-mail" required autocomplete="email" style="margin-bottom:8px"><label style="font-weight:400;font-size:.78rem;display:flex;gap:8px;align-items:flex-start;margin-bottom:10px"><input type="checkbox" required style="width:auto;margin-top:3px"> Aceito receber e-mails, conforme a LGPD. Posso cancelar quando quiser.</label><button class="btn btn-primary" style="width:100%">Quero receber</button></form></div>
       <div class="card"><h3 class="blk">Acesso rápido</h3><ul class="link-list" id="quickLinks"></ul><a href="#links" class="more">Todos os portais →</a></div>
+      <div class="card app-card" id="appCard" hidden><img src="icons/icon-192.png" alt="" width="52" height="52"><div><h3 class="blk" style="margin:0">RS Portal no celular</h3><p class="hint">Agenda, notícias e calculadoras com um toque, direto da tela inicial.</p><button type="button" class="btn btn-primary" onclick="instalarApp()">Instalar o app</button></div></div>
       <div class="card cta-card"><h3>Precisa de um contador?</h3><p>Abertura de empresa, planejamento tributário e contabilidade mensal no Rio de Janeiro.</p><a class="btn btn-accent" href="#contato">Falar agora</a></div>
     </aside>
   </div>
@@ -676,6 +697,17 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
   <div class="actions" style="margin-top:12px"><button class="btn btn-primary" onclick="setCookies(true)">Aceitar todos</button><button class="btn btn-ghost" onclick="setCookies(false)">Só essenciais</button><button class="btn btn-ghost" onclick="$('cookiePrefs').classList.toggle('show');this.textContent='Salvar escolha';this.onclick=()=>setCookies($('ckStats').checked)">Personalizar</button></div>
 </div>
 
+<div class="app-banner" id="appBanner" hidden role="dialog" aria-label="Instalar o app">
+  <img src="icons/icon-192.png" alt="" width="44" height="44">
+  <div><b>Instale o app RS Portal de notícias contábeis</b><span>Grátis, sem loja e sem ocupar espaço</span></div>
+  <button type="button" class="btn btn-accent" onclick="instalarApp()">Instalar</button>
+  <button type="button" class="app-x" aria-label="Agora não" onclick="fecharBannerApp()">×</button>
+</div>
+<div class="app-modal" id="appModal" hidden onclick="if(event.target===this)this.hidden=true">
+  <div class="card"><button type="button" class="app-x" aria-label="Fechar" onclick="$('appModal').hidden=true">×</button>
+    <img src="icons/icon-192.png" alt="" width="64" height="64" style="border-radius:14px">
+    <h3>Instalar o RS Portal</h3><div id="appPassos"></div></div>
+</div>
 <a class="fab" id="fab" role="button" tabindex="0"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8a11.6 11.6 0 0 1-4.4-4c-.3-.5-1-1.5-1-2.8s.7-2 1-2.3a1 1 0 0 1 .7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6a8.5 8.5 0 0 0 3.9 3.4c.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2Z"/></svg>Fale com um especialista</a>
 <div class="assist" id="assist" role="dialog" aria-label="Atendente virtual" aria-hidden="true">
   <div class="assist-head">
@@ -1419,6 +1451,7 @@ function noHorario(){
 }
 function saudacao(){const h=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Sao_Paulo"})).getHours();return h<12?"Bom dia":h<18?"Boa tarde":"Boa noite";}
 function abrirAssistente(e){
+  $("appBanner").hidden=true;
   if(e) e.preventDefault();
   const on=noHorario();
   $("assistStatus").textContent=on?"Equipe online agora":"Equipe fora do horário · respondemos em breve";
@@ -1447,6 +1480,30 @@ function assistPasso2(pular){
 function msgAssist(assunto){return `Olá! Vim pelo portal e gostaria de falar com um contador.\n${assistNome?`Me chamo ${assistNome}. `:""}Assunto: *${assunto}*`;}
 function assistFim(a){setTimeout(()=>{$("assistBody").insertAdjacentHTML("beforeend",`<div class="bub me">${a}</div><div class="bub">Pronto! Abrimos o WhatsApp com sua mensagem. ${noHorario()?"Assim que você enviar, em breve um de nossos colaboradores irá te atender":"Pode enviar: sua mensagem fica na fila e um de nossos colaboradores irá te atender quando voltarmos"}. 😊</div><div class="bub">Se o WhatsApp não abriu, <a href="${wa(msgAssist(a))}" target="_blank" rel="noopener">clique aqui</a>.</div>`);$("assistBody").scrollTop=1e6;},300);}
 
+/* ===================== APP (PWA) ===================== */
+let promptInstalar=null;
+const ehApp=()=>window.matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+const ehIOS=()=>/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+function lerLS(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function gravarLS(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function instalarApp(){
+  if(promptInstalar){ promptInstalar.prompt(); promptInstalar.userChoice.then(r=>{ if(r.outcome==="accepted"){$("appBanner").hidden=true;$("appCard").hidden=true;} promptInstalar=null; }); return; }
+  const passos= ehIOS()
+    ? `<ol><li>Toque em <b>Compartilhar</b> <span aria-hidden="true">⬆️</span> na barra do Safari.</li><li>Role e toque em <b>Adicionar à Tela de Início</b>.</li><li>Confirme em <b>Adicionar</b>. O ícone RS aparece na tela do iPhone.</li></ol>`
+    : `<ol><li>Abra o menu do navegador <b>⋮</b> no canto da tela.</li><li>Toque em <b>Instalar app</b> ou <b>Adicionar à tela inicial</b>.</li><li>Confirme. O ícone RS aparece junto com os outros apps.</li></ol>`;
+  $("appPassos").innerHTML=passos; $("appModal").hidden=false; $("appBanner").hidden=true;
+}
+function fecharBannerApp(){ $("appBanner").hidden=true; gravarLS("rsAppBanner",String(Date.now())); }
+function iniciarApp(){
+  if("serviceWorker" in navigator && location.protocol==="https:") navigator.serviceWorker.register("sw.js").catch(()=>{});
+  if(ehApp()) return;
+  $("appCard").hidden=false;
+  window.addEventListener("beforeinstallprompt",e=>{ e.preventDefault(); promptInstalar=e; });
+  window.addEventListener("appinstalled",()=>{ $("appBanner").hidden=true; $("appCard").hidden=true; });
+  const fechado=+lerLS("rsAppBanner")||0, celular=window.matchMedia("(max-width:860px)").matches;
+  if(celular && Date.now()-fechado>14*864e5) setTimeout(()=>{ if(!ehApp() && $("assist").getAttribute("aria-hidden")!=="false") $("appBanner").hidden=false; },8000);
+}
+
 /* ===================== ROTEAMENTO ===================== */
 function route(){
   const id=(location.hash||"#inicio").slice(1);
@@ -1470,7 +1527,7 @@ function ligarFormularios(){
 }
 /* ===================== INIT ===================== */
 (function init(){
-  ligarFormularios();
+  ligarFormularios(); iniciarApp();
   const w=wa("Olá! Vim pelo portal e gostaria de falar com um contador.");
   ["fab","mbWhats"].forEach(id=>{const el=$(id);el.style.cursor="pointer";el.addEventListener("click",abrirAssistente);el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" ")abrirAssistente(e);});});
   document.addEventListener("keydown",e=>{if(e.key==="Escape")fecharAssistente();});

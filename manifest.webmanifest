@@ -1,0 +1,25 @@
+{
+  "name": "RS Portal Contábil",
+  "short_name": "RS Portal",
+  "description": "Notícias contábeis, agenda de obrigações, calculadoras tributárias, consulta de CNAE e CNPJ.",
+  "lang": "pt-BR",
+  "id": "/",
+  "start_url": "/?origem=app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F8FB",
+  "theme_color": "#0B2545",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Agenda de obrigações", "short_name": "Agenda", "url": "/#calendario", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Consulta de CNPJ", "short_name": "CNPJ", "url": "/#cnpj", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Consulta de CNAE", "short_name": "CNAE", "url": "/#cnae", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Notícias", "short_name": "Notícias", "url": "/#noticias", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
