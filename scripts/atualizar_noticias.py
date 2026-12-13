@@ -45,7 +45,7 @@ TERMOS = ["imposto", "tribut", "receita federal", "simples nacional", "mei ", "m
           "imposto de renda", "irpf", "esocial", "fgts", "inss", "previd", "contab", "contador",
           "nota fiscal", "nf-e", "nfs-e", "sped", "efd", "dctf", "carf", "fisco", "fiscal",
           "arrecada", "alíquota", "aliquota", "tabela do ir", "folha de pagamento", "trabalhista",
-          "clt", "salário mínimo", "salario minimo", "pronampe", "cnpj", "junta comercial"]
+          "clt", "escala 6x1", "escala 5x2", "jornada de trabalho", "salário mínimo", "salario minimo", "pronampe", "cnpj", "junta comercial"]
 
 # Assuntos que não interessam mesmo vindo de portal especializado
 EXCLUIR = ["horóscopo", "futebol", "receita de bolo", "novela"]
@@ -54,9 +54,9 @@ CATEGORIAS = [
     ("Reforma Tributária", ["reforma tribut", "cbs", "ibs", "imposto seletivo", "split payment", "iva"]),
     ("MEI", ["mei ", "mei:", "microempreendedor"]),
     ("Simples Nacional", ["simples nacional", "pgdas", "defis", "fator r"]),
-    ("Trabalhista", ["esocial", "fgts", "inss", "trabalhist", "folha", "salário", "salario", "clt", "férias", "rescis"]),
+    ("Trabalhista", ["esocial", "fgts", "inss", "trabalhist", "folha", "salário", "salario", "clt", "férias", "rescis", "escala 6x1", "escala 5x2", "jornada", "banco de horas"]),
     ("Legalização", ["cnpj", "abertura de empresa", "junta comercial", "redesim", "alvará", "baixa de empresa"]),
-    ("Tributário", ["imposto", "tribut", "icms", "iss ", "irpj", "irpf", "pis", "cofins", "receita federal", "carf", "fisco"]),
+    ("Tributário", ["imposto", "tribut", "icms", "iss ", "irpj", "irpf", "pis", "cofins", "receita federal", "carf", "fisco", "efd", "dctf", "obrigação acessória", "obrigações acessórias", "multa", "declaração"]),
     ("Contabilidade", ["contab", "contador", "cfc", "crc", "nbc", "balanço", "sped", "ecd", "ecf"]),
 ]
 
@@ -146,19 +146,31 @@ def coletar(f):
     return [], "nenhum feed encontrado"
 
 
+def _padrao(termo):
+    """Siglas e palavras curtas só valem inteiras; radicais (tribut, contab...) valem no começo da palavra."""
+    t = termo.strip()
+    if len(t) <= 4 or termo.endswith(" "):
+        return r"(?<![\w])" + re.escape(t) + r"(?![\w])"
+    return r"(?<![\w])" + re.escape(t)
+
+
+def tem(texto, termos):
+    return any(re.search(_padrao(t), texto) for t in termos)
+
+
 def no_tema(texto, especializado):
-    if any(x in texto for x in EXCLUIR):
+    if tem(texto, EXCLUIR):
         return False
     if especializado:
         return True
-    return any(t in texto for t in TERMOS)
+    return tem(texto, TERMOS)
 
 
-def categoria(texto):
+def categoria(texto, especializado=True):
     for nome, termos in CATEGORIAS:
-        if any(t in texto for t in termos):
+        if tem(texto, termos):
             return nome
-    return "Economia"
+    return "Contabilidade" if especializado else "Economia"
 
 
 def main():
@@ -168,12 +180,14 @@ def main():
         aceitos = 0
         for n in sorted(itens, key=lambda n: n["data"], reverse=True):
             texto = (" " + n["titulo"] + " " + n["resumo"] + " ").lower()
+            if len(n["titulo"]) < 20:  # descarta itens soltos de página, como "Carrossel"
+                continue
             if n["link"] in vistos or n["titulo"].lower() in vistos or not no_tema(texto, f["especializado"]):
                 continue
             vistos.update([n["link"], n["titulo"].lower()])
             if len(n["resumo"]) > MAX_RESUMO:
                 n["resumo"] = n["resumo"][:MAX_RESUMO].rsplit(" ", 1)[0] + "…"
-            n["categoria"] = categoria(texto)
+            n["categoria"] = categoria(texto, f["especializado"])
             n["principal"] = bool(f.get("principal"))
             todos.append(n)
             aceitos += 1
