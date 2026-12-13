@@ -15,7 +15,8 @@ from email.utils import parsedate_to_datetime
 # especializado=False: portal geral (economia), só entra notícia com termo tributário/contábil.
 FONTES = [
     {"fonte": "Contábeis", "especializado": True, "principal": True, "home": "https://www.contabeis.com.br/",
-     "feeds": ["https://www.contabeis.com.br/rss/noticias/", "https://www.contabeis.com.br/rss/"]},
+     "feeds": ["https://www.contabeis.com.br/rss/noticias/", "https://www.contabeis.com.br/rss/"],
+     "extras": ["https://www.contabeis.com.br/rss/legislacao/"]},
     {"fonte": "Notícias IOB", "especializado": True, "home": "https://www.iob.com.br/noticias/",
      "feeds": ["https://www.iob.com.br/noticias/feed/", "https://www.iob.com.br/feed/"]},
     {"fonte": "LegisWeb", "especializado": True, "home": "https://www.legisweb.com.br/noticias/",
@@ -23,7 +24,13 @@ FONTES = [
     {"fonte": "ContNews", "especializado": True, "home": "https://www.contnews.com.br/",
      "feeds": ["https://www.contnews.com.br/feed/"]},
     {"fonte": "Jornal Contábil", "especializado": True, "principal": True, "home": "https://jornalcontabil.com.br/",
-     "feeds": ["https://jornalcontabil.com.br/feed/", "https://www.jornalcontabil.com.br/feed/"]},
+     "feeds": ["https://jornalcontabil.com.br/feed/", "https://www.jornalcontabil.com.br/feed/"],
+     # feeds por tema, lidos sempre, além do feed geral
+     "extras": ["https://jornalcontabil.com.br/categoria/mei/feed/",
+                "https://jornalcontabil.com.br/tag/simples-nacional/feed/",
+                "https://jornalcontabil.com.br/tag/abertura-de-empresa/feed/",
+                "https://jornalcontabil.com.br/tag/cnpj/feed/",
+                "https://jornalcontabil.com.br/tag/baixa-de-empresa/feed/"]},
     {"fonte": "CFC", "especializado": True, "home": "https://cfc.org.br/noticias/",
      "feeds": ["https://cfc.org.br/feed/"]},
     {"fonte": "JOTA Tributos", "especializado": True, "home": "https://www.jota.info/tributos",
@@ -33,6 +40,11 @@ FONTES = [
     {"fonte": "Receita Federal", "especializado": True, "principal": True, "home": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
      "feeds": ["https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
                "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias/RSS"]},
+    {"fonte": "Agência Sebrae", "especializado": False, "home": "https://agenciasebrae.com.br/",
+     "feeds": ["https://agenciasebrae.com.br/tag/mei/feed/"],
+     "extras": ["https://agenciasebrae.com.br/tag/simples-nacional/feed/",
+                "https://agenciasebrae.com.br/tag/formalizacao/feed/",
+                "https://agenciasebrae.com.br/feed/"]},
     {"fonte": "Agência Brasil", "especializado": False, "home": "https://agenciabrasil.ebc.com.br/economia",
      "feeds": ["https://agenciabrasil.ebc.com.br/rss/economia/feed.xml"]},
     {"fonte": "Valor Econômico", "especializado": False, "home": "https://valor.globo.com/",
@@ -45,25 +57,30 @@ TERMOS = ["imposto", "tribut", "receita federal", "simples nacional", "mei ", "m
           "imposto de renda", "irpf", "esocial", "fgts", "inss", "previd", "contab", "contador",
           "nota fiscal", "nf-e", "nfs-e", "sped", "efd", "dctf", "carf", "fisco", "fiscal",
           "arrecada", "alíquota", "aliquota", "tabela do ir", "folha de pagamento", "trabalhista",
-          "clt", "escala 6x1", "escala 5x2", "jornada de trabalho", "salário mínimo", "salario minimo", "pronampe", "cnpj", "junta comercial"]
+          "clt", "abertura de empresa", "abrir empresa", "formalização", "formalizacao", "pequenos negócios", "regime híbrido", "escala 6x1", "escala 5x2", "jornada de trabalho", "salário mínimo", "salario minimo", "pronampe", "cnpj", "junta comercial"]
 
 # Assuntos que não interessam mesmo vindo de portal especializado
 EXCLUIR = ["horóscopo", "futebol", "receita de bolo", "novela"]
 
-CATEGORIAS = [
+CATEGORIAS = [  # a ordem importa: a primeira que bater define a categoria
+    ("MEI", ["mei", "microempreendedor", "das-mei", "dasn-simei", "dasn"]),
+    ("Simples Nacional", ["simples nacional", "pgdas", "defis", "fator r", "sublimite", "regime híbrido", "anexo iii", "anexo v"]),
+    ("Legalização", ["abertura de empresa", "abrir empresa", "abertura de cnpj", "cnpj", "contrato social", "alteração contratual",
+                     "baixa de empresa", "encerrar empresa", "fechar empresa", "junta comercial", "jucerja", "redesim", "alvará",
+                     "inscrição estadual", "inscrição municipal", "formalização", "formalizacao", "registro de empresa"]),
     ("Reforma Tributária", ["reforma tribut", "cbs", "ibs", "imposto seletivo", "split payment", "iva"]),
-    ("MEI", ["mei ", "mei:", "microempreendedor"]),
-    ("Simples Nacional", ["simples nacional", "pgdas", "defis", "fator r"]),
     ("Trabalhista", ["esocial", "fgts", "inss", "trabalhist", "folha", "salário", "salario", "clt", "férias", "rescis", "escala 6x1", "escala 5x2", "jornada", "banco de horas"]),
-    ("Legalização", ["cnpj", "abertura de empresa", "junta comercial", "redesim", "alvará", "baixa de empresa"]),
     ("Tributário", ["imposto", "tribut", "icms", "iss ", "irpj", "irpf", "pis", "cofins", "receita federal", "carf", "fisco", "efd", "dctf", "obrigação acessória", "obrigações acessórias", "multa", "declaração"]),
     ("Contabilidade", ["contab", "contador", "cfc", "crc", "nbc", "balanço", "sped", "ecd", "ecf"]),
 ]
 
+
 MAX_POR_FONTE = 4            # portais de apoio
 MAX_POR_PRINCIPAL = 12       # Contábeis, Receita Federal e Jornal Contábil
 DESTAQUES_PRINCIPAIS = 6     # as primeiras notícias do site (destaques e mais lidas) vêm dos portais principais
-MAX_ITENS = 40
+MAX_ITENS = 60
+MIN_POR_CATEGORIA = 4       # garante conteúdo em todas as categorias, quando houver notícia
+POOL_POR_FONTE = 40
 MAX_RESUMO = 200
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36 RSPortalContabil/1.0"
 
@@ -125,6 +142,18 @@ def descobrir_feeds(home):
 
 
 def coletar(f):
+    itens, origem = coletar_principal(f)
+    for url in f.get("extras", []):
+        try:
+            novos = ler_xml(baixar(url), f["fonte"])
+            itens += novos
+            origem += f" + {url.split('/')[-3] if url.endswith('/feed/') else url.rsplit('/', 2)[-2]} ({len(novos)})"
+        except Exception:
+            origem += f" + falhou: {url}"
+    return itens, origem
+
+
+def coletar_principal(f):
     tentados = []
     candidatos = list(f["feeds"])
     for i in range(2):  # 1ª volta: feeds conhecidos; 2ª: descobertos na página inicial
@@ -166,41 +195,72 @@ def no_tema(texto, especializado):
     return tem(texto, TERMOS)
 
 
-def categoria(texto, especializado=True):
-    for nome, termos in CATEGORIAS:
-        if tem(texto, termos):
-            return nome
+def categoria(texto, especializado=True, titulo=""):
+    # o título pesa mais: primeiro tenta só pelo título, depois pelo texto todo
+    for alvo in (titulo, texto):
+        for nome, termos in CATEGORIAS:
+            if alvo and tem(alvo, termos):
+                return nome
     return "Contabilidade" if especializado else "Economia"
 
 
 def main():
-    todos, vistos, relatorio = [], set(), {}
+    pool, vistos, relatorio = [], set(), {}
     for f in FONTES:
         itens, origem = coletar(f)
         aceitos = 0
         for n in sorted(itens, key=lambda n: n["data"], reverse=True):
-            texto = (" " + n["titulo"] + " " + n["resumo"] + " ").lower()
             if len(n["titulo"]) < 20:  # descarta itens soltos de página, como "Carrossel"
                 continue
+            texto = (" " + n["titulo"] + " " + n["resumo"] + " ").lower()
             if n["link"] in vistos or n["titulo"].lower() in vistos or not no_tema(texto, f["especializado"]):
                 continue
             vistos.update([n["link"], n["titulo"].lower()])
             if len(n["resumo"]) > MAX_RESUMO:
                 n["resumo"] = n["resumo"][:MAX_RESUMO].rsplit(" ", 1)[0] + "…"
-            n["categoria"] = categoria(texto, f["especializado"])
+            n["categoria"] = categoria(texto, f["especializado"], (" " + n["titulo"] + " ").lower())
             n["principal"] = bool(f.get("principal"))
-            todos.append(n)
+            n["_limite"] = MAX_POR_PRINCIPAL if f.get("principal") else MAX_POR_FONTE
+            pool.append(n)
             aceitos += 1
-            if aceitos >= (MAX_POR_PRINCIPAL if f.get("principal") else MAX_POR_FONTE):
+            if aceitos >= POOL_POR_FONTE:
                 break
-        relatorio[f["fonte"]] = {"lidas": len(itens), "publicadas": aceitos, "origem": origem}
-        print(f"{f['fonte']}: {len(itens)} lidas, {aceitos} publicadas — {origem}")
+        relatorio[f["fonte"]] = {"lidas": len(itens), "no_tema": aceitos, "origem": origem}
+        print(f"{f['fonte']}: {len(itens)} lidas, {aceitos} no tema — {origem}")
 
-    todos.sort(key=lambda n: n["data"], reverse=True)
-    topo = [n for n in todos if n["principal"]][:DESTAQUES_PRINCIPAIS]
-    todos = topo + [n for n in todos if n not in topo]
+    pool.sort(key=lambda n: n["data"], reverse=True)
+    escolhidas, por_fonte = [], {}
+
+    def pegar(n):
+        escolhidas.append(n)
+        por_fonte[n["fonte"]] = por_fonte.get(n["fonte"], 0) + 1
+
+    # 1) mínimo por categoria (as mais recentes de cada uma)
+    for nome, _ in CATEGORIAS + [("Economia", [])]:
+        for n in [x for x in pool if x["categoria"] == nome][:MIN_POR_CATEGORIA]:
+            if n not in escolhidas:
+                pegar(n)
+    # 2) completa por data, respeitando o limite de cada fonte
+    for n in pool:
+        if len(escolhidas) >= MAX_ITENS:
+            break
+        if n not in escolhidas and por_fonte.get(n["fonte"], 0) < n["_limite"]:
+            pegar(n)
+
+    escolhidas.sort(key=lambda n: n["data"], reverse=True)
+    topo = [n for n in escolhidas if n["principal"]][:DESTAQUES_PRINCIPAIS]
+    escolhidas = topo + [n for n in escolhidas if n not in topo]
+    for n in escolhidas:
+        n.pop("_limite", None)
+    for nome in relatorio:
+        relatorio[nome]["publicadas"] = por_fonte.get(nome, 0)
+    cats = {}
+    for n in escolhidas:
+        cats[n["categoria"]] = cats.get(n["categoria"], 0) + 1
+    print("Por categoria:", cats)
+
     saida = {"atualizado": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-             "fontes": relatorio, "itens": todos[:MAX_ITENS]}
+             "fontes": relatorio, "categorias": cats, "itens": escolhidas}
     if not saida["itens"]:
         print("Nenhuma notícia coletada; noticias.json mantido como está.")
         return
