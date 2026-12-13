@@ -204,7 +204,156 @@ def categoria(texto, especializado=True, titulo=""):
     return "Contabilidade" if especializado else "Economia"
 
 
-def main():
+# ===================== AGENDA DE OBRIGAÇÕES (Agenda Tributária da Receita Federal) =====================
+# A Receita publica uma página por data de vencimento, já ajustada para fins de semana e feriados.
+# DAS, DAS-MEI, FGTS e 5º dia útil não estão nessa agenda: são calculados aqui pelas regras oficiais.
+from html.parser import HTMLParser
+
+AGENDA_BASE = "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria"
+MESES = ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"]
+
+# Para os filtros do site: quem costuma se interessar por cada tributo/declaração
+REG_TRIBUTO = {"IRPJ": ["presumido", "real"], "CSLL": ["presumido", "real"], "PIS/Pasep": ["presumido", "real"],
+               "Cofins": ["presumido", "real"], "IPI": ["presumido", "real"],
+               "IRRF": ["simples", "presumido", "real"], "Contribuição Previdenciária": ["simples", "presumido", "real"]}
+REG_DECL = [("DCTFWeb", ["simples", "presumido", "real"]), ("EFD-Reinf", ["simples", "presumido", "real"]),
+            ("EFD-Contribuições", ["presumido", "real"]), ("Dirbi", ["presumido", "real"]),
+            ("ECD", ["presumido", "real"]), ("ECF", ["presumido", "real"]), ("DEFIS", ["simples"]),
+            ("DASN-SIMEI", ["mei"]), ("DIRF", ["simples", "presumido", "real"])]
+
+
+class _Tabelas(HTMLParser):
+    def __init__(self):
+        super().__init__(); self.tabelas = []; self._cel = None; self._lin = None; self.links = []
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "table": self.tabelas.append([])
+        elif tag == "tr" and self.tabelas: self._lin = []
+        elif tag in ("td", "th") and self._lin is not None: self._cel = []
+        elif tag == "a" and a.get("href"): self.links.append(a["href"])
+    def handle_endtag(self, tag):
+        if tag in ("td", "th") and self._cel is not None:
+            self._lin.append(re.sub(r"\s+", " ", "".join(self._cel)).strip()); self._cel = None
+        elif tag == "tr" and self._lin is not None:
+            if self._lin and self.tabelas: self.tabelas[-1].append(self._lin)
+            self._lin = None
+    def handle_data(self, d):
+        if self._cel is not None: self._cel.append(d)
+
+
+def _parse(url):
+    p = _Tabelas(); p.feed(baixar(url).decode("utf-8", "ignore")); return p
+
+
+def _pascoa(a):
+    b, c = divmod(a, 100); d = (19 * (a % 19) + b - b // 4 - (b - (b + 8) // 25 + 1) // 3 + 15) % 30
+    e = (32 + 2 * (b % 4) + 2 * (c // 4) - d - c % 4) % 7; f = d + e - 7 * ((a % 19 + 11 * d + 22 * e) // 451) + 114
+    return datetime.date(a, f // 31, f % 31 + 1)
+
+
+def feriados(ano, locais=True):
+    """Feriados nacionais e bancários (Carnaval, Sexta-feira Santa, Corpus Christi).
+    locais=True inclui os do município do Rio (São Sebastião 20/01 e São Jorge 23/04)."""
+    pa = _pascoa(ano); D = datetime.date; td = datetime.timedelta
+    fixos = [(1, 1), (4, 21), (5, 1), (9, 7), (10, 12), (11, 2), (11, 15), (11, 20), (12, 25)]
+    if locais:
+        fixos += [(1, 20), (4, 23)]
+    return {D(ano, m, d) for m, d in fixos} | {pa - td(48), pa - td(47), pa - td(2), pa + td(60)}
+
+
+def dia_util(d, sabado=False, locais=True):
+    return d not in feriados(d.year, locais) and (d.weekday() < 5 or (sabado and d.weekday() == 5))
+
+
+def ajustar(d, para_tras):
+    # Quando o prazo é ADIADO (DAS), só feriados nacionais contam, para nunca empurrar o pagamento além do devido.
+    # Quando é ANTECIPADO (FGTS), os feriados do Rio também contam: no pior caso, paga-se um dia antes.
+    passo = datetime.timedelta(days=-1 if para_tras else 1)
+    while not dia_util(d, locais=para_tras):
+        d += passo
+    return d
+
+
+def quinto_dia_util(ano, mes):
+    d, n = datetime.date(ano, mes, 1), 0
+    while True:
+        if dia_util(d, sabado=True):
+            n += 1
+            if n == 5: return d
+        d += datetime.timedelta(days=1)
+
+
+def _comp(ano, mes):
+    a, m = (ano, mes - 1) if mes > 1 else (ano - 1, 12)
+    return f"{MESES[m - 1]}/{a}"
+
+
+def agenda_mes(ano, mes):
+    """Lê o mês na Receita (se já publicado) e acrescenta os vencimentos calculados."""
+    dias = {}
+    url_mes = None
+    for nome in (MESES[mes - 1], MESES[mes - 1].lower(), MESES[mes - 1].replace("ç", "c"), MESES[mes - 1].replace("ç", "c").lower(), f"{mes:02d}", str(mes)):
+        try:
+            pm = _parse(f"{AGENDA_BASE}/{ano}/{nome}")
+            links = sorted({h for h in pm.links if re.search(r"dia-\d\d-\d\d-\d{4}", h)})
+            if links:
+                url_mes = f"{AGENDA_BASE}/{ano}/{nome}"
+                break
+        except Exception:
+            continue
+    if url_mes:
+        for h in links:
+            url = urljoin(url_mes + "/", h)
+            m = re.search(r"dia-(\d\d)-(\d\d)-(\d{4})", h)
+            data = f"{m.group(3)}-{m.group(2)}-{m.group(1)}"
+            try:
+                tabs = _parse(url).tabelas
+            except Exception:
+                continue
+            dia = dias.setdefault(data, {"data": data, "receita": url, "tributos": {}, "declaracoes": [], "calculados": []})
+            for t in tabs:
+                if not t: continue
+                cab = [c.lower() for c in t[0]]
+                for lin in t[1:]:
+                    if cab and cab[0].startswith("código") and len(lin) >= 4 and re.match(r"^\d", lin[0]):
+                        g = lin[1]
+                        dia["tributos"].setdefault(g, {"grupo": g, "regimes": REG_TRIBUTO.get(g, []), "itens": []})["itens"].append(
+                            {"codigo": lin[0], "descricao": lin[2], "periodo": lin[3]})
+                    elif cab and cab[0].startswith("interessado") and len(lin) >= 3:
+                        regs = next((r for k, r in REG_DECL if lin[1].lower().startswith(k.lower())), [])
+                        dia["declaracoes"].append({"nome": lin[1], "interessado": lin[0], "periodo": lin[2], "regimes": regs})
+    # vencimentos que não estão na agenda da Receita
+    vinte = datetime.date(ano, mes, 20)
+    calc = [
+        (ajustar(vinte, False), "DAS do Simples Nacional", f"Competência {_comp(ano, mes)} · dia 20; se não for dia útil, passa para o próximo", ["simples"]),
+        (ajustar(vinte, False), "DAS-MEI", f"Competência {_comp(ano, mes)} · dia 20; se não for dia útil, passa para o próximo", ["mei"]),
+        (ajustar(vinte, True), "FGTS Digital", f"Competência {_comp(ano, mes)} · dia 20; se não for dia útil, antecipa para o dia útil anterior", ["mei", "simples", "presumido", "real"]),
+        (quinto_dia_util(ano, mes), "Pagamento de salários (5º dia útil)", f"Folha de {_comp(ano, mes)} · conta sábados, exceto feriados", ["mei", "simples", "presumido", "real"]),
+    ]
+    for d, nome, regra, regs in calc:
+        k = d.isoformat()
+        dias.setdefault(k, {"data": k, "receita": None, "tributos": {}, "declaracoes": [], "calculados": []})["calculados"].append(
+            {"nome": nome, "regra": regra, "regimes": regs})
+    lista = []
+    for k in sorted(dias):
+        d = dias[k]; d["tributos"] = sorted(d["tributos"].values(), key=lambda x: x["grupo"]); lista.append(d)
+    return {"ano": ano, "mes": mes, "nome": f"{MESES[mes - 1]} de {ano}", "receita_mes": url_mes, "dias": lista}
+
+
+def gerar_agenda():
+    hoje = datetime.date.today()
+    prox = (hoje.year + (hoje.month == 12), hoje.month % 12 + 1)
+    meses = []
+    for a, m in [(hoje.year, hoje.month), prox]:
+        try:
+            meses.append(agenda_mes(a, m))
+            print(f"Agenda {MESES[m-1]}/{a}: {len(meses[-1]['dias'])} datas" + ("" if meses[-1]["receita_mes"] else " (Receita ainda não publicou; só vencimentos calculados)"))
+        except Exception as e:
+            print(f"Agenda {m}/{a} falhou: {e}")
+    return {"atualizado": datetime.datetime.now(datetime.timezone.utc).isoformat(), "meses": meses}
+
+
+def coletar_noticias():
     pool, vistos, relatorio = [], set(), {}
     for f in FONTES:
         itens, origem = coletar(f)
@@ -259,14 +408,32 @@ def main():
         cats[n["categoria"]] = cats.get(n["categoria"], 0) + 1
     print("Por categoria:", cats)
 
-    saida = {"atualizado": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-             "fontes": relatorio, "categorias": cats, "itens": escolhidas}
+    return {"atualizado": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+            "fontes": relatorio, "categorias": cats, "itens": escolhidas}
+
+
+def main():
+    # notícias e agenda vão no mesmo arquivo (noticias.json), que é o que a rotina do GitHub salva
+    try:
+        with open("noticias.json", encoding="utf-8") as fp:
+            anterior = json.load(fp)
+    except Exception:
+        anterior = {}
+    saida = coletar_noticias()
     if not saida["itens"]:
-        print("Nenhuma notícia coletada; noticias.json mantido como está.")
+        print("Nenhuma notícia coletada; mantendo as notícias anteriores.")
+        saida = {k: anterior.get(k) for k in ("atualizado", "fontes", "categorias", "itens") if k in anterior}
+    try:
+        saida["agenda"] = gerar_agenda()
+    except Exception as e:
+        print(f"Agenda falhou: {e}")
+        if "agenda" in anterior:
+            saida["agenda"] = anterior["agenda"]
+    if not saida.get("itens") and not saida.get("agenda"):
         return
     with open("noticias.json", "w", encoding="utf-8") as fp:
         json.dump(saida, fp, ensure_ascii=False, indent=1)
-    print(f"{len(saida['itens'])} notícias gravadas.")
+    print(f"{len(saida.get('itens') or [])} notícias gravadas; agenda com {sum(len(m['dias']) for m in saida.get('agenda', {}).get('meses', []))} datas.")
 
 
 if __name__ == "__main__":
