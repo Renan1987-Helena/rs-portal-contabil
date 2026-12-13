@@ -1275,11 +1275,11 @@ function saudacao(){const h=new Date(new Date().toLocaleString("en-US",{timeZone
 function abrirAssistente(e){
   if(e) e.preventDefault();
   const on=noHorario();
-  $("assistStatus").textContent=on?"Online agora":"Fora do horário · respondemos em breve";
+  $("assistStatus").textContent=on?"Equipe online agora":"Equipe fora do horário · respondemos em breve";
   $("assistStatus").style.setProperty("--dot",on?"#1FA971":"#E0A100");
   assistNome="";
-  $("assistBody").innerHTML=`<div class="bub">${saudacao()}! 👋 Sou o atendente virtual da <b>${CONFIG.escritorio}</b>.</div>
-    <div class="bub">Para te direcionar melhor, como posso te chamar?</div>
+  $("assistBody").innerHTML=`<div class="bub">${saudacao()}! 👋 Sou o atendente virtual da <b>${CONFIG.escritorio}</b> e vou te direcionar para a nossa equipe.</div>
+    <div class="bub">Como posso te chamar?</div>
     <form class="assist-name" onsubmit="event.preventDefault();assistPasso2()"><input id="assistNomeIn" placeholder="Seu nome" autocomplete="given-name" maxlength="40"><button type="submit">OK</button></form>
     <div class="assist-opts"><button type="button" onclick="assistPasso2(true)">Prefiro não informar</button></div>`;
   $("assist").classList.add("open"); $("assist").setAttribute("aria-hidden","false");
@@ -1293,13 +1293,13 @@ function assistPasso2(pular){
   const v=pular?"":($("assistNomeIn")||{}).value||"";
   assistNome=v.trim().replace(/[<>]/g,"").split(/\s+/).map(p=>p?p[0].toUpperCase()+p.slice(1).toLowerCase():"").join(" ");
   const ola=assistNome?`Prazer, ${assistNome.split(" ")[0]}!`:"Sem problemas!";
-  const hor=noHorario()?"":`<div class="bub">⏰ Estamos fora do horário agora (${CONFIG.horario}). Deixe sua mensagem que respondemos assim que voltarmos.</div>`;
-  $("assistBody").innerHTML=(assistNome?`<div class="bub me">${assistNome}</div>`:"")+`<div class="bub">${ola} Sobre qual assunto você quer falar?</div>${hor}
+  const hor=noHorario()?"":`<div class="bub">⏰ Nossa equipe está fora do horário agora (${CONFIG.horario}). Deixe sua mensagem que um de nossos colaboradores te responde assim que voltarmos.</div>`;
+  $("assistBody").innerHTML=(assistNome?`<div class="bub me">${assistNome}</div>`:"")+`<div class="bub">${ola} Sobre qual assunto você quer falar? Assim já te encaminhamos para o colaborador certo.</div>${hor}
     <div class="assist-opts">${ASSUNTOS.map(a=>`<a href="${wa(msgAssist(a))}" target="_blank" rel="noopener" onclick="assistFim('${a}')">${a}</a>`).join("")}</div>
     <div class="assist-foot">Ao escolher, o WhatsApp abre com a mensagem pronta. É só enviar.</div>`;
 }
 function msgAssist(assunto){return `Olá! ${assistNome?`Me chamo ${assistNome}. `:""}Vim pelo site RS Portal Contábil e quero falar sobre: *${assunto}*.`;}
-function assistFim(a){setTimeout(()=>{$("assistBody").insertAdjacentHTML("beforeend",`<div class="bub me">${a}</div><div class="bub">Pronto! Abrimos o WhatsApp com sua mensagem. Se não abriu, <a href="${wa(msgAssist(a))}" target="_blank" rel="noopener">clique aqui</a>.</div>`);$("assistBody").scrollTop=1e6;},300);}
+function assistFim(a){setTimeout(()=>{$("assistBody").insertAdjacentHTML("beforeend",`<div class="bub me">${a}</div><div class="bub">Pronto! Abrimos o WhatsApp com sua mensagem. ${noHorario()?"Assim que você enviar, em breve um de nossos colaboradores irá te atender":"Pode enviar: sua mensagem fica na fila e um de nossos colaboradores irá te atender quando voltarmos"}. 😊</div><div class="bub">Se o WhatsApp não abriu, <a href="${wa(msgAssist(a))}" target="_blank" rel="noopener">clique aqui</a>.</div>`);$("assistBody").scrollTop=1e6;},300);}
 
 /* ===================== ROTEAMENTO ===================== */
 function route(){
