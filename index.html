@@ -151,6 +151,14 @@ tr.best td{background:#F2FBF6;font-weight:600}
 .cal-row{display:grid;grid-template-columns:70px 1fr auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
 .cal-day{background:var(--navy);color:#fff;border-radius:10px;text-align:center;padding:8px 4px;font-weight:700;font-family:"Plus Jakarta Sans Variable",sans-serif;line-height:1.1}
 .cal-day small{display:block;font-size:.65rem;font-weight:500;opacity:.8}
+.cal-chips{display:flex;flex-wrap:wrap;gap:6px}
+.cal-det{margin-top:8px;font-size:.85rem}
+.cal-det summary{cursor:pointer;color:var(--blue);font-weight:600;font-size:.8rem}
+.cal-det ul{margin:8px 0 8px 18px;display:flex;flex-direction:column;gap:4px}
+.cal-det ul ul{margin-top:4px}
+.cal-det code{font-size:.75rem;background:#EEF2F7;padding:1px 5px;border-radius:4px}
+.cal-past{opacity:.45}
+.cal-today .cal-day{background:var(--accent)}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 .chip{border:1px solid var(--line);background:#fff;border-radius:20px;padding:7px 14px;font-size:.85rem;cursor:pointer;font-family:inherit;color:var(--text)}
 .chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
@@ -577,7 +585,8 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
 
 <!-- CALENDÁRIO -->
 <section class="page" id="calendario">
-  <div class="page-head"><span class="eyebrow">Agenda</span><h1>Agenda de obrigações</h1><p>Vencimentos usuais do mês seguinte à competência. Quando caem em fim de semana ou feriado, a regra de antecipação ou prorrogação varia por obrigação.</p></div>
+  <div class="page-head"><span class="eyebrow">Agenda</span><h1>Agenda de obrigações</h1><p id="calInfo">Datas da Agenda Tributária da Receita Federal, já ajustadas para fins de semana e feriados.</p></div>
+  <div class="filters" id="calMeses"></div>
   <div class="filters" id="calFilters"></div>
   <div class="card" id="calList"></div>
 </section>
@@ -1019,7 +1028,9 @@ async function loadNews(){
   try{
     const r=await fetch("noticias.json",{cache:"no-store"});
     if(!r.ok) return;
-    const j=await r.json(); const itens=(j.itens||j||[]).filter(n=>n.titulo&&n.link);
+    const j=await r.json();
+    if(j.agenda&&j.agenda.meses&&j.agenda.meses.length){AGENDA=j.agenda;renderCal();}
+    const itens=(j.itens||[]).filter(n=>n.titulo&&n.link);
     if(!itens.length) return;
     NEWS.length=0;
     itens.forEach(n=>NEWS.push({cat:n.categoria||"Notícias",t:n.titulo,r:(n.resumo||"").slice(0,220),link:n.link,fonte:n.fonte,data:n.data}));
@@ -1043,15 +1054,58 @@ function renderLinks(){
   $("linksGrid").innerHTML=LINKS.map(g=>`<div class="card link-group"><h3>${g.i} ${g.g}</h3><ul class="link-list">${g.l.map(l=>`<li><a href="https://${l[1]}" target="_blank" rel="noopener"><b style="font-weight:600">${l[0]}</b><span>${l[2]}</span></a></li>`).join("")}</ul></div>`).join("")+
   `<div class="disclaimer" style="grid-column:1/-1">Endereços conferidos em ${CONFIG.dataTabelas}. Portais do governo mudam de endereço com frequência; revise a lista periodicamente.</div>`;
 }
-let calReg="todos";
+let AGENDA=null, calReg="principais", calMes=0;
+const SEM=["dom","seg","ter","qua","qui","sex","sáb"];
 const mesNome=()=>{const d=new Date();return d.toLocaleDateString("pt-BR",{month:"short"}).replace(".","");};
 function calRow(c){return `<div class="cal-row"><div class="cal-day">${c.d}<small>${mesNome()}</small></div><div>${c.t}</div><span class="pill mid">${c.e}</span></div>`;}
+function hojeISO(){const d=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Sao_Paulo"}));return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
+function visivel(regs){ if(calReg==="tudo") return true; if(calReg==="principais") return regs&&regs.length>0; if(calReg==="pj") return regs&&(regs.includes("presumido")||regs.includes("real")); return regs&&regs.includes(calReg); }
+function itensDoDia(d){
+  const calc=d.calculados.filter(c=>calReg==="tudo"||visivel(c.regimes));
+  const trib=d.tributos.filter(t=>visivel(t.regimes));
+  const decl=d.declaracoes.filter(x=>visivel(x.regimes));
+  return {calc,trib,decl,n:calc.length+trib.length+decl.length};
+}
+function diaHTML(d,curto){
+  const it=itensDoDia(d); if(!it.n) return "";
+  const dt=new Date(d.data+"T12:00:00"), passado=d.data<hojeISO(), hoje=d.data===hojeISO();
+  const chips=[...it.calc.map(c=>`<span class="pill ok" title="${c.regra}">${c.nome}</span>`),...it.trib.map(t=>`<span class="pill mid">${t.grupo}</span>`),...it.decl.map(x=>`<span class="pill" style="background:#F3E8FF;color:#6B21A8">${x.nome.split(/ [–-] /)[0]}</span>`)].join(" ");
+  if(curto) return `<div class="cal-row"><div class="cal-day">${dt.getDate()}<small>${SEM[dt.getDay()]}</small></div><div class="cal-chips">${chips}</div></div>`;
+  const det=[...it.calc.map(c=>`<li><b>${c.nome}</b> · ${c.regra} <span class="hint">(calculado pela regra oficial)</span></li>`),
+    ...it.trib.map(t=>`<li><b>${t.grupo}</b> (${t.itens.length} código${t.itens.length>1?"s":""})<ul>${t.itens.slice(0,12).map(i=>`<li><code>${i.codigo}</code> ${i.descricao} · <span class="hint">${i.periodo}</span></li>`).join("")}${t.itens.length>12?`<li class="hint">e mais ${t.itens.length-12} códigos na Receita</li>`:""}</ul></li>`),
+    ...it.decl.map(x=>`<li><b>${x.nome}</b> · ${x.interessado} · <span class="hint">referência ${x.periodo}</span></li>`)].join("");
+  return `<div class="cal-row${passado?" cal-past":""}${hoje?" cal-today":""}"><div class="cal-day">${dt.getDate()}<small>${SEM[dt.getDay()]}</small></div>
+    <div><div class="cal-chips">${chips}</div><details class="cal-det"><summary>Detalhes</summary><ul>${det}</ul>${d.receita?`<a href="${d.receita}" target="_blank" rel="noopener">Ver este dia na Receita Federal ↗</a>`:""}</details></div>
+    ${hoje?'<span class="pill ok">Hoje</span>':""}</div>`;
+}
 function renderCal(){
-  const regs=[["todos","Todos"],["mei","MEI"],["simples","Simples"],["presumido","Presumido"],["real","Real"]];
-  $("calFilters").innerHTML=regs.map(r=>`<button class="chip ${r[0]===calReg?'on':''}" onclick="calReg='${r[0]}';renderCal()">${r[1]}</button>`).join("");
-  $("calList").innerHTML=CAL.filter(c=>calReg==="todos"||c.r.includes(calReg)).map(calRow).join("");
-  const hoje=new Date().getDate(), prox=CAL.filter(c=>c.d>=hoje).slice(0,4);
-  $("homeCal").innerHTML=(prox.length?prox:CAL.slice(0,4)).map(calRow).join("");
+  if(!AGENDA){ // sem a agenda automática (ex.: prévia): datas usuais + link oficial
+    const regs=[["todos","Todos"],["mei","MEI"],["simples","Simples"],["presumido","Presumido"],["real","Real"]];
+    if(!["todos","mei","simples","presumido","real"].includes(calReg)) calReg="todos";
+    $("calMeses").innerHTML="";
+    $("calFilters").innerHTML=regs.map(r=>`<button class="chip ${r[0]===calReg?'on':''}" onclick="calReg='${r[0]}';renderCal()">${r[1]}</button>`).join("");
+    $("calInfo").innerHTML=`Datas usuais. Para as datas exatas, já ajustadas para fins de semana e feriados, confira a <a href="https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria" target="_blank" rel="noopener">Agenda Tributária da Receita Federal ↗</a>.`;
+    $("calList").innerHTML=CAL.filter(c=>calReg==="todos"||c.r.includes(calReg)).map(calRow).join("");
+    const hoje=new Date().getDate(), prox=CAL.filter(c=>c.d>=hoje).slice(0,4);
+    $("homeCal").innerHTML=(prox.length?prox:CAL.slice(0,4)).map(calRow).join("");
+    return;
+  }
+  if(!["principais","mei","simples","pj","tudo"].includes(calReg)) calReg="principais";
+  const meses=AGENDA.meses; if(calMes>=meses.length) calMes=0; const m=meses[calMes];
+  const at=new Date(AGENDA.atualizado).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"});
+  $("calInfo").innerHTML=`Datas da <a href="${m.receita_mes||"https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria"}" target="_blank" rel="noopener">Agenda Tributária da Receita Federal ↗</a>, já ajustadas para fins de semana e feriados. DAS, DAS-MEI, FGTS e 5º dia útil são calculados pelas regras oficiais. Atualizado em ${at}.`;
+  $("calMeses").innerHTML=meses.map((x,i)=>`<button class="chip ${i===calMes?'on':''}" onclick="calMes=${i};renderCal()">${x.nome}</button>`).join("");
+  const fs=[["principais","Principais"],["mei","MEI"],["simples","Simples Nacional"],["pj","Presumido e Real"],["tudo","Tudo da Receita"]];
+  $("calFilters").innerHTML=fs.map(f=>`<button class="chip ${f[0]===calReg?'on':''}" onclick="calReg='${f[0]}';renderCal()">${f[1]}</button>`).join("");
+  const linhas=m.dias.map(d=>diaHTML(d,false)).join("");
+  $("calList").innerHTML=(m.receita_mes?"":`<div class="disclaimer" style="margin-bottom:12px">A Receita ainda não publicou a agenda de ${m.nome}. Por enquanto aparecem só os vencimentos calculados (DAS, DAS-MEI, FGTS e salários).</div>`)+
+    (linhas||`<p class="hint">Nenhum vencimento neste filtro.</p>`)+
+    `<div class="disclaimer" style="margin-top:14px">ISS e ICMS têm calendários próprios: consulte a <a href="https://notacarioca.rio.gov.br/" target="_blank" rel="noopener">Nota Carioca</a> e a <a href="https://portal.fazenda.rj.gov.br/" target="_blank" rel="noopener">SEFAZ-RJ</a>. Prorrogações excepcionais (como em calamidades) podem mudar as datas.</div>`;
+  // home: próximos vencimentos principais
+  const h=hojeISO(), salvo=calReg; calReg="principais";
+  const prox=meses.flatMap(x=>x.dias).filter(d=>d.data>=h&&itensDoDia(d).n).slice(0,4);
+  $("homeCal").innerHTML=prox.map(d=>diaHTML(d,true)).join("")||'<p class="hint">Sem vencimentos próximos.</p>';
+  calReg=salvo;
 }
 function wa(msg){return `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;}
 function sendContact(f){
