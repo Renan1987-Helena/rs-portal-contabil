@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T16:57:31.919624+00:00",
+ "atualizado": "2026-12-14T19:42:34.909399+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -26,9 +26,9 @@
    "publicadas": 0
   },
   "Jornal Contábil": {
-   "lidas": 30,
-   "no_tema": 23,
-   "origem": "https://jornalcontabil.com.br/feed/ + mei (10) + simples-nacional (10) + falhou: https://jornalcontabil.com.br/tag/abertura-de-empresa/feed/ + falhou: https://jornalcontabil.com.br/tag/cnpj/feed/ + falhou: https://jornalcontabil.com.br/tag/baixa-de-empresa/feed/",
+   "lidas": 50,
+   "no_tema": 40,
+   "origem": "https://jornalcontabil.com.br/feed/ + mei (10) + simples-nacional (10) + abertura-de-empresa (10) + cnpj (10) + falhou: https://jornalcontabil.com.br/tag/baixa-de-empresa/feed/",
    "publicadas": 12
   },
   "CFC": {
@@ -63,95 +63,167 @@
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 7,
+   "no_tema": 6,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 4
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 30,
+   "no_tema": 20,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 12
+   "publicadas": 10
   }
  },
  "categorias": {
-  "Trabalhista": 11,
-  "Contabilidade": 13,
-  "MEI": 4,
-  "Legalização": 4,
-  "Tributário": 10,
   "Reforma Tributária": 5,
+  "Contabilidade": 16,
+  "Tributário": 10,
   "Economia": 5,
+  "Trabalhista": 6,
+  "Legalização": 4,
+  "MEI": 4,
   "Simples Nacional": 4
  },
  "itens": [
   {
-   "titulo": "Escala 5×2: nova portaria protege salários e amplia acordos sobre folgas",
-   "link": "https://jornalcontabil.com.br/noticia/escala-5x2-nova-portaria-protege-salarios-e-amplia-acordos-sobre-folgas/",
-   "resumo": "Medida estabelece regras para quem recebe por hora ou produção e permite que mais categorias negociem formas de compensação O post Escala 5×2: nova portaria protege salários e amplia acordos sobre…",
+   "titulo": "Split payment: empresas terão de rever recebimentos e capital de giro",
+   "link": "https://jornalcontabil.com.br/noticia/split-payment-empresas-terao-de-rever-recebimentos-e-capital-de-giro/",
+   "resumo": "Contadores precisam preparar clientes para a retenção de IBS e CBS no momento da liquidação O post Split payment: empresas terão de rever recebimentos e capital de giro apareceu primeiro em Jornal…",
    "fonte": "Jornal Contábil",
-   "data": "2026-12-14T15:30:07+00:00",
-   "categoria": "Trabalhista",
+   "data": "2026-12-14T19:25:04+00:00",
+   "categoria": "Reforma Tributária",
    "principal": true
   },
   {
-   "titulo": "Contadores devem ficar atentos aos prazos de entrega desta semana",
-   "link": "https://jornalcontabil.com.br/noticia/contadores-devem-ficar-atentos-aos-prazos-de-entrega-desta-semana/",
-   "resumo": "Escritórios contábeis precisam conferir as entregas conforme o enquadramento e as atividades das empresas O post Contadores devem ficar atentos aos prazos de entrega desta semana apareceu primeiro em…",
+   "titulo": "Receita libera novas APIs para apuração da CBS e emissão de DARF",
+   "link": "https://jornalcontabil.com.br/noticia/receita-libera-novas-apis-para-apuracao-da-cbs-e-emissao-de-darf/",
+   "resumo": "Ferramentas permitem consultar débitos, créditos e pagamentos, além de gerar documentos de arrecadação O post Receita libera novas APIs para apuração da CBS e emissão de DARF apareceu primeiro em…",
    "fonte": "Jornal Contábil",
-   "data": "2026-12-14T14:39:09+00:00",
+   "data": "2026-12-14T19:01:37+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "O ativo invisível que vale milhões: como o registro de marca no INPI protege e valoriza o seu negócio",
+   "link": "https://jornalcontabil.com.br/noticia/o-ativo-invisivel-que-vale-milhoes-como-o-registro-de-marca-no-inpi-protege-e-valoriza-o-seu-negocio/",
+   "resumo": "Enquanto muitos empresários concentram esforços apenas em estoque, equipamentos e faturamento, o verdadeiro patrimônio da empresa pode estar desprotegido — e sujeito a ser perdido de um dia para o…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-14T18:36:21+00:00",
    "categoria": "Contabilidade",
    "principal": true
   },
   {
-   "titulo": "MEI já pode se cadastrar no Contrata+Brasil pelo WhatsApp. Veja como fazer",
-   "link": "https://jornalcontabil.com.br/noticia/mei-ja-pode-se-cadastrar-no-contratabrasil-pelo-whatsapp-veja-como-fazer/",
-   "resumo": "Novo atendimento facilita a inscrição de MEIs na plataforma que oferece oportunidades de negócios com órgãos públicos. O post MEI já pode se cadastrar no Contrata+Brasil pelo WhatsApp. Veja como…",
+   "titulo": "Publicada nova versão 3.2.5 do Guia Prático da EFD ICMS IPI",
+   "link": "https://jornalcontabil.com.br/noticia/publicada-nova-versao-3-2-5-do-guia-pratico-da-efd-icms-ipi/",
+   "resumo": "A nova versão atualiza as instruções sobre a Reforma Tributária, o preenchimento dos documentos fiscais e os critérios de validação da escrituração. O post Publicada nova versão 3.2.5 do Guia Prático…",
    "fonte": "Jornal Contábil",
-   "data": "2026-12-14T13:19:31+00:00",
-   "categoria": "MEI",
-   "principal": true
-  },
-  {
-   "titulo": "Aposentados podem ganhar isenção maior do IR a partir dos 70 anos",
-   "link": "https://jornalcontabil.com.br/noticia/aposentados-podem-ganhar-isencao-maior-do-ir-a-partir-dos-70-anos/",
-   "resumo": "Projeto aprovado na Câmara prevê aumento progressivo do limite de isenção conforme a idade O post Aposentados podem ganhar isenção maior do IR a partir dos 70 anos apareceu primeiro em Jornal…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-14T12:24:37+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "NFC-e: quando informar CPF, CNPJ e endereço",
-   "link": "https://www.contabeis.com.br/noticias/81769/nfc-e-quando-informar-cpf-cnpj-e-endereco/",
-   "resumo": "Nova regra da NFC-e define quando informar CPF ou CNPJ do adquirente e o endereço do destinatário nas operações com IBS e CBS . Veja os casos. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-14T12:00:02-03:00",
-   "categoria": "Legalização",
-   "principal": true
-  },
-  {
-   "titulo": "Ajuste fiscal: entenda corte de 20%",
-   "link": "https://www.contabeis.com.br/noticias/81767/ajuste-fiscal-entenda-corte-de-20/",
-   "resumo": "Foto: Jakub Żerdzicki / Unsplash · Licença Unsplash EC 143 limita o total dos gastos tributários, mas não reduz automaticamente cada incentivo em 20%. Entenda a regra e os efeitos para as empresas.…",
-   "fonte": "Contábeis",
-   "data": "2026-12-14T11:45:02-03:00",
+   "data": "2026-12-14T18:12:39+00:00",
    "categoria": "Tributário",
    "principal": true
   },
   {
-   "titulo": "Limpidus orienta rede sobre impactos da reforma tributária",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/14/limpidus-orienta-rede-sobre-impactos-da-reforma-tributaria-1.ghtml",
-   "resumo": "Com a transição da Reforma Tributária projetada até 2033, redes de franquias passaram a revisar contratos e a orientar suas unidades sobre a nova forma de tributação do consumo, para evitar perda de…",
+   "titulo": "Reforma Tributária: unificadas regras de 18 documentos fiscais em nova norma",
+   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-unificadas-regras-de-18-documentos-fiscais-em-nova-norma/",
+   "resumo": "Ato conjunto organiza procedimentos para emissão de notas e outros documentos eletrônicos e prevê prazo maior para ajustes em alguns sistemas O post Reforma Tributária: unificadas regras de 18…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-14T17:23:28+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "STJ afasta créditos de PIS/Cofins sobre insumos com alíquota zero",
+   "link": "https://www.contabeis.com.br/noticias/81782/stj-afasta-creditos-de-pis-cofins-sobre-insumos-com-aliquota-zero/",
+   "resumo": "Primeira Seção decidiu que empresas não podem aproveitar créditos sobre insumos adquiridos sem incidência das contribuições, mesmo com saída tributada. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T16:30:01-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "Partidos vão ao STF contra critério que fez PSOL-Rede cumprir cláusula de desempenho",
+   "link": "https://www.jota.info/stf/do-supremo/partidos-vao-ao-stf-contra-criterio-que-fez-psol-rede-cumprir-clausula-de-desempenho",
+   "resumo": "Decisão do TSE aplicou entendimento da ABNT e reconheceu 1,5% de votos válidos pela agremiação",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-14T19:32:27+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Regulamentação da Inteligência Artificial entra na pauta da Câmara e deve ser votada nesta semana",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/14/regulamentacao-da-inteligencia-artificial-entra-na-pauta-da-camara-e-deve-ser-votada-nesta-semana.ghtml",
+   "resumo": "Deputado Aguinaldo Ribeiro (PP-PB) Bruno Spada/Câmara dos Deputados O projeto de lei (PL) que regulamenta a Inteligência Artificial (IA) entrou na pauta de votação da Câmara dos Deputados. O relator…",
    "fonte": "Valor Econômico",
-   "data": "2026-12-14T16:37:36+00:00",
+   "data": "2026-12-14T19:08:12+00:00",
    "categoria": "Reforma Tributária",
    "principal": false
   },
   {
-   "titulo": "Moraes acompanha Dino e vota para manter fim da escala 6x1 nesta quarta",
+   "titulo": "No G20, Lula alerta para bolha no mercado de IA e critica unilateralismo",
+   "link": "https://www.jota.info/internacional/no-g20-lula-alerta-para-bolha-no-mercado-de-ia-e-critica-unilateralismo",
+   "resumo": "Presidente não poupou críticas aos EUA e ao próprio G20 sob o comando da administração de Donald Trump",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-14T18:36:09+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Comissão do Orçamento aprova relatório que eleva em R$ 15,1 bi previsão da arrecadação em 2027",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/14/comissao-do-orcamento-aprova-relatorio-que-eleva-em-r-151-bi-previsao-da-arrecadacao-em-2027.ghtml",
+   "resumo": "A Comissão Mista do Orçamento (CMO) aprovou nesta segunda-feira (14) parecer do relator, deputado Neto Carletto (Avante-BA), que eleva em R$ 15,1 bilhões a previsão de arredacação bruta da União no…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T18:27:23+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Setor de tecnologia diz que marco da IA seria regulação mais cara do mundo e pede adiamento de votação",
+   "link": "https://valor.globo.com/inovacao/noticia/2026/12/14/setor-de-tecnologia-diz-que-marco-da-ia-seria-regulacao-mais-cara-do-mundo-e-pede-adiamento-de-votacao.ghtml",
+   "resumo": "Diante da perspectiva de votação, nesta terça-feira (15), do Marco Legal da Inteligência Artificial, as principais entidades do setor de tecnologia pediram mais tempo para discutir o texto,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T18:14:46+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Ebook analisa políticas públicas e investimento estratégico no SUS",
+   "link": "https://www.jota.info/coberturas-especiais/ebook-analisa-politicas-publicas-e-investimento-estrategico-no-sus",
+   "resumo": "Publicação detalha desafios de financiamento, imunização e oncologia até 2030",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-14T18:07:36+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Ibovespa acelera baixa e dólar sobe com desconfiança fiscal e exterior; juros futuros caem",
+   "link": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml",
+   "resumo": "Ibovespa acelera baixa e dólar sobe com desconfiança fiscal e exterior; juros futuros caem No exterior, bolsas de Nova York viram para o negativo após tentativa de recuperação de ações de tecnologia…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T17:27:35+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Conselho Curador do FGTS aprova R$ 53,9 mi em recursos e metas para a PGFN em 2027",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/14/conselho-curador-do-fgts-aprova-r-539-mi-em-recursos-e-metas-para-a-pgfn-em-2027.ghtml",
+   "resumo": "O Conselho Curador do Fundo de Garantia do Tempo de Serviço (CCFGTS) aprovou a destinação de R$ 53,94 milhões para a Procuradoria-Geral da Fazenda Nacional (PGFN) em 2027. O montante corresponde ao…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T17:17:12+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Conselhão faz balanço de 2026 e debate prioridades para 2027",
+   "link": "https://cfc.org.br/noticias/conselhao-faz-balanco-de-2026-e-debate-prioridades-para-2027/",
+   "resumo": "A apresentação dos resultados de 2026, a definição de prioridades para 2027 e o debate sobre os desafios institucionais dos conselhos profissionais marcaram a 132ª Reunião Ordinária do Fórum dos…",
+   "fonte": "CFC",
+   "data": "2026-12-14T17:14:21+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Cármen e Moraes acompanham Dino e votam para manter fim da escala 6x1",
    "link": "https://valor.globo.com/brasil/noticia/2026/12/14/moraes-acompanha-dino-e-vota-para-manter-fim-da-escala-6x1-nesta-quarta.ghtml",
-   "resumo": "O ministro Alexandre de Moraes, do STF (Supremo Tribunal Federal), acompanhou Flávio Dino pela manutenção do calendário do fim da escala 6 x 1. O Supremo começou a julgar na manhã desta segunda-feira…",
+   "resumo": "Os ministros Alexandre de Moraes e Cármen Lúcia, do Supremo Tribunal Federal (STF), acompanharam Flávio Dino pela manutenção do calendário do fim da escala 6x1. O Supremo começou a julgar na manhã…",
    "fonte": "Valor Econômico",
    "data": "2026-12-14T16:31:41+00:00",
    "categoria": "Trabalhista",
@@ -176,21 +248,30 @@
    "principal": false
   },
   {
-   "titulo": "A imagem de Lula no fim de 2026",
-   "link": "https://www.jota.info/executivo/a-imagem-de-lula-no-fim-de-2026",
-   "resumo": "CB Global Data: Lula registra 50,6% de imagem positiva, ante 46,1% de negativa no fechamento de 2026",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-14T16:16:19+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
+   "titulo": "NF-e de crédito: quando o adquirente precisa registrar o aceite",
+   "link": "https://www.contabeis.com.br/noticias/81779/nf-e-de-credito-quando-o-adquirente-precisa-registrar-o-aceite/",
+   "resumo": "Evento 211128 condiciona o crédito do fornecedor quando a correção reduz IBS e CBS de operação que gerou crédito ao adquirente. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T16:15:01-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
   },
   {
-   "titulo": "5 etapas para as empresas adequarem seus dados ao uso da IA",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/14/5-etapas-para-as-empresas-adequarem-seus-dados-ao-uso-da-ia-1.ghtml",
-   "resumo": "Há um desafio recorrente no desenvolvimento de soluções para operações empresariais: embora queiram avançar no uso da inteligência artificial, as empresas precisam antes organizar e conectar seus…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T16:11:04+00:00",
-   "categoria": "Tributário",
+   "titulo": "MTE amplia compensação de folgas e define percentuais para avulsos",
+   "link": "https://www.contabeis.com.br/noticias/81778/mte-amplia-compensacao-de-folgas-e-define-percentuais-para-avulsos/",
+   "resumo": "Portaria permite negociação de regimes especiais de descanso para novas categorias e estabelece acréscimos de 19,05% e 20% para trabalhadores avulsos. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T16:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Gabarito preliminar do 3º Exame de Suficiência de 2026 já está disponível",
+   "link": "https://cfc.org.br/noticias/gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-ja-esta-disponivel/",
+   "resumo": "Já estão disponíveis para consulta o gabarito preliminar e os cadernos de provas objetivas da terceira edição de 2026 do Exame de Suficiência do Conselho Federal de Contabilidade (CFC). Os documentos…",
+   "fonte": "CFC",
+   "data": "2026-12-14T16:00:00+00:00",
+   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -203,22 +284,40 @@
    "principal": false
   },
   {
-   "titulo": "Tirar passaporte tem nova regra a partir desta segunda; confira taxas e passo a passo",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/14/tirar-passaporte-tem-nova-regra-a-partir-desta-segunda-confira-taxas-e-passo-a-passo.ghtml",
-   "resumo": "A Polícia Federal (PF) lançou, nesta segunda-feira (14), um novo formulário para tirar o passaporte. O processo agora exige que o usuário tenha uma conta no gov.br para obter o documento. O novo…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T15:30:01+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
+   "titulo": "Nota do produtor rural terá regras de transição até 2027 e 2028",
+   "link": "https://www.contabeis.com.br/noticias/81777/nota-do-produtor-rural-tera-regras-de-transicao-ate-2027-e-2028/",
+   "resumo": "Ato Conjunto RFB/CGIBS 12/2026 prevê prazo para emissão consolidada de notas e dispensas específicas de NF-e até 2028. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T15:45:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
-   "titulo": "Caso Master: parecer da PGR sobre ministros deve ficar para 2027",
-   "link": "https://www.jota.info/justica/caso-master-parecer-da-pgr-sobre-ministros-deve-ficar-para-2027",
-   "resumo": "Em 9 de dezembro, PF entregou a Fachin informações complementares dos quatro relatórios com menções a ministros do STF",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-14T15:12:55+00:00",
+   "titulo": "Escala 5×2: nova portaria protege salários e amplia acordos sobre folgas",
+   "link": "https://jornalcontabil.com.br/noticia/escala-5x2-nova-portaria-protege-salarios-e-amplia-acordos-sobre-folgas/",
+   "resumo": "Medida estabelece regras para quem recebe por hora ou produção e permite que mais categorias negociem formas de compensação O post Escala 5×2: nova portaria protege salários e amplia acordos sobre…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-14T15:30:07+00:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "ICMS: veja o que muda com os Ajustes SINIEF",
+   "link": "https://www.contabeis.com.br/noticias/81772/icms-veja-o-que-muda-com-os-ajustes-sinief/",
+   "resumo": "CONFAZ publica seis Ajustes SINIEF com mudanças em NF-e, NFC-e, NFCom e EFD- ICMS /IPI. Leia mais em https://www.contabeis.com.br/noticias/81772/icms-veja-o-que-muda-com-os-ajustes-sinief/",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T15:30:01-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "Receita exclui recursos culturais da receita bruta do Simples",
+   "link": "https://www.contabeis.com.br/noticias/81776/receita-exclui-recursos-culturais-da-receita-bruta-do-simples/",
+   "resumo": "Solução de Consulta Cosit 231/2026 retira valores de projetos culturais da base do Simples, desde que atendam a condições específicas. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T15:15:02-03:00",
    "categoria": "Contabilidade",
-   "principal": false
+   "principal": true
   },
   {
    "titulo": "Joaquim Bezerra é reeleito por aclamação para a coordenação do Fórum dos Conselhos Federais de Profissões Regulamentadas",
@@ -239,22 +338,31 @@
    "principal": false
   },
   {
-   "titulo": "Ibovespa acelera baixa, dólar sobe e juros futuros avançam com desconfiança fiscal e exterior",
-   "link": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml",
-   "resumo": "Ibovespa acelera baixa, dólar sobe e juros futuros avançam com desconfiança fiscal e exterior No exterior, ações de tecnologia se recuperam e petróleo opera com alta Dólar volta a atingir máxima de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T14:50:32+00:00",
-   "categoria": "Economia",
+   "titulo": "Instituto Nacional de IA começa a funcionar em janeiro no Recife",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/instituto-nacional-de-ia-comeca-funcionar-em-janeiro-no-recife",
+   "resumo": "O Instituto Nacional de Inteligência Artificial (Inia) vai começar a funcionar no Recife (PE) a partir da primeira semana de janeiro.O investimento inicial previsto é de R$ 120 milhões, com recursos…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-14T15:01:00-03:00",
+   "categoria": "Contabilidade",
    "principal": false
   },
   {
-   "titulo": "Os honorários de sucumbência na transição da reforma tributária",
-   "link": "https://valor.globo.com/legislacao/fio-da-meada/post/2026/12/os-honorarios-de-sucumbencia-na-transicao-da-reforma-tributaria.ghtml",
-   "resumo": "A extinção do PIS e da Cofins e a implementação definitiva da Contribuição sobre Bens e Serviços (CBS), a partir de janeiro de 2027, suscita interessantes questões de direito intertemporal. Uma…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T14:50:24+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
+   "titulo": "EFD ICMS IPI: PVA 6.2.1 corrige falhas",
+   "link": "https://www.contabeis.com.br/noticias/81771/efd-icms-ipi-pva-6-2-1-corrige-falhas/",
+   "resumo": "A Receita Federal disponibilizou o PVA 6.2.1 da EFD ICMS IPI, com correções na validação do IND_BENEFICIO e na visualização da NFGás. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T15:00:02-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "INPC acumula 4,89% em 12 meses e influencia reajustes salariais",
+   "link": "https://www.contabeis.com.br/noticias/81774/inpc-acumula-4-89-em-12-meses-e-influencia-reajustes-salariais/",
+   "resumo": "Índice subiu 0,41% em novembro, pressionado pelos alimentos. Resultado serve de referência para negociações salariais e atualização de benefícios. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T14:45:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Mercado prevê déficit primário de R$ 52,79 bilhões em 2026, segundo Prisma Fiscal",
@@ -264,6 +372,42 @@
    "data": "2026-12-14T14:42:10+00:00",
    "categoria": "Economia",
    "principal": false
+  },
+  {
+   "titulo": "Contadores devem ficar atentos aos prazos de entrega desta semana",
+   "link": "https://jornalcontabil.com.br/noticia/contadores-devem-ficar-atentos-aos-prazos-de-entrega-desta-semana/",
+   "resumo": "Escritórios contábeis precisam conferir as entregas conforme o enquadramento e as atividades das empresas O post Contadores devem ficar atentos aos prazos de entrega desta semana apareceu primeiro em…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-14T14:39:09+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "CNPJ técnico: regras e impacto em 2027",
+   "link": "https://www.contabeis.com.br/noticias/81773/cnpj-tecnico-regras-e-impacto-em-2027/",
+   "resumo": "Entenda quem precisa do CNPJ técnico em 2027, como IBS e CBS afetam a renda dos autônomos e quais são as regras para MEI e nanoempreendedor. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T14:30:02-03:00",
+   "categoria": "Legalização",
+   "principal": true
+  },
+  {
+   "titulo": "eSocial: atualizações da versão S-1.3 entram em produção",
+   "link": "https://www.contabeis.com.br/noticias/81770/esocial-atualizacoes-da-versao-s-1-3-entram-em-producao/",
+   "resumo": "eSocial recebe atualizações da versão S-1.3, com mudanças em salário-paternidade, licença-paternidade, eventos trabalhistas e validações. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T14:15:02-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "MEI já pode se cadastrar no Contrata+Brasil pelo WhatsApp. Veja como fazer",
+   "link": "https://jornalcontabil.com.br/noticia/mei-ja-pode-se-cadastrar-no-contratabrasil-pelo-whatsapp-veja-como-fazer/",
+   "resumo": "Novo atendimento facilita a inscrição de MEIs na plataforma que oferece oportunidades de negócios com órgãos públicos. O post MEI já pode se cadastrar no Contrata+Brasil pelo WhatsApp. Veja como…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-14T13:19:31+00:00",
+   "categoria": "MEI",
+   "principal": true
   },
   {
    "titulo": "Sebrae promove quatro sessões sobre pequenos negócios no Encontro Nacional de Economia 2026",
@@ -284,57 +428,21 @@
    "principal": false
   },
   {
-   "titulo": "Buscas por empréstimos crescem, em média, 24,8% em janeiro",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/14/buscas-por-emprestimos-crescem-em-media-248-em-janeiro-1.ghtml",
-   "resumo": "Janeiro está entre os meses em que as buscas por empréstimos mais crescem no Brasil. Uma análise de quatro anos de pesquisas no Google identificou uma alta média de 24,8% no início do ano,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T12:32:10+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "O que sustentará vendas de materiais de construção em 2027?",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/14/o-que-sustentara-vendas-de-materiais-de-construcao-em-2027-1.ghtml",
-   "resumo": "Quanto do faturamento previsto para 2027 depende de empreendimentos que as incorporadoras ainda vão lançar? Para fabricantes de materiais de construção, essa pergunta ganha peso diante do crédito…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T12:27:00+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "JOTA Principal | Lula vai ao G20 contrapor Trump e deve anunciar mais ministros nesta semana",
-   "link": "https://www.jota.info/newsletters/jota-principal/lula-vai-ao-g20-contrapor-trump",
-   "resumo": "Presidente está pronto para não assinar a declaração final no encontro de líderes mundiais",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-14T11:54:50+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "EC 143 mantém créditos de PIS/Cofins para compensar CBS",
-   "link": "https://www.contabeis.com.br/noticias/81765/ec-143-mantem-creditos-de-pis-cofins-para-compensar-cbs/",
-   "resumo": "Foto: Alan Martins / Unsplash · Licença Unsplash Emenda Constitucional 143 preserva compensação de créditos antigos com a CBS , mas prevê restrição a outras compensações cruzadas se houver gatilho…",
-   "fonte": "Contábeis",
-   "data": "2026-12-14T11:30:02-03:00",
-   "categoria": "Reforma Tributária",
+   "titulo": "Aposentados podem ganhar isenção maior do IR a partir dos 70 anos",
+   "link": "https://jornalcontabil.com.br/noticia/aposentados-podem-ganhar-isencao-maior-do-ir-a-partir-dos-70-anos/",
+   "resumo": "Projeto aprovado na Câmara prevê aumento progressivo do limite de isenção conforme a idade O post Aposentados podem ganhar isenção maior do IR a partir dos 70 anos apareceu primeiro em Jornal…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-14T12:24:37+00:00",
+   "categoria": "Contabilidade",
    "principal": true
   },
   {
-   "titulo": "STF julga regras da nova jornada 5x2",
-   "link": "https://www.contabeis.com.br/noticias/81763/stf-julga-regras-da-nova-jornada-5x2/",
-   "resumo": "Supremo analisa prazos, folgas, horas extras e acordos coletivos na transição da escala 6x1 para 5x2. Leia mais em https://www.contabeis.com.br/noticias/81763/stf-julga-regras-da-nova-jornada-5x2/",
+   "titulo": "NFC-e: quando informar CPF, CNPJ e endereço",
+   "link": "https://www.contabeis.com.br/noticias/81769/nfc-e-quando-informar-cpf-cnpj-e-endereco/",
+   "resumo": "Nova regra da NFC-e define quando informar CPF ou CNPJ do adquirente e o endereço do destinatário nas operações com IBS e CBS . Veja os casos. Leia mais em…",
    "fonte": "Contábeis",
-   "data": "2026-12-14T11:15:02-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Segunda parcela do 13º deve ser paga até sexta (18)",
-   "link": "https://www.contabeis.com.br/noticias/81760/segunda-parcela-do-13o-deve-ser-paga-ate-sexta-18/",
-   "resumo": "Segunda parcela do 13º salário deve ser paga até sexta-feira (18). Veja quem recebe, como calcular o valor e quais descontos entram no pagamento. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-14T11:00:01-03:00",
-   "categoria": "Trabalhista",
+   "data": "2026-12-14T12:00:02-03:00",
+   "categoria": "Legalização",
    "principal": true
   },
   {
@@ -344,42 +452,6 @@
    "fonte": "Contábeis",
    "data": "2026-12-14T10:45:01-03:00",
    "categoria": "Simples Nacional",
-   "principal": true
-  },
-  {
-   "titulo": "Décimo quarto salário do INSS: o que é verdade o que ainda é promessa?",
-   "link": "https://www.contabeis.com.br/noticias/81766/decimo-quarto-salario-do-inss-o-que-e-verdade-o-que-ainda-e-promessa/",
-   "resumo": "Foto: Sasun Bughdaryan / Unsplash · Licença Unsplash Entenda o que prevê a proposta do 14º salário do INSS , qual é sua situação atual e por que o pagamento extra não está garantido. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-14T10:30:23-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Créditos de PIS/Cofins poderão quitar CBS em 2027",
-   "link": "https://www.contabeis.com.br/noticias/81758/creditos-de-pis-cofins-poderao-quitar-cbs-em-2027/",
-   "resumo": "Receita cria pedido para empresas usarem créditos remanescentes de PIS / Cofins na compensação da CBS em 2027. Veja requisitos, prazo e procedimento. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-14T10:15:02-03:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "Salário mínimo 2027 será de R$ 1.743",
-   "link": "https://www.contabeis.com.br/noticias/81757/salario-minimo-2027-sera-de-r-1-743/",
-   "resumo": "Salário mínimo 2027 será de R$ 1.743. Veja como o valor foi calculado e o que muda para MEIs, beneficiários do INSS e trabalhadores. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-14T10:00:01-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "EFD ICMS/IPI: versão 3.2.5 atualiza regras de escrituração",
-   "link": "https://www.contabeis.com.br/noticias/81761/efd-icms-ipi-versao-3-2-5-atualiza-regras-de-escrituracao/",
-   "resumo": "Nova versão do Guia Prático altera orientações sobre a Reforma Tributária e atualiza o preenchimento e a validação dos registros C100, C190 e E310. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-14T09:45:01-03:00",
-   "categoria": "Tributário",
    "principal": true
   },
   {
@@ -419,110 +491,11 @@
    "principal": false
   },
   {
-   "titulo": "Aposentadoria 2027: pedágio 100% continua valendo. Veja quem pode",
-   "link": "https://jornalcontabil.com.br/noticia/aposentadoria-2027-pedagio-100-continua-valendo-veja-quem-pode/",
-   "resumo": "Regra de transição não sofre alterações anuais e permite que segurados completem o dobro do tempo que faltava para aposentar O post Aposentadoria 2027: pedágio 100% continua valendo. Veja quem pode…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-11T19:32:17+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "CMN amplia limite de crédito a estados e municípios em R$ 1 bilhão",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao",
-   "resumo": "Os estados, os municípios e o Distrito Federal terão R$ 1 bilhão a mais para pegarem emprestados no sistema financeiro até o fim do ano. Em reunião extraordinária, o Conselho Monetário Nacional (CMN)…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-11T18:32:00-03:00",
-   "categoria": "Simples Nacional",
-   "principal": false
-  },
-  {
-   "titulo": "Fundo DI ou Tesouro Selic: onde deixar a reserva de emergência para não perder rentabilidade",
-   "link": "https://jornalcontabil.com.br/noticia/fundo-di-ou-tesouro-selic-onde-deixar-a-reserva-de-emergencia-para-nao-perder-rentabilidade/",
-   "resumo": "Compare rentabilidade, taxas, impostos e liquidez entre Fundo DI e Tesouro Selic para escolher o melhor destino para sua reserva de emergência com segurança O post Fundo DI ou Tesouro Selic: onde…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-11T18:27:08+00:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Inventário de fim de ano exige atenção a estoques e documentos fiscais",
-   "link": "https://jornalcontabil.com.br/noticia/inventario-de-fim-de-ano-exige-atencao-a-estoques-e-documentos-fiscais/",
-   "resumo": "Contagem física ajuda empresas a identificar perdas, mercadorias danificadas e divergências nos registros antes do encerramento do exercício O post Inventário de fim de ano exige atenção a estoques e…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-11T18:22:56+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "DeRE atualiza tabela de códigos e aceita versão anterior",
-   "link": "https://jornalcontabil.com.br/noticia/dere-atualiza-tabela-de-codigos-e-aceita-versao-anterior/",
-   "resumo": "Contribuintes podem utilizar as versões 1.3.0 e 1.4.0 da Tabela 11, mas precisam observar regras para atualizar o plano de contas O post DeRE atualiza tabela de códigos e aceita versão anterior…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-11T17:07:28+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "STF confirma dispensa de alvará para atividades de baixo risco",
-   "link": "https://www.contabeis.com.br/noticias/81732/stf-confirma-dispensa-de-alvara-para-atividades-de-baixo-risco/",
-   "resumo": "Decisão valida regras da Lei de Liberdade Econômica; escritórios, consultorias e lojas podem ser dispensados, conforme CNAE e normas locais. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-11T16:00:01-03:00",
-   "categoria": "Legalização",
-   "principal": true
-  },
-  {
-   "titulo": "SEFAZ-SE: prazo da malha fiscal termina dia 15",
-   "link": "https://www.contabeis.com.br/noticias/81728/sefaz-se-prazo-da-malha-fiscal-termina-dia-15/",
-   "resumo": "Cerca de 1.750 contribuintes devem corrigir divergências entre DIMP e PGDAS até 15 de dezembro. Leia mais em https://www.contabeis.com.br/noticias/81728/sefaz-se-prazo-da-malha-fiscal-termina-dia-15/",
-   "fonte": "Contábeis",
-   "data": "2026-12-11T15:30:02-03:00",
-   "categoria": "Simples Nacional",
-   "principal": true
-  },
-  {
-   "titulo": "Empresas precisam revisar bancos de horas e acordos trabalhistas após mudança na jornada",
-   "link": "https://jornalcontabil.com.br/noticia/empresas-precisam-revisar-bancos-de-horas-e-acordos-trabalhistas-apos-mudanca-na-jornada/",
-   "resumo": "Novos limites de trabalho exigem atenção dos departamentos pessoais aos saldos acumulados, às convenções coletivas e ao pagamento de horas extras O post Empresas precisam revisar bancos de horas e…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-11T14:44:28+00:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
    "titulo": "3º Exame de Suficiência de 2026 será aplicado neste domingo",
    "link": "https://cfc.org.br/noticias/3o-exame-de-suficiencia/",
    "resumo": "Atenção, futuros profissionais da contabilidade! A terceira edição do Exame de Suficiência de 2026 do Conselho Federal de Contabilidade (CFC) será realizada neste domingo (13), das 10h às 14h,…",
    "fonte": "CFC",
    "data": "2026-12-11T14:04:24+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Demanda por cuidados com pets nas férias abre oportunidades para empreendedores",
-   "link": "https://agenciasebrae.com.br/cultura-empreendedora/demanda-por-cuidados-com-pets-nas-ferias-abre-oportunidades-para-empreendedores/",
-   "resumo": "Malas prontas, passagens compradas, roteiro definido. Mas, antes de viajar, uma pergunta mobiliza muitas famílias brasileiras: com quem deixar os animais de estimação? A preocupação em garantir o…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-11T13:03:24+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Celebração dos 80 anos do Sistema CFC/CRCs reúne lideranças e homenageia personalidades da contabilidade brasileira",
-   "link": "https://cfc.org.br/noticias/celebracao-dos-80-anos-do-sistema-cfc-crcs-reune-liderancas-e-homenageia-personalidades-da-contabilidade-brasileira/",
-   "resumo": "O reconhecimento de personalidades que contribuíram para o fortalecimento da contabilidade brasileira e a valorização da trajetória das entidades contábeis nacionais marcaram a cerimônia comemorativa…",
-   "fonte": "CFC",
-   "data": "2026-12-11T11:19:23+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "No Senado, presidente do CFC defende qualidade do gasto público e protagonismo da contabilidade nas decisões do país",
-   "link": "https://cfc.org.br/noticias/no-senado-presidente-do-cfc-defende-qualidade-do-gasto-publico-e-protagonismo-da-contabilidade-nas-decisoes-do-pais/",
-   "resumo": "A qualidade do gasto público, a eficiência na aplicação dos recursos e o protagonismo dos profissionais da contabilidade nas decisões estratégicas do Brasil marcaram o pronunciamento do presidente do…",
-   "fonte": "CFC",
-   "data": "2026-12-10T21:58:21+00:00",
    "categoria": "Contabilidade",
    "principal": false
   },
@@ -533,15 +506,6 @@
    "fonte": "Receita Federal",
    "data": "2026-12-10T16:10:40-03:00",
    "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Contabilidade ficará mais cara em 2027? Pesquisa revela cenário",
-   "link": "https://jornalcontabil.com.br/noticia/contabilidade-ficara-mais-cara-em-2027-pesquisa-revela-cenario/",
-   "resumo": "Levantamento mostra que 71% dos escritórios precisarão elevar os preços dos serviços para absorver os gastos com adaptação à Reforma O post Contabilidade ficará mais cara em 2027? Pesquisa revela…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-10T12:24:11+00:00",
-   "categoria": "Contabilidade",
    "principal": true
   },
   {
@@ -561,6 +525,24 @@
    "data": "2026-12-07T20:18:45+00:00",
    "categoria": "MEI",
    "principal": true
+  },
+  {
+   "titulo": "Perdeu o prazo de dezembro? Empresas ainda podem sair do regime híbrido em 2027",
+   "link": "https://jornalcontabil.com.br/noticia/perdeu-o-prazo-de-dezembro-empresas-ainda-podem-sair-do-regime-hibrido-em-2027/",
+   "resumo": "Simples Nacional terá duas janelas de renúncia no próximo ano, mas a escolha exige atenção aos créditos tributários O post Perdeu o prazo de dezembro? Empresas ainda podem sair do regime híbrido em…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-07T17:36:43+00:00",
+   "categoria": "Simples Nacional",
+   "principal": true
+  },
+  {
+   "titulo": "Reforma Tributária: 376 mil pedidos de pequenos negócios pelo Simples Nacional foram aceitos",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-376-mil-pedidos-de-pequenos-negocios-pelo-simples-nacional-foram-aceitos/",
+   "resumo": "Seis em cada 10 solicitações de opção pelo Simples Nacional realizadas por microempresas (ME) e empresas de pequeno porte (EPP) foram aceitas pela Receita Federal. No total, 376 mil pedidos de adesão…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-04T13:00:16+00:00",
+   "categoria": "Simples Nacional",
+   "principal": false
   },
   {
    "titulo": "Notícias da Receita Federal",
@@ -591,7 +573,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-14T16:57:52.294426+00:00",
+  "atualizado": "2026-12-14T19:42:57.409839+00:00",
   "meses": [
    {
     "ano": 2026,
@@ -1240,9 +1222,275 @@
      },
      {
       "data": "2026-12-18",
-      "receita": null,
-      "tributos": [],
-      "declaracoes": [],
+      "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-18-12-2026",
+      "tributos": [
+       {
+        "grupo": "CSRF",
+        "regimes": [],
+        "itens": [
+         {
+          "codigo": "5952",
+          "descricao": "Retenção de contribuições - pagamentos de PJ a PJ de direito privado (Cofins, PIS/Pasep, CSLL)",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "5979",
+          "descricao": "Retenção PIS/Pasep - pagamentos de PJ a PJ de direito privado",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "5960",
+          "descricao": "Retenção Cofins - pagamentos de PJ a PJ de direito privado",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "5987",
+          "descricao": "Retenção CSLL - pagamentos de PJ a PJ de direito privado",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "0067",
+          "descricao": "Produtos - Retenção em Pagamentos por Órgãos Públicos - Operações Intra Orçamentárias",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "0070",
+          "descricao": "Transporte de Passageiros - Retenção em Pagamentos por Órgãos Públicos - Operações Intra Orçamentárias",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "0082",
+          "descricao": "Financeiras - Retenção em Pagamentos por Órgãos Públicos - Operações Intra Orçamentárias",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "0095",
+          "descricao": "Serviços - Retenção em Pagamentos por Órgãos Públicos - Operações Intra Orçamentárias",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "0110",
+          "descricao": "Medicamentos Adquiridos do Distribuidor ou Varejista - Retido por Órgão Público - Operações Intra Orçamentárias",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "0122",
+          "descricao": "Transporte Internacional de Passageiros-Empresas Nacionais - Retido por Órgão Público-Operações Intra Orçamentárias",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "0123",
+          "descricao": "Bens e serviços adquiridos de sociedades cooperativas e associações profissionais ou assemelhadas - Retido por órgão público - Operações Intra-orçamentárias",
+          "periodo": "Mês Anterior (30/11/2026)"
+         }
+        ]
+       },
+       {
+        "grupo": "Cofins",
+        "regimes": [
+         "presumido",
+         "real"
+        ],
+        "itens": [
+         {
+          "codigo": "7987",
+          "descricao": "Entidades financeiras e equiparadas",
+          "periodo": "Mês Anterior (30/11/2026)"
+         }
+        ]
+       },
+       {
+        "grupo": "Contribuição Previdenciária",
+        "regimes": [
+         "simples",
+         "presumido",
+         "real"
+        ],
+        "itens": [
+         {
+          "codigo": "2985",
+          "descricao": "Contribuição Previdenciária Sobre Receita Bruta",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "2991",
+          "descricao": "Contribuição Previdenciária Sobre Receita Bruta",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "1082",
+          "descricao": "Contribuição previdenciária descontada de segurados empregados e avulsos e de trabalhadores rurais contratados por pequeno prazo",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "1099",
+          "descricao": "Contribuição Previdenciária descontada de segurados contribuintes individuais",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "1138",
+          "descricao": "Contribuição empresa, inclusive SIMPLES concomitante, s/ remuner empregados, avulsos e contrib. individuais, MEI s/ remuner empregado, empregador doméstico s/sal contrib doméstico.",
+          "periodo": "Mês Anterior (30/11/2026)"
+         }
+        ]
+       },
+       {
+        "grupo": "IRRF",
+        "regimes": [
+         "simples",
+         "presumido",
+         "real"
+        ],
+        "itens": [
+         {
+          "codigo": "3208",
+          "descricao": "Rendimentos de Capital - Aluguéis e royalties pagos a pessoa física",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "3277",
+          "descricao": "Rendimentos de Capital - Rendimentos de partes beneficiárias ou de fundador",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "3223",
+          "descricao": "Rendimentos de Capital - Resgate Previdência Complementar/Modalidade Contribuição Definida/Variável - Não Optante Tributação Exclusiva",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "3556",
+          "descricao": "Rendimentos de Capital - Resgate Previdência Complementar/Modalidade Benefício Definido - Não Optante Tributação Exclusiva",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "3579",
+          "descricao": "Rendimentos de Capital - Resgate Previdência Complementar - Optante Tributação Exclusiva",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "3540",
+          "descricao": "Rendimentos de Capital - Benefício Previdência Complementar - Não Optante Tributação Exclusiva",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "5565",
+          "descricao": "Rendimentos de Capital - Benefício Previdência Complementar - Optante Tributação Exclusiva",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "0561",
+          "descricao": "Rendimentos do Trabalho - Trabalho assalariado (exceto Trabalhador Doméstico)",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "0588",
+          "descricao": "Rendimentos do Trabalho - Trabalho sem vínculo empregatício",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "3533",
+          "descricao": "Rendimentos do Trabalho - Aposentadoria Regime Geral ou do Servidor Público",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "3562",
+          "descricao": "Rendimentos do Trabalho - Participação nos Lucros ou Resultados - PLR",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "5936",
+          "descricao": "Rendimentos do Trabalho - Rendimentos decorrentes de decisão da Justiça do Trabalho, exceto o disposto no art. 12-A da Lei nº 7.713, de 1988",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "1889",
+          "descricao": "Rendimentos do Trabalho - Rendimentos Acumulados",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "1708",
+          "descricao": "Outros Rendimentos - Remuneração de serviços prestados por pessoa jurídica",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "5944",
+          "descricao": "Outros Rendimentos - Pagamentos de PJ a PJ por serviços de factoring",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "3280",
+          "descricao": "Outros Rendimentos - Pagamento PJ a cooperativa de trabalho",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "5204",
+          "descricao": "Outros Rendimentos - Juros e indenizações de lucros cessantes",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "6891",
+          "descricao": "Outros Rendimentos - Vida Gerador de Benefício Livre (VGBL)",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "6904",
+          "descricao": "Outros Rendimentos - Indenização por danos morais",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "5928",
+          "descricao": "Outros Rendimentos - Rendimentos decorrentes de decisão da Justiça Federal, exceto o disposto no art. 12-A da Lei nº 7.713, de 1988",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "1895",
+          "descricao": "Outros Rendimentos - Rendimentos decorrentes de decisão da Justiça dos Estados/Distrito Federal, exceto o disposto no art. 12-A da Lei nº 7.713, de 1988",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "8045",
+          "descricao": "Outros Rendimentos - Demais rendimentos",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "1841",
+          "descricao": "Lucros ou Dividendos - residentes no país",
+          "periodo": "Mês Anterior (30/11/2026)"
+         },
+         {
+          "codigo": "0039",
+          "descricao": "Remuneração Serviços Prestados por Pessoa Jurídica - Operações Intra Orçamentárias",
+          "periodo": "Mês Anterior (30/11/2026)"
+         }
+        ]
+       },
+       {
+        "grupo": "PIS/Pasep",
+        "regimes": [
+         "presumido",
+         "real"
+        ],
+        "itens": [
+         {
+          "codigo": "4574",
+          "descricao": "Entidades financeiras e equiparadas",
+          "periodo": "Mês Anterior (30/11/2026)"
+         }
+        ]
+       }
+      ],
+      "declaracoes": [
+       {
+        "nome": "DCTFWeb Anual",
+        "interessado": "PJ/PF",
+        "periodo": "Ano-Calendário 2026",
+        "regimes": [
+         "simples",
+         "presumido",
+         "real"
+        ]
+       }
+      ],
       "calculados": [
        {
         "nome": "FGTS Digital",
