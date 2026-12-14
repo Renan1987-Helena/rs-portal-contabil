@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T19:42:34.909399+00:00",
+ "atualizado": "2026-12-14T20:35:29.326697+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -69,22 +69,31 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 20,
+   "no_tema": 21,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 10
+   "publicadas": 12
   }
  },
  "categorias": {
+  "Contabilidade": 18,
   "Reforma Tributária": 5,
-  "Contabilidade": 16,
-  "Tributário": 10,
+  "Tributário": 12,
   "Economia": 5,
-  "Trabalhista": 6,
+  "Trabalhista": 4,
   "Legalização": 4,
   "MEI": 4,
   "Simples Nacional": 4
  },
  "itens": [
+  {
+   "titulo": "Seguro-desemprego: prazos diferentes para pedir o benefício",
+   "link": "https://jornalcontabil.com.br/noticia/seguro-desemprego-prazos-diferentes-para-pedir-o-beneficio/",
+   "resumo": "Para trabalhadores com carteira assinada, o limite é de 120 dias. Para empregados domésticos, cai para 90 dias O post Seguro-desemprego: prazos diferentes para pedir o benefício apareceu primeiro em…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-14T20:03:50+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
   {
    "titulo": "Split payment: empresas terão de rever recebimentos e capital de giro",
    "link": "https://jornalcontabil.com.br/noticia/split-payment-empresas-terao-de-rever-recebimentos-e-capital-de-giro/",
@@ -122,29 +131,65 @@
    "principal": true
   },
   {
-   "titulo": "Reforma Tributária: unificadas regras de 18 documentos fiscais em nova norma",
-   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-unificadas-regras-de-18-documentos-fiscais-em-nova-norma/",
-   "resumo": "Ato conjunto organiza procedimentos para emissão de notas e outros documentos eletrônicos e prevê prazo maior para ajustes em alguns sistemas O post Reforma Tributária: unificadas regras de 18…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-14T17:23:28+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "STJ afasta créditos de PIS/Cofins sobre insumos com alíquota zero",
-   "link": "https://www.contabeis.com.br/noticias/81782/stj-afasta-creditos-de-pis-cofins-sobre-insumos-com-aliquota-zero/",
-   "resumo": "Primeira Seção decidiu que empresas não podem aproveitar créditos sobre insumos adquiridos sem incidência das contribuições, mesmo com saída tributada. Leia mais em…",
+   "titulo": "Empresas enfrentam R$ 550 bi em dívidas até 2028",
+   "link": "https://www.contabeis.com.br/noticias/81791/empresas-enfrentam-r-550-bi-em-dividas-ate-2028/",
+   "resumo": "Juros elevados e crédito seletivo dificultam o refinanciamento das empresas brasileiras. Leia mais em https://www.contabeis.com.br/noticias/81791/empresas-enfrentam-r-550-bi-em-dividas-ate-2028/",
    "fonte": "Contábeis",
-   "data": "2026-12-14T16:30:01-03:00",
-   "categoria": "Tributário",
+   "data": "2026-12-14T17:30:02-03:00",
+   "categoria": "Contabilidade",
    "principal": true
   },
   {
-   "titulo": "Partidos vão ao STF contra critério que fez PSOL-Rede cumprir cláusula de desempenho",
-   "link": "https://www.jota.info/stf/do-supremo/partidos-vao-ao-stf-contra-criterio-que-fez-psol-rede-cumprir-clausula-de-desempenho",
-   "resumo": "Decisão do TSE aplicou entendimento da ABNT e reconheceu 1,5% de votos válidos pela agremiação",
+   "titulo": "BNDES tem dificuldade para pagar dividendos esperados pela União",
+   "link": "https://www.jota.info/tributos-e-empresas/mercado/bndes-tem-dificuldade-para-pagar-dividendos-esperados-pela-uniao",
+   "resumo": "Valor aprovado até agora fica R$ 9,2 bilhões abaixo do esperado pelo governo; banco avalia alternativas",
    "fonte": "JOTA Tributos",
-   "data": "2026-12-14T19:32:27+00:00",
+   "data": "2026-12-14T20:32:20+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Tarcísio diz que 'dará as mãos' para o governo federal para combater o crime organizado",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/14/tarcisio-diz-que-dara-as-maos-para-o-governo-federal-para-combater-o-crime-organizado.ghtml",
+   "resumo": "Tarcísio de Freitas participa da primeira edição do Caminhos de São Paulo, evento promovido pelo Valor, O Globo e CBN, na capital paulista Reprodução O governador reeleito de São Paulo, Tarcísio de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T20:19:22+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "CEO da Primi defende rastreabilidade como política de Estado",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/14/ceo-da-primi-defende-rastreabilidade-como-politica-de-estado-1.ghtml",
+   "resumo": "O seminário \"Propriedade Intelectual e Comércio Exterior - O Papel do Diretório Nacional de Combate à Falsificação de Marcas\", realizado em 12 de novembro na sede da Federação das Indústrias de São…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T20:12:49+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Lula 4 corre risco de se tornar Dilma 2 com aproximação ao mercado e povo distante",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/democracia-em-transe/lula-4-corre-risco-de-se-tornar-dilma-2-com-aproximacao-ao-mercado-e-povo-distante",
+   "resumo": "Pacote fiscal revela possível estelionato eleitoral e começo de ambiente de conflagração social",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-14T19:52:22+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Comissão do Orçamento calcula ganho menor com o Plano Moretti 2",
+   "link": "https://www.jota.info/legislativo/comissao-do-orcamento-calcula-ganho-menor-com-o-plano-moretti-2",
+   "resumo": "Projeção de R$ 15,1 bilhões para 2027 fica abaixo do valor estimado pelo governo, de R$ 18 bilhões",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-14T19:48:47+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Líder mundial na luta pelos direitos indígenas, cacique Raoni morre aos 94 anos",
+   "link": "https://www.jota.info/justica/lider-mundial-na-luta-pelos-direitos-indigenas-cacique-raoni-morre-aos-94-anos",
+   "resumo": "Raoni morreu nesta segunda-feira (14/12), devido a um câncer no sistema digestivo, menos de um mês após a demarcação da terra em que nasceu",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-14T19:46:16+00:00",
    "categoria": "Contabilidade",
    "principal": false
   },
@@ -158,18 +203,9 @@
    "principal": false
   },
   {
-   "titulo": "No G20, Lula alerta para bolha no mercado de IA e critica unilateralismo",
-   "link": "https://www.jota.info/internacional/no-g20-lula-alerta-para-bolha-no-mercado-de-ia-e-critica-unilateralismo",
-   "resumo": "Presidente não poupou críticas aos EUA e ao próprio G20 sob o comando da administração de Donald Trump",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-14T18:36:09+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Comissão do Orçamento aprova relatório que eleva em R$ 15,1 bi previsão da arrecadação em 2027",
    "link": "https://valor.globo.com/politica/noticia/2026/12/14/comissao-do-orcamento-aprova-relatorio-que-eleva-em-r-151-bi-previsao-da-arrecadacao-em-2027.ghtml",
-   "resumo": "A Comissão Mista do Orçamento (CMO) aprovou nesta segunda-feira (14) parecer do relator, deputado Neto Carletto (Avante-BA), que eleva em R$ 15,1 bilhões a previsão de arredacação bruta da União no…",
+   "resumo": "A Comissão Mista do Orçamento (CMO) aprovou nesta segunda-feira (14) parecer do relator, deputado Neto Carletto (Avante-BA), que eleva em R$ 15,1 bilhões a previsão de arrecadação bruta da União no…",
    "fonte": "Valor Econômico",
    "data": "2026-12-14T18:27:23+00:00",
    "categoria": "Tributário",
@@ -185,21 +221,30 @@
    "principal": false
   },
   {
-   "titulo": "Ebook analisa políticas públicas e investimento estratégico no SUS",
-   "link": "https://www.jota.info/coberturas-especiais/ebook-analisa-politicas-publicas-e-investimento-estrategico-no-sus",
-   "resumo": "Publicação detalha desafios de financiamento, imunização e oncologia até 2030",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-14T18:07:36+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Ibovespa acelera baixa e dólar sobe com desconfiança fiscal e exterior; juros futuros caem",
    "link": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml",
    "resumo": "Ibovespa acelera baixa e dólar sobe com desconfiança fiscal e exterior; juros futuros caem No exterior, bolsas de Nova York viram para o negativo após tentativa de recuperação de ações de tecnologia…",
    "fonte": "Valor Econômico",
    "data": "2026-12-14T17:27:35+00:00",
    "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Reforma Tributária: unificadas regras de 18 documentos fiscais em nova norma",
+   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-unificadas-regras-de-18-documentos-fiscais-em-nova-norma/",
+   "resumo": "Ato conjunto organiza procedimentos para emissão de notas e outros documentos eletrônicos e prevê prazo maior para ajustes em alguns sistemas O post Reforma Tributária: unificadas regras de 18…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-14T17:23:28+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi",
+   "resumo": "A Comissão Mista de Orçamento (CMO) aprovou nesta segunda-feira (14) uma atualização na previsão de receitas do Orçamento de 2027, com acréscimo de R$ 15,1 bilhões na arrecadação. O aumento considera…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-14T17:18:00-03:00",
+   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -212,6 +257,15 @@
    "principal": false
   },
   {
+   "titulo": "Carf mantém cobrança de IRPF sobre valores do exterior",
+   "link": "https://www.contabeis.com.br/noticias/81781/carf-mantem-cobranca-de-irpf-sobre-valores-do-exterior/",
+   "resumo": "Decisão envolve devolução de capital entre empresas em paraísos fiscais e cobrança de carnê-leão. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T17:15:03-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
    "titulo": "Conselhão faz balanço de 2026 e debate prioridades para 2027",
    "link": "https://cfc.org.br/noticias/conselhao-faz-balanco-de-2026-e-debate-prioridades-para-2027/",
    "resumo": "A apresentação dos resultados de 2026, a definição de prioridades para 2027 e o debate sobre os desafios institucionais dos conselhos profissionais marcaram a 132ª Reunião Ordinária do Fórum dos…",
@@ -219,6 +273,24 @@
    "data": "2026-12-14T17:14:21+00:00",
    "categoria": "Contabilidade",
    "principal": false
+  },
+  {
+   "titulo": "IPCA sobe 0,36% em novembro com pressão dos alimentos",
+   "link": "https://www.contabeis.com.br/noticias/81785/ipca-sobe-0-36-em-novembro-com-pressao-dos-alimentos/",
+   "resumo": "Inflação oficial acelerou no mês e acumulou 4,82% em 12 meses. Tomate, carnes e cebola estão entre as principais altas. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T17:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Exame CFC 2026.3: veja datas dos recursos e notas",
+   "link": "https://www.contabeis.com.br/noticias/81780/exame-cfc-2026-3-veja-datas-dos-recursos-e-notas/",
+   "resumo": "Confira o cronograma do Exame CFC 2026.3 com prazos para recursos contra o gabarito e resultado. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T16:45:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Cármen e Moraes acompanham Dino e votam para manter fim da escala 6x1",
@@ -230,13 +302,13 @@
    "principal": false
   },
   {
-   "titulo": "Definição sobre denúncia contra envolvidos nas fraudes do Banco Master fica para 2027",
-   "link": "https://www.jota.info/stf/do-supremo/definicao-sobre-denuncia-contra-envolvidos-nas-fraudes-do-banco-master-fica-para-2027",
-   "resumo": "PGR estuda se eventual denúncia será feita de forma conjunta ou fracionada",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-14T16:26:27+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
+   "titulo": "STJ afasta créditos de PIS/Cofins sobre insumos com alíquota zero",
+   "link": "https://www.contabeis.com.br/noticias/81782/stj-afasta-creditos-de-pis-cofins-sobre-insumos-com-aliquota-zero/",
+   "resumo": "Primeira Seção decidiu que empresas não podem aproveitar créditos sobre insumos adquiridos sem incidência das contribuições, mesmo com saída tributada. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T16:30:01-03:00",
+   "categoria": "Tributário",
+   "principal": true
   },
   {
    "titulo": "A aposta da mesa do Itaú nos juros de médio prazo",
@@ -311,15 +383,6 @@
    "principal": true
   },
   {
-   "titulo": "Receita exclui recursos culturais da receita bruta do Simples",
-   "link": "https://www.contabeis.com.br/noticias/81776/receita-exclui-recursos-culturais-da-receita-bruta-do-simples/",
-   "resumo": "Solução de Consulta Cosit 231/2026 retira valores de projetos culturais da base do Simples, desde que atendam a condições específicas. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-14T15:15:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
    "titulo": "Joaquim Bezerra é reeleito por aclamação para a coordenação do Fórum dos Conselhos Federais de Profissões Regulamentadas",
    "link": "https://cfc.org.br/noticias/joaquim-bezerra-e-reeleito-por-aclamacao-para-a-coordenacao-do-forum-dos-conselhos-federais-de-profissoes-regulamentadas/",
    "resumo": "O presidente do Conselho Federal de Contabilidade (CFC), Joaquim Bezerra, foi reeleito, por aclamação, para a coordenação do Fórum dos Conselhos Federais de Profissões Regulamentadas, conhecido como…",
@@ -347,24 +410,6 @@
    "principal": false
   },
   {
-   "titulo": "EFD ICMS IPI: PVA 6.2.1 corrige falhas",
-   "link": "https://www.contabeis.com.br/noticias/81771/efd-icms-ipi-pva-6-2-1-corrige-falhas/",
-   "resumo": "A Receita Federal disponibilizou o PVA 6.2.1 da EFD ICMS IPI, com correções na validação do IND_BENEFICIO e na visualização da NFGás. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-14T15:00:02-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "INPC acumula 4,89% em 12 meses e influencia reajustes salariais",
-   "link": "https://www.contabeis.com.br/noticias/81774/inpc-acumula-4-89-em-12-meses-e-influencia-reajustes-salariais/",
-   "resumo": "Índice subiu 0,41% em novembro, pressionado pelos alimentos. Resultado serve de referência para negociações salariais e atualização de benefícios. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-14T14:45:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
    "titulo": "Mercado prevê déficit primário de R$ 52,79 bilhões em 2026, segundo Prisma Fiscal",
    "link": "https://valor.globo.com/brasil/noticia/2026/12/14/mercado-preve-deficit-primario-de-r-5279-bilhoes-em-2026-segundo-prisma-fiscal.ghtml",
    "resumo": "O mercado financeiro diminuiu as projeções para os déficits primários do governo federal de 2026 e 2027. Reduziu em R$ 578,5 milhões a sua estimativa para o saldo negativo deste ano, de R$ 53,37…",
@@ -389,15 +434,6 @@
    "fonte": "Contábeis",
    "data": "2026-12-14T14:30:02-03:00",
    "categoria": "Legalização",
-   "principal": true
-  },
-  {
-   "titulo": "eSocial: atualizações da versão S-1.3 entram em produção",
-   "link": "https://www.contabeis.com.br/noticias/81770/esocial-atualizacoes-da-versao-s-1-3-entram-em-producao/",
-   "resumo": "eSocial recebe atualizações da versão S-1.3, com mudanças em salário-paternidade, licença-paternidade, eventos trabalhistas e validações. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-14T14:15:02-03:00",
-   "categoria": "Trabalhista",
    "principal": true
   },
   {
@@ -428,15 +464,6 @@
    "principal": false
   },
   {
-   "titulo": "Aposentados podem ganhar isenção maior do IR a partir dos 70 anos",
-   "link": "https://jornalcontabil.com.br/noticia/aposentados-podem-ganhar-isencao-maior-do-ir-a-partir-dos-70-anos/",
-   "resumo": "Projeto aprovado na Câmara prevê aumento progressivo do limite de isenção conforme a idade O post Aposentados podem ganhar isenção maior do IR a partir dos 70 anos apareceu primeiro em Jornal…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-14T12:24:37+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
    "titulo": "NFC-e: quando informar CPF, CNPJ e endereço",
    "link": "https://www.contabeis.com.br/noticias/81769/nfc-e-quando-informar-cpf-cnpj-e-endereco/",
    "resumo": "Nova regra da NFC-e define quando informar CPF ou CNPJ do adquirente e o endereço do destinatário nas operações com IBS e CBS . Veja os casos. Leia mais em…",
@@ -453,15 +480,6 @@
    "data": "2026-12-14T10:45:01-03:00",
    "categoria": "Simples Nacional",
    "principal": true
-  },
-  {
-   "titulo": "Saiba como escolher brinquedos seguros para as crianças neste Natal",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
-   "resumo": "Pais e responsáveis devem redobrar os cuidados na escolha de brinquedos para as crianças com a proximidade do Natal. Produtos sem certificação ou inadequados à idade podem causar acidentes, como…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-13T09:40:00-03:00",
-   "categoria": "Trabalhista",
-   "principal": false
   },
   {
    "titulo": "Pix MEI 5 mil reais: veja quem terá direito e quando começam os pagamentos",
@@ -573,7 +591,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-14T19:42:57.409839+00:00",
+  "atualizado": "2026-12-14T20:35:54.236260+00:00",
   "meses": [
    {
     "ano": 2026,
