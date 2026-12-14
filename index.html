@@ -631,6 +631,7 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
       <div class="field"><label for="dTipo">Atividade</label>
         <select id="dTipo" onchange="calcDas()"><option value="c">Comércio ou indústria</option><option value="s" selected>Serviços</option><option value="cs">Comércio e serviços</option><option value="tc">MEI caminhoneiro</option></select></div>
       <div id="dasOut" style="margin-top:14px"></div>
+      <a class="btn btn-primary" style="margin-top:14px" href="https://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/pgmei.app/Identificacao" target="_blank" rel="noopener">Emitir o DAS-MEI no PGMEI ↗</a>
       <h3 style="margin:26px 0 4px" id="meiOcup">Ocupações permitidas ao MEI</h3>
       <p class="hint" style="margin-bottom:12px">Lista oficial completa: Anexo XI da Resolução CGSN 140/2018, com a redação da Resolução CGSN 182/2025.</p>
       <input id="meiQ" placeholder="Buscar ocupação ou CNAE (ex.: confeiteiro, 9602)" oninput="renderMeiList()" aria-label="Buscar ocupação MEI">
@@ -938,7 +939,9 @@ const LINKS = [
     ["Nota Carioca","notacarioca.rio.gov.br","NFS-e do município do Rio"],
     ["SPED","www.gov.br/receitafederal/pt-br/centrais-de-conteudo/download/sped","Programas da EFD, ECD e ECF"],
     ["Regularize (PGFN)","www.regularize.pgfn.gov.br","Dívida ativa e negociação"],
-    ["Emissor de NF-e gratuito (Sebrae)","sebrae.com.br/subsites/emissor-nf-e","Nota fiscal eletrônica para pequenos negócios"]]},
+    ["Emissor de NF-e gratuito (Sebrae)","sebrae.com.br/subsites/emissor-nf-e","Nota fiscal eletrônica para pequenos negócios"],
+    ["Emitir DAS-MEI (PGMEI)","www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/pgmei.app/Identificacao","Guia mensal do MEI, só com o CNPJ"],
+    ["Declaração anual do MEI (DASN-SIMEI)","www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/dasnsimei.app/Identificacao","Entrega até 31 de maio"]]},
   {g:"Trabalhista e previdenciário",i:"👥",l:[
     ["eSocial","gov.br/esocial/pt-br","Eventos de folha"],
     ["FGTS Digital","fgtsdigital.sistema.gov.br","Guias de FGTS"],
@@ -1564,7 +1567,7 @@ function renderCats(){
   $("catStrip").innerHTML=CATS.map(k=>`<a class="cat-btn" href="#noticias" data-cat="${k.n}"><i style="background:${k.c}"></i>${k.n}</a>`).join("");
   $("mmCats").innerHTML=CATS.map(k=>`<a href="#noticias" data-cat="${k.n}">${k.n}</a>`).join("");
   $("footCats").innerHTML=CATS.map(k=>`<a href="#noticias" data-cat="${k.n}">${k.n}</a>`).join("<br>");
-  $("quickLinks").innerHTML=[LINKS[0].l[0],LINKS[0].l[2],LINKS[0].l[3],LINKS[1].l[2],LINKS[1].l[4]].map(l=>`<li><a href="https://${l[1]}" target="_blank" rel="noopener"><b style="font-weight:600">${l[0]}</b><span>↗</span></a></li>`).join("");
+  $("quickLinks").innerHTML=[LINKS[1].l.find(l=>l[0].startsWith("Emitir DAS-MEI")),LINKS[0].l[0],LINKS[0].l[2],LINKS[0].l[3],LINKS[1].l[2],LINKS[1].l[4]].map(l=>`<li><a href="https://${l[1]}" target="_blank" rel="noopener"><b style="font-weight:600">${l[0]}</b><span>↗</span></a></li>`).join("");
 }
 document.addEventListener("click",e=>{
   const a=e.target.closest("[data-cat]"); if(a){newsCat=a.dataset.cat; renderNews(); if(location.hash==="#noticias") route();}
