@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T14:12:25.907165+00:00",
+ "atualizado": "2026-12-14T14:37:53.318857+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -69,17 +69,17 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 26,
+   "no_tema": 29,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 12
+   "publicadas": 13
   }
  },
  "categorias": {
   "MEI": 4,
   "Contabilidade": 14,
-  "Trabalhista": 10,
+  "Reforma Tributária": 4,
+  "Trabalhista": 12,
   "Simples Nacional": 4,
-  "Reforma Tributária": 5,
   "Economia": 5,
   "Tributário": 10,
   "Legalização": 4
@@ -104,6 +104,24 @@
    "principal": true
   },
   {
+   "titulo": "EC 143 mantém créditos de PIS/Cofins para compensar CBS",
+   "link": "https://www.contabeis.com.br/noticias/81765/ec-143-mantem-creditos-de-pis-cofins-para-compensar-cbs/",
+   "resumo": "Foto: Alan Martins / Unsplash · Licença Unsplash Emenda Constitucional 143 preserva compensação de créditos antigos com a CBS , mas prevê restrição a outras compensações cruzadas se houver gatilho…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T11:30:02-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "STF julga regras da nova jornada 5x2",
+   "link": "https://www.contabeis.com.br/noticias/81763/stf-julga-regras-da-nova-jornada-5x2/",
+   "resumo": "Supremo analisa prazos, folgas, horas extras e acordos coletivos na transição da escala 6x1 para 5x2. Leia mais em https://www.contabeis.com.br/noticias/81763/stf-julga-regras-da-nova-jornada-5x2/",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T11:15:02-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
    "titulo": "Segunda parcela do 13º deve ser paga até sexta (18)",
    "link": "https://www.contabeis.com.br/noticias/81760/segunda-parcela-do-13o-deve-ser-paga-ate-sexta-18/",
    "resumo": "Segunda parcela do 13º salário deve ser paga até sexta-feira (18). Veja quem recebe, como calcular o valor e quais descontos entram no pagamento. Leia mais em…",
@@ -122,22 +140,58 @@
    "principal": true
   },
   {
-   "titulo": "Décimo quarto salário do INSS: o que é verdade o que ainda é promessa?",
-   "link": "https://www.contabeis.com.br/noticias/81766/decimo-quarto-salario-do-inss-o-que-e-verdade-o-que-ainda-e-promessa/",
-   "resumo": "Foto: Sasun Bughdaryan / Unsplash · Licença Unsplash Entenda o que prevê a proposta do 14º salário do INSS , qual é sua situação atual e por que o pagamento extra não está garantido. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-14T10:30:23-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
+   "titulo": "Ibovespa acelera baixa, dólar sobe e juros futuros avançam com desconfiança fiscal e exterior",
+   "link": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml",
+   "resumo": "Ibovespa acelera baixa, dólar sobe e juros futuros avançam com desconfiança fiscal e exterior No exterior, ações de tecnologia se recuperam e petróleo opera com alta Dólar volta a atingir máxima de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T14:34:28+00:00",
+   "categoria": "Economia",
+   "principal": false
   },
   {
-   "titulo": "Créditos de PIS/Cofins poderão quitar CBS em 2027",
-   "link": "https://www.contabeis.com.br/noticias/81758/creditos-de-pis-cofins-poderao-quitar-cbs-em-2027/",
-   "resumo": "Receita cria pedido para empresas usarem créditos remanescentes de PIS / Cofins na compensação da CBS em 2027. Veja requisitos, prazo e procedimento. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-14T10:15:02-03:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
+   "titulo": "Segunda parcela do décimo terceiro terá descontos; entenda cálculo em 2026",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/14/segunda-parcela-do-decimo-terceiro-tera-descontos-entenda-calculo.ghtml",
+   "resumo": "A segunda parcela do décimo terceiro será paga até a próxima sexta-feira (18). Diferente do primeiro pagamento, os brasileiros devem receber um valor menor devido aos descontos de Imposto de Renda…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T14:33:38+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Quanto dinheiro você perde por não saber se comunicar?",
+   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/14/quanto-dinheiro-voce-perde-por-nao-saber-se-comunicar-1.ghtml",
+   "resumo": "Quantas oportunidades você já perdeu por medo de falar? Quantas noites de sono uma apresentação importante já lhe custou? Quanto dinheiro deixou de ganhar por não conseguir comunicar o valor do seu…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T14:32:05+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Mendonça suspende julgamento sobre delegados da PF em gabinetes de ministros do STF; placar está em 5x1",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/14/mendonca-suspende-analise-sobre-veto-a-delegados-da-pf-em-gabinetes-de-ministros-do-stf-placar-esta-em-5x1.ghtml",
+   "resumo": "O ministro do Supremo Tribunal Federal (STF) André Mendonça suspendeu nesta segunda-feira (14) a sessão administrativa virtual que analisava a proposta de alteração do regimento interno da Corte para…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T14:28:20+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Maioria das empresas prevê alta no investimento em automação com o fim da escala 6x1, aponta pesquisa do BC",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/14/maioria-das-empresas-preve-alta-no-investimento-em-automacao-com-o-fim-da-escala-6x1-aponta-pesquisa-do-bc.ghtml",
+   "resumo": "Levantamento feito pelo Banco Central (BC) com instituições não financeiras mostrou que seis em cada dez empresários disseram que o fim da jornada de trabalho 6x1 provocará o aumento do investimento…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T14:27:02+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Governo de Macron sobrevive a mais quatro votos de confiança por causa do orçamento",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/14/governo-de-macron-sobrevive-a-mais-quatro-votos-de-confiana-por-causa-do-oramento.ghtml",
+   "resumo": "O governo da França sobreviveu nesta segunda-feira (14) a mais quatro votos de confiança apresentados por adversários de esquerda em protesto contra o uso de poderes constitucionais especiais pelo…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T14:17:35+00:00",
+   "categoria": "Economia",
+   "principal": false
   },
   {
    "titulo": "Comércio, guerras e IA: Veja o que esperar da cúpula do G20 nos EUA",
@@ -167,15 +221,6 @@
    "principal": false
   },
   {
-   "titulo": "Ibovespa abre em baixa, dólar sobe e juros futuros avançam com desconfiança fiscal e exterior",
-   "link": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml",
-   "resumo": "Ibovespa abre em baixa, dólar sobe e juros futuros avançam com desconfiança fiscal e exterior No exterior, ações de tecnologia se recuperam e petróleo opera com alta Manhã no mercado: Investidores…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T13:34:54+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "Faturamento real de PMEs no último trimestre de 2026 caminha para retração, aponta índice Omie",
    "link": "https://valor.globo.com/empresas/media-e-mais/noticia/2026/12/14/faturamento-real-de-pmes-no-ultimo-trimestre-de-2026-caminha-para-retracao-aponta-indice-omie.ghtml",
    "resumo": "O Índice Omie de Desempenho Econômico das PMEs (IODE-PMEs) registrou uma queda de 1,7% na movimentação financeira real das pequenas e médias empresas brasileiras em novembro de 2026, em comparação…",
@@ -200,24 +245,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-14T13:24:03+00:00",
    "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Sicredi amplia apoio à economia verde e supera R$ 100 bilhões em crédito sustentável",
-   "link": "https://valor.globo.com/conteudo-de-marca/sicredi/noticia/2026/12/14/sicredi-amplia-apoio-a-economia-verde-e-supera-r-100-bilhoes-em-credito-sustentavel.ghtml",
-   "resumo": "Em diferentes regiões do país, o acesso ao crédito tem apoiado pequenos empreendedores a expandir seus negócios, mulheres a impulsionar seus empreendimentos e produtores rurais a investir em práticas…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T13:19:16+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Base une mensagens e pedidos no atendimento do e-commerce",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/14/base-une-mensagens-e-pedidos-no-atendimento-do-ecommerce-1.ghtml",
-   "resumo": "A Base, plataforma de integração, automação e gestão para e-commerce usada por mais de 30 mil empresas, reúne mensagens de diferentes canais e dados dos pedidos em um único ambiente por meio da…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T13:01:02+00:00",
-   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -266,24 +293,6 @@
    "principal": false
   },
   {
-   "titulo": "Manhã no mercado: Investidores buscam sinais sobre cortes da Selic em semana de decisões de juros no exterior",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/14/manha-no-mercado-investidores-buscam-sinais-sobre-cortes-da-selic-em-semana-de-decisoes-de-juros-no-exterior.ghtml",
-   "resumo": "Em um momento de piora das perspectivas para a inflação global, os investidores aguardam uma série de decisões de juros nesta semana, com destaque para as reuniões dos bancos centrais da zona do…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T11:23:12+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Agenda do dia: Boletim Focus é destaque",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/14/agenda-do-dia-boletim-focus-e-destaque.ghtml",
-   "resumo": "Os investidores devem acompanhar a divulgação do Boletim Focus, após o Comitê de Política Monetária (Copom) manter a Selic em 13,75% na semana passada. Veja os destaques desta segunda-feira: FGV…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T10:48:39+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
    "titulo": "Japão aprova corte de imposto sobre alimentos de 8% para 1%; custo pesa no orçamento",
    "link": "https://valor.globo.com/mundo/noticia/2026/12/14/japo-aprova-corte-de-imposto-sobre-alimentos-de-8-pontos-percentuais-para-1-custo-pesa-no-oramento.ghtml",
    "resumo": "A Câmara Alta do Japão aprovou nesta segunda-feira (14) a principal política econômica da primeira-ministra Sanae Takaichi: reduzir de 8% para 1% o imposto sobre o consumo de alimentos e bebidas não…",
@@ -291,6 +300,24 @@
    "data": "2026-12-14T10:46:22+00:00",
    "categoria": "Tributário",
    "principal": false
+  },
+  {
+   "titulo": "Décimo quarto salário do INSS: o que é verdade o que ainda é promessa?",
+   "link": "https://www.contabeis.com.br/noticias/81766/decimo-quarto-salario-do-inss-o-que-e-verdade-o-que-ainda-e-promessa/",
+   "resumo": "Foto: Sasun Bughdaryan / Unsplash · Licença Unsplash Entenda o que prevê a proposta do 14º salário do INSS , qual é sua situação atual e por que o pagamento extra não está garantido. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T10:30:23-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "Créditos de PIS/Cofins poderão quitar CBS em 2027",
+   "link": "https://www.contabeis.com.br/noticias/81758/creditos-de-pis-cofins-poderao-quitar-cbs-em-2027/",
+   "resumo": "Receita cria pedido para empresas usarem créditos remanescentes de PIS / Cofins na compensação da CBS em 2027. Veja requisitos, prazo e procedimento. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T10:15:02-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
   },
   {
    "titulo": "Salário mínimo 2027 será de R$ 1.743",
@@ -334,24 +361,6 @@
    "resumo": "Receita libera APIs da CBS para emitir DARF e consultar débitos, créditos, pagamentos e recolhimentos. Veja os serviços disponíveis para testes. Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-14T09:15:01-03:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "Receita desativa Ambiente Beta da CBS a partir de hoje (14)",
-   "link": "https://www.contabeis.com.br/noticias/81755/receita-desativa-ambiente-beta-da-cbs-a-partir-de-hoje-14/",
-   "resumo": "Foto: Vitaly Gariev / Unsplash · Licença Unsplash A Receita Federal desativa o Ambiente Beta da CBS a partir desta segunda-feira (14) para preparar os sistemas da Reforma Tributária para 2027. Leia…",
-   "fonte": "Contábeis",
-   "data": "2026-12-14T09:00:01-03:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "A Receita vai calcular a CBS da sua empresa",
-   "link": "https://www.contabeis.com.br/noticias/81697/a-receita-vai-calcular-a-cbs-da-sua-empresa/",
-   "resumo": "Veja como baixar a apuração da CBS em Excel, conferir dados com o ERP e identificar divergências antes do prazo de ajuste. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-14T08:30:01-03:00",
    "categoria": "Reforma Tributária",
    "principal": true
   },
@@ -591,7 +600,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-14T14:12:44.545309+00:00",
+  "atualizado": "2026-12-14T14:38:12.349193+00:00",
   "meses": [
    {
     "ano": 2026,
