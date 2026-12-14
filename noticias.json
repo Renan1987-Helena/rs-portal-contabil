@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T23:55:38.050984+00:00",
+ "atualizado": "2026-12-14T10:16:11.910299+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 4
+   "publicadas": 9
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -65,22 +65,22 @@
    "lidas": 10,
    "no_tema": 7,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
-   "publicadas": 6
+   "publicadas": 4
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 22,
+   "no_tema": 12,
    "origem": "https://pox.globo.com/rss/valor/",
    "publicadas": 10
   }
  },
  "categorias": {
-  "Contabilidade": 13,
-  "Trabalhista": 9,
+  "Contabilidade": 15,
+  "Trabalhista": 10,
   "MEI": 4,
-  "Tributário": 9,
+  "Tributário": 10,
+  "Economia": 5,
   "Reforma Tributária": 7,
-  "Economia": 6,
   "Legalização": 4,
   "Simples Nacional": 4
  },
@@ -140,20 +140,155 @@
    "principal": true
   },
   {
+   "titulo": "Carf mantém cobrança bilionária de CSLL por estornos de superveniências de forma unânime",
+   "link": "https://www.jota.info/tributos/carf-mantem-cobranca-bilionaria-de-csll-por-estornos-de-superveniencias-de-forma-unanime",
+   "resumo": "Itaú não incluiu valores referentes a contratos de arrendamento mercantil na base de cálculo da contribuição",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-14T09:47:46+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Óculos inteligentes reduzem em 40% o tempo de inspeção em obras da Andrade Gutierrez",
+   "link": "https://valor.globo.com/inovacao/noticia/2026/12/14/oculos-inteligentes-reduzem-em-40percent-o-tempo-de-inspecao-em-obras-da-andrade-gutierrez.ghtml",
+   "resumo": "A tecnologia tem ampliado as possibilidades de acompanhamento e fiscalização de obras, visando aumentar a produtividade e a segurança e reduzir custos e erros. A Andrade Gutierrez, empresa brasileira…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T09:00:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Quem ocupa os espaços da inovação pública?",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/advogadas-publicas-em-debate/quem-ocupa-os-espacos-da-inovacao-publica",
+   "resumo": "Rede da AGU identifica, conecta e dá visibilidade a mulheres especialistas, com critérios objetivos e segurança jurídica",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-14T08:30:50+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Cide-Digital: um retrocesso na política tributária brasileira?",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/cide-digital-um-retrocesso-na-politica-tributaria-brasileira",
+   "resumo": "Nova contribuição tributa receita bruta, ignora prejuízo das empresas e abre brecha para retaliação dos EUA",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-14T08:20:58+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Saúde digital e regionalização: caminhos para reduzir desigualdades no SUS do RS",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/techsus/saude-digital-e-regionalizacao-caminhos-para-reduzir-desigualdades-no-sus-do-rs",
+   "resumo": "Dados mostram telessaúde presente, porém dispersa, nos municípios gaúchos",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-14T08:15:12+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Reforma tributária: menos pressa, mais sensatez",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/reforma-tributaria-menos-pressa-mais-sensatez",
+   "resumo": "A poucos dias da cobrança da CBS, alíquota indefinida expõe correria do governo e risco à segurança jurídica",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-14T08:10:43+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Redata: um avanço para a infraestrutura digital e os próximos desafios",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/redata-um-avanco-para-a-infraestrutura-digital-e-os-proximos-desafios",
+   "resumo": "Regulamentação, ICMS e tarifas de importação são as próximas etapas para destravar o potencial do regime",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-14T08:00:34+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "A fragmentação regulatória do ESG e os labirintos",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/praticas-esg/a-fragmentacao-regulatoria-do-esg-e-os-labirintos",
+   "resumo": "Como EUA, União Europeia e Brasil seguem caminhos regulatórios distintos",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-14T08:00:29+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Receita ainda avalia alcance de compensação tributária",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/14/receita-ainda-avalia-alcance-de-compensacao-tributaria.ghtml",
+   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T08:00:01+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Entrada em vigor da CBS deflagra ‘guerra comercial’ entre empresas",
+   "link": "https://valor.globo.com/impresso/noticia/2026/12/14/entrada-em-vigor-da-cbs-deflagra-guerra-comercial-entre-empresas.ghtml",
+   "resumo": "A definição da alíquota da Contribuição Social sobre Bens e Serviços (CBS) em 10,5% acelerou a corrida das empresas para reavaliar contratos, ajustar cláusulas com fornecedores e calcular o preço…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T08:00:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Parecer da PGFN exclui IBS e CBS do cálculo do IPI",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/14/parecer-da-pgfn-exclui-ibs-e-cbs-do-calculo-do-ipi.ghtml",
+   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T08:00:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Dino antecipa voto e rejeita adiar fim da escala 6x1",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/14/dino-antecipa-voto-e-rejeita-adiar-fim-da-escala-6x1.ghtml",
+   "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), antecipou ontem (13) seu voto nas ações que questionam a implementação da escala 5x2 e se manifestou contra o adiamento da entrada em vigor…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T08:00:00+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Investigação na Anvisa esquenta debate sobre canetas ‘manipuladas’",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/14/investigacao-na-anvisa-esquenta-debate-sobre-canetas-manipuladas.ghtml",
+   "resumo": "Luciana Takara, diretora de política regulatória na Interfarma: \"Investigação faz com que a agência precise votar\" Gabriel Reis/Valor A investigação aberta contra um diretor da Anvisa, a agência…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T08:00:00+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Saldo da votação do ajuste aumenta pressão sobre Trabuco",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/14/saldo-da-votacao-do-ajuste-aumenta-pressao-sobre-trabuco.ghtml",
+   "resumo": "A “desidratação” que o pacote de ajuste fiscal sofreu esta semana no Congresso Nacional mostra que nem o Legislativo, nem o Executivo querem adotar as medidas que o mercado considera essenciais para…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T08:00:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Congresso se concentra para aprovação de orçamento 2027",
+   "link": "https://valor.globo.com/impresso/noticia/2026/12/14/congresso-se-concentra-para-aprovacao-de-orcamento-2027.ghtml",
+   "resumo": "Após aprovar o pacote de ajuste fiscal do governo, composto de uma proposta de emenda à Constituição (PEC) que visa a reduzir despesas e um projeto de lei destinado ao aumento de receitas, o…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T08:00:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Escala 5x2 pode entrar em vigor nesta semana se STF rejeitar pedido da PGR; veja o que muda",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/14/escala-5x2-pode-entrar-em-vigor-nesta-semana-se-stf-rejeitar-pedido-da-pgr-veja-o-que-muda.ghtml",
+   "resumo": "A primeira etapa da transição para escala 5x2 pode começar a valer nesta semana, caso o Supremo Tribunal Federal (STF) rejeite o pedido da Procuradoria-Geral da República (PGR) para adiar a…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T03:00:00+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
    "titulo": "Dino vota para que implementação da 5×2 comece em 16 de dezembro",
    "link": "https://www.jota.info/stf/do-supremo/dino-vota-para-que-implementacao-da-5x2-comece-em-16-de-dezembro",
    "resumo": "As empresas podem dividir as horas em cinco dias (jornada diária de 8h24) sem necessidade de convenção coletiva",
    "fonte": "JOTA Tributos",
    "data": "2026-12-13T21:28:21+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Dino se antecipa a julgamento no STF e vota para não adiar o fim da escala 6x1",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/13/dino-se-antecipa-a-julgamento-no-stf-e-vota-para-nao-adiar-o-fim-da-escala-6x1.ghtml",
-   "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF) antecipou neste domingo (13) seu voto nas ações que questionam a implementação da escala 5x2 e se manifestou contra o adiamento da…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-13T20:55:08+00:00",
    "categoria": "Trabalhista",
    "principal": false
   },
@@ -176,93 +311,12 @@
    "principal": false
   },
   {
-   "titulo": "STJ nega crédito de PIS/Cofins por insumos comprados com alíquota zero",
-   "link": "https://www.jota.info/tributos/stj-nega-credito-de-pis-cofins-por-insumos-comprados-com-aliquota-zero",
-   "resumo": "Venceu a maioria, conduzida pelo voto de Paulo Sérgio Domingues, que entendeu que não há previsão legal para o creditamento",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-13T10:20:40+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Saiba como escolher brinquedos seguros para as crianças neste Natal",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
-   "resumo": "Pais e responsáveis devem redobrar os cuidados na escolha de brinquedos para as crianças com a proximidade do Natal. Produtos sem certificação ou inadequados à idade podem causar acidentes, como…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-13T09:40:00-03:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Reforma do Código Civil: o adiamento como oportunidade",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/reforma-do-codigo-civil-o-adiamento-como-oportunidade",
-   "resumo": "Novo cronograma do Senado para o PL 4/2025 pode ser usado para aprimorar regras sobre contratos e obrigações",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-13T08:30:50+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Canadá e Índia se aproximam de fechar acordo amplo de comércio",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/12/canad-e-ndia-se-aproximam-de-fechar-acordo-amplo-de-comrcio.ghtml",
-   "resumo": "A Índia concordou em comprar produtos agrícolas canadenses, como lentilhas e ervilhas amarelas, até um determinado volume, sem impor tarifas, disse o ministro do Comércio Internacional do Canadá…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-12T23:36:21+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Presidente inaugura estilo 'Lulinha sem freio' e expõe Camilo Santana na live",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/12/presidente-inaugura-estilo-lulinha-sem-freio-e-expoe-camilo-santana-na-live.ghtml",
-   "resumo": "Ao adiar o anúncio de uma leva de ministros prometida para a ‘live’ semanal com o deputado federal André Janones (Rede-MG), o presidente Luiz Inácio Lula da Silva disse que preferia fazê-lo quando…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-12T19:17:31+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Em anticlímax, Lula adia anúncio de ministros para a próxima semana, na volta da viagem aos Estados Unidos",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/12/em-anticlmax-lula-adia-anncio-de-ministros-para-a-prxima-semana-na-volta-da-viagem-aos-estados-unidos.ghtml",
-   "resumo": "O presidente Luiz Inácio Lula da Silva gerou um anticlímax no mundo político ao comunicar na live deste sábado (12) que o anúncio dos novos ministros ficará para o retorno dele da viagem aos Estados…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-12T16:46:09+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "Compras de Natal de última hora exigem atenção contra golpes online",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
    "resumo": "Faltam poucos dias para o Natal mas não são poucos os que deixam para comprar os presentes de última hora. A urgência, a quantidade e a busca por preços imperdíveis são alguns dos ingredientes para…",
    "fonte": "Agência Brasil",
    "data": "2026-12-12T16:25:00-03:00",
    "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "Inflação deve se manter pressionada em 2027, avaliam economistas",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/12/inflao-acelera-em-novembro-e-deve-se-manter-pressionada-em-2027-avaliam-economistas.ghtml",
-   "resumo": "Um conjunto de choques inflacionários explicam a aceleração dos preços em novembro e devem seguir pressionando o indicador no início de 2027, avaliam economistas consultados pelo Valor. Entre os…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-12T13:46:09+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Governo planeja sobretaxa de 25% a importadores de veículos e preocupa montadoras",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/12/governo-planeja-sobretaxa-de-25-pontos-percentuais-a-importadores-de-veculos-e-preocupa-montadoras.ghtml",
-   "resumo": "Passados 15 anos da sobretaxa que travou a vinda de carros chineses e sul-coreanos ao Brasil, os importadores de veículos enfrentam problema semelhante. Na próxima semana, o Ministério do…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-12T13:18:23+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Análise: Saldo da votação do pacote fiscal aumenta pressão sobre Trabuco",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/12/anlise-saldo-da-votao-do-pacote-fiscal-aumenta-presso-sobre-trabuco.ghtml",
-   "resumo": "A “desidratação” que o pacote de ajuste fiscal sofreu esta semana no Congresso Nacional mostra que nem o Legislativo, nem o Executivo querem adotar as medidas que o mercado considera essenciais para…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-12T11:08:20+00:00",
-   "categoria": "Economia",
    "principal": false
   },
   {
@@ -284,15 +338,6 @@
    "principal": true
   },
   {
-   "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
-   "resumo": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143/2026 , que estabelece mecanismos de contenção de despesas públicas quando a dívida aumenta em relação ao Produto…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-12T10:00:00-03:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
    "titulo": "Primeira fábrica de tratores da agricultura familiar ficará em Maricá",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/primeira-fabrica-de-tratores-da-agricultura-familiar-ficara-em-marica",
    "resumo": "O município de Maricá (RJ) recebeu a pedra fundamental da primeira fábrica de tratores dedicada à agricultura familiar no Brasil no início do mês. A ideia é que o novo maquinário seja ajustado às…",
@@ -309,24 +354,6 @@
    "data": "2026-12-12T09:00:01-03:00",
    "categoria": "Reforma Tributária",
    "principal": true
-  },
-  {
-   "titulo": "CMN eleva em R$ 1 bi limite de crédito para Estados e municípios em 2026",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/11/cmn-eleva-em-r-1-bi-limite-de-crdito-para-estados-e-municpios-em-2026.ghtml",
-   "resumo": "O Conselho Monetário Nacional (CMN) ampliou em R$ 1 bilhão o limite global anual para a contratação de operações de crédito por Estados, Distrito Federal e municípios, em 2026. Com a decisão do…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-11T22:24:26+00:00",
-   "categoria": "Simples Nacional",
-   "principal": false
-  },
-  {
-   "titulo": "Ibovespa destoa e cede com tombo das ações da Petrobras; índice recua 3% na semana",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/11/ibovespa-destoa-e-cede-com-tombo-das-acoes-da-petrobras-indice-recua-3percent-na-semana.ghtml",
-   "resumo": "O tombo das ações da Petrobras e o recuo de bancos fizeram o Ibovespa se firmar em queda na reta final da sessão desta sexta-feira (11), após oscilar entre perdas e ganhos durante o dia. Assim, o…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-11T21:35:44+00:00",
-   "categoria": "Economia",
-   "principal": false
   },
   {
    "titulo": "Split payment: prepare sistemas e capital de giro",
@@ -473,15 +500,6 @@
    "principal": false
   },
   {
-   "titulo": "Em diplomação, Lula se compromete a governar para toda a população, destacando pequenos negócios",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/em-diplomacao-lula-se-compromete-a-governar-para-toda-a-populacao-destacando-pequenos-negocios/",
-   "resumo": "Com a garantia de que irá governar para todos os brasileiros, citando como exemplo empreendedores de pequenos negócios, o presidente da República, Luiz Inácio Lula da Silva, e o vice-presidente,…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-10T23:41:25+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "No Senado, presidente do CFC defende qualidade do gasto público e protagonismo da contabilidade nas decisões do país",
    "link": "https://cfc.org.br/noticias/no-senado-presidente-do-cfc-defende-qualidade-do-gasto-publico-e-protagonismo-da-contabilidade-nas-decisoes-do-pais/",
    "resumo": "A qualidade do gasto público, a eficiência na aplicação dos recursos e o protagonismo dos profissionais da contabilidade nas decisões estratégicas do Brasil marcaram o pronunciamento do presidente do…",
@@ -554,6 +572,15 @@
    "principal": true
   },
   {
+   "titulo": "Reforma Tributária: 376 mil pedidos de pequenos negócios pelo Simples Nacional foram aceitos",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-376-mil-pedidos-de-pequenos-negocios-pelo-simples-nacional-foram-aceitos/",
+   "resumo": "Seis em cada 10 solicitações de opção pelo Simples Nacional realizadas por microempresas (ME) e empresas de pequeno porte (EPP) foram aceitas pela Receita Federal. No total, 376 mil pedidos de adesão…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-04T13:00:16+00:00",
+   "categoria": "Simples Nacional",
+   "principal": false
+  },
+  {
    "titulo": "Nanoempreendedor poderá ficar sem CNPJ e nota fiscal. Veja quem tem direito à dispensa",
    "link": "https://jornalcontabil.com.br/noticia/nanoempreendedor-podera-ficar-sem-cnpj-e-nota-fiscal-veja-quem-tem-direito-a-dispensa/",
    "resumo": "Decreto nº 13.140/2026 estabelece regras para pequenos trabalhadores por conta própria, enquanto MEIs poderão utilizar a declaração anual como documento fiscal O post Nanoempreendedor poderá ficar…",
@@ -591,7 +618,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-13T23:55:57.729584+00:00",
+  "atualizado": "2026-12-14T10:16:35.306365+00:00",
   "meses": [
    {
     "ano": 2026,
