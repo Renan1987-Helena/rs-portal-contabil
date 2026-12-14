@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T20:35:29.326697+00:00",
+ "atualizado": "2026-12-14T22:30:27.890899+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -63,23 +63,23 @@
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 6,
+   "no_tema": 5,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 4
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 21,
+   "no_tema": 20,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 12
+   "publicadas": 15
   }
  },
  "categorias": {
   "Contabilidade": 18,
-  "Reforma Tributária": 5,
-  "Tributário": 12,
-  "Economia": 5,
+  "Reforma Tributária": 7,
+  "Tributário": 13,
   "Trabalhista": 4,
+  "Economia": 5,
   "Legalização": 4,
   "MEI": 4,
   "Simples Nacional": 4
@@ -113,6 +113,15 @@
    "principal": true
   },
   {
+   "titulo": "Ciências Contábeis EAD: o que avaliar em 2027",
+   "link": "https://www.contabeis.com.br/noticias/81747/ciencias-contabeis-ead-o-que-avaliar-em-2027/",
+   "resumo": "Veja o que avaliar em Ciências Contábeis EAD em 2027: regras presenciais, validade do diploma, registro no CRC e critérios para escolher o curso. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T19:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
    "titulo": "O ativo invisível que vale milhões: como o registro de marca no INPI protege e valoriza o seu negócio",
    "link": "https://jornalcontabil.com.br/noticia/o-ativo-invisivel-que-vale-milhoes-como-o-registro-de-marca-no-inpi-protege-e-valoriza-o-seu-negocio/",
    "resumo": "Enquanto muitos empresários concentram esforços apenas em estoque, equipamentos e faturamento, o verdadeiro patrimônio da empresa pode estar desprotegido — e sujeito a ser perdido de um dia para o…",
@@ -131,13 +140,76 @@
    "principal": true
   },
   {
-   "titulo": "Empresas enfrentam R$ 550 bi em dívidas até 2028",
-   "link": "https://www.contabeis.com.br/noticias/81791/empresas-enfrentam-r-550-bi-em-dividas-ate-2028/",
-   "resumo": "Juros elevados e crédito seletivo dificultam o refinanciamento das empresas brasileiras. Leia mais em https://www.contabeis.com.br/noticias/81791/empresas-enfrentam-r-550-bi-em-dividas-ate-2028/",
-   "fonte": "Contábeis",
-   "data": "2026-12-14T17:30:02-03:00",
+   "titulo": "Fachin deve consultar ministros para decidir se retoma análise sobre diálogos entre Moraes e Vorcaro",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/14/fachin-deve-consultar-ministros-para-definir-se-retoma-analise-sobre-dialogos-entre-moraes-e-vorcaro.ghtml",
+   "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, consultará colegas de Corte antes de decidir se pauta para essa semana a análise de uma questão de ordem apresentada no julgamento que…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T22:04:43+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Do improviso ao crescimento: sete decisões que pequenos e médios empresários precisam tomar para 2027",
+   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/14/do-improviso-ao-crescimento-sete-decisoes-que-pequenos-e-medios-empresarios-precisam-tomar-para-2027-1.ghtml",
+   "resumo": "A chegada de um novo ano costuma estimular empresários a estabelecer metas de crescimento, aumentar as vendas e buscar novas oportunidades de mercado. No entanto, para pequenos e médios negócios,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T21:56:58+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Reforma tributária, juros elevados e mudanças trabalhistas desafiam planejamento empresarial para 2027",
+   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/14/reforma-tributaria-juros-elevados-e-mudancas-trabalhistas-desafiam-planejamento-empresarial-para-2027-1.ghtml",
+   "resumo": "A combinação de mudanças tributárias, juros elevados, possíveis alterações nas relações de trabalho e incertezas sobre o ambiente econômico brasileiro deve tornar o planejamento estratégico uma das…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T21:47:38+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Ibovespa fecha em baixa, dólar avança para R$ 5,77 e juros recuam com fiscal e exterior",
+   "link": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml",
+   "resumo": "Ibovespa fecha em baixa, dólar avança para R$ 5,77 e juros recuam com fiscal e exterior Nos EUA, recuperação de techs perde fôlego e bolsas encerram com perdas Dólar à vista avança em linha com…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T21:40:04+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Avenia planeja compra da Woovi para integrar Pix a pagamentos internacionais",
+   "link": "https://valor.globo.com/financas/criptomoedas/noticia/2026/12/14/avenia-planeja-compra-da-woovi-para-integrar-pix-a-pagamentos-internacionais.ghtml",
+   "resumo": "A Avenia, empresa de infraestrutura de pagamentos internacionais e emissora da stablecoin BRLA, pretende assumir o controle integral da Woovi, instituição de pagamento que é participante direta do…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T21:29:30+00:00",
    "categoria": "Contabilidade",
-   "principal": true
+   "principal": false
+  },
+  {
+   "titulo": "Ibovespa perde os 164 mil pontos com tombo da Vale, em dia de aversão a risco em NY",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/14/ibovespa-perde-os-164-mil-pontos-com-tombo-da-vale-em-dia-de-aversao-a-risco-em-ny.ghtml",
+   "resumo": "A queda de mais de 4% das ações da Vale, acompanhada do recuo de outras blue chips, empurrou o Ibovespa para o campo negativo nesta segunda-feira, ampliando a desvalorização do índice pela terceira…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T21:22:31+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Trump diz que assinará acordo comercial com a Índia durante cúpula do G20",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/14/trump-diz-que-assinara-acordo-comercial-com-a-india-durante-cupula-do-g20.ghtml",
+   "resumo": "O presidente dos Estados Unidos, Donald Trump, afirmou nesta segunda-feira (14), durante a cúpula de líderes do G20, em Miami, que assinará um acordo comercial com a Índia. A declaração sinaliza um…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T20:50:40+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Juros futuros têm queda firme e destoam de ativos locais em dia de liquidez baixa",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/14/juros-futuros-tem-queda-firme-e-destoam-de-ativos-locais-em-dia-de-liquidez-baixa.ghtml",
+   "resumo": "Os juros futuros se ajustaram em forte queda nesta segunda-feira, à medida que os investidores devolvem prêmios recém-acrescidos à curva a termo após a decepção com as últimas medidas de ajuste…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T20:39:11+00:00",
+   "categoria": "Economia",
+   "principal": false
   },
   {
    "titulo": "BNDES tem dificuldade para pagar dividendos esperados pela União",
@@ -203,6 +275,15 @@
    "principal": false
   },
   {
+   "titulo": "Setor de livros movimentou R$ 4 bi de massa salarial em 2025, diz CBL",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl",
+   "resumo": "A segunda edição do estudo Relevância e Impacto do Setor do Livro no Brasil, divulgada pela Câmara Brasileira do Livro (CBL), mostrou que o setor editorial e livreiro gerava 73.818 empregos formais…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-14T19:07:00-03:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
    "titulo": "Comissão do Orçamento aprova relatório que eleva em R$ 15,1 bi previsão da arrecadação em 2027",
    "link": "https://valor.globo.com/politica/noticia/2026/12/14/comissao-do-orcamento-aprova-relatorio-que-eleva-em-r-151-bi-previsao-da-arrecadacao-em-2027.ghtml",
    "resumo": "A Comissão Mista do Orçamento (CMO) aprovou nesta segunda-feira (14) parecer do relator, deputado Neto Carletto (Avante-BA), que eleva em R$ 15,1 bilhões a previsão de arrecadação bruta da União no…",
@@ -212,22 +293,31 @@
    "principal": false
   },
   {
-   "titulo": "Setor de tecnologia diz que marco da IA seria regulação mais cara do mundo e pede adiamento de votação",
-   "link": "https://valor.globo.com/inovacao/noticia/2026/12/14/setor-de-tecnologia-diz-que-marco-da-ia-seria-regulacao-mais-cara-do-mundo-e-pede-adiamento-de-votacao.ghtml",
-   "resumo": "Diante da perspectiva de votação, nesta terça-feira (15), do Marco Legal da Inteligência Artificial, as principais entidades do setor de tecnologia pediram mais tempo para discutir o texto,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T18:14:46+00:00",
+   "titulo": "Trabalhador fica só com 15% do valor da indústria de superchip de IA",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabalhador-fica-so-com-15-do-valor-da-industria-de-superchip-de-ia",
+   "resumo": "De cada R$ 100 gerados pela cadeia de produção dos superchips de inteligência artificial (IA), pouco menos de R$ 15 ficam com os trabalhadores, enquanto R$ 68 viram lucro da principal empresa…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-14T18:05:00-03:00",
    "categoria": "Tributário",
    "principal": false
   },
   {
-   "titulo": "Ibovespa acelera baixa e dólar sobe com desconfiança fiscal e exterior; juros futuros caem",
-   "link": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml",
-   "resumo": "Ibovespa acelera baixa e dólar sobe com desconfiança fiscal e exterior; juros futuros caem No exterior, bolsas de Nova York viram para o negativo após tentativa de recuperação de ações de tecnologia…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T17:27:35+00:00",
-   "categoria": "Economia",
-   "principal": false
+   "titulo": "Reforma Tributária exige modernização dos sistemas",
+   "link": "https://www.contabeis.com.br/noticias/81784/reforma-tributaria-exige-modernizacao-dos-sistemas/",
+   "resumo": "A Reforma Tributária exige que empresas modernizem sistemas, integrem dados e automatizem processos para se preparar para a transição prevista para 2027. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T18:00:01-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Empresas enfrentam R$ 550 bi em dívidas até 2028",
+   "link": "https://www.contabeis.com.br/noticias/81791/empresas-enfrentam-r-550-bi-em-dividas-ate-2028/",
+   "resumo": "Juros elevados e crédito seletivo dificultam o refinanciamento das empresas brasileiras. Leia mais em https://www.contabeis.com.br/noticias/81791/empresas-enfrentam-r-550-bi-em-dividas-ate-2028/",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T17:30:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Reforma Tributária: unificadas regras de 18 documentos fiscais em nova norma",
@@ -347,57 +437,12 @@
    "principal": false
   },
   {
-   "titulo": "Para especialista, fim escala 6x1 pode exigir 20% mais funcionários em empresas que operam sete dias por semana",
-   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/14/para-especialista-fim-escala-6x1-pode-exigir-20-mais-funcionarios-em-empresas-que-operam-sete-dias-por-semana-1.ghtml",
-   "resumo": "A redução da jornada de trabalho no Brasil deve pressionar os custos com mão de obra e exigir uma revisão das estratégias de contratação, especialmente em empresas que mantêm operações sete dias por…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T15:50:55+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Nota do produtor rural terá regras de transição até 2027 e 2028",
-   "link": "https://www.contabeis.com.br/noticias/81777/nota-do-produtor-rural-tera-regras-de-transicao-ate-2027-e-2028/",
-   "resumo": "Ato Conjunto RFB/CGIBS 12/2026 prevê prazo para emissão consolidada de notas e dispensas específicas de NF-e até 2028. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-14T15:45:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Escala 5×2: nova portaria protege salários e amplia acordos sobre folgas",
-   "link": "https://jornalcontabil.com.br/noticia/escala-5x2-nova-portaria-protege-salarios-e-amplia-acordos-sobre-folgas/",
-   "resumo": "Medida estabelece regras para quem recebe por hora ou produção e permite que mais categorias negociem formas de compensação O post Escala 5×2: nova portaria protege salários e amplia acordos sobre…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-14T15:30:07+00:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "ICMS: veja o que muda com os Ajustes SINIEF",
-   "link": "https://www.contabeis.com.br/noticias/81772/icms-veja-o-que-muda-com-os-ajustes-sinief/",
-   "resumo": "CONFAZ publica seis Ajustes SINIEF com mudanças em NF-e, NFC-e, NFCom e EFD- ICMS /IPI. Leia mais em https://www.contabeis.com.br/noticias/81772/icms-veja-o-que-muda-com-os-ajustes-sinief/",
-   "fonte": "Contábeis",
-   "data": "2026-12-14T15:30:01-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
    "titulo": "Joaquim Bezerra é reeleito por aclamação para a coordenação do Fórum dos Conselhos Federais de Profissões Regulamentadas",
    "link": "https://cfc.org.br/noticias/joaquim-bezerra-e-reeleito-por-aclamacao-para-a-coordenacao-do-forum-dos-conselhos-federais-de-profissoes-regulamentadas/",
    "resumo": "O presidente do Conselho Federal de Contabilidade (CFC), Joaquim Bezerra, foi reeleito, por aclamação, para a coordenação do Fórum dos Conselhos Federais de Profissões Regulamentadas, conhecido como…",
    "fonte": "CFC",
    "data": "2026-12-14T15:07:11+00:00",
    "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Participantes da cadeia de RPPS veem sistema ‘travar’, após novo marco regulatório, agora em revisão",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/14/participantes-da-cadeia-de-rpps-veem-sistema-travar-aps-novo-marco-regulatrio-agora-em-reviso.ghtml",
-   "resumo": "A edição da resolução 5.272 pelo Conselho Monetário Nacional (CMN), em dezembro de 2025, na esteira de um prejuízo estimado de quase R$ 6 bilhões aos Regimes Próprios de Previdência Social (RPPS) com…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T15:01:33+00:00",
-   "categoria": "Economia",
    "principal": false
   },
   {
@@ -408,24 +453,6 @@
    "data": "2026-12-14T15:01:00-03:00",
    "categoria": "Contabilidade",
    "principal": false
-  },
-  {
-   "titulo": "Mercado prevê déficit primário de R$ 52,79 bilhões em 2026, segundo Prisma Fiscal",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/14/mercado-preve-deficit-primario-de-r-5279-bilhoes-em-2026-segundo-prisma-fiscal.ghtml",
-   "resumo": "O mercado financeiro diminuiu as projeções para os déficits primários do governo federal de 2026 e 2027. Reduziu em R$ 578,5 milhões a sua estimativa para o saldo negativo deste ano, de R$ 53,37…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T14:42:10+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Contadores devem ficar atentos aos prazos de entrega desta semana",
-   "link": "https://jornalcontabil.com.br/noticia/contadores-devem-ficar-atentos-aos-prazos-de-entrega-desta-semana/",
-   "resumo": "Escritórios contábeis precisam conferir as entregas conforme o enquadramento e as atividades das empresas O post Contadores devem ficar atentos aos prazos de entrega desta semana apareceu primeiro em…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-14T14:39:09+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
   },
   {
    "titulo": "CNPJ técnico: regras e impacto em 2027",
@@ -491,24 +518,6 @@
    "principal": true
   },
   {
-   "titulo": "Compras de Natal de última hora exigem atenção contra golpes online",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
-   "resumo": "Faltam poucos dias para o Natal mas não são poucos os que deixam para comprar os presentes de última hora. A urgência, a quantidade e a busca por preços imperdíveis são alguns dos ingredientes para…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-12T16:25:00-03:00",
-   "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "Primeira fábrica de tratores da agricultura familiar ficará em Maricá",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/primeira-fabrica-de-tratores-da-agricultura-familiar-ficara-em-marica",
-   "resumo": "O município de Maricá (RJ) recebeu a pedra fundamental da primeira fábrica de tratores dedicada à agricultura familiar no Brasil no início do mês. A ideia é que o novo maquinário seja ajustado às…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-12T09:15:00-03:00",
-   "categoria": "Legalização",
-   "principal": false
-  },
-  {
    "titulo": "3º Exame de Suficiência de 2026 será aplicado neste domingo",
    "link": "https://cfc.org.br/noticias/3o-exame-de-suficiencia/",
    "resumo": "Atenção, futuros profissionais da contabilidade! A terceira edição do Exame de Suficiência de 2026 do Conselho Federal de Contabilidade (CFC) será realizada neste domingo (13), das 10h às 14h,…",
@@ -563,6 +572,24 @@
    "principal": false
   },
   {
+   "titulo": "Nanoempreendedor poderá ficar sem CNPJ e nota fiscal. Veja quem tem direito à dispensa",
+   "link": "https://jornalcontabil.com.br/noticia/nanoempreendedor-podera-ficar-sem-cnpj-e-nota-fiscal-veja-quem-tem-direito-a-dispensa/",
+   "resumo": "Decreto nº 13.140/2026 estabelece regras para pequenos trabalhadores por conta própria, enquanto MEIs poderão utilizar a declaração anual como documento fiscal O post Nanoempreendedor poderá ficar…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-10-22T17:40:17+00:00",
+   "categoria": "Legalização",
+   "principal": true
+  },
+  {
+   "titulo": "CNPJ parado: posso deixar a empresa aberta sem movimentação?",
+   "link": "https://jornalcontabil.com.br/noticia/cnpj-parado-posso-deixar-a-empresa-aberta-sem-movimentacao/",
+   "resumo": "Deixar o CNPJ “esquecido” pode transformar uma pausa temporária em uma conta inesperada de multas e pendências O post CNPJ parado: posso deixar a empresa aberta sem movimentação? apareceu primeiro em…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-10-08T19:14:08+00:00",
+   "categoria": "Legalização",
+   "principal": true
+  },
+  {
    "titulo": "Notícias da Receita Federal",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
    "resumo": "Últimas notícias da Receita Federal.",
@@ -591,7 +618,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-14T20:35:54.236260+00:00",
+  "atualizado": "2026-12-14T22:30:50.185442+00:00",
   "meses": [
    {
     "ano": 2026,
