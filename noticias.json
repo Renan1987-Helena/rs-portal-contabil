@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T13:12:18.223869+00:00",
+ "atualizado": "2026-12-14T14:12:25.907165+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -69,22 +69,31 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 25,
+   "no_tema": 26,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 11
+   "publicadas": 12
   }
  },
  "categorias": {
-  "Contabilidade": 16,
-  "Trabalhista": 9,
-  "Tributário": 10,
-  "Reforma Tributária": 4,
-  "Economia": 4,
-  "Simples Nacional": 4,
   "MEI": 4,
+  "Contabilidade": 14,
+  "Trabalhista": 10,
+  "Simples Nacional": 4,
+  "Reforma Tributária": 5,
+  "Economia": 5,
+  "Tributário": 10,
   "Legalização": 4
  },
  "itens": [
+  {
+   "titulo": "MEI já pode se cadastrar no Contrata+Brasil pelo WhatsApp. Veja como fazer",
+   "link": "https://jornalcontabil.com.br/noticia/mei-ja-pode-se-cadastrar-no-contratabrasil-pelo-whatsapp-veja-como-fazer/",
+   "resumo": "Novo atendimento facilita a inscrição de MEIs na plataforma que oferece oportunidades de negócios com órgãos públicos. O post MEI já pode se cadastrar no Contrata+Brasil pelo WhatsApp. Veja como…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-14T13:19:31+00:00",
+   "categoria": "MEI",
+   "principal": true
+  },
   {
    "titulo": "Aposentados podem ganhar isenção maior do IR a partir dos 70 anos",
    "link": "https://jornalcontabil.com.br/noticia/aposentados-podem-ganhar-isencao-maior-do-ir-a-partir-dos-70-anos/",
@@ -95,6 +104,195 @@
    "principal": true
   },
   {
+   "titulo": "Segunda parcela do 13º deve ser paga até sexta (18)",
+   "link": "https://www.contabeis.com.br/noticias/81760/segunda-parcela-do-13o-deve-ser-paga-ate-sexta-18/",
+   "resumo": "Segunda parcela do 13º salário deve ser paga até sexta-feira (18). Veja quem recebe, como calcular o valor e quais descontos entram no pagamento. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T11:00:01-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "PGDAS-D 2027 ganha tabelas de conversão de atividades",
+   "link": "https://www.contabeis.com.br/noticias/81759/pgdas-d-2027-ganha-tabelas-de-conversao-de-atividades/",
+   "resumo": "Documentação de apoio ao PGDAS-D 2027 reúne tabelas de atividades, planilha De/Para e compatibilidade para orientar a transição no Simples Nacional . Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T10:45:01-03:00",
+   "categoria": "Simples Nacional",
+   "principal": true
+  },
+  {
+   "titulo": "Décimo quarto salário do INSS: o que é verdade o que ainda é promessa?",
+   "link": "https://www.contabeis.com.br/noticias/81766/decimo-quarto-salario-do-inss-o-que-e-verdade-o-que-ainda-e-promessa/",
+   "resumo": "Foto: Sasun Bughdaryan / Unsplash · Licença Unsplash Entenda o que prevê a proposta do 14º salário do INSS , qual é sua situação atual e por que o pagamento extra não está garantido. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T10:30:23-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "Créditos de PIS/Cofins poderão quitar CBS em 2027",
+   "link": "https://www.contabeis.com.br/noticias/81758/creditos-de-pis-cofins-poderao-quitar-cbs-em-2027/",
+   "resumo": "Receita cria pedido para empresas usarem créditos remanescentes de PIS / Cofins na compensação da CBS em 2027. Veja requisitos, prazo e procedimento. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-14T10:15:02-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Comércio, guerras e IA: Veja o que esperar da cúpula do G20 nos EUA",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/14/comercio-guerras-e-ia-veja-o-que-esperar-da-cupula-do-g20-nos-eua.ghtml",
+   "resumo": "Líderes mundiais se reúnem nesta segunda-feira (14) no resort de golfe Doral, do presidente americano, Donald Trump, na Flórida, para uma cúpula do G20. Leia também: Cúpula do G20 começa com previsão…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T13:49:01+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "TRF1 valida taxas da Anvisa sobre tabaco em ação de R$ 500 milhões",
+   "link": "https://www.jota.info/saude/trf1-valida-taxas-da-anvisa-sobre-tabaco-em-acao-de-r-500-milhoes",
+   "resumo": "Ação envolve valores depositados em juízo pela Philip Morris e pela Souza Cruz, atual BAT Brasil, em caso que tramita há 26 anos",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-14T13:47:19+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "O verdadeiro objetivo do gas release",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-verdadeiro-objetivo-do-gas-release",
+   "resumo": "Contestabilidade e remoção de barreiras à entrada no mercado de gás",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-14T13:45:26+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Ibovespa abre em baixa, dólar sobe e juros futuros avançam com desconfiança fiscal e exterior",
+   "link": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml",
+   "resumo": "Ibovespa abre em baixa, dólar sobe e juros futuros avançam com desconfiança fiscal e exterior No exterior, ações de tecnologia se recuperam e petróleo opera com alta Manhã no mercado: Investidores…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T13:34:54+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Faturamento real de PMEs no último trimestre de 2026 caminha para retração, aponta índice Omie",
+   "link": "https://valor.globo.com/empresas/media-e-mais/noticia/2026/12/14/faturamento-real-de-pmes-no-ultimo-trimestre-de-2026-caminha-para-retracao-aponta-indice-omie.ghtml",
+   "resumo": "O Índice Omie de Desempenho Econômico das PMEs (IODE-PMEs) registrou uma queda de 1,7% na movimentação financeira real das pequenas e médias empresas brasileiras em novembro de 2026, em comparação…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T13:33:12+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Ibovespa recua com Vale e desconfiança fiscal em dia de liquidez reduzida",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/14/ibovespa-recua-com-vale-e-desconfianca-fiscal-em-dia-de-liquidez-reduzida.ghtml",
+   "resumo": "O Ibovespa recua nesta segunda-feira, em sessão de liquidez reduzida, pressionado pelas ações da Vale e dos bancos. A queda de mais de 3% do minério de ferro em Dalian, na China, pesa sobre…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T13:32:21+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Nova regra da pós-graduação põe fim à \"barriga de aluguel\"",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/14/nova-regra-da-posgraduacao-poe-fim-a-barriga-de-aluguel-1.ghtml",
+   "resumo": "A Resolução CNE/CES nº 4, publicada no Diário Oficial da União em 11 de dezembro de 2026, entrou em vigor imediatamente, estabelecendo novo marco regulatório para a pós‑graduação lato sensu no…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T13:24:03+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Sicredi amplia apoio à economia verde e supera R$ 100 bilhões em crédito sustentável",
+   "link": "https://valor.globo.com/conteudo-de-marca/sicredi/noticia/2026/12/14/sicredi-amplia-apoio-a-economia-verde-e-supera-r-100-bilhoes-em-credito-sustentavel.ghtml",
+   "resumo": "Em diferentes regiões do país, o acesso ao crédito tem apoiado pequenos empreendedores a expandir seus negócios, mulheres a impulsionar seus empreendimentos e produtores rurais a investir em práticas…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T13:19:16+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Base une mensagens e pedidos no atendimento do e-commerce",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/14/base-une-mensagens-e-pedidos-no-atendimento-do-ecommerce-1.ghtml",
+   "resumo": "A Base, plataforma de integração, automação e gestão para e-commerce usada por mais de 30 mil empresas, reúne mensagens de diferentes canais e dados dos pedidos em um único ambiente por meio da…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T13:01:02+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Sebrae promove quatro sessões sobre pequenos negócios no Encontro Nacional de Economia 2026",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/sebrae-promove-quatro-sessoes-sobre-pequenos-negocios-no-encontro-nacional-de-economia-2026/",
+   "resumo": "O Sebrae participará, entre os dias 15 e 17 de dezembro, do Encontro Nacional de Economia 2026, em Foz do Iguaçu (PR), com uma programação de sessões especiais dedicada aos pequenos negócios. Os…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-14T12:55:17+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Emissão da NFS-e: conheça as orientações para optantes do Simples Nacional",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/emissao-da-nfs-e-conheca-as-orientacoes-para-optantes-do-simples-nacional/",
+   "resumo": "A transição para o Emissor Nacional da Nota Fiscal de Serviços Eletrônica (NFS-e) trouxe uma nova rotina para os pequenos negócios do setor de serviços enquadrados no Simples Nacional. Desde 1º de…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-14T12:46:20+00:00",
+   "categoria": "Simples Nacional",
+   "principal": false
+  },
+  {
+   "titulo": "Buscas por empréstimos crescem, em média, 24,8% em janeiro",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/14/buscas-por-emprestimos-crescem-em-media-248-em-janeiro-1.ghtml",
+   "resumo": "Janeiro está entre os meses em que as buscas por empréstimos mais crescem no Brasil. Uma análise de quatro anos de pesquisas no Google identificou uma alta média de 24,8% no início do ano,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T12:32:10+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "O que sustentará vendas de materiais de construção em 2027?",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/14/o-que-sustentara-vendas-de-materiais-de-construcao-em-2027-1.ghtml",
+   "resumo": "Quanto do faturamento previsto para 2027 depende de empreendimentos que as incorporadoras ainda vão lançar? Para fabricantes de materiais de construção, essa pergunta ganha peso diante do crédito…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T12:27:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "JOTA Principal | Lula vai ao G20 contrapor Trump e deve anunciar mais ministros nesta semana",
+   "link": "https://www.jota.info/newsletters/jota-principal/lula-vai-ao-g20-contrapor-trump",
+   "resumo": "Presidente está pronto para não assinar a declaração final no encontro de líderes mundiais",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-14T11:54:50+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Manhã no mercado: Investidores buscam sinais sobre cortes da Selic em semana de decisões de juros no exterior",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/14/manha-no-mercado-investidores-buscam-sinais-sobre-cortes-da-selic-em-semana-de-decisoes-de-juros-no-exterior.ghtml",
+   "resumo": "Em um momento de piora das perspectivas para a inflação global, os investidores aguardam uma série de decisões de juros nesta semana, com destaque para as reuniões dos bancos centrais da zona do…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T11:23:12+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Agenda do dia: Boletim Focus é destaque",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/14/agenda-do-dia-boletim-focus-e-destaque.ghtml",
+   "resumo": "Os investidores devem acompanhar a divulgação do Boletim Focus, após o Comitê de Política Monetária (Copom) manter a Selic em 13,75% na semana passada. Veja os destaques desta segunda-feira: FGV…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T10:48:39+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Japão aprova corte de imposto sobre alimentos de 8% para 1%; custo pesa no orçamento",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/14/japo-aprova-corte-de-imposto-sobre-alimentos-de-8-pontos-percentuais-para-1-custo-pesa-no-oramento.ghtml",
+   "resumo": "A Câmara Alta do Japão aprovou nesta segunda-feira (14) a principal política econômica da primeira-ministra Sanae Takaichi: reduzir de 8% para 1% o imposto sobre o consumo de alimentos e bebidas não…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T10:46:22+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
    "titulo": "Salário mínimo 2027 será de R$ 1.743",
    "link": "https://www.contabeis.com.br/noticias/81757/salario-minimo-2027-sera-de-r-1-743/",
    "resumo": "Salário mínimo 2027 será de R$ 1.743. Veja como o valor foi calculado e o que muda para MEIs, beneficiários do INSS e trabalhadores. Leia mais em…",
@@ -102,6 +300,15 @@
    "data": "2026-12-14T10:00:01-03:00",
    "categoria": "Trabalhista",
    "principal": true
+  },
+  {
+   "titulo": "Carf mantém cobrança bilionária de CSLL por estornos de superveniências de forma unânime",
+   "link": "https://www.jota.info/tributos/carf-mantem-cobranca-bilionaria-de-csll-por-estornos-de-superveniencias-de-forma-unanime",
+   "resumo": "Itaú não incluiu valores referentes a contratos de arrendamento mercantil na base de cálculo da contribuição",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-14T09:47:46+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
    "titulo": "EFD ICMS/IPI: versão 3.2.5 atualiza regras de escrituração",
@@ -140,192 +347,12 @@
    "principal": true
   },
   {
-   "titulo": "Base une mensagens e pedidos no atendimento do e-commerce",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/14/base-une-mensagens-e-pedidos-no-atendimento-do-ecommerce-1.ghtml",
-   "resumo": "A Base, plataforma de integração, automação e gestão para e-commerce usada por mais de 30 mil empresas, reúne mensagens de diferentes canais e dados dos pedidos em um único ambiente por meio da…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T13:01:02+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "TST: aposentado por invalidez não tem direito a cartão-alimentação e PLR previstos em norma coletiva",
-   "link": "https://www.jota.info/trabalho/tst-aposentado-por-invalidez-nao-tem-direito-a-cartao-alimentacao-e-plr-previstos-em-norma-coletiva",
-   "resumo": "Com isso, o colegiado restabeleceu o acórdão do TRT16, que havia indeferido o cartão-alimentação e outras vantagens ao trabalhado",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-14T13:00:54+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Sebrae promove quatro sessões sobre pequenos negócios no Encontro Nacional de Economia 2026",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/sebrae-promove-quatro-sessoes-sobre-pequenos-negocios-no-encontro-nacional-de-economia-2026/",
-   "resumo": "O Sebrae participará, entre os dias 15 e 17 de dezembro, do Encontro Nacional de Economia 2026, em Foz do Iguaçu (PR), com uma programação de sessões especiais dedicada aos pequenos negócios. Os…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-14T12:55:17+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Ecorodovias inicia antecipadamente arrecadação de pedágio na Ecovias das Gerais",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/14/ecorodovias-inicia-antecipadamente-arrecadao-de-pedgio-na-ecovias-das-gerais.ghtml",
-   "resumo": "A concessionária Ecovias das Gerais, da Ecorodovias, iniciou nesta segunda-feira (14) a arrecadação de pedágio nas rodovias BR-116 e BR-251. Segundo a empresa de infraestrutura, a operação começou…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T12:53:42+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Tech Social: IA muda o trabalho do social media nas agências",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/14/tech-social-ia-muda-o-trabalho-do-social-media-nas-agencias-1.ghtml",
-   "resumo": "Com agências e freelancers de marketing fechando o planejamento de 2027, um perfil profissional ganha espaço na área de redes sociais: o Tech Social, social media que junta criatividade com domínio…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T12:49:43+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Emissão da NFS-e: conheça as orientações para optantes do Simples Nacional",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/emissao-da-nfs-e-conheca-as-orientacoes-para-optantes-do-simples-nacional/",
-   "resumo": "A transição para o Emissor Nacional da Nota Fiscal de Serviços Eletrônica (NFS-e) trouxe uma nova rotina para os pequenos negócios do setor de serviços enquadrados no Simples Nacional. Desde 1º de…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-14T12:46:20+00:00",
-   "categoria": "Simples Nacional",
-   "principal": false
-  },
-  {
-   "titulo": "Dólar abre em alta e juros futuros avançam com fiscal e Selic no radar",
-   "link": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml",
-   "resumo": "Dólar abre em alta e juros futuros avançam com fiscal e Selic no radar No exterior, ações de tecnologia se recuperam e petróleo opera com alta Manhã no mercado: Investidores buscam sinais sobre…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T12:46:03+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Buscas por empréstimos crescem, em média, 24,8% em janeiro",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/14/buscas-por-emprestimos-crescem-em-media-248-em-janeiro-1.ghtml",
-   "resumo": "Janeiro está entre os meses em que as buscas por empréstimos mais crescem no Brasil. Uma análise de quatro anos de pesquisas no Google identificou uma alta média de 24,8% no início do ano,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T12:32:10+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "O que sustentará vendas de materiais de construção em 2027?",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/14/o-que-sustentara-vendas-de-materiais-de-construcao-em-2027-1.ghtml",
-   "resumo": "Quanto do faturamento previsto para 2027 depende de empreendimentos que as incorporadoras ainda vão lançar? Para fabricantes de materiais de construção, essa pergunta ganha peso diante do crédito…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T12:27:00+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Base de fãs de surfe mais que dobra no Brasil e atinge 53,2 milhões de pessoas",
-   "link": "https://valor.globo.com/empresas/marketing/noticia/2026/12/14/base-de-fas-de-surfe-mais-que-dobra-no-brasil-e-atinge-532-milhoes-de-pessoas.ghtml",
-   "resumo": "A base de fãs de surfe no Brasil mais que dobrou nos últimos sete anos e atingiu 53,2 milhões de pessoas em 2026, segundo estudo Sponsorlink realizado pelo Ibope e divulgado nesta segunda-feira (14)…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T12:24:36+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Especialistas antecipam tendências do luxo imobiliário para 2027 em ação solidária de Natal",
-   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/14/especialistas-antecipam-tendencias-do-luxo-imobiliario-para-2027-em-acao-solidaria-de-natal-1.ghtml",
-   "resumo": "O que definirá o valor no mercado imobiliário de luxo em 2027? A pergunta estará no centro do Club Session — Tendências do Luxo Imobiliário 2027, encontro online promovido pelo Private Brokers Club…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T11:57:45+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "JOTA Principal | Lula vai ao G20 contrapor Trump e deve anunciar mais ministros nesta semana",
-   "link": "https://www.jota.info/newsletters/jota-principal/lula-vai-ao-g20-contrapor-trump",
-   "resumo": "Presidente está pronto para não assinar a declaração final no encontro de líderes mundiais",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-14T11:54:50+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Manhã no mercado: Investidores buscam sinais sobre cortes da Selic em semana de decisões de juros no exterior",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/14/manha-no-mercado-investidores-buscam-sinais-sobre-cortes-da-selic-em-semana-de-decisoes-de-juros-no-exterior.ghtml",
-   "resumo": "Em um momento de piora das perspectivas para a inflação global, os investidores aguardam uma série de decisões de juros nesta semana, com destaque para as reuniões dos bancos centrais da zona do…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T11:23:12+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Divergência entre Turmas do STJ sobre alienação fiduciária chega à 2ª Seção",
-   "link": "https://www.jota.info/coberturas-especiais/jurisprudente/divergencia-entre-turmas-do-stj-sobre-alienacao-fiduciaria-chega-a-2a-secao",
-   "resumo": "3ª e 4ª Turmas mantêm posições opostas desde 2025, e embargos de divergência admitidos podem levar 2ª Seção a definir questão",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-14T11:00:28+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Agenda do dia: Boletim Focus é destaque",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/14/agenda-do-dia-boletim-focus-e-destaque.ghtml",
-   "resumo": "Os investidores devem acompanhar a divulgação do Boletim Focus, após o Comitê de Política Monetária (Copom) manter a Selic em 13,75% na semana passada. Veja os destaques desta segunda-feira: FGV…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T10:48:39+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Japão aprova corte de imposto sobre alimentos de 8% para 1%; custo pesa no orçamento",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/14/japo-aprova-corte-de-imposto-sobre-alimentos-de-8-pontos-percentuais-para-1-custo-pesa-no-oramento.ghtml",
-   "resumo": "A Câmara Alta do Japão aprovou nesta segunda-feira (14) a principal política econômica da primeira-ministra Sanae Takaichi: reduzir de 8% para 1% o imposto sobre o consumo de alimentos e bebidas não…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T10:46:22+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Carf mantém cobrança bilionária de CSLL por estornos de superveniências de forma unânime",
-   "link": "https://www.jota.info/tributos/carf-mantem-cobranca-bilionaria-de-csll-por-estornos-de-superveniencias-de-forma-unanime",
-   "resumo": "Itaú não incluiu valores referentes a contratos de arrendamento mercantil na base de cálculo da contribuição",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-14T09:47:46+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "A Receita vai calcular a CBS da sua empresa",
    "link": "https://www.contabeis.com.br/noticias/81697/a-receita-vai-calcular-a-cbs-da-sua-empresa/",
    "resumo": "Veja como baixar a apuração da CBS em Excel, conferir dados com o ERP e identificar divergências antes do prazo de ajuste. Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-14T08:30:01-03:00",
    "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "Agentes de IA assumem rotinas operacionais durante o recesso",
-   "link": "https://www.contabeis.com.br/noticias/81725/agentes-de-ia-assumem-rotinas-operacionais-durante-o-recesso/",
-   "resumo": "Soluções autônomas mantêm triagem de chamados, faturamento e emissão de relatórios em operação contínua enquanto equipes reduzem o ritmo entre dezembro e janeiro Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-13T12:00:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Guia salarial 2027: melhores salários devem ir para especialistas em IA",
-   "link": "https://www.contabeis.com.br/noticias/81605/guia-salarial-2027-melhores-salarios-devem-ir-para-especialistas-em-ia/",
-   "resumo": "Guia salarial 2027 reúne faixas por cargo, diferenças por porte da empresa e tendências de remuneração para profissionais e empregadores. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-13T11:00:01-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "IA no trabalho: o que sindicatos podem negociar?",
-   "link": "https://www.contabeis.com.br/noticias/81726/ia-no-trabalho-o-que-sindicatos-podem-negociar/",
-   "resumo": "Uso de inteligência artificial nas empresas amplia o debate sobre transparência de algoritmos, revisão humana de decisões e requalificação profissional. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-13T10:00:01-03:00",
-   "categoria": "Contabilidade",
    "principal": true
   },
   {
@@ -336,15 +363,6 @@
    "data": "2026-12-13T09:40:00-03:00",
    "categoria": "Trabalhista",
    "principal": false
-  },
-  {
-   "titulo": "Escala 6x1 acaba: empresas têm prazo para se adequar",
-   "link": "https://www.contabeis.com.br/noticias/81706/escala-6x1-acaba-empresas-tem-prazo-para-se-adequar/",
-   "resumo": "Foto: Malvestida / Unsplash · Licença Unsplash Empresas devem atualizar jornadas dos empregados no eSocial até 15 de janeiro de 2027. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-13T09:00:01-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
   },
   {
    "titulo": "Pix MEI 5 mil reais: veja quem terá direito e quando começam os pagamentos",
@@ -473,6 +491,15 @@
    "principal": false
   },
   {
+   "titulo": "INSS permite perícia médica em casa ou no hospital. Veja como solicitar",
+   "link": "https://jornalcontabil.com.br/noticia/inss-permite-pericia-medica-em-casa-ou-no-hospital-veja-como-solicitar/",
+   "resumo": "Nova modalidade atende segurados com dificuldade de locomoção e problemas de acessibilidade O post INSS permite perícia médica em casa ou no hospital. Veja como solicitar apareceu primeiro em Jornal…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-11T12:53:10+00:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
    "titulo": "Celebração dos 80 anos do Sistema CFC/CRCs reúne lideranças e homenageia personalidades da contabilidade brasileira",
    "link": "https://cfc.org.br/noticias/celebracao-dos-80-anos-do-sistema-cfc-crcs-reune-liderancas-e-homenageia-personalidades-da-contabilidade-brasileira/",
    "resumo": "O reconhecimento de personalidades que contribuíram para o fortalecimento da contabilidade brasileira e a valorização da trajetória das entidades contábeis nacionais marcaram a cerimônia comemorativa…",
@@ -527,24 +554,6 @@
    "principal": true
   },
   {
-   "titulo": "Perdeu o prazo de dezembro? Empresas ainda podem sair do regime híbrido em 2027",
-   "link": "https://jornalcontabil.com.br/noticia/perdeu-o-prazo-de-dezembro-empresas-ainda-podem-sair-do-regime-hibrido-em-2027/",
-   "resumo": "Simples Nacional terá duas janelas de renúncia no próximo ano, mas a escolha exige atenção aos créditos tributários O post Perdeu o prazo de dezembro? Empresas ainda podem sair do regime híbrido em…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-07T17:36:43+00:00",
-   "categoria": "Simples Nacional",
-   "principal": true
-  },
-  {
-   "titulo": "MEI precisa cumprir exigência para manter dívida perdoada em 2027",
-   "link": "https://jornalcontabil.com.br/noticia/mei-precisa-cumprir-exigencia-para-manter-divida-perdoada-em-2027/",
-   "resumo": "Microempreendedor precisa cumprir uma condição para manter o benefício. Veja o que será perdoado e quais cuidados tomar. O post MEI precisa cumprir exigência para manter dívida perdoada em 2027…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-04T18:05:27+00:00",
-   "categoria": "MEI",
-   "principal": true
-  },
-  {
    "titulo": "Nanoempreendedor poderá ficar sem CNPJ e nota fiscal. Veja quem tem direito à dispensa",
    "link": "https://jornalcontabil.com.br/noticia/nanoempreendedor-podera-ficar-sem-cnpj-e-nota-fiscal-veja-quem-tem-direito-a-dispensa/",
    "resumo": "Decreto nº 13.140/2026 estabelece regras para pequenos trabalhadores por conta própria, enquanto MEIs poderão utilizar a declaração anual como documento fiscal O post Nanoempreendedor poderá ficar…",
@@ -582,7 +591,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-14T13:12:38.331795+00:00",
+  "atualizado": "2026-12-14T14:12:44.545309+00:00",
   "meses": [
    {
     "ano": 2026,
