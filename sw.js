@@ -1,7 +1,7 @@
 /* RS Portal Contábil: service worker do app.
    Sempre tenta a internet primeiro, para o site e as notícias nunca ficarem desatualizados.
    Sem conexão, abre a última versão guardada. */
-const VERSAO = "rs-portal-v1";
+const VERSAO = "rs-portal-v2";
 const BASICO = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png"];
 
 self.addEventListener("install", e => {
@@ -20,7 +20,8 @@ self.addEventListener("fetch", e => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return; // APIs de CNPJ, fontes e WhatsApp seguem direto
   e.respondWith(
-    fetch(req).then(resp => {
+    // "no-cache" obriga o navegador a confirmar com o servidor se há versão nova (sem esperar os 10 min do GitHub Pages)
+    (req.mode === "navigate" || url.pathname.endsWith(".json") || url.pathname.endsWith(".html") || url.pathname === "/" ? fetch(req.url, { cache: "no-cache", credentials: "same-origin" }) : fetch(req)).then(resp => {
       if (resp.ok) {
         const copia = resp.clone();
         caches.open(VERSAO).then(c => c.put(req.mode === "navigate" ? "./index.html" : req, copia));

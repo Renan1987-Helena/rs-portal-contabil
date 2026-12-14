@@ -1336,11 +1336,18 @@ function calcDas(){
 
 /* ===================== RENDERS GERAIS ===================== */
 /* Notícias automáticas: se existir noticias.json ao lado do index.html (gerado toda manhã pela rotina), ele substitui os exemplos */
+let _versaoNoticias="", _ultimaBusca=0;
+// com o site aberto, confere a cada 30 min e quando a pessoa volta para a aba
+setInterval(()=>{ if(!document.hidden) loadNews(); },30*60*1000);
+document.addEventListener("visibilitychange",()=>{ if(!document.hidden&&Date.now()-_ultimaBusca>15*60*1000) loadNews(); });
 async function loadNews(){
   try{
     const r=await fetch("noticias.json",{cache:"no-store"});
     if(!r.ok) return;
     const j=await r.json();
+    _ultimaBusca=Date.now();
+    if(j.atualizado&&j.atualizado===_versaoNoticias) return; // nada novo desde a última leitura
+    _versaoNoticias=j.atualizado||"";
     if(j.agenda&&j.agenda.meses&&j.agenda.meses.length){AGENDA=j.agenda;renderCal();}
     const itens=(j.itens||[]).filter(n=>n.titulo&&n.link);
     if(!itens.length) return;
