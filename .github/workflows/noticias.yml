@@ -2,11 +2,17 @@ name: Atualizar notícias
 
 on:
   schedule:
-    - cron: "0 8,15,21 * * *"
+    # a cada 3 horas, no minuto 17 (horários "redondos" costumam atrasar ou ser pulados no GitHub)
+    # em Brasília: 0h17, 3h17, 6h17, 9h17, 12h17, 15h17, 18h17 e 21h17
+    - cron: "17 */3 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: noticias
+  cancel-in-progress: false
 
 jobs:
   noticias:
@@ -24,4 +30,5 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add noticias.json
           git diff --cached --quiet || git commit -m "Noticias atualizadas"
+          git pull --rebase --autostash
           git push
