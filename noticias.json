@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T02:01:24.252876+00:00",
+ "atualizado": "2026-12-15T04:58:02.556176+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -69,7 +69,7 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 19,
+   "no_tema": 20,
    "origem": "https://pox.globo.com/rss/valor/",
    "publicadas": 15
   }
@@ -138,6 +138,24 @@
    "data": "2026-12-14T18:12:39+00:00",
    "categoria": "Tributário",
    "principal": true
+  },
+  {
+   "titulo": "Os empregos que vão bombar ou sumir até 2032, segundo o Fórum Econômico Mundial; veja o ranking",
+   "link": "https://valor.globo.com/carreira/noticia/2026/12/15/os-empregos-que-vao-bombar-ou-sumir-ate-2032-segundo-o-forum-economico-mundial-veja-o-ranking.ghtml",
+   "resumo": "O mercado de trabalho pode crescer 6% em cinco anos. É o que aponta o levantamento Futuro do Trabalho, do Fórum Econômico Mundial, que prevê que 217 milhões de empregos serão criados e 128 milhões…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T03:00:00+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Bilionário Warren Buffett deixa R$ 578 mil de herança para cada um dos funcionários da empresa",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/15/bilionario-warren-buffett-deixa-r-578-mil-de-heranca-para-cada-um-dos-funcionarios-da-empresa.ghtml",
+   "resumo": "O bilionário Warren Buffett, morto em primeiro de dezembro aos 96 anos, deixou de herança US$ 100 mil (R$ 578 mil na cotação da última segunda-feira) para 24 funcionários da Berkshire Hathaway, a…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T03:00:00+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
    "titulo": "Mães de Cabo Frio: Corte IDH julga responsabilidade do Brasil por morte de 96 bebês",
@@ -248,15 +266,6 @@
    "principal": false
   },
   {
-   "titulo": "PGR deve deixar para 2027 análise de relatórios sobre ministros do STF citados no caso Master",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/14/analise-da-pgr-sobre-relatorios-do-caso-master-com-citacoes-a-ministros-do-stf-deve-ficar-para-fevereiro.ghtml",
-   "resumo": "Sessão de julgamento no plenário do Supremo; na foto (à partir da esq.) Alexandre de Moraes, Paulo Gonet e Edson Fachin Antonio Augusto/STF A Procuradoria-Geral da República (PGR) só deve concluir…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T21:13:42+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
    "titulo": "Trump diz que assinará acordo comercial com a Índia durante cúpula do G20",
    "link": "https://valor.globo.com/mundo/noticia/2026/12/14/trump-diz-que-assinara-acordo-comercial-com-a-india-durante-cupula-do-g20.ghtml",
    "resumo": "O presidente dos Estados Unidos, Donald Trump, afirmou nesta segunda-feira (14), durante a cúpula de líderes do G20, em Miami, que assinará um acordo comercial com a Índia. A declaração sinaliza um…",
@@ -281,15 +290,6 @@
    "fonte": "JOTA Tributos",
    "data": "2026-12-14T20:32:20+00:00",
    "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "CEO da Primi defende rastreabilidade como política de Estado",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/14/ceo-da-primi-defende-rastreabilidade-como-politica-de-estado-1.ghtml",
-   "resumo": "O seminário \"Propriedade Intelectual e Comércio Exterior - O Papel do Diretório Nacional de Combate à Falsificação de Marcas\", realizado em 12 de novembro na sede da Federação das Indústrias de São…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T20:12:49+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -618,7 +618,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-15T02:01:43.768453+00:00",
+  "atualizado": "2026-12-15T04:58:21.237156+00:00",
   "meses": [
    {
     "ano": 2026,
