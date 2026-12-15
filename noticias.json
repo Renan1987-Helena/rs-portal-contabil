@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T08:18:06.131841+00:00",
+ "atualizado": "2026-12-15T10:58:48.807274+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 4
+   "publicadas": 6
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,9 +69,9 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 21,
+   "no_tema": 22,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 13
+   "publicadas": 11
   }
  },
  "categorias": {
@@ -140,38 +140,74 @@
    "principal": true
   },
   {
+   "titulo": "Agenda do dia: Ata do Copom e PPI nos EUA são destaque",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/15/agenda-do-dia-ata-do-copom-e-ppi-nos-eua-sao-destaque.ghtml",
+   "resumo": "Os investidores devem acompanhar a divulgação da ata do Comitê de Política Monetária (Copom), em busca de pistas sobre os próximos passoss do Banco Central (BC). No exterior, o mercado observa o…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T10:55:01+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Segurança de barragens: como a Vale monitora suas estruturas e prepara as comunidades para emergências",
+   "link": "https://valor.globo.com/conteudo-de-marca/vale/noticia/2026/12/15/seguranca-de-barragens-como-a-vale-monitora-suas-estruturas-e-prepara-as-comunidades-para-emergencias.ghtml",
+   "resumo": "Como a Vale monitora suas barragens? A Vale monitora a segurança de suas barragens por meio de acompanhamento contínuo, sistemas de alerta e orientação da população das comunidades que vivem no…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T10:34:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Carf nega amortização de ágio em redução de capital",
+   "link": "https://www.jota.info/tributos/carf-nega-amortizacao-de-agio-em-reducao-de-capital",
+   "resumo": "Caso envolve compra das ações da Latasa em 2003. Empresa buscava deduzir 50% dos valores da base do IRPJ/CSLL",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-15T09:34:31+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "BaaS em xeque: as lições da liquidação da BMP",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/mulheres-na-regulacao/baas-em-xeque-as-licoes-da-liquidacao-da-bmp",
+   "resumo": "Embora normas concentrem responsabilidades na instituição prestadora, ainda não disciplinam continuidade dos serviços em caso de regime especial",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-15T08:30:34+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Cide-Digital, um tributo que já nasce inconstitucional",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/cide-digital-um-tributo-que-ja-nasce-inconstitucional",
+   "resumo": "Tributo aprovado pelo Congresso fere a EC 132, não tem natureza de Cide e deve parar no STF",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-15T08:30:12+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "O efeito da MP 1.394 sobre o apostador brasileiro",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-efeito-da-mp-1-394-sobre-o-apostador-brasileiro",
+   "resumo": "Proibir por decreto não eliminou a demanda; apenas tirou do usuário as proteções da regulamentação",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-15T08:20:40+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "O que faz uma agência reguladora?",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/observatorio-agencias-reguladoras/o-que-faz-uma-agencia-reguladora",
+   "resumo": "Ausência de independência, sobretudo no nível infranacional, pode afastar a realidade do conceito",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-15T08:20:25+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
    "titulo": "Quando o abuso começa bem antes da ação judicial",
    "link": "https://www.jota.info/opiniao-e-analise/artigos/quando-o-abuso-comeca-bem-antes-da-acao-judicial",
    "resumo": "Dados mostram baixa resolutividade da solução extrajudicial às vésperas do julgamento do Tema 1.396 pelo STJ",
    "fonte": "JOTA Tributos",
    "data": "2026-12-15T08:10:24+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "A EC 143/26 e o novo paradigma de segurança jurídica das concessões",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/farol-infraestrutura/a-ec-143-26-e-o-novo-paradigma-de-seguranca-juridica-das-concessoes",
-   "resumo": "Novo regime constitucional de proteção das obrigações do poder concedente poderá reduzir o custo dos investimentos em infraestrutura",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-15T08:10:03+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "A exploração de vieses cognitivos na judicialização da saúde",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/direito-economia-mercado/a-exploracao-de-vieses-cognitivos-na-judicializacao-da-saude",
-   "resumo": "A Análise Econômica do Direito explica os custos sistêmicos da litigância predatória na saúde",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-15T08:00:36+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Avanços no combate ao endividamento predatório",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/avancos-no-combate-ao-endividamento-predatorio",
-   "resumo": "Novas regras do CMN e do BC miram capacidade de pagamento, reendividamento, cessão e oferta de crédito",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-15T08:00:23+00:00",
    "categoria": "Contabilidade",
    "principal": false
   },
@@ -197,15 +233,6 @@
    "titulo": "Empresas negociam acordos para nova escala 5x2; setores temem insegurança jurídica",
    "link": "https://valor.globo.com/impresso/noticia/2026/12/15/empresas-negociam-acordos-para-nova-escala-5x2-setores-temem-inseguranca-juridica.ghtml",
    "resumo": "Às vésperas da vigência da escala 5x2, acordos sobre a jornada já foram fechados com sindicatos, independentemente de eventual decisão do Supremo Tribunal Federal para adiar o início do novo regime.…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T08:00:00+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Bancos e fintechs divergem sobre portabilidade de beneficiário do INSS",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/15/bancos-e-fintechs-divergem-sobre-portabilidade-de-beneficiario-do-inss.ghtml",
-   "resumo": "A Comissão Mista que analisa a Medida Provisória (MP) 1.393, com mudanças nas regras do Desenrola, deve votar o texto nesta terça-feira, com uma emenda que altera normas de portabilidade de…",
    "fonte": "Valor Econômico",
    "data": "2026-12-15T08:00:00+00:00",
    "categoria": "Trabalhista",
@@ -248,39 +275,12 @@
    "principal": false
   },
   {
-   "titulo": "Bilionário Warren Buffett deixa R$ 578 mil de herança para cada um dos funcionários da empresa",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/15/bilionario-warren-buffett-deixa-r-578-mil-de-heranca-para-cada-um-dos-funcionarios-da-empresa.ghtml",
-   "resumo": "O bilionário Warren Buffett, morto em primeiro de dezembro aos 96 anos, deixou de herança US$ 100 mil (R$ 578 mil na cotação da última segunda-feira) para 24 funcionários da Berkshire Hathaway, a…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T03:00:00+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Sequoia fecha acordo tributário em São Paulo e reduz passivo em R$ 5,3 milhões",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/14/sequoia-fecha-acordo-tributario-em-sao-paulo-e-reduz-passivo-em-r-53-milhoes.ghtml",
-   "resumo": "A empresa de logística Sequoia fechou um acordo tributário com a Procuradoria-Geral do Estado de São Paulo (PGE-SP) que permitirá reduzir em aproximadamente R$ 5,3 milhões o passivo fiscal estadual…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T22:48:55+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Reforma tributária, juros elevados e mudanças trabalhistas desafiam planejamento empresarial para 2027",
    "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/14/reforma-tributaria-juros-elevados-e-mudancas-trabalhistas-desafiam-planejamento-empresarial-para-2027-1.ghtml",
    "resumo": "A combinação de mudanças tributárias, juros elevados, possíveis alterações nas relações de trabalho e incertezas sobre o ambiente econômico brasileiro deve tornar o planejamento estratégico uma das…",
    "fonte": "Valor Econômico",
    "data": "2026-12-14T21:47:38+00:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Ibovespa fecha em baixa, dólar avança para R$ 5,77 e juros recuam com fiscal e exterior",
-   "link": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml",
-   "resumo": "Ibovespa fecha em baixa, dólar avança para R$ 5,77 e juros recuam com fiscal e exterior Nos EUA, recuperação de techs perde fôlego e bolsas encerram com perdas Dólar à vista avança em linha com…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T21:40:04+00:00",
-   "categoria": "Economia",
    "principal": false
   },
   {
@@ -600,7 +600,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-15T08:18:32.353832+00:00",
+  "atualizado": "2026-12-15T10:59:07.318963+00:00",
   "meses": [
    {
     "ano": 2026,
