@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T22:30:27.890899+00:00",
+ "atualizado": "2026-12-15T02:01:24.252876+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -69,19 +69,19 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 20,
+   "no_tema": 19,
    "origem": "https://pox.globo.com/rss/valor/",
    "publicadas": 15
   }
  },
  "categorias": {
-  "Contabilidade": 18,
+  "Contabilidade": 17,
   "Reforma Tributária": 7,
   "Tributário": 13,
-  "Trabalhista": 4,
-  "Economia": 5,
-  "Legalização": 4,
+  "Trabalhista": 6,
+  "Economia": 4,
   "MEI": 4,
+  "Legalização": 4,
   "Simples Nacional": 4
  },
  "itens": [
@@ -140,6 +140,60 @@
    "principal": true
   },
   {
+   "titulo": "Mães de Cabo Frio: Corte IDH julga responsabilidade do Brasil por morte de 96 bebês",
+   "link": "https://www.jota.info/coberturas-especiais/direitos-humanos/maes-de-cabo-frio-corte-idh-julga-responsabilidade-do-brasil-por-morte-de-96-bebes",
+   "resumo": "União admitiu falhas na fiscalização da clínica e estereótipos de gênero, mas alega falta de jurisdição temporal",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-14T23:58:23+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "MPT da Bahia vai apurar denúncias contra empresas terceirizadas da BYD",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/14/mpt-da-bahia-vai-apurar-denuncias-contra-empresas-terceirizadas-da-byd.ghtml",
+   "resumo": "O Ministério Público do Trabalho da Bahia irá apurar denúncias de atrasos nos pagamentos de salários e de problemas nas condições de segurança e de saúde em obra da BYD em sua fábrica em Camaçari…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T23:56:19+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "AGU defende tirar da Segunda Turma do STF análise sobre afastamento de Andrei do comando da PF",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/14/agu-quer-tirar-da-segunda-turma-do-stf-analise-sobre-afastamento-de-andrei-do-comando-da-pf.ghtml",
+   "resumo": "O advogado-geral da União, Jorge Messias, pediu nesta segunda-feira (14) que o presidente do Supremo Tribunal Federal (STF), Edson Fachin, impeça a Segunda Turma da Corte de analisar a decisão do…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T23:42:01+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Líder do PDT lamenta possível saída da Previdência: ‘Reciprocidade não existe’",
+   "link": "https://www.jota.info/executivo/lider-do-pdt-lamenta-possivel-saida-da-previdencia-reciprocidade-nao-existe",
+   "resumo": "Mário Heringer (MG) diz que partido não foi comunicado sobre a mudança; pasta deve ficar com o PT",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-14T23:30:02+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Sequoia fecha acordo tributário em São Paulo e reduz passivo em R$ 5,3 milhões",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/14/sequoia-fecha-acordo-tributario-em-sao-paulo-e-reduz-passivo-em-r-53-milhoes.ghtml",
+   "resumo": "A empresa de logística Sequoia fechou um acordo tributário com a Procuradoria-Geral do Estado de São Paulo (PGE-SP) que permitirá reduzir em aproximadamente R$ 5,3 milhões o passivo fiscal estadual…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T22:48:55+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "STJ incorpora biblioteca de Rosa e Nelson Nery, com mais de 80 mil itens, e faz seminário",
+   "link": "https://www.jota.info/justica/stj-incorpora-biblioteca-de-rosa-e-nelson-nery-com-mais-de-80-mil-itens-e-faz-seminario",
+   "resumo": "Evento reúne ministros, desembargadores e professores em Brasília",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-14T22:36:12+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
    "titulo": "Fachin deve consultar ministros para decidir se retoma análise sobre diálogos entre Moraes e Vorcaro",
    "link": "https://valor.globo.com/politica/noticia/2026/12/14/fachin-deve-consultar-ministros-para-definir-se-retoma-analise-sobre-dialogos-entre-moraes-e-vorcaro.ghtml",
    "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, consultará colegas de Corte antes de decidir se pauta para essa semana a análise de uma questão de ordem apresentada no julgamento que…",
@@ -194,6 +248,15 @@
    "principal": false
   },
   {
+   "titulo": "PGR deve deixar para 2027 análise de relatórios sobre ministros do STF citados no caso Master",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/14/analise-da-pgr-sobre-relatorios-do-caso-master-com-citacoes-a-ministros-do-stf-deve-ficar-para-fevereiro.ghtml",
+   "resumo": "Sessão de julgamento no plenário do Supremo; na foto (à partir da esq.) Alexandre de Moraes, Paulo Gonet e Edson Fachin Antonio Augusto/STF A Procuradoria-Geral da República (PGR) só deve concluir…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-14T21:13:42+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
    "titulo": "Trump diz que assinará acordo comercial com a Índia durante cúpula do G20",
    "link": "https://valor.globo.com/mundo/noticia/2026/12/14/trump-diz-que-assinara-acordo-comercial-com-a-india-durante-cupula-do-g20.ghtml",
    "resumo": "O presidente dos Estados Unidos, Donald Trump, afirmou nesta segunda-feira (14), durante a cúpula de líderes do G20, em Miami, que assinará um acordo comercial com a Índia. A declaração sinaliza um…",
@@ -221,48 +284,12 @@
    "principal": false
   },
   {
-   "titulo": "Tarcísio diz que 'dará as mãos' para o governo federal para combater o crime organizado",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/14/tarcisio-diz-que-dara-as-maos-para-o-governo-federal-para-combater-o-crime-organizado.ghtml",
-   "resumo": "Tarcísio de Freitas participa da primeira edição do Caminhos de São Paulo, evento promovido pelo Valor, O Globo e CBN, na capital paulista Reprodução O governador reeleito de São Paulo, Tarcísio de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T20:19:22+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "CEO da Primi defende rastreabilidade como política de Estado",
    "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/14/ceo-da-primi-defende-rastreabilidade-como-politica-de-estado-1.ghtml",
    "resumo": "O seminário \"Propriedade Intelectual e Comércio Exterior - O Papel do Diretório Nacional de Combate à Falsificação de Marcas\", realizado em 12 de novembro na sede da Federação das Indústrias de São…",
    "fonte": "Valor Econômico",
    "data": "2026-12-14T20:12:49+00:00",
    "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Lula 4 corre risco de se tornar Dilma 2 com aproximação ao mercado e povo distante",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/democracia-em-transe/lula-4-corre-risco-de-se-tornar-dilma-2-com-aproximacao-ao-mercado-e-povo-distante",
-   "resumo": "Pacote fiscal revela possível estelionato eleitoral e começo de ambiente de conflagração social",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-14T19:52:22+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Comissão do Orçamento calcula ganho menor com o Plano Moretti 2",
-   "link": "https://www.jota.info/legislativo/comissao-do-orcamento-calcula-ganho-menor-com-o-plano-moretti-2",
-   "resumo": "Projeção de R$ 15,1 bilhões para 2027 fica abaixo do valor estimado pelo governo, de R$ 18 bilhões",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-14T19:48:47+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Líder mundial na luta pelos direitos indígenas, cacique Raoni morre aos 94 anos",
-   "link": "https://www.jota.info/justica/lider-mundial-na-luta-pelos-direitos-indigenas-cacique-raoni-morre-aos-94-anos",
-   "resumo": "Raoni morreu nesta segunda-feira (14/12), devido a um câncer no sistema digestivo, menos de um mês após a demarcação da terra em que nasceu",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-14T19:46:16+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -284,12 +311,12 @@
    "principal": false
   },
   {
-   "titulo": "Comissão do Orçamento aprova relatório que eleva em R$ 15,1 bi previsão da arrecadação em 2027",
+   "titulo": "Comissão do Orçamento aprova aumento de R$ 15,1 bilhões na receita para 2027",
    "link": "https://valor.globo.com/politica/noticia/2026/12/14/comissao-do-orcamento-aprova-relatorio-que-eleva-em-r-151-bi-previsao-da-arrecadacao-em-2027.ghtml",
-   "resumo": "A Comissão Mista do Orçamento (CMO) aprovou nesta segunda-feira (14) parecer do relator, deputado Neto Carletto (Avante-BA), que eleva em R$ 15,1 bilhões a previsão de arrecadação bruta da União no…",
+   "resumo": "A Comissão Mista de Orçamento (CMO) aprovou, na segunda-feira (14), uma nova estimativa de receitas do Projeto de Lei Orçamentária Anual (PLOA) de 2027, que incorpora R$ 15,1 bilhões em arrecadação…",
    "fonte": "Valor Econômico",
    "data": "2026-12-14T18:27:23+00:00",
-   "categoria": "Tributário",
+   "categoria": "MEI",
    "principal": false
   },
   {
@@ -338,15 +365,6 @@
    "principal": false
   },
   {
-   "titulo": "Conselho Curador do FGTS aprova R$ 53,9 mi em recursos e metas para a PGFN em 2027",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/14/conselho-curador-do-fgts-aprova-r-539-mi-em-recursos-e-metas-para-a-pgfn-em-2027.ghtml",
-   "resumo": "O Conselho Curador do Fundo de Garantia do Tempo de Serviço (CCFGTS) aprovou a destinação de R$ 53,94 milhões para a Procuradoria-Geral da Fazenda Nacional (PGFN) em 2027. O montante corresponde ao…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T17:17:12+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
    "titulo": "Carf mantém cobrança de IRPF sobre valores do exterior",
    "link": "https://www.contabeis.com.br/noticias/81781/carf-mantem-cobranca-de-irpf-sobre-valores-do-exterior/",
    "resumo": "Decisão envolve devolução de capital entre empresas em paraísos fiscais e cobrança de carnê-leão. Leia mais em…",
@@ -383,15 +401,6 @@
    "principal": true
   },
   {
-   "titulo": "Cármen e Moraes acompanham Dino e votam para manter fim da escala 6x1",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/14/moraes-acompanha-dino-e-vota-para-manter-fim-da-escala-6x1-nesta-quarta.ghtml",
-   "resumo": "Os ministros Alexandre de Moraes e Cármen Lúcia, do Supremo Tribunal Federal (STF), acompanharam Flávio Dino pela manutenção do calendário do fim da escala 6x1. O Supremo começou a julgar na manhã…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T16:31:41+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
    "titulo": "STJ afasta créditos de PIS/Cofins sobre insumos com alíquota zero",
    "link": "https://www.contabeis.com.br/noticias/81782/stj-afasta-creditos-de-pis-cofins-sobre-insumos-com-aliquota-zero/",
    "resumo": "Primeira Seção decidiu que empresas não podem aproveitar créditos sobre insumos adquiridos sem incidência das contribuições, mesmo com saída tributada. Leia mais em…",
@@ -399,15 +408,6 @@
    "data": "2026-12-14T16:30:01-03:00",
    "categoria": "Tributário",
    "principal": true
-  },
-  {
-   "titulo": "A aposta da mesa do Itaú nos juros de médio prazo",
-   "link": "https://valor.globo.com/financas/intraday/post/2026/12/a-aposta-da-mesa-do-itau-nos-juros-de-medio-prazo.ghtml",
-   "resumo": "O ano de 2027 deve ser favorável a títulos públicos prefixados de prazos intermediários, que devem se beneficiar tanto de uma melhora da política fiscal do Brasil sob o comando do futuro ministro da…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T16:18:50+00:00",
-   "categoria": "Economia",
-   "principal": false
   },
   {
    "titulo": "NF-e de crédito: quando o adquirente precisa registrar o aceite",
@@ -435,6 +435,15 @@
    "data": "2026-12-14T16:00:00+00:00",
    "categoria": "Contabilidade",
    "principal": false
+  },
+  {
+   "titulo": "Escala 5×2: nova portaria protege salários e amplia acordos sobre folgas",
+   "link": "https://jornalcontabil.com.br/noticia/escala-5x2-nova-portaria-protege-salarios-e-amplia-acordos-sobre-folgas/",
+   "resumo": "Medida estabelece regras para quem recebe por hora ou produção e permite que mais categorias negociem formas de compensação O post Escala 5×2: nova portaria protege salários e amplia acordos sobre…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-14T15:30:07+00:00",
+   "categoria": "Trabalhista",
+   "principal": true
   },
   {
    "titulo": "Joaquim Bezerra é reeleito por aclamação para a coordenação do Fórum dos Conselhos Federais de Profissões Regulamentadas",
@@ -545,15 +554,6 @@
    "principal": false
   },
   {
-   "titulo": "MEI: novas regras começam em janeiro",
-   "link": "https://jornalcontabil.com.br/noticia/mei-novas-regras-comecam-em-janeiro/",
-   "resumo": "Teto de faturamento sobe para R$ 110 mil, contratação de dois empregados será permitida e novas condições exigem revisão do enquadramento em 2027 O post MEI: novas regras começam em janeiro apareceu…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-07T20:18:45+00:00",
-   "categoria": "MEI",
-   "principal": true
-  },
-  {
    "titulo": "Perdeu o prazo de dezembro? Empresas ainda podem sair do regime híbrido em 2027",
    "link": "https://jornalcontabil.com.br/noticia/perdeu-o-prazo-de-dezembro-empresas-ainda-podem-sair-do-regime-hibrido-em-2027/",
    "resumo": "Simples Nacional terá duas janelas de renúncia no próximo ano, mas a escolha exige atenção aos créditos tributários O post Perdeu o prazo de dezembro? Empresas ainda podem sair do regime híbrido em…",
@@ -618,7 +618,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-14T22:30:50.185442+00:00",
+  "atualizado": "2026-12-15T02:01:43.768453+00:00",
   "meses": [
    {
     "ano": 2026,
