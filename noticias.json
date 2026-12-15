@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T19:45:24.232810+00:00",
+ "atualizado": "2026-12-15T22:35:55.355855+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 5
+   "publicadas": 6
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -59,7 +59,7 @@
    "lidas": 40,
    "no_tema": 31,
    "origem": "https://agenciasebrae.com.br/tag/mei/feed/ + simples-nacional (10) + formalizacao (10) + agenciasebrae.com.br (10)",
-   "publicadas": 9
+   "publicadas": 10
   },
   "Agência Brasil": {
    "lidas": 10,
@@ -69,22 +69,58 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 27,
+   "no_tema": 28,
    "origem": "https://pox.globo.com/rss/valor/",
    "publicadas": 14
   }
  },
  "categorias": {
-  "Tributário": 12,
-  "Reforma Tributária": 5,
+  "Tributário": 15,
   "Contabilidade": 12,
-  "Trabalhista": 7,
+  "Reforma Tributária": 4,
   "Economia": 4,
+  "Trabalhista": 7,
   "MEI": 4,
-  "Simples Nacional": 4,
-  "Legalização": 4
+  "Legalização": 4,
+  "Simples Nacional": 4
  },
  "itens": [
+  {
+   "titulo": "Ajuste fiscal: Câmara conclui votação de projeto",
+   "link": "https://www.contabeis.com.br/noticias/81828/ajuste-fiscal-camara-conclui-votacao-de-projeto/",
+   "resumo": "Câmara conclui votação de projeto de ajuste fiscal com Cide-Digital, aumento da CSLL dos bancos e tributação de títulos e fundos. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-15T19:30:02-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "Na sucessão familiar, quem consegue explicar por que o pedido mudou?",
+   "link": "https://www.contabeis.com.br/noticias/81830/na-sucessao-familiar-quem-consegue-explicar-por-que-o-pedido-mudou/",
+   "resumo": "Veja como reconstruir decisões comerciais na sucessão empresarial, avaliar custos e registros e considerar cuidados antes de compartilhar dados. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-15T17:15:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "ISS-TP 2027: autônomos de Porto Alegre têm desconto",
+   "link": "https://www.contabeis.com.br/noticias/81824/iss-tp-2027-autonomos-de-porto-alegre-tem-desconto/",
+   "resumo": "Prefeitura oferece 5% de desconto no pagamento à vista do ISS-TP até 5 de janeiro. Tributo também pode ser parcelado em até 12 vezes. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-15T17:00:01-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "IR: projeto amplia isenção para idosos",
+   "link": "https://www.contabeis.com.br/noticias/81827/ir-projeto-amplia-isencao-para-idosos/",
+   "resumo": "Proposta prevê aumento da faixa de isenção do IR para aposentados e pensionistas a partir dos 70 anos. Leia mais em https://www.contabeis.com.br/noticias/81827/ir-projeto-amplia-isencao-para-idosos/",
+   "fonte": "Contábeis",
+   "data": "2026-12-15T16:45:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
   {
    "titulo": "CMO eleva em R$ 15,1 bi receita prevista para 2027",
    "link": "https://www.contabeis.com.br/noticias/81823/cmo-eleva-em-r-15-1-bi-receita-prevista-para-2027/",
@@ -102,6 +138,258 @@
    "data": "2026-12-15T16:15:02-03:00",
    "categoria": "Reforma Tributária",
    "principal": true
+  },
+  {
+   "titulo": "Imposto Seletivo pode favorecer equilíbrio fiscal entre diferentes setores",
+   "link": "https://www.jota.info/coberturas-especiais/imposto-seletivo-pode-favorecer-equilibrio-fiscal-entre-diferentes-setores",
+   "resumo": "Encontro promovido pela ACT Promoção da Saúde aponta que o tributo pode reduzir a carga de outros produtos",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-15T22:15:19+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Entenda a decisão da 5×2 validada pela maioria do plenário do STF",
+   "link": "https://www.jota.info/trabalho/entenda-a-decisao-da-5x2-validada-pela-maioria-do-plenario-do-stf",
+   "resumo": "O JOTA destacou 11 pontos para entender o que muda na rotina das empresas e do trabalhador",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-15T21:56:33+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Trabuco conversou com Rogério Ceron para secretaria-executiva e Bráulio Borges para SPE, diz fonte",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/15/trabuco-conversou-com-rogrio-ceron-para-secretaria-executiva-e-brulio-borges-para-spe-diz-fonte.ghtml",
+   "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, mantém conversas com o atual secretário-executivo da pasta, Rogério Ceron, sobre sua permanência no cargo, disse fonte a par do assunto. Além disso,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T21:54:40+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Big techs e entidades empresariais querem adiar votação da regulação da IA na Câmara",
+   "link": "https://valor.globo.com/inovacao/noticia/2026/12/15/big-techs-e-entidades-empresariais-querem-adiar-votacao-da-regulacao-da-ia-na-camara.ghtml",
+   "resumo": "Entidades empresariais, organizações setoriais e gigantes da tecnologia querem adiar a votação do Marco da Inteligência Artificial (IA) na Câmara dos Deputados, prevista para esta terça-feira (15). O…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T21:53:31+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Americanas fecha acordo com Fisco e pagará R$ 1,2 bilhão de passivo tributário, 16% do total",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/15/americanas-fecha-acordo-com-fisco-e-pagara-r-12-bilhao-de-passivo-tributario-16percent-do-total.ghtml",
+   "resumo": "A rede de varejo Americanas fechou uma reestruturação de seu passivo tributário e previdenciário com a Receita Federal e, por este termo, a dívida de R$ 7,5 bilhões cai para um saldo consolidado a…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T21:52:29+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Captação líquida na previdência privada chega a R$ 8,1 bi até outubro",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/15/captao-lquida-na-previdncia-privada-chega-a-r-81-bi-at-outubro.ghtml",
+   "resumo": "A previdência privada arrecadou R$ 129,7 bilhões até outubro, valor 3% abaixo do observado no mesmo período do ano passado, com um recuo de 2,2%. Os resgates também perderam força, com queda de 5,2%,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T21:42:47+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Ibovespa encerra em queda e dólar termina estável",
+   "link": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml",
+   "resumo": "Ibovespa encerra em queda e dólar termina estável NY estende perdas e investidores buscam Treasuries como proteção Dólar à vista encerra perto da estabilidade em dia de liquidez mais baixa. Juros…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T21:31:16+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Ibovespa perde os 163 mil pontos e apaga ganhos recentes do ‘efeito Trabuco’",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/15/ibovespa-perde-os-163-mil-pontos-e-apaga-ganhos-recentes-do-efeito-trabuco.ghtml",
+   "resumo": "Depois de oscilar entre perdas e ganhos durante metade do pregão, o Ibovespa se firmou em queda na reta final da sessão, diante do recuo mais intenso dos índices acionários americanos e das perdas…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T21:27:40+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Governo propõe cortar R$ 17,8 bi nas despesas previstas no Orçamento de 2027",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/15/governo-propoe-cortar-r-178-bi-nas-despesas-previstas-no-orcamento-de-2027.ghtml",
+   "resumo": "O governo propõe reduzir em R$ 17,8 bilhões as despesas previstas na versão inicial do Projeto de Lei Orçamentária Anual (PLOA) de 2027, após a aprovação da proposta de emenda à Constituição (PEC) do…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T21:13:01+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Juros futuros recuam com melhora externa e ata do Copom, em dia de liquidez baixa",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/15/juros-futuros-recuam-com-melhora-externa-e-ata-do-copom-em-dia-de-liquidez-baixa.ghtml",
+   "resumo": "Os juros futuros se ajustaram em queda nesta terça-feira, novamente destoando do movimento menos construtivo dos mercados locais de câmbio e bolsa. O dia foi de liquidez mais baixa na renda fixa, o…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T21:10:46+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Guia prático da escala 5×2: o que muda a partir de amanhã",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/guia-pratico-da-escala-5x2-o-que-muda-a-partir-de-amanha/",
+   "resumo": "Os ministros do Supremo Tribunal Federal (STF) formaram maioria nesta terça-feira (15) para manter o início da nova jornada de trabalho com o modelo da escala 5 x 2 a partir de amanhã (16). Com a…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-15T20:59:32+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Fábrica terá que ressarcir INSS por custos de acidente de trabalho em São Leopoldo",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/15/fabrica-tera-que-ressarcir-inss-por-custos-de-acidente-de-trabalho-em-sao-leopoldo.ghtml",
+   "resumo": "A 1ª Vara Federal de Novo Hamburgo (RS) condenou uma fábrica de ferramentas a ressarcir ao Instituto Nacional do Seguro Social (INSS) as parcelas vencidas e vincendas referentes à concessão de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T20:52:39+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Viúva casada em separação obrigatória de bens, mas com união estável anterior, é herdeira, diz STJ",
+   "link": "https://www.jota.info/justica/viuva-casada-em-separacao-obrigatoria-de-bens-mas-com-uniao-estavel-anterior-e-herdeira-diz-stj",
+   "resumo": "4ª turma entendeu que separação de bens imposta em decorrência da idade não pode alterar regime anterior",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-15T20:32:06+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Não caia em golpe! Pix MEI de até R$ 5 mil ainda não está liberado",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/nao-caia-em-golpe-pix-mei-de-ate-r-5-mil-ainda-nao-esta-liberado/",
+   "resumo": "Tem golpe novo mirando os microempreendedores individuais (MEI). Está circulando na Internet a informação falsa de que está liberado o Pix MEI, apoio financeiro do governo federal de até R$ 5 mil,…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-15T20:02:03+00:00",
+   "categoria": "MEI",
+   "principal": false
+  },
+  {
+   "titulo": "PF aponta suspeita sobre contrato de escritório de Rueda e Master e suposta articulação com o BRB",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/15/pf-aponta-suspeita-sobre-contrato-de-escritrio-de-rueda-e-master-e-suposta-articulao-com-o-brb.ghtml",
+   "resumo": "A Polícia Federal (PF) suspeita que a contratação do escritório de advocacia do presidente do União Brasil e deputado federal eleito, Antonio Rueda (RJ), tenha sida usada para dar aparente legalidade…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T19:57:51+00:00",
+   "categoria": "Legalização",
+   "principal": false
+  },
+  {
+   "titulo": "Escala 5x2: veja quando começa a nova jornada de trabalho",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/15/escala-5x2-veja-quando-comeca-a-nova-jornada-de-trabalho.ghtml",
+   "resumo": "O Supremo Tribunal Federal (STF) formou maioria nesta terça-feira (15) para rejeitar o pedido da Procuradoria-Geral da República (PGR) para adiar a implementação da escala 5x2. A jornada de trabalho…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T19:52:50+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "STF forma maioria para manter 16 de dezembro como início do regime de transição da 5×2",
+   "link": "https://www.jota.info/trabalho/stf-forma-maioria-para-manter-16-de-dezembro-como-inicio-do-regime-de-transicao-da-5x2",
+   "resumo": "Já são cinco votos acompanhando o relator, ministro Flávio Dino",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-15T19:41:07+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Europa apoia plano para impulsionar autonomia e desenvolver espaçonave tripulada",
+   "link": "https://valor.globo.com/inovacao/noticia/2026/12/15/europa-apoia-plano-para-impulsionar-autonomia-e-desenvolver-espaconave-tripulada.ghtml",
+   "resumo": "Os estados-membros da Agência Espacial Europeia (ESA) aprovaram nesta terça-feira a realocação de 260 milhões de euros (US$ 306 milhões) para desenvolver capacidades independentes de exploração…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T19:39:39+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Resistência do líder do MDB no Senado trava votação do PL das Baterias na Câmara",
+   "link": "https://www.jota.info/energia/resistencia-do-lider-do-mdb-no-senado-trava-votacao-do-pl-das-baterias-na-camara",
+   "resumo": "Eduardo Braga tem dito a interlocutores que discorda de vários pontos do texto, como o custeio do armazenamento",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-15T19:04:20+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Tempo médio de espera do INSS cai para 21 dias em dezembro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tempo-medio-de-espera-do-inss-cai-para-21-dias-em-dezembro",
+   "resumo": "O tempo médio de espera por uma decisão do Instituto Nacional do Seguro Social (INSS) caiu para 21 dias em dezembro, segundo balanço apresentado nesta terça-feira (15) pelo Conselho Nacional da…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-15T18:50:00-03:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Prazo para recursos contra o gabarito preliminar do 3º Exame de Suficiência de 2026 segue até quinta-feira (17)",
+   "link": "https://cfc.org.br/noticias/prazo-para-recursos-contra-o-gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-segue-ate-quinta-feira-17/",
+   "resumo": "Teve início, às 12h desta terça-feira (15), o período para interposição de recursos contra o gabarito preliminar da terceira edição de 2026 do Exame de Suficiência do Conselho Federal de…",
+   "fonte": "CFC",
+   "data": "2026-12-15T18:47:12+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "A um dia da mudança, mais da metade de acordos prevê escala 5x2",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2",
+   "resumo": "Mais da metade dos acordos e convenções coletivas de trabalho em vigor no país já está adaptada às novas regras da jornada 5x2, que começam a valer nesta quarta-feira (16). Segundo dados do…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-15T18:38:00-03:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Especialistas defendem Imposto Seletivo para prevenir doenças e reduzir custos no SUS",
+   "link": "https://www.jota.info/coberturas-especiais/especialistas-defendem-imposto-seletivo-para-prevenir-doencas-e-reduzir-custos-no-sus",
+   "resumo": "Encontro promovido pela ACT Promoção da Saúde apontou a política tributária como uma das medidas mais eficazes para diminuir o consumo de produtos nocivos",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-15T18:29:04+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Logística 2027: cinco desafios para a indústria brasileira",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/15/logistica-2027-cinco-desafios-para-a-industria-brasileira-1.ghtml",
+   "resumo": "A indústria brasileira se prepara para 2027 diante de um cenário que exige maior eficiência logística, controle de custos e previsibilidade nas cadeias de abastecimento. Segundo pesquisa divulgada…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T18:25:55+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Presidente do CFC aborda qualidade do gasto público em artigo publicado no Congresso em Foco",
+   "link": "https://cfc.org.br/noticias/presidente-do-cfc-aborda-qualidade-do-gasto-publico-em-artigo-publicado-no-congresso-em-foco/",
+   "resumo": "A necessidade de conhecer os custos das políticas públicas brasileiras e a contribuição da contabilidade para o aprimoramento da gestão governamental são temas do artigo “O Brasil precisa saber…",
+   "fonte": "CFC",
+   "data": "2026-12-15T17:46:12+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Mudança aprovada no Congresso pode cortar 300 mil vagas do Senai",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai",
+   "resumo": "Uma mudança aprovada pelo Congresso Nacional no pacote de ajuste fiscal poderá eliminar 300 mil vagas gratuitas em cursos de curta duração do Serviço Nacional de Aprendizagem Industrial (Senai) a…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-15T17:27:00-03:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Motta inclui na pauta desta terça-feira projeto que aumenta teto de faturamento do Simples",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/15/motta-inclui-na-pauta-desta-terca-feira-projeto-que-aumenta-teto-de-faturamento-do-simples.ghtml",
+   "resumo": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), incluiu na pauta de votação desta terça-feira (15) o projeto de lei complementar (PLP) que amplia o teto de faturamento do Simples…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T16:34:43+00:00",
+   "categoria": "MEI",
+   "principal": false
+  },
+  {
+   "titulo": "Minha Casa, Minha Vida soma 2,9 milhões de moradias contratadas",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas",
+   "resumo": "O programa Minha Casa, Minha Vida alcançou 2,9 milhões de moradias contratadas e 1,9 milhão de unidades entregues desde 2023. O programa chegou a 5.328 municípios, com investimentos de R$ 452,5…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-15T16:20:00-03:00",
+   "categoria": "Trabalhista",
+   "principal": false
   },
   {
    "titulo": "Teresina: Programa de Recuperação Fiscal termina dia 22",
@@ -140,236 +428,11 @@
    "principal": true
   },
   {
-   "titulo": "STF forma maioria para manter 16 de dezembro como início do regime de transição da 5×2",
-   "link": "https://www.jota.info/trabalho/stf-forma-maioria-para-manter-16-de-dezembro-como-inicio-do-regime-de-transicao-da-5x2",
-   "resumo": "Já são cinco votos acompanhando o relator, ministro Flávio Dino",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-15T19:41:07+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Europa apoia plano para impulsionar autonomia e desenvolver espaçonave tripulada",
-   "link": "https://valor.globo.com/inovacao/noticia/2026/12/15/europa-apoia-plano-para-impulsionar-autonomia-e-desenvolver-espaconave-tripulada.ghtml",
-   "resumo": "Os estados-membros da Agência Espacial Europeia (ESA) aprovaram nesta terça-feira a realocação de 260 milhões de euros (US$ 306 milhões) para desenvolver capacidades independentes de exploração…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T19:39:39+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Área comercial perde mais de 66 mil empregos até outubro",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/15/area-comercial-perde-mais-de-66-mil-empregos-ate-outubro-1.ghtml",
-   "resumo": "A área profissional Comercial fechou o período de janeiro a outubro de 2026 com saldo negativo de 66.514 empregos formais no Brasil. O dado consta da edição de outubro do Employment Pulse,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T19:24:14+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Maioria no STF vota para fim da escala 6x1 começar a valer nessa quarta-feira",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/15/maioria-no-stf-acompanha-dino-em-deciso-sobre-fim-da-escala-6x1.ghtml",
-   "resumo": "Seis dos dez ministros do Supremo Tribunal Federal (STF) seguiram o voto do ministro Flávio Dino para que o fim da escala 6x1 já tenha efeitos a partir de amanhã. O julgamento está sendo realizado no…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T19:22:16+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Resistência do líder do MDB no Senado trava votação do PL das Baterias na Câmara",
-   "link": "https://www.jota.info/energia/resistencia-do-lider-do-mdb-no-senado-trava-votacao-do-pl-das-baterias-na-camara",
-   "resumo": "Eduardo Braga tem dito a interlocutores que discorda de vários pontos do texto, como o custeio do armazenamento",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-15T19:04:20+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Nos EUA, Brasil e Canadá lançam negociação bilateral para acordo comercial",
-   "link": "https://www.jota.info/internacional/nos-eua-brasil-e-canada-lancam-negociacao-bilateral-para-acordo-comercial",
-   "resumo": "Ideia é que os dois países deixem a porta aberta para a adesão posterior de outros parceiros do Mercosul",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-15T18:55:38+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Fux reclama de ausência de Gilmar, adia julgamento sobre Andrei e diz que Fachin interveio",
-   "link": "https://www.jota.info/stf/do-supremo/fux-reclama-de-ausencia-de-gilmar-adia-julgamento-sobre-andrei-e-diz-que-fachin-interveio",
-   "resumo": "Fux diz que espera que Deus reerga a credibilidade do STF",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-15T18:55:02+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Ciberataques, IA, GTA 6 e fim da 6x1: os assuntos mais discutidos no LinkedIn em 2026",
-   "link": "https://valor.globo.com/inovacao/noticia/2026/12/15/ciberataques-ia-gta-6-e-fim-da-6x1-os-assuntos-mais-discutidos-no-linkedin-em-2026.ghtml",
-   "resumo": "O aumento dos ciberataques, o avanço da inteligência artificial, as mudanças nas leis trabalhistas e até o lançamento de um jogo de videogame movimentaram as conversas entre profissionais brasileiros…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T18:49:11+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Prazo para recursos contra o gabarito preliminar do 3º Exame de Suficiência de 2026 segue até quinta-feira (17)",
-   "link": "https://cfc.org.br/noticias/prazo-para-recursos-contra-o-gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-segue-ate-quinta-feira-17/",
-   "resumo": "Teve início, às 12h desta terça-feira (15), o período para interposição de recursos contra o gabarito preliminar da terceira edição de 2026 do Exame de Suficiência do Conselho Federal de…",
-   "fonte": "CFC",
-   "data": "2026-12-15T18:47:12+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Especialistas defendem Imposto Seletivo para prevenir doenças e reduzir custos no SUS",
-   "link": "https://www.jota.info/coberturas-especiais/especialistas-defendem-imposto-seletivo-para-prevenir-doencas-e-reduzir-custos-no-sus",
-   "resumo": "Encontro promovido pela ACT Promoção da Saúde apontou a política tributária como uma das medidas mais eficazes para diminuir o consumo de produtos nocivos",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-15T18:29:04+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Logística 2027: cinco desafios para a indústria brasileira",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/15/logistica-2027-cinco-desafios-para-a-industria-brasileira-1.ghtml",
-   "resumo": "A indústria brasileira se prepara para 2027 diante de um cenário que exige maior eficiência logística, controle de custos e previsibilidade nas cadeias de abastecimento. Segundo pesquisa divulgada…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T18:25:55+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Sem acordo sobre fim da escala 6x1, aeronautas e aéreas devem fazer na 5ª nova sessão de mediação no TST",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/15/sem-acordo-sobre-fim-da-escala-6x1-aeronautas-e-aereas-devem-fazer-na-5a-nova-sessao-de-mediacao-no-tst.ghtml",
-   "resumo": "O Sindicato Nacional dos Aeronautas (SNA) deve ter uma nova rodada de negociação, na quinta-feira, com o Sindicato Nacional das Empresas Aeroviárias (SNEA) para tratar das novas regras de trabalho…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T18:23:11+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Ruas afirma que vai implementar teto de gastos no Rio a partir de 2027",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/15/ruas-afirma-que-vai-implementar-teto-de-gastos-no-rio-a-partir-de-2027.ghtml",
-   "resumo": "O governador eleito do Rio, Douglas Ruas, disse nesta terça-feira (15) que pretende implantar os mecanismos necessários para que o Estado tenha um teto de gastos, de modo que as despesas não cresçam…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T17:56:48+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Presidente do CFC aborda qualidade do gasto público em artigo publicado no Congresso em Foco",
-   "link": "https://cfc.org.br/noticias/presidente-do-cfc-aborda-qualidade-do-gasto-publico-em-artigo-publicado-no-congresso-em-foco/",
-   "resumo": "A necessidade de conhecer os custos das políticas públicas brasileiras e a contribuição da contabilidade para o aprimoramento da gestão governamental são temas do artigo “O Brasil precisa saber…",
-   "fonte": "CFC",
-   "data": "2026-12-15T17:46:12+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Em sessão volátil, Ibovespa ronda estabilidade e dólar volta a subir; juros têm leve recuo",
-   "link": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml",
-   "resumo": "Em sessão volátil, Ibovespa ronda estabilidade e dólar volta a subir; juros têm leve recuo Bolsas em NY passam a cair e rendimentos dos Treasuries perdem fôlego Dólar à vista avança em dia de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T17:45:53+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Um robô que se relaciona melhor com gente",
-   "link": "https://valor.globo.com/empresas/marketing/noticia/2026/12/15/sicoob-lanca-curta-de-animacao-sobre-relacoes-humanas.ghtml",
-   "resumo": "Com as telas e a tecnologia cada vez mais presentes no cotidiano, marcas têm apostado na valorização dos encontros presenciais e das relações humanas em suas campanhas de marketing. O Sicoob (Sistema…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T17:14:50+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Motta inclui na pauta desta terça-feira projeto que aumenta teto de faturamento do Simples",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/15/motta-inclui-na-pauta-desta-terca-feira-projeto-que-aumenta-teto-de-faturamento-do-simples.ghtml",
-   "resumo": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), incluiu na pauta de votação desta terça-feira (15) o projeto de lei complementar (PLP) que amplia o teto de faturamento do Simples…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T16:34:43+00:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "Governo lança consulta pública para política para novas operações aéreas com drones e eVTOLs",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/15/governo-lana-consulta-pblica-para-poltica-para-novas-operaes-areas-com-drones-e-evtols.ghtml",
-   "resumo": "O governo federal irá discutir a Política Nacional de Mobilidade Aérea Avançada (PNAAM), que estabelece diretrizes para o desenvolvimento de operações aéreas com novas tecnologias, incluindo drones e…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T16:23:36+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Minha Casa, Minha Vida soma 2,9 milhões de moradias contratadas",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas",
-   "resumo": "O programa Minha Casa, Minha Vida alcançou 2,9 milhões de moradias contratadas e 1,9 milhão de unidades entregues desde 2023. O programa chegou a 5.328 municípios, com investimentos de R$ 452,5…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-15T16:20:00-03:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Governadora e presidente do BRB deixam reunião na Fazenda sem dar entrevista",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/15/governadora-e-presidente-do-brb-deixam-reuniao-na-fazenda-sem-dar-entrevista.ghtml",
-   "resumo": "A governadora do Distrito Federal, Celina Leão (PP), e o presidente do Banco de Brasília (BRB), Nelson Antônio de Souza, deixaram o Ministério da Fazenda sem conceder entrevista. Eles participaram de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T15:35:00+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Ex-assessor de Hugo Motta é alvo de buscas em investigação sobre BRB e Master",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/15/ex-assessor-de-hugo-motta-e-alvo-da-pf-em-investigacao-sobre-brb-e-master.ghtml",
-   "resumo": "Thiago Claudino, ex-assessor do presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB) foi alvo de buscas da Polícia Federal nesta terça-feira (15), no âmbito de uma nova fase da operação…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T15:20:44+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "SC adia ICMS de empresas atingidas por desastres climáticos",
    "link": "https://www.contabeis.com.br/noticias/81816/sc-adia-icms-de-empresas-atingidas-por-desastres-climaticos/",
    "resumo": "Foto: Aldward Castillo / Unsplash · Licença Unsplash Decreto permite prorrogar o imposto até julho de 2027, mas exige comunicação prévia à Fazenda e laudo que comprove os prejuízos. Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-15T14:45:01-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "CBS no delivery: taxa de aplicativo e gorjeta entram no cálculo?",
-   "link": "https://www.contabeis.com.br/noticias/81805/cbs-no-delivery-taxa-de-aplicativo-e-gorjeta-entram-no-calculo/",
-   "resumo": "Veja quando a comissão do aplicativo e a gorjeta ficam fora da base da CBS e como tratar pedidos que incluem itens de regimes diferentes. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-15T14:30:01-03:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "Câmara pode votar nesta semana projeto que amplia teto do Simples",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/15/camara-pode-votar-nesta-semana-projeto-que-amplia-teto-do-simples.ghtml",
-   "resumo": "O relator do projeto de lei complementar (PLP) que amplia o teto de faturamento do Simples Nacional, deputado Jorge Goetten (Republicanos-SC), afirmou ao Valor que a proposta deve ser votada nesta…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T14:18:25+00:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "Exame CFC 2026.3: veja como recorrer",
-   "link": "https://www.contabeis.com.br/noticias/81809/exame-cfc-2026-3-veja-como-recorrer/",
-   "resumo": "Recursos contra o gabarito preliminar podem ser enviados de 15 a 17 de dezembro; veja as regras. Leia mais em https://www.contabeis.com.br/noticias/81809/exame-cfc-2026-3-veja-como-recorrer/",
-   "fonte": "Contábeis",
-   "data": "2026-12-15T14:15:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "SC cria campos na GIA-ST para créditos de ICMS indevidos",
-   "link": "https://www.contabeis.com.br/noticias/81814/sc-cria-campos-na-gia-st-para-creditos-de-icms-indevidos/",
-   "resumo": "Portaria SEF 424/2026 inclui campos para registrar créditos autorizados de restituição de ICMS - ST e DIFAL na declaração. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-15T14:00:02-03:00",
    "categoria": "Tributário",
    "principal": true
   },
@@ -390,42 +453,6 @@
    "data": "2026-12-15T12:00:01-03:00",
    "categoria": "MEI",
    "principal": true
-  },
-  {
-   "titulo": "PIB do Brasil deve crescer 0,5% em 2027, projeta CNI",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pib-do-brasil-deve-crescer-05-em-2027-projeta-cni",
-   "resumo": "Pressionado pelos juros altos e pela provável queda na safra, o Produto Interno Bruto (PIB) brasileiro deve crescer 0,5% em 2027, segundo uma projeção feita pela Confederação Nacional da Indústria…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-15T11:53:00-03:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Revista de Contabilidade define regras para IA",
-   "link": "https://www.contabeis.com.br/noticias/81808/revista-de-contabilidade-define-regras-para-ia/",
-   "resumo": "Revista Brasileira de Contabilidade prepara diretrizes para IA e edição especial sobre cooperativismo em 2027. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-15T11:45:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Mudanças do Clima: Casa Civil estuda auxílio para agricultura familiar",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar",
-   "resumo": "A ministra do Desenvolvimento Agrário (MDA), Fernanda Machiaveli, informou que a Casa Civil estuda implantar um auxílio de amparo aos agricultores familiares que perderam suas plantações após…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-15T11:25:00-03:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Setor de livros movimentou R$ 4 bi de massa salarial em 2025, diz CBL",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl",
-   "resumo": "A segunda edição do estudo Relevância e Impacto do Setor do Livro no Brasil, divulgada pela Câmara Brasileira do Livro (CBL), mostrou que o setor editorial e livreiro gerava 73.818 empregos formais…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-14T19:07:00-03:00",
-   "categoria": "Trabalhista",
-   "principal": false
   },
   {
    "titulo": "Conselhão faz balanço de 2026 e debate prioridades para 2027",
@@ -543,19 +570,10 @@
    "data": "2026-06-23T11:03:31+00:00",
    "categoria": "Legalização",
    "principal": false
-  },
-  {
-   "titulo": "Campanha orienta MEIs sobre vantagens da formalização e acesso a direitos",
-   "link": "https://agenciasebrae.com.br/cultura-empreendedora/campanha-orienta-meis-sobre-vantagens-da-formalizacao-e-acesso-a-direitos/",
-   "resumo": "O presidente do Sebrae, Rodrigo Soares, fez uma visita especial a Ceilândia, cidade a cerca de 30 km de Brasília, nesta quinta-feira (18). Ele foi recebido em um dos pontos de venda do Dindin Gourmet…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-06-22T19:28:43+00:00",
-   "categoria": "Legalização",
-   "principal": false
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-15T19:45:50.678793+00:00",
+  "atualizado": "2026-12-15T22:36:19.081472+00:00",
   "meses": [
    {
     "ano": 2026,
