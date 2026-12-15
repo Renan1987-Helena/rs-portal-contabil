@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T04:58:02.556176+00:00",
+ "atualizado": "2026-12-15T08:18:06.131841+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -69,19 +69,19 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 20,
+   "no_tema": 21,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 15
+   "publicadas": 13
   }
  },
  "categorias": {
-  "Contabilidade": 17,
-  "Reforma Tributária": 7,
+  "Contabilidade": 16,
+  "Reforma Tributária": 6,
   "Tributário": 13,
-  "Trabalhista": 6,
-  "Economia": 4,
-  "MEI": 4,
+  "Trabalhista": 5,
+  "Economia": 5,
   "Legalização": 4,
+  "MEI": 4,
   "Simples Nacional": 4
  },
  "itens": [
@@ -140,12 +140,111 @@
    "principal": true
   },
   {
-   "titulo": "Os empregos que vão bombar ou sumir até 2032, segundo o Fórum Econômico Mundial; veja o ranking",
-   "link": "https://valor.globo.com/carreira/noticia/2026/12/15/os-empregos-que-vao-bombar-ou-sumir-ate-2032-segundo-o-forum-economico-mundial-veja-o-ranking.ghtml",
-   "resumo": "O mercado de trabalho pode crescer 6% em cinco anos. É o que aponta o levantamento Futuro do Trabalho, do Fórum Econômico Mundial, que prevê que 217 milhões de empregos serão criados e 128 milhões…",
+   "titulo": "Quando o abuso começa bem antes da ação judicial",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/quando-o-abuso-comeca-bem-antes-da-acao-judicial",
+   "resumo": "Dados mostram baixa resolutividade da solução extrajudicial às vésperas do julgamento do Tema 1.396 pelo STJ",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-15T08:10:24+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "A EC 143/26 e o novo paradigma de segurança jurídica das concessões",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/farol-infraestrutura/a-ec-143-26-e-o-novo-paradigma-de-seguranca-juridica-das-concessoes",
+   "resumo": "Novo regime constitucional de proteção das obrigações do poder concedente poderá reduzir o custo dos investimentos em infraestrutura",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-15T08:10:03+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "A exploração de vieses cognitivos na judicialização da saúde",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/direito-economia-mercado/a-exploracao-de-vieses-cognitivos-na-judicializacao-da-saude",
+   "resumo": "A Análise Econômica do Direito explica os custos sistêmicos da litigância predatória na saúde",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-15T08:00:36+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Avanços no combate ao endividamento predatório",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/avancos-no-combate-ao-endividamento-predatorio",
+   "resumo": "Novas regras do CMN e do BC miram capacidade de pagamento, reendividamento, cessão e oferta de crédito",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-15T08:00:23+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Acordo com sindicato ajuda setores a lidar com fim da escala 6x1",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/15/acordo-com-sindicato-ajuda-setores-a-lidar-com-fim-da-escala-6x1.ghtml",
+   "resumo": "Na construção civil, já foram formalizados acordos por 11 entidades do setor Edilson Dantas/O Globo Alguns setores da economia conseguiram fechar acordos com os sindicatos e devem garantir uma…",
    "fonte": "Valor Econômico",
-   "data": "2026-12-15T03:00:00+00:00",
+   "data": "2026-12-15T08:00:01+00:00",
    "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Além das fronteiras: diversificação global fortalece portfólio do investidor brasileiro",
+   "link": "https://valor.globo.com/conteudo-de-marca/bb-asset-management/noticia/2026/12/15/alem-das-fronteiras-diversificacao-global-fortalece-portfolio-do-investidor-brasileiro.ghtml",
+   "resumo": "Para a maioria dos investidores brasileiros, construir patrimônio começa em casa. A bolsa local (B3) e os ativos domésticos oferecem oportunidades relevantes e fazem parte da base de qualquer…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T08:00:01+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Empresas negociam acordos para nova escala 5x2; setores temem insegurança jurídica",
+   "link": "https://valor.globo.com/impresso/noticia/2026/12/15/empresas-negociam-acordos-para-nova-escala-5x2-setores-temem-inseguranca-juridica.ghtml",
+   "resumo": "Às vésperas da vigência da escala 5x2, acordos sobre a jornada já foram fechados com sindicatos, independentemente de eventual decisão do Supremo Tribunal Federal para adiar o início do novo regime.…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T08:00:00+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Bancos e fintechs divergem sobre portabilidade de beneficiário do INSS",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/15/bancos-e-fintechs-divergem-sobre-portabilidade-de-beneficiario-do-inss.ghtml",
+   "resumo": "A Comissão Mista que analisa a Medida Provisória (MP) 1.393, com mudanças nas regras do Desenrola, deve votar o texto nesta terça-feira, com uma emenda que altera normas de portabilidade de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T08:00:00+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "O conceito de receita operacional em assessorias de investimento",
+   "link": "https://valor.globo.com/legislacao/coluna/o-conceito-de-receita-operacional-em-assessorias-de-investimento.ghtml",
+   "resumo": "As assessorias de investimento vêm sendo autuadas pela Receita Federal em razão da natureza tributária dos valores recebidos a título de Comissão Fixa Inicial (CFI). Segundo a interpretação fiscal,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T08:00:00+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Supremo reiniciará julgamento sobre compensação tributária",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/15/supremo-reiniciara-julgamento-sobre-compensacao-tributaria.ghtml",
+   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T08:00:00+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Economia perde força e antecipa desafios de 2027",
+   "link": "https://valor.globo.com/opiniao/coluna/economia-perde-forca-e-antecipa-desafios-de-2027.ghtml",
+   "resumo": "Os dados mais recentes sobre a atividade econômica confirmaram - e até superaram, em alguns indicadores - as previsões pessimistas para a economia neste fim de ano, sinalizando que 2027 poderá ser…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T08:00:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Desequilibrado e grande",
+   "link": "https://valor.globo.com/opiniao/coluna/desequilibrado-e-grande.ghtml",
+   "resumo": "Como a fragilidade fiscal do Brasil é um problema crônico, há amplo debate sobre as estratégias para reequilibrar as contas públicas, embora a ênfase na necessidade de controle das despesas seja…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T08:00:00+00:00",
+   "categoria": "Economia",
    "principal": false
   },
   {
@@ -158,74 +257,11 @@
    "principal": false
   },
   {
-   "titulo": "Mães de Cabo Frio: Corte IDH julga responsabilidade do Brasil por morte de 96 bebês",
-   "link": "https://www.jota.info/coberturas-especiais/direitos-humanos/maes-de-cabo-frio-corte-idh-julga-responsabilidade-do-brasil-por-morte-de-96-bebes",
-   "resumo": "União admitiu falhas na fiscalização da clínica e estereótipos de gênero, mas alega falta de jurisdição temporal",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-14T23:58:23+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "MPT da Bahia vai apurar denúncias contra empresas terceirizadas da BYD",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/14/mpt-da-bahia-vai-apurar-denuncias-contra-empresas-terceirizadas-da-byd.ghtml",
-   "resumo": "O Ministério Público do Trabalho da Bahia irá apurar denúncias de atrasos nos pagamentos de salários e de problemas nas condições de segurança e de saúde em obra da BYD em sua fábrica em Camaçari…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T23:56:19+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "AGU defende tirar da Segunda Turma do STF análise sobre afastamento de Andrei do comando da PF",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/14/agu-quer-tirar-da-segunda-turma-do-stf-analise-sobre-afastamento-de-andrei-do-comando-da-pf.ghtml",
-   "resumo": "O advogado-geral da União, Jorge Messias, pediu nesta segunda-feira (14) que o presidente do Supremo Tribunal Federal (STF), Edson Fachin, impeça a Segunda Turma da Corte de analisar a decisão do…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T23:42:01+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Líder do PDT lamenta possível saída da Previdência: ‘Reciprocidade não existe’",
-   "link": "https://www.jota.info/executivo/lider-do-pdt-lamenta-possivel-saida-da-previdencia-reciprocidade-nao-existe",
-   "resumo": "Mário Heringer (MG) diz que partido não foi comunicado sobre a mudança; pasta deve ficar com o PT",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-14T23:30:02+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Sequoia fecha acordo tributário em São Paulo e reduz passivo em R$ 5,3 milhões",
    "link": "https://valor.globo.com/empresas/noticia/2026/12/14/sequoia-fecha-acordo-tributario-em-sao-paulo-e-reduz-passivo-em-r-53-milhoes.ghtml",
    "resumo": "A empresa de logística Sequoia fechou um acordo tributário com a Procuradoria-Geral do Estado de São Paulo (PGE-SP) que permitirá reduzir em aproximadamente R$ 5,3 milhões o passivo fiscal estadual…",
    "fonte": "Valor Econômico",
    "data": "2026-12-14T22:48:55+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "STJ incorpora biblioteca de Rosa e Nelson Nery, com mais de 80 mil itens, e faz seminário",
-   "link": "https://www.jota.info/justica/stj-incorpora-biblioteca-de-rosa-e-nelson-nery-com-mais-de-80-mil-itens-e-faz-seminario",
-   "resumo": "Evento reúne ministros, desembargadores e professores em Brasília",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-14T22:36:12+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Fachin deve consultar ministros para decidir se retoma análise sobre diálogos entre Moraes e Vorcaro",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/14/fachin-deve-consultar-ministros-para-definir-se-retoma-analise-sobre-dialogos-entre-moraes-e-vorcaro.ghtml",
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, consultará colegas de Corte antes de decidir se pauta para essa semana a análise de uma questão de ordem apresentada no julgamento que…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T22:04:43+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Do improviso ao crescimento: sete decisões que pequenos e médios empresários precisam tomar para 2027",
-   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/14/do-improviso-ao-crescimento-sete-decisoes-que-pequenos-e-medios-empresarios-precisam-tomar-para-2027-1.ghtml",
-   "resumo": "A chegada de um novo ano costuma estimular empresários a estabelecer metas de crescimento, aumentar as vendas e buscar novas oportunidades de mercado. No entanto, para pequenos e médios negócios,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T21:56:58+00:00",
    "categoria": "Tributário",
    "principal": false
   },
@@ -248,15 +284,6 @@
    "principal": false
   },
   {
-   "titulo": "Avenia planeja compra da Woovi para integrar Pix a pagamentos internacionais",
-   "link": "https://valor.globo.com/financas/criptomoedas/noticia/2026/12/14/avenia-planeja-compra-da-woovi-para-integrar-pix-a-pagamentos-internacionais.ghtml",
-   "resumo": "A Avenia, empresa de infraestrutura de pagamentos internacionais e emissora da stablecoin BRLA, pretende assumir o controle integral da Woovi, instituição de pagamento que é participante direta do…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T21:29:30+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Ibovespa perde os 164 mil pontos com tombo da Vale, em dia de aversão a risco em NY",
    "link": "https://valor.globo.com/financas/noticia/2026/12/14/ibovespa-perde-os-164-mil-pontos-com-tombo-da-vale-em-dia-de-aversao-a-risco-em-ny.ghtml",
    "resumo": "A queda de mais de 4% das ações da Vale, acompanhada do recuo de outras blue chips, empurrou o Ibovespa para o campo negativo nesta segunda-feira, ampliando a desvalorização do índice pela terceira…",
@@ -266,57 +293,12 @@
    "principal": false
   },
   {
-   "titulo": "Trump diz que assinará acordo comercial com a Índia durante cúpula do G20",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/14/trump-diz-que-assinara-acordo-comercial-com-a-india-durante-cupula-do-g20.ghtml",
-   "resumo": "O presidente dos Estados Unidos, Donald Trump, afirmou nesta segunda-feira (14), durante a cúpula de líderes do G20, em Miami, que assinará um acordo comercial com a Índia. A declaração sinaliza um…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T20:50:40+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Juros futuros têm queda firme e destoam de ativos locais em dia de liquidez baixa",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/14/juros-futuros-tem-queda-firme-e-destoam-de-ativos-locais-em-dia-de-liquidez-baixa.ghtml",
-   "resumo": "Os juros futuros se ajustaram em forte queda nesta segunda-feira, à medida que os investidores devolvem prêmios recém-acrescidos à curva a termo após a decepção com as últimas medidas de ajuste…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T20:39:11+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "BNDES tem dificuldade para pagar dividendos esperados pela União",
-   "link": "https://www.jota.info/tributos-e-empresas/mercado/bndes-tem-dificuldade-para-pagar-dividendos-esperados-pela-uniao",
-   "resumo": "Valor aprovado até agora fica R$ 9,2 bilhões abaixo do esperado pelo governo; banco avalia alternativas",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-14T20:32:20+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Regulamentação da Inteligência Artificial entra na pauta da Câmara e deve ser votada nesta semana",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/14/regulamentacao-da-inteligencia-artificial-entra-na-pauta-da-camara-e-deve-ser-votada-nesta-semana.ghtml",
-   "resumo": "Deputado Aguinaldo Ribeiro (PP-PB) Bruno Spada/Câmara dos Deputados O projeto de lei (PL) que regulamenta a Inteligência Artificial (IA) entrou na pauta de votação da Câmara dos Deputados. O relator…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T19:08:12+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
    "titulo": "Setor de livros movimentou R$ 4 bi de massa salarial em 2025, diz CBL",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl",
    "resumo": "A segunda edição do estudo Relevância e Impacto do Setor do Livro no Brasil, divulgada pela Câmara Brasileira do Livro (CBL), mostrou que o setor editorial e livreiro gerava 73.818 empregos formais…",
    "fonte": "Agência Brasil",
    "data": "2026-12-14T19:07:00-03:00",
    "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Comissão do Orçamento aprova aumento de R$ 15,1 bilhões na receita para 2027",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/14/comissao-do-orcamento-aprova-relatorio-que-eleva-em-r-151-bi-previsao-da-arrecadacao-em-2027.ghtml",
-   "resumo": "A Comissão Mista de Orçamento (CMO) aprovou, na segunda-feira (14), uma nova estimativa de receitas do Projeto de Lei Orçamentária Anual (PLOA) de 2027, que incorpora R$ 15,1 bilhões em arrecadação…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-14T18:27:23+00:00",
-   "categoria": "MEI",
    "principal": false
   },
   {
@@ -437,15 +419,6 @@
    "principal": false
   },
   {
-   "titulo": "Escala 5×2: nova portaria protege salários e amplia acordos sobre folgas",
-   "link": "https://jornalcontabil.com.br/noticia/escala-5x2-nova-portaria-protege-salarios-e-amplia-acordos-sobre-folgas/",
-   "resumo": "Medida estabelece regras para quem recebe por hora ou produção e permite que mais categorias negociem formas de compensação O post Escala 5×2: nova portaria protege salários e amplia acordos sobre…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-14T15:30:07+00:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
    "titulo": "Joaquim Bezerra é reeleito por aclamação para a coordenação do Fórum dos Conselhos Federais de Profissões Regulamentadas",
    "link": "https://cfc.org.br/noticias/joaquim-bezerra-e-reeleito-por-aclamacao-para-a-coordenacao-do-forum-dos-conselhos-federais-de-profissoes-regulamentadas/",
    "resumo": "O presidente do Conselho Federal de Contabilidade (CFC), Joaquim Bezerra, foi reeleito, por aclamação, para a coordenação do Fórum dos Conselhos Federais de Profissões Regulamentadas, conhecido como…",
@@ -554,6 +527,15 @@
    "principal": false
   },
   {
+   "titulo": "MEI: novas regras começam em janeiro",
+   "link": "https://jornalcontabil.com.br/noticia/mei-novas-regras-comecam-em-janeiro/",
+   "resumo": "Teto de faturamento sobe para R$ 110 mil, contratação de dois empregados será permitida e novas condições exigem revisão do enquadramento em 2027 O post MEI: novas regras começam em janeiro apareceu…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-07T20:18:45+00:00",
+   "categoria": "MEI",
+   "principal": true
+  },
+  {
    "titulo": "Perdeu o prazo de dezembro? Empresas ainda podem sair do regime híbrido em 2027",
    "link": "https://jornalcontabil.com.br/noticia/perdeu-o-prazo-de-dezembro-empresas-ainda-podem-sair-do-regime-hibrido-em-2027/",
    "resumo": "Simples Nacional terá duas janelas de renúncia no próximo ano, mas a escolha exige atenção aos créditos tributários O post Perdeu o prazo de dezembro? Empresas ainda podem sair do regime híbrido em…",
@@ -618,7 +600,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-15T04:58:21.237156+00:00",
+  "atualizado": "2026-12-15T08:18:32.353832+00:00",
   "meses": [
    {
     "ano": 2026,
