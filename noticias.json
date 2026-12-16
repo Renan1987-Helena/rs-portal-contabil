@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T03:57:44.839872+00:00",
+ "atualizado": "2026-12-16T07:18:48.547738+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -69,7 +69,7 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 31,
+   "no_tema": 30,
    "origem": "https://pox.globo.com/rss/valor/",
    "publicadas": 15
   }
@@ -138,6 +138,15 @@
    "data": "2026-12-15T16:15:02-03:00",
    "categoria": "Reforma Tributária",
    "principal": true
+  },
+  {
+   "titulo": "Não podemos permitir uma nova geração de fumantes",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/nao-podemos-permitir-uma-nova-geracao-de-fumantes",
+   "resumo": "Julgamento no STF pode acabar com aditivos que tornam cigarros mais atrativos a jovens",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-16T07:00:43+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
   },
   {
    "titulo": "Na escala 5x2, que começa a valer nesta quarta, feriado conta como folga?",
@@ -254,15 +263,6 @@
    "fonte": "JOTA Tributos",
    "data": "2026-12-15T22:15:19+00:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Entenda a decisão da 5×2 validada pela maioria do plenário do STF",
-   "link": "https://www.jota.info/trabalho/entenda-a-decisao-da-5x2-validada-pela-maioria-do-plenario-do-stf",
-   "resumo": "O JOTA destacou 11 pontos para entender o que muda na rotina das empresas e do trabalhador",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-15T21:56:33+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -564,7 +564,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-16T03:58:07.048159+00:00",
+  "atualizado": "2026-12-16T07:19:09.051662+00:00",
   "meses": [
    {
     "ano": 2026,
