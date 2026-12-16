@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T18:59:43.757724+00:00",
+ "atualizado": "2026-12-16T21:54:49.121126+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -57,87 +57,213 @@
   },
   "Agência Sebrae": {
    "lidas": 40,
-   "no_tema": 30,
+   "no_tema": 29,
    "origem": "https://agenciasebrae.com.br/tag/mei/feed/ + simples-nacional (10) + formalizacao (10) + agenciasebrae.com.br (10)",
-   "publicadas": 7
+   "publicadas": 5
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 9,
+   "no_tema": 8,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 4
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 23,
+   "no_tema": 25,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 17
+   "publicadas": 19
   }
  },
  "categorias": {
-  "Reforma Tributária": 4,
-  "Contabilidade": 12,
-  "Trabalhista": 9,
-  "Legalização": 4,
-  "Tributário": 11,
+  "Trabalhista": 6,
+  "Contabilidade": 13,
+  "Tributário": 13,
+  "MEI": 4,
   "Economia": 4,
   "Simples Nacional": 4,
-  "MEI": 4
+  "Reforma Tributária": 4,
+  "Legalização": 4
  },
  "itens": [
   {
-   "titulo": "Passagens aéreas terão regra para IBS e CBS",
-   "link": "https://www.contabeis.com.br/noticias/81855/passagens-aereas-terao-regra-para-ibs-e-cbs/",
-   "resumo": "Projeto define que alíquotas serão as da data de emissão do bilhete aéreo. Leia mais em https://www.contabeis.com.br/noticias/81855/passagens-aereas-terao-regra-para-ibs-e-cbs/",
+   "titulo": "Pagamentos em 2027: 5 tendências para o mercado",
+   "link": "https://www.contabeis.com.br/noticias/81860/pagamentos-em-2027-5-tendencias-para-o-mercado/",
+   "resumo": "Pagamentos em 2027 devem avançar com Pix Automático, Open Finance, inteligência artificial e jornadas digitais mais integradas. Leia mais em…",
    "fonte": "Contábeis",
-   "data": "2026-12-16T15:45:02-03:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "Câmara preserva incentivos fiscais à cultura e ao esporte",
-   "link": "https://www.contabeis.com.br/noticias/81859/camara-preserva-incentivos-fiscais-a-cultura-e-ao-esporte/",
-   "resumo": "PLP 321/2026 exclui benefícios culturais, esportivos e audiovisuais do corte de 10% previsto na LC 224/2025; texto segue para o Senado. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-16T15:30:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Justiça decreta falência de rede varejista no RN",
-   "link": "https://www.contabeis.com.br/noticias/81854/justica-decreta-falencia-de-rede-varejista-no-rn/",
-   "resumo": "Empresa acumulou mais de R$ 150 milhões em prejuízos e estava em recuperação judicial desde 2016. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-16T15:15:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "55% dos brasileiros terminam o mês sem dinheiro",
-   "link": "https://www.contabeis.com.br/noticias/81858/55-dos-brasileiros-terminam-o-mes-sem-dinheiro/",
-   "resumo": "Pesquisa da MindMiners mostra que 55% não conseguem pagar todas as contas ou ficam sem dinheiro após quitar despesas; 56% não têm reserva. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-16T15:00:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Senado aprova marco do sistema de pagamentos",
-   "link": "https://www.contabeis.com.br/noticias/81852/senado-aprova-marco-do-sistema-de-pagamentos/",
-   "resumo": "Projeto moderniza regras do SPB e define competências do BC, da CVM e do CMN. Leia mais em https://www.contabeis.com.br/noticias/81852/senado-aprova-marco-do-sistema-de-pagamentos/",
-   "fonte": "Contábeis",
-   "data": "2026-12-16T14:45:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Escala 5x2 pressiona custos e operação de franquias",
-   "link": "https://www.contabeis.com.br/noticias/81849/escala-5x2-pressiona-custos-e-operacao-de-franquias/",
-   "resumo": "Franquias ampliam equipes e revisam escalas para se adaptar à jornada 5x2, que começou a valer nesta quarta-feira (16). Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-16T14:30:01-03:00",
+   "data": "2026-12-16T18:30:01-03:00",
    "categoria": "Trabalhista",
    "principal": true
+  },
+  {
+   "titulo": "Contratação PJ sazonal exige gestão organizada",
+   "link": "https://www.contabeis.com.br/noticias/81831/contratacao-pj-sazonal-exige-gestao-organizada/",
+   "resumo": "Foto: Resume Genius / Unsplash · Licença Unsplash Pesquisa estima 130 mil vagas no fim do ano; empresas que contratam profissionais PJ precisam organizar contratos, documentos, notas fiscais e…",
+   "fonte": "Contábeis",
+   "data": "2026-12-16T18:00:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "SC muda regras para benefícios e créditos de ICMS",
+   "link": "https://www.contabeis.com.br/noticias/81867/sc-muda-regras-para-beneficios-e-creditos-de-icms/",
+   "resumo": "Lei condiciona prorrogação de incentivos fiscais e altera regras sobre estoque e subfaturamento no ICMS . Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-16T17:15:02-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "PDP do SUS: Câmara aprova benefício de IRPJ e CSLL",
+   "link": "https://www.contabeis.com.br/noticias/81863/pdp-do-sus-camara-aprova-beneficio-de-irpj-e-csll/",
+   "resumo": "Projeto permite excluir receitas ligadas a investimentos em parcerias do SUS das bases de cálculo do IRPJ e da CSLL . Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-16T16:45:02-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "SC define destino do saldo de ICMS no fechamento de empresas",
+   "link": "https://www.contabeis.com.br/noticias/81861/sc-define-destino-do-saldo-de-icms-no-fechamento-de-empresas/",
+   "resumo": "Lei 20.140/2026 determina estorno de créditos do estoque e cancelamento de saldo credor residual no encerramento de estabelecimentos. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-16T16:30:01-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "SC prorroga benefícios fiscais de ICMS",
+   "link": "https://www.contabeis.com.br/noticias/81857/sc-prorroga-beneficios-fiscais-de-icms/",
+   "resumo": "Foto: Sasun Bughdaryan / Unsplash · Licença Unsplash Projetos aprovados pela Alesc ampliam incentivos para setores como alimentos, indústria e transporte. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-16T16:15:02-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "PLP do Simples deve impor contribuição previdenciária a quem contratar MEI",
+   "link": "https://www.jota.info/tributos/plp-do-simples-deve-impor-contribuicao-previdenciaria-a-quem-contratar-mei",
+   "resumo": "Projeto de lei, relatado por Jorge Goetten, enfrenta resistência do governo federal, de estados e municípios",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-16T21:47:37+00:00",
+   "categoria": "MEI",
+   "principal": false
+  },
+  {
+   "titulo": "Senado aprova projeto que regulamenta concorrência de 'big techs'",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/16/senado-aprova-texto-base-do-projeto-que-regulamenta-concorrencia-de-big-techs.ghtml",
+   "resumo": "O plenário do Senado aprovou o projeto de lei que dá ao Conselho Administrativo de Defesa Econômica (Cade) a competência de regular as grandes empresas de tecnologia no mercado digital, conhecido…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T21:30:57+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Bares e restaurantes entram na nova escala 5x2 'atônitos' e preveem cardápio mais caro, diz Abrasel",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/16/bares-e-restaurantes-entram-na-nova-escala-atonitos-e-preveem-cardapio-mais-caro-diz-abrasel.ghtml",
+   "resumo": "O consumidor deve pagar mais caro ao participar de confraternizações no fim de ano, além de encontrar bares e restaurantes com horário reduzido e menos gente no atendimento, segundo a Associação…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T21:12:59+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Depois da Medley, EMS analisa aquisições no México e na Europa",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/16/depois-da-medley-ems-analisa-aquisies-no-mxico-e-na-europa.ghtml",
+   "resumo": "A EMS espera concluir a compra da Medley do grupo francês Sanofi, aprovada nesta quarta-feira (16) pelo Conselho Administrativo de Defesa Econômica (Cade), o órgão antitruste brasileiro, pelo menos…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T21:09:14+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Mães de Cabo Frio: Brasil é condenado por falhas em ações sobre morte de 64 bebês",
+   "link": "https://www.jota.info/coberturas-especiais/direitos-humanos/maes-de-cabo-frio-brasil-e-condenado-por-falhas-em-acoes-sobre-morte-de-64-bebes",
+   "resumo": "Caberá à União pagar US$ 50 mil a cada mãe e a cada pai, por filho morto, no prazo de um ano",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-16T20:51:17+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "RBC n.º 282 apresenta os desafios da transformação digital na Contabilidade",
+   "link": "https://cfc.org.br/noticias/rbc-n-o-282-apresenta-os-desafios-da-transformacao-digital-na-contabilidade/",
+   "resumo": "Automação, análise instantânea de dados e execução de multitarefas passaram a integrar, cada vez mais, os processos contábeis por meio da inteligência artificial (IA), já presente no cotidiano de…",
+   "fonte": "CFC",
+   "data": "2026-12-16T20:51:12+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Dólar à vista termina perto da estabilidade mesmo com moeda americana forte no exterior",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/16/dolar-a-vista-termina-perto-da-estabilidade-mesmo-com-moeda-americana-forte-no-exterior.ghtml",
+   "resumo": "O dólar à vista encerrou o pregão de hoje perto da estabilidade, em um movimento descolado do que se observou na maioria dos mercados mais líquidos no exterior. Operadores não viram um motivo para…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T20:22:04+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "CVM pauta 30 processos sancionadores para julgamento na reta final do ano",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/16/cvm-pauta-30-processos-sancionadores-para-julgamento-na-reta-final-do-ano.ghtml",
+   "resumo": "Após encerrar o terceiro trimestre com aumento do estoque de processos, na contramão das metas de redução apresentadas ao Supremo Tribunal Federal (STF), a Comissão de Valores Mobiliários (CVM)…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T20:07:34+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Relator defende combater 'pejotização' como compensação a aumento do limite do Simples Nacional",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/16/relator-defende-combater-pejotizacao-como-compensacao-a-aumento-do-limite-do-simples-nacional.ghtml",
+   "resumo": "Uma das medidas em discussão para compensar a renúncia fiscal decorrente da ampliação dos limites do Simples Nacional é o endurecimento das regras para combater a “pejotização”. O projeto que aumenta…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T20:04:28+00:00",
+   "categoria": "Simples Nacional",
+   "principal": false
+  },
+  {
+   "titulo": "Linhas 8 e 9: Tarcísio oficializa intervenção na ViaMobilidade e proíbe distribuição de dividendos a acionistas",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/16/linhas-8-e-9-tarcisio-oficializa-intervencao-na-viamobilidade-e-proibe-distribuicao-de-dividendos-a-acionistas.ghtml",
+   "resumo": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), oficializou nesta quarta-feira (16), em decreto, a intervenção do governo estadual na concessão das linhas 8-Diamante e 9-Esmeralda de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T19:40:07+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Fux suspende decisão de Dino e manda TRE-PR garantir diplomação de Dallagnol",
+   "link": "https://www.jota.info/stf/do-supremo/fux-suspende-decisao-de-dino-e-manda-tre-pr-garantir-diplomacao-de-dallagnol",
+   "resumo": "Ministros reeditam batalha de liminares e Supremo faz julgamentos simultâneos sobre decisões",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-16T19:28:19+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Vacinação contra Mpox seguirá restrita a grupos prioritários como recomenda OMS, afirma Padilha",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/16/vacinacao-contra-mpox-seguira-restrita-a-grupos-prioritarios-como-recomenda-oms-afirma-padilha.ghtml",
+   "resumo": "Apesar do aumento dos casos de Mpox no Brasil, o ministro da Saúde, Alexandre Padilha, afirmou que a vacinação contra a doença seguirá restrita para grupos prioritários, seguindo as recomendações da…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T19:25:46+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Câmara aprova reajuste para servidores da Casa e da Defensoria Pública da União",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/16/cmara-aprova-reajuste-para-servidores-da-casa-e-da-defensoria-pblica-da-unio.ghtml",
+   "resumo": "Após a aprovação do pacote fiscal do governo, os deputados aprovaram, nesta quarta-feira (16) projetos de reajuste salarial para servidores da Câmara dos Deputados e da Defensoria Pública da União…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T19:14:03+00:00",
+   "categoria": "Simples Nacional",
+   "principal": false
+  },
+  {
+   "titulo": "Mercado ilegal de cigarros volta a crescer após seis anos",
+   "link": "https://valor.globo.com/conteudo-de-marca/bat/noticia/2026/12/16/mercado-ilegal-de-cigarros-volta-a-crescer-apos-seis-anos.ghtml",
+   "resumo": "Um em cada três cigarros consumidos no Brasil é ilegal. Após seis anos em queda, o mercado clandestino voltou a crescer no país: sua participação passou de 27% para 30% em apenas um trimestre de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T19:00:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
   },
   {
    "titulo": "Câmara aprova projeto que regulamenta negociação coletiva no serviço público",
@@ -167,15 +293,6 @@
    "principal": false
   },
   {
-   "titulo": "Secretariado de Tarcísio desagrada classe política, mas serve de contraponto a Lula",
-   "link": "https://www.jota.info/executivo/secretariado-de-tarcisio-desagrada-classe-politica-mas-serve-de-contraponto-a-lula",
-   "resumo": "Governador, em sentido oposto ao do presidente, fecha formação do ‘novo’ time sem ampliar espaço para os grandes partidos",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-16T18:12:31+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "TST: Enfermeira em escala de plantão com BIP vai receber pelas horas em sobreaviso",
    "link": "https://valor.globo.com/legislacao/noticia/2026/12/16/tst-enfermeira-em-escala-de-plantao-com-bip-vai-receber-pelas-horas-em-sobreaviso.ghtml",
    "resumo": "A 4ª Turma do Tribunal Superior do Trabalho (TST) reformou decisão do Tribunal Regional do Trabalho da 10ª Região (DF/TO) que exigiu prova de que a empregada ficava em casa aguardando o chamado da…",
@@ -191,15 +308,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-16T17:57:44+00:00",
    "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Relator do PL que regulamenta concorrência de 'big techs' sugere que Senado aprove texto da Câmara",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/16/relator-do-pl-que-regulamenta-a-atuacao-de-big-techs-sugere-que-senado-aprove-texto-da-camara.ghtml",
-   "resumo": "O relator do projeto de lei que regulamenta mercados digitais e a atuação de \"big techs\", senador Veneziano Vital do Rêgo (MDB-PB), manteve o texto aprovado pela Câmara dos Deputados para a…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T17:52:17+00:00",
-   "categoria": "Economia",
    "principal": false
   },
   {
@@ -230,48 +338,12 @@
    "principal": false
   },
   {
-   "titulo": "Marinho diz que descumprir 5×2 gera hora extra e descarta nova portaria",
-   "link": "https://www.jota.info/trabalho/marinho-diz-que-descumprir-5x2-gera-hora-extra-e-descarta-nova-portaria",
-   "resumo": "Regras da nova escala valem a partir de hoje; ministro falou também sobre a fiscalização",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-16T17:21:43+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "STF AO VIVO – Proibição de cigarros com sabor e Marco Civil da Internet – 16/12/2026",
-   "link": "https://www.jota.info/stf/do-supremo/stf-ao-vivo-proibicao-de-cigarros-com-sabor-e-marco-civil-da-internet-16-12-2026",
-   "resumo": "Corte discute a competência da Anvisa para editar normas sobre cigarros com aditivos e julga recursos do Marco Civil da Internet",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-16T17:05:31+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Motiva e VLI abrem programas de trainee",
-   "link": "https://valor.globo.com/carreira/empregos-oportunidades/post/2026/12/motiva-e-vli-abrem-programas-de-trainee.ghtml",
-   "resumo": "A Motiva, de infraestrutura de mobilidade, e a VLI, de logística, estão com inscrições abertas para seus programas de trainee. Juntas, as empresas oferecem 42 vagas em São Paulo, Minas Gerais, Santa…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T17:00:02+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Mineração pode atingir 15% do PIB se potencial for aproveitado, afirma presidente da Vale",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/16/mineracao-pode-atingir-15percent-do-pib-se-potencial-for-aproveitado-afirma-presidente-da-vale.ghtml",
-   "resumo": "A mineração pode ser o maior veículo de desenvolvimento do país, na visão do presidente da Vale, Gustavo Pimenta. Para ele, o setor, que hoje representa 4% do Produto Interno Bruto (PIB) do país,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T16:52:55+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Fim da escala 6x1 exige revisão de custos e estratégias",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/16/fim-da-escala-6x1-exige-revisao-de-custos-e-estrategias-1.ghtml",
-   "resumo": "O fim da escala 6x1 e a redução da jornada de trabalho representam uma transformação na estrutura de custos e nos modelos operacionais das empresas brasileiras. Para além das adequações à legislação…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T16:51:25+00:00",
-   "categoria": "Trabalhista",
+   "titulo": "Acervo da Biblioteca Nacional será usado para criar IA brasileira",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/acervo-da-biblioteca-nacional-sera-usado-para-criar-ia-brasileira",
+   "resumo": "O vasto acervo da Fundação Biblioteca Nacional (FBN) será usado na criação de uma inteligência artificial (IA) brasileira. O protocolo de intenções que marca o início do projeto foi firmado nesta…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-16T17:16:00-03:00",
+   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -293,31 +365,40 @@
    "principal": false
   },
   {
-   "titulo": "Planejamento financeiro para empresários: carteira do sócio e caixa da empresa",
-   "link": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/16/planejamento-financeiro-para-empresarios-carteira-do-socio-e-caixa-da-empresa-1.ghtml",
-   "resumo": "O número de empresas inadimplentes no Brasil chegou a 9,4 milhões de CNPJs em setembro de 2026, alta de 12% sobre setembro de 2025, segundo o indicador da Serasa Experian divulgado em 12 de novembro.…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T15:56:20+00:00",
-   "categoria": "Tributário",
-   "principal": false
+   "titulo": "Americanas usará créditos fiscais para quitar dívida de R$ 7,5 bi",
+   "link": "https://www.contabeis.com.br/noticias/81862/americanas-usara-creditos-fiscais-para-quitar-divida-de-r-7-5-bi/",
+   "resumo": "Acordo com a Receita prevê cerca de R$ 3,5 bilhões em descontos, uso de R$ 2,8 bilhões em créditos fiscais e pagamento de R$ 1,2 bilhão em até dez anos. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-16T16:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
-   "titulo": "BNDES e Ministério do Meio Ambiente assinam acordo para estruturar 'muro verde' contra desmate na BR-319",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/16/bndes-e-ministerio-do-meio-ambiente-assinam-acordo-para-estruturar-muro-verde-contra-desmate-na-br-319.ghtml",
-   "resumo": "O Banco Nacional de Desenvolvimento Econômico e Social (BNDES) firmou nesta quarta-feira um Acordo de Cooperação Técnica com o Ministério do Meio Ambiente e Mudança do Clima (MMA) para desenvolver…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T15:39:58+00:00",
-   "categoria": "Economia",
-   "principal": false
+   "titulo": "Passagens aéreas terão regra para IBS e CBS",
+   "link": "https://www.contabeis.com.br/noticias/81855/passagens-aereas-terao-regra-para-ibs-e-cbs/",
+   "resumo": "Projeto define que alíquotas serão as da data de emissão do bilhete aéreo. Leia mais em https://www.contabeis.com.br/noticias/81855/passagens-aereas-terao-regra-para-ibs-e-cbs/",
+   "fonte": "Contábeis",
+   "data": "2026-12-16T15:45:02-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
   },
   {
-   "titulo": "Fórum lança 14 propostas por uma nova economia no Brasil",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/16/forum-lanca-14-propostas-por-uma-nova-economia-no-brasil-1.ghtml",
-   "resumo": "O combate à desigualdade, a redução do custo de vida e a aceleração do processo de transformação ecológica estão entre os objetivos que orientam o documento Por uma Nova Economia para o Brasil:…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T15:37:26+00:00",
-   "categoria": "Tributário",
-   "principal": false
+   "titulo": "Câmara preserva incentivos fiscais à cultura e ao esporte",
+   "link": "https://www.contabeis.com.br/noticias/81859/camara-preserva-incentivos-fiscais-a-cultura-e-ao-esporte/",
+   "resumo": "PLP 321/2026 exclui benefícios culturais, esportivos e audiovisuais do corte de 10% previsto na LC 224/2025; texto segue para o Senado. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-16T15:30:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Justiça decreta falência de rede varejista no RN",
+   "link": "https://www.contabeis.com.br/noticias/81854/justica-decreta-falencia-de-rede-varejista-no-rn/",
+   "resumo": "Empresa acumulou mais de R$ 150 milhões em prejuízos e estava em recuperação judicial desde 2016. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-16T15:15:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Brasil criou 5,6 milhões de empregos com carteira desde 2023, diz MTE",
@@ -329,13 +410,13 @@
    "principal": false
   },
   {
-   "titulo": "A Reforma Tributária entra no valuation e acelera redesenho de fusões e aquisições para 2027 em diante",
-   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/16/a-reforma-tributaria-entra-no-valuation-e-acelera-redesenho-de-fusoes-e-aquisicoes-para-2027-em-diante-1.ghtml",
-   "resumo": "Durante décadas, a área tributária cumpriu um papel previsível nas mesas de fusões e aquisições (M&A) no Brasil: olhar pelo retrovisor. A auditoria legal buscava contingências acumuladas nos últimos…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T14:55:23+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
+   "titulo": "55% dos brasileiros terminam o mês sem dinheiro",
+   "link": "https://www.contabeis.com.br/noticias/81858/55-dos-brasileiros-terminam-o-mes-sem-dinheiro/",
+   "resumo": "Pesquisa da MindMiners mostra que 55% não conseguem pagar todas as contas ou ficam sem dinheiro após quitar despesas; 56% não têm reserva. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-16T15:00:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Luiz Marinho critica resistência empresarial à redução da jornada",
@@ -347,24 +428,6 @@
    "principal": false
   },
   {
-   "titulo": "Domésticos: prazo para atualizar jornada no eSocial",
-   "link": "https://www.contabeis.com.br/noticias/81850/domesticos-prazo-para-atualizar-jornada-no-esocial/",
-   "resumo": "Empregadores domésticos devem revisar os dados contratuais no eSocial até 15 de janeiro de 2027, conforme as novas regras da jornada 5x2. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-16T14:15:02-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Taxa das blusinhas: prazo para relatório da Fazenda vence sem divulgação",
-   "link": "https://www.contabeis.com.br/noticias/81848/taxa-das-blusinhas-prazo-para-relatorio-da-fazenda-vence-sem-divulgacao/",
-   "resumo": "Lei previa avaliação das remessas internacionais até 10 de dezembro. A falta do relatório não altera o Imposto de Importação nem o ICMS . Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-16T14:00:01-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
    "titulo": "Reforma Tributária: entenda a atualização das regras para o Simples Nacional",
    "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-entenda-a-atualizacao-das-regras-para-o-simples-nacional/",
    "resumo": "O Comitê Gestor do Simples Nacional (CGSN) atualizou as normas do regime tributário simplificado para adequá-lo à implantação da Reforma Tributária. As mudanças disciplinam o recolhimento da…",
@@ -372,24 +435,6 @@
    "data": "2026-12-16T12:37:55+00:00",
    "categoria": "Simples Nacional",
    "principal": false
-  },
-  {
-   "titulo": "DeRE: o que significam os zeros no retorno do fechamento",
-   "link": "https://www.contabeis.com.br/noticias/81847/dere-o-que-significam-os-zeros-no-retorno-do-fechamento/",
-   "resumo": "Aviso MS1271 e campos zerados no D-9199 da DeRE não indicam rejeição nem imposto zero. Veja como confirmar o fechamento pelo recibo. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-16T12:00:02-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Simples Nacional: Receita esclarece isenção do AFRMM",
-   "link": "https://www.contabeis.com.br/noticias/81845/simples-nacional-receita-esclarece-isencao-do-afrmm/",
-   "resumo": "Solução de Consulta Cosit nº 230/2026 diferencia isenção do AFRMM e responsabilidade solidária na importação. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-16T11:15:01-03:00",
-   "categoria": "Simples Nacional",
-   "principal": true
   },
   {
    "titulo": "Receita Federal migra serviços digitais do MEI e desativará aplicativo da categoria",
@@ -407,24 +452,6 @@
    "fonte": "Agência Brasil",
    "data": "2026-12-16T10:09:00-03:00",
    "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Simples Nacional: prazo para cancelar opção termina dia 20",
-   "link": "https://www.contabeis.com.br/noticias/81843/simples-nacional-prazo-para-cancelar-opcao-termina-dia-20/",
-   "resumo": "Prazo para cancelar a opção pelo Simples Nacional em 2027 e pelo regime regular de IBS e CBS termina em 20 de dezembro, segundo a Receita Federal. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-16T10:00:02-03:00",
-   "categoria": "Simples Nacional",
-   "principal": true
-  },
-  {
-   "titulo": "Escala 5x2: veja o que muda a partir desta quarta-feira",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira",
-   "resumo": "A escala 5x2 começa a valer no Brasil nesta quarta-feira (16). Com a mudança, os trabalhadores passam a ter direito a dois dias de descanso remunerado por semana, e a jornada máxima semanal será…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-16T06:35:00-03:00",
-   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -455,39 +482,12 @@
    "principal": false
   },
   {
-   "titulo": "MEI pode se cadastrar pelo WhatsApp para oferecer serviços para o governo",
-   "link": "https://agenciasebrae.com.br/cultura-empreendedora/mei-pode-se-cadastrar-pelo-whatsapp-para-oferecer-servicos-para-o-governo/",
-   "resumo": "Uma novidade vai facilitar a vida dos microempreendedores individuais (MEI) que pretendem fornecer para os órgãos públicos federais, estaduais e municipais. Já está disponível o cadastro destes…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-15T12:33:42+00:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
    "titulo": "Conselhão faz balanço de 2026 e debate prioridades para 2027",
    "link": "https://cfc.org.br/noticias/conselhao-faz-balanco-de-2026-e-debate-prioridades-para-2027/",
    "resumo": "A apresentação dos resultados de 2026, a definição de prioridades para 2027 e o debate sobre os desafios institucionais dos conselhos profissionais marcaram a 132ª Reunião Ordinária do Fórum dos…",
    "fonte": "CFC",
    "data": "2026-12-14T17:14:21+00:00",
    "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Gabarito preliminar do 3º Exame de Suficiência de 2026 já está disponível",
-   "link": "https://cfc.org.br/noticias/gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-ja-esta-disponivel/",
-   "resumo": "Já estão disponíveis para consulta o gabarito preliminar e os cadernos de provas objetivas da terceira edição de 2026 do Exame de Suficiência do Conselho Federal de Contabilidade (CFC). Os documentos…",
-   "fonte": "CFC",
-   "data": "2026-12-14T16:00:00+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Sebrae promove quatro sessões sobre pequenos negócios no Encontro Nacional de Economia 2026",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/sebrae-promove-quatro-sessoes-sobre-pequenos-negocios-no-encontro-nacional-de-economia-2026/",
-   "resumo": "O Sebrae participará, entre os dias 15 e 17 de dezembro, do Encontro Nacional de Economia 2026, em Foz do Iguaçu (PR), com uma programação de sessões especiais dedicada aos pequenos negócios. Os…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-14T12:55:17+00:00",
-   "categoria": "Economia",
    "principal": false
   },
   {
@@ -555,7 +555,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-16T19:00:07.262833+00:00",
+  "atualizado": "2026-12-16T21:55:09.711587+00:00",
   "meses": [
    {
     "ano": 2026,
