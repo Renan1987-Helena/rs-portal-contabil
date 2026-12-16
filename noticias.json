@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T22:35:55.355855+00:00",
+ "atualizado": "2026-12-16T01:28:40.401008+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 6
+   "publicadas": 5
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,7 +69,7 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 28,
+   "no_tema": 30,
    "origem": "https://pox.globo.com/rss/valor/",
    "publicadas": 14
   }
@@ -78,9 +78,9 @@
   "Tributário": 15,
   "Contabilidade": 12,
   "Reforma Tributária": 4,
-  "Economia": 4,
-  "Trabalhista": 7,
   "MEI": 4,
+  "Economia": 4,
+  "Trabalhista": 6,
   "Legalização": 4,
   "Simples Nacional": 4
  },
@@ -140,6 +140,78 @@
    "principal": true
   },
   {
+   "titulo": "Senado aprova PL que aplica sanções administrativas a bancos por ‘discriminação’ contra pessoas politicamente expostas",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/15/senado-aprova-pl-que-aplica-sanes-administrativas-a-bancos-por-discriminao-contra-pessoas-politicamente-expostas.ghtml",
+   "resumo": "O plenário do Senado aprovou nesta terça-feira (15) o projeto de lei que aplica punições administrativas a bancos por se recusarem a abrir contas e cederem crédito a pessoas politicamente expostas,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T00:52:00+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Deputados rejeitam destaques e aprovam projeto de lei do Desenrola 3.0",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/15/deputados-rejeitam-destaques-e-aprovam-projeto-de-lei-do-desenrola-30.ghtml",
+   "resumo": "A Câmara dos Deputados aprovou nesta terça-feira (15) o projeto de lei de conversão (PLV) da medida provisória que institui o Desenrola Brasil 3.0. O texto, relatado pelo senador Cid Gomes (PSB-CE),…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T00:35:27+00:00",
+   "categoria": "MEI",
+   "principal": false
+  },
+  {
+   "titulo": "STF forma maioria para extinguir ação do PSD que pede segundo turno no Rio",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/15/stf-forma-maioria-para-extinguir-ao-do-psd-que-pede-segundo-turno-no-rio.ghtml",
+   "resumo": "O Supremo Tribunal Federal (STF) formou maioria, na terça-feira (15), para extinguir a ação em que o PSD, partido do candidato derrotado ao governo do Rio Eduardo Paes, pede a realização de um…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T00:15:25+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "FMI libera US$ 900 milhões para a Argentina",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/15/fmi-libera-us-900-milhes-para-a-argentina.ghtml",
+   "resumo": "O Fundo Monetário Internacional (FMI) informou, nesta terça-feira (15), que concluiu a terceira revisão do programa de empréstimo de US$ 20 bilhões da Argentina, permitindo que o país tenha acesso…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T00:13:58+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "STF: Fachin e Fux divergem e Nunes Marques acompanha a maioria sobre fim da escala 6x1",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/15/stf-fachin-e-fux-divergem-e-nunes-marques-acompanha-a-maioria-sobre-fim-da-escala-6x1.ghtml",
+   "resumo": "A maioria dos ministros do Supremo Tribunal Federal (STF) votou para que o regime de transição do fim da jornada 6x1 tenha início nessa quarta-feira. Seis votos seguem a linha do ministro Flávio…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T00:04:39+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Câmara amplia benefícios tributários à reciclagem e antecipa recursos do Fundo Social para saúde e educação",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/15/cmara-amplia-benefcios-tributrios-reciclagem-e-antecipa-recursos-do-fundo-social-para-sade-e-educao.ghtml",
+   "resumo": "A Câmara dos Deputados aprovou, nesta terça-feira (15), um projeto que amplia benefícios tributários concedidos à cadeia produtiva da reciclagem no âmbito da reforma tributária. O texto aprovado…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-15T23:34:48+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Senado aprova ‘PL Luciano Hang’; texto vai à Câmara dos Deputados",
+   "link": "https://www.jota.info/legislativo/senado-aprova-pl-luciano-hang-texto-vai-a-camara-dos-deputados",
+   "resumo": "Projeto altera a LGPD para permitir a divulgação de imagens de crimes em estabelecimentos comerciais",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-15T23:05:45+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "STJ decide que modelo aberto de fretamento, usado pela Buser, é irregular",
+   "link": "https://www.jota.info/justica/stj-decide-que-modelo-aberto-de-fretamento-usado-pela-buser-e-irregular",
+   "resumo": "2ª Turma acolheu recurso da ANTT e retomou decisão que proibiu empresa de oferecer viagem só de ida, sem respeitar modelo fechado",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-15T22:58:02+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
    "titulo": "Imposto Seletivo pode favorecer equilíbrio fiscal entre diferentes setores",
    "link": "https://www.jota.info/coberturas-especiais/imposto-seletivo-pode-favorecer-equilibrio-fiscal-entre-diferentes-setores",
    "resumo": "Encontro promovido pela ACT Promoção da Saúde aponta que o tributo pode reduzir a carga de outros produtos",
@@ -158,6 +230,15 @@
    "principal": false
   },
   {
+   "titulo": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
+   "resumo": "A Diretoria Executiva da Empresa Brasil de Comunicação (EBC) publicou portaria, nesta terça-feira (15), estabelecendo os procedimentos internos para garantir o fim da escala 6x1 desde o primeiro dia…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-15T21:55:00-03:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
    "titulo": "Trabuco conversou com Rogério Ceron para secretaria-executiva e Bráulio Borges para SPE, diz fonte",
    "link": "https://valor.globo.com/brasil/noticia/2026/12/15/trabuco-conversou-com-rogrio-ceron-para-secretaria-executiva-e-brulio-borges-para-spe-diz-fonte.ghtml",
    "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, mantém conversas com o atual secretário-executivo da pasta, Rogério Ceron, sobre sua permanência no cargo, disse fonte a par do assunto. Além disso,…",
@@ -172,15 +253,6 @@
    "resumo": "Entidades empresariais, organizações setoriais e gigantes da tecnologia querem adiar a votação do Marco da Inteligência Artificial (IA) na Câmara dos Deputados, prevista para esta terça-feira (15). O…",
    "fonte": "Valor Econômico",
    "data": "2026-12-15T21:53:31+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Americanas fecha acordo com Fisco e pagará R$ 1,2 bilhão de passivo tributário, 16% do total",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/15/americanas-fecha-acordo-com-fisco-e-pagara-r-12-bilhao-de-passivo-tributario-16percent-do-total.ghtml",
-   "resumo": "A rede de varejo Americanas fechou uma reestruturação de seu passivo tributário e previdenciário com a Receita Federal e, por este termo, a dívida de R$ 7,5 bilhões cai para um saldo consolidado a…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T21:52:29+00:00",
    "categoria": "Tributário",
    "principal": false
   },
@@ -221,39 +293,12 @@
    "principal": false
   },
   {
-   "titulo": "Juros futuros recuam com melhora externa e ata do Copom, em dia de liquidez baixa",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/15/juros-futuros-recuam-com-melhora-externa-e-ata-do-copom-em-dia-de-liquidez-baixa.ghtml",
-   "resumo": "Os juros futuros se ajustaram em queda nesta terça-feira, novamente destoando do movimento menos construtivo dos mercados locais de câmbio e bolsa. O dia foi de liquidez mais baixa na renda fixa, o…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T21:10:46+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "Guia prático da escala 5×2: o que muda a partir de amanhã",
    "link": "https://agenciasebrae.com.br/economia-e-politica/guia-pratico-da-escala-5x2-o-que-muda-a-partir-de-amanha/",
    "resumo": "Os ministros do Supremo Tribunal Federal (STF) formaram maioria nesta terça-feira (15) para manter o início da nova jornada de trabalho com o modelo da escala 5 x 2 a partir de amanhã (16). Com a…",
    "fonte": "Agência Sebrae",
    "data": "2026-12-15T20:59:32+00:00",
    "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Fábrica terá que ressarcir INSS por custos de acidente de trabalho em São Leopoldo",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/15/fabrica-tera-que-ressarcir-inss-por-custos-de-acidente-de-trabalho-em-sao-leopoldo.ghtml",
-   "resumo": "A 1ª Vara Federal de Novo Hamburgo (RS) condenou uma fábrica de ferramentas a ressarcir ao Instituto Nacional do Seguro Social (INSS) as parcelas vencidas e vincendas referentes à concessão de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T20:52:39+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Viúva casada em separação obrigatória de bens, mas com união estável anterior, é herdeira, diz STJ",
-   "link": "https://www.jota.info/justica/viuva-casada-em-separacao-obrigatoria-de-bens-mas-com-uniao-estavel-anterior-e-herdeira-diz-stj",
-   "resumo": "4ª turma entendeu que separação de bens imposta em decorrência da idade não pode alterar regime anterior",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-15T20:32:06+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -272,42 +317,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-15T19:57:51+00:00",
    "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "Escala 5x2: veja quando começa a nova jornada de trabalho",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/15/escala-5x2-veja-quando-comeca-a-nova-jornada-de-trabalho.ghtml",
-   "resumo": "O Supremo Tribunal Federal (STF) formou maioria nesta terça-feira (15) para rejeitar o pedido da Procuradoria-Geral da República (PGR) para adiar a implementação da escala 5x2. A jornada de trabalho…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T19:52:50+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "STF forma maioria para manter 16 de dezembro como início do regime de transição da 5×2",
-   "link": "https://www.jota.info/trabalho/stf-forma-maioria-para-manter-16-de-dezembro-como-inicio-do-regime-de-transicao-da-5x2",
-   "resumo": "Já são cinco votos acompanhando o relator, ministro Flávio Dino",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-15T19:41:07+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Europa apoia plano para impulsionar autonomia e desenvolver espaçonave tripulada",
-   "link": "https://valor.globo.com/inovacao/noticia/2026/12/15/europa-apoia-plano-para-impulsionar-autonomia-e-desenvolver-espaconave-tripulada.ghtml",
-   "resumo": "Os estados-membros da Agência Espacial Europeia (ESA) aprovaram nesta terça-feira a realocação de 260 milhões de euros (US$ 306 milhões) para desenvolver capacidades independentes de exploração…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T19:39:39+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Resistência do líder do MDB no Senado trava votação do PL das Baterias na Câmara",
-   "link": "https://www.jota.info/energia/resistencia-do-lider-do-mdb-no-senado-trava-votacao-do-pl-das-baterias-na-camara",
-   "resumo": "Eduardo Braga tem dito a interlocutores que discorda de vários pontos do texto, como o custeio do armazenamento",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-15T19:04:20+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -371,24 +380,6 @@
    "fonte": "Agência Brasil",
    "data": "2026-12-15T17:27:00-03:00",
    "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Motta inclui na pauta desta terça-feira projeto que aumenta teto de faturamento do Simples",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/15/motta-inclui-na-pauta-desta-terca-feira-projeto-que-aumenta-teto-de-faturamento-do-simples.ghtml",
-   "resumo": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), incluiu na pauta de votação desta terça-feira (15) o projeto de lei complementar (PLP) que amplia o teto de faturamento do Simples…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T16:34:43+00:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "Minha Casa, Minha Vida soma 2,9 milhões de moradias contratadas",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas",
-   "resumo": "O programa Minha Casa, Minha Vida alcançou 2,9 milhões de moradias contratadas e 1,9 milhão de unidades entregues desde 2023. O programa chegou a 5.328 municípios, com investimentos de R$ 452,5…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-15T16:20:00-03:00",
-   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -573,7 +564,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-15T22:36:19.081472+00:00",
+  "atualizado": "2026-12-16T01:28:59.950102+00:00",
   "meses": [
    {
     "ano": 2026,
