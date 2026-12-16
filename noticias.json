@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T10:05:56.207796+00:00",
+ "atualizado": "2026-12-16T13:16:11.303104+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 24,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 8
+   "publicadas": 6
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -57,9 +57,9 @@
   },
   "Agência Sebrae": {
    "lidas": 40,
-   "no_tema": 31,
+   "no_tema": 30,
    "origem": "https://agenciasebrae.com.br/tag/mei/feed/ + simples-nacional (10) + formalizacao (10) + agenciasebrae.com.br (10)",
-   "publicadas": 8
+   "publicadas": 7
   },
   "Agência Brasil": {
    "lidas": 10,
@@ -69,22 +69,301 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 21,
+   "no_tema": 19,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 15
+   "publicadas": 14
   }
  },
  "categorias": {
-  "Tributário": 14,
-  "Contabilidade": 12,
-  "Reforma Tributária": 5,
-  "Legalização": 4,
-  "Trabalhista": 8,
+  "MEI": 4,
   "Simples Nacional": 4,
+  "Contabilidade": 11,
+  "Trabalhista": 8,
+  "Tributário": 12,
   "Economia": 4,
-  "MEI": 4
+  "Reforma Tributária": 4,
+  "Legalização": 4
  },
  "itens": [
+  {
+   "titulo": "Receita Federal migra serviços digitais do MEI e desativará aplicativo da categoria",
+   "link": "https://www.contabeis.com.br/noticias/81841/receita-federal-migra-servicos-digitais-do-mei-e-desativara-aplicativo-da-categoria/",
+   "resumo": "Serviços do MEI serão migrados para o aplicativo da Receita Federal. Restituições serão feitas por Pix e sistemas serão unificados em 2027. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-16T10:15:02-03:00",
+   "categoria": "MEI",
+   "principal": true
+  },
+  {
+   "titulo": "Simples Nacional: prazo para cancelar opção termina dia 20",
+   "link": "https://www.contabeis.com.br/noticias/81843/simples-nacional-prazo-para-cancelar-opcao-termina-dia-20/",
+   "resumo": "Prazo para cancelar a opção pelo Simples Nacional em 2027 e pelo regime regular de IBS e CBS termina em 20 de dezembro, segundo a Receita Federal. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-16T10:00:02-03:00",
+   "categoria": "Simples Nacional",
+   "principal": true
+  },
+  {
+   "titulo": "Desenrola 3.0: Câmara aprova inclusão de MEIs",
+   "link": "https://www.contabeis.com.br/noticias/81840/desenrola-3-0-camara-aprova-inclusao-de-meis/",
+   "resumo": "Câmara aprova MP do Desenrola Brasil 3.0 com inclusão de MEIs. Texto segue ao Senado e não libera adesão imediata nem desconto automático de 90%. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-16T09:45:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Escala 5x2 começa a valer hoje (16): o que muda para empregadores",
+   "link": "https://www.contabeis.com.br/noticias/81838/escala-5x2-comeca-a-valer-hoje-16-o-que-muda-para-empregadores/",
+   "resumo": "A escala 5x2 entra em vigor com limite semanal de 42 horas. Veja mudanças em folgas, folha de pagamento , benefícios e obrigações das empresas. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-16T09:30:01-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "DeRE: retorno do fechamento mensal passa por ajuste temporário",
+   "link": "https://www.contabeis.com.br/noticias/81837/dere-retorno-do-fechamento-mensal-passa-por-ajuste-temporario/",
+   "resumo": "Receita Federal e CGIBS retiram temporariamente os totalizadores do retorno D-9199, mas mantêm o prazo de entrega dos eventos de novembro até 15 de dezembro. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-16T09:15:01-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "Receita publica API do PGDAS-D para 2027",
+   "link": "https://www.contabeis.com.br/noticias/81839/receita-publica-api-do-pgdas-d-para-2027/",
+   "resumo": "Documentação orienta desenvolvedores e empresas na adaptação dos sistemas ao PGDAS-D 2027. Leia mais em https://www.contabeis.com.br/noticias/81839/receita-publica-api-do-pgdas-d-para-2027/",
+   "fonte": "Contábeis",
+   "data": "2026-12-16T09:00:01-03:00",
+   "categoria": "Simples Nacional",
+   "principal": true
+  },
+  {
+   "titulo": "Ibovespa abre em alta e dólar passa a recuar após bater R$ 5,80 com desconfiança fiscal e exterior",
+   "link": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml",
+   "resumo": "Ibovespa abre em alta e dólar passa a recuar após bater R$ 5,80 com desconfiança fiscal e exterior No exterior, petróleo avança, dólar sobe e ações de tecnologia têm recuperação Manhã no mercado:…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T13:13:08+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "O outro lado da mesa",
+   "link": "https://valor.globo.com/conteudo-de-marca/chatgpt/noticia/2026/12/16/o-outro-lado-da-mesa.ghtml",
+   "resumo": "“Eu era ateia (sic) de inteligência artificial (IA).” Stephanie Munarin passou a faculdade inteira sem esse recurso e começou a advogar aos 22 anos, praticamente com a chegada da IA generativa. De…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T13:10:36+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Alckmin sanciona sem vetos PL do ajuste fiscal",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/16/alckmin-sanciona-sem-vetos-pl-do-ajuste-fiscal.ghtml",
+   "resumo": "No cargo de presidente em exercício, Geraldo Alckmin, sancionou sem vetos o projeto de lei (PL) que integra o novo pacote de ajuste fiscal. A Lei nº 15.588 institui a tributação das grandes…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T13:06:44+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Mais da metade dos acordos coletivos é compatível com as novas regras da 5x2, informa MTE",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/16/mais-da-metade-dos-acordos-coletivos-compatvel-com-as-novas-regras-da-5x2-informa-mte.ghtml",
+   "resumo": "Levantamento do Ministério do Trabalho e Emprego (MTE) mostra que 20.040 dos 37.405 acordos e convenções coletivas firmados são compatíveis com as novas regras da escala 5x2, que entraram nesta…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T13:03:07+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "O Brasil se despede da escala 6x1 e ele completa 25 anos ajudando a construir uma gigante da locação",
+   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/16/o-brasil-se-despede-da-escala-6x1-e-ele-completa-25-anos-ajudando-a-construir-uma-gigante-da-locacao-1.ghtml",
+   "resumo": "Em 2001, quando Alexandre Cardoso, de 56 anos, começou a trabalhar na Casa do Construtor, o Brasil ainda se acostumava com a internet, os celulares serviam basicamente para fazer ligações e a…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T13:02:39+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "HD Hyundai Electric aposta US$ 85 milhões na demanda por energia nos EUA",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/16/hd-hyundai-electric-aposta-us-85-milhoes-na-demanda-por-energia-nos-eua.ghtml",
+   "resumo": "A sul-coreana HD Hyundai Electric anunciou, na terça-feira, planos de investir US$ 85 milhões em uma nova unidade fabril nos Estados Unidos. A empresa aposta no aumento da demanda por eletricidade…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T13:02:36+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Reforma tributária impactará a inflação em 0,4 ponto percentual em 2027, dizem instituições ao BC",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/16/reforma-tributria-impactar-a-inflao-em-04-ponto-percentual-em-2027-dizem-instituies-ao-bc.ghtml",
+   "resumo": "A reforma tributária terá um impacto de 0,4 ponto percentual na inflação em 2027, segundo mediana das projeções de instituições financeiras e consultorias entrevistadas pelo Banco Central (BC) no…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T12:59:23+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Dias Toffoli nega liminar para adiar cobrança da CBS e do IBS em 2027",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-nega-liminar-para-adiar-cobranca-da-cbs-e-do-ibs-em-2027",
+   "resumo": "Decisão será submetida ao referendo do plenário virtual a partir das 11 horas de quinta-feira (17/12)",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-16T12:45:41+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Com primeira-dama, ex-Lava Jato e ‘técnicos’, Moro forma secretariado",
+   "link": "https://www.jota.info/executivo/com-primeira-dama-ex-lava-jato-e-tecnicos-moro-forma-secretariado",
+   "resumo": "Governador eleito se equilibra entre promessa de campanha e apoio na Assembleia para montar seu time; cota pessoal gera polêmicas",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-16T12:42:29+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Reforma Tributária: entenda a atualização das regras para o Simples Nacional",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-entenda-a-atualizacao-das-regras-para-o-simples-nacional/",
+   "resumo": "O Comitê Gestor do Simples Nacional (CGSN) atualizou as normas do regime tributário simplificado para adequá-lo à implantação da Reforma Tributária. As mudanças disciplinam o recolhimento da…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-16T12:37:55+00:00",
+   "categoria": "Simples Nacional",
+   "principal": false
+  },
+  {
+   "titulo": "STJ tem empate em pedido de mãe para cremar restos de filho, que não deixou vontade expressa",
+   "link": "https://www.jota.info/justica/stj-tem-empate-em-pedido-de-mae-para-cremar-restos-de-filho-que-nao-deixou-vontade-expressa",
+   "resumo": "Julgamento foi suspenso para esperar voto do ministro Antonio Carlos Fereira, que estava ausente",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-16T12:19:13+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "EASY: centro de pesquisa e inovação do Nordeste gera R$ 50 milhões em economia",
+   "link": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/16/easy-centro-de-pesquisa-e-inovacao-do-nordeste-gera-r-50-milhoes-em-economia-1.ghtml",
+   "resumo": "Uma tecnologia desenvolvida em Alagoas apoiou o processamento de aproximadamente R$ 6 bilhões em operações financeiras da Justiça Federal somente em 2025. No mesmo estado, soluções digitais auxiliam…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T12:03:08+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Lucro semestral da Nidec dispara com demanda por IA e data centers e leva empresa a elevar projeções",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/16/lucro-semestral-da-nidec-dispara-com-demanda-por-ia-e-data-centers-e-leva-empresa-a-elevar-projees.ghtml",
+   "resumo": "O lucro líquido da Nidec disparou no primeiro semestre fiscal, impulsionado principalmente pelo forte aumento da demanda ligada à inteligência artificial e a data centers. Matéria exclusiva para…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T11:34:48+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Manhã no mercado: Incertezas fiscais e baixa liquidez ampliam cautela no Brasil em dia de dados de atividade nos EUA",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/16/manha-no-mercado-incertezas-fiscais-e-baixa-liquidez-ampliam-cautela-no-brasil-em-dia-de-dados-de-atividade-nos-eua.ghtml",
+   "resumo": "As incertezas com a trajetória das contas públicas somada à liquidez pouco expressiva nesta época do ano ampliam a cautela com os ativos brasileiros. Na ausência de indicadores locais relevantes e de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T11:26:24+00:00",
+   "categoria": "Simples Nacional",
+   "principal": false
+  },
+  {
+   "titulo": "Agenda de empresas: Americanas fecha acordo sobre passivo tributário; JBS aprova novo CEO",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/16/agenda-de-empresas-americanas-fecha-acordo-sobre-passivo-tributario-jbs-aprova-novo-ceo.ghtml",
+   "resumo": "Americanas A rede de varejo Americanas fechou uma reestruturação de seu passivo tributário e previdenciário com a Receita Federal e, por este termo, a dívida de R$ 7,5 bilhões cai para um saldo…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T11:13:21+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "BTG Pactual amplia programa de fidelidade e permite pagamentos com pontos e cashback",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/16/btg-pactual-amplia-programa-de-fidelidade-e-permite-pagamentos-com-pontos-e-cashback.ghtml",
+   "resumo": "O BTG Pactual anunciou a expansão do seu programa de fidelidade, com a possibilidade de utilizar os benefícios acumulados para realizar pagamentos e transferências diretamente pelo aplicativo do…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T11:09:21+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Publicada lei que institui imposto para big techs",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs",
+   "resumo": "O governo federal sancionou, sem vetos, a Lei nº 15.588 , que institui a Cide-Digital – tributação que vai incidir sobre as grandes plataformas digitais ou big techs. A legislação também amplia a…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-16T10:09:00-03:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Desaprovação de Lula supera aprovação em dezembro, diz AtlasIntel",
+   "link": "https://www.jota.info/executivo/desaprovacao-de-lula-supera-aprovacao-em-dezembro-diz-atlasintel",
+   "resumo": "Aprovação do presidente recua para 46,8%, mas percepção da economia e expectativas para os próximos meses ficam menos pessimistas",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-16T10:00:56+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Golpes com IA entram na lista de preocupações dos pequenos negócios",
+   "link": "https://valor.globo.com/conteudo-de-marca/claro-empresas/noticia/2026/12/16/golpes-com-ia-entram-na-lista-de-preocupacoes-dos-pequenos-negocios.ghtml",
+   "resumo": "Uma mensagem de áudio com a voz do dono da empresa pede uma transferência via Pix. Uma invasão ao sistema de gestão interrompe a emissão de notas fiscais. Um ataque tira do ar a loja virtual a poucas…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T10:00:01+00:00",
+   "categoria": "Legalização",
+   "principal": false
+  },
+  {
+   "titulo": "Pedido de quebra de sigilo sem fundamentação não afasta obrigação de banco, diz Carf",
+   "link": "https://www.jota.info/tributos/pedido-de-quebra-de-sigilo-sem-fundamentacao-nao-afasta-obrigacao-de-banco-diz-carf",
+   "resumo": "Conselho mantém multa isolada por atraso nas respostas de três pedidos da Receita Federal",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-16T09:36:38+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "O ajuste fiscal que entra pela porta da reforma do consumo",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-ajuste-fiscal-que-entra-pela-porta-da-reforma-do-consumo",
+   "resumo": "EC 143/26 condiciona a compensação, adia o Imposto Seletivo e cria uma Cide-Digital; princípios da EC 132 ficam pelo caminho",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-16T08:30:33+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "O novo round da reforma tributária",
+   "link": "https://valor.globo.com/brasil/coluna/o-novo-round-da-reforma-tributaria.ghtml",
+   "resumo": "A reforma tributária tem um novo round programado para 2027. No fim de maio, começam as discussões no Congresso Nacional sobre o Imposto Seletivo, também chamado “do pecado” por recair sobre produtos…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T08:00:01+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Escala 5x2: veja o que muda a partir desta quarta-feira",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira",
+   "resumo": "A escala 5x2 começa a valer no Brasil nesta quarta-feira (16). Com a mudança, os trabalhadores passam a ter direito a dois dias de descanso remunerado por semana, e a jornada máxima semanal será…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-16T06:35:00-03:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
+   "resumo": "A Diretoria Executiva da Empresa Brasil de Comunicação (EBC) publicou portaria, nesta terça-feira (15), estabelecendo os procedimentos internos para garantir o fim da escala 6x1 desde o primeiro dia…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-15T21:55:00-03:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Não caia em golpe! Pix MEI de até R$ 5 mil ainda não está liberado",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/nao-caia-em-golpe-pix-mei-de-ate-r-5-mil-ainda-nao-esta-liberado/",
+   "resumo": "Tem golpe novo mirando os microempreendedores individuais (MEI). Está circulando na Internet a informação falsa de que está liberado o Pix MEI, apoio financeiro do governo federal de até R$ 5 mil,…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-15T20:02:03+00:00",
+   "categoria": "MEI",
+   "principal": false
+  },
   {
    "titulo": "Ajuste fiscal: Câmara conclui votação de projeto",
    "link": "https://www.contabeis.com.br/noticias/81828/ajuste-fiscal-camara-conclui-votacao-de-projeto/",
@@ -93,6 +372,33 @@
    "data": "2026-12-15T19:30:02-03:00",
    "categoria": "Tributário",
    "principal": true
+  },
+  {
+   "titulo": "Tempo médio de espera do INSS cai para 21 dias em dezembro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tempo-medio-de-espera-do-inss-cai-para-21-dias-em-dezembro",
+   "resumo": "O tempo médio de espera por uma decisão do Instituto Nacional do Seguro Social (INSS) caiu para 21 dias em dezembro, segundo balanço apresentado nesta terça-feira (15) pelo Conselho Nacional da…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-15T18:50:00-03:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Prazo para recursos contra o gabarito preliminar do 3º Exame de Suficiência de 2026 segue até quinta-feira (17)",
+   "link": "https://cfc.org.br/noticias/prazo-para-recursos-contra-o-gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-segue-ate-quinta-feira-17/",
+   "resumo": "Teve início, às 12h desta terça-feira (15), o período para interposição de recursos contra o gabarito preliminar da terceira edição de 2026 do Exame de Suficiência do Conselho Federal de…",
+   "fonte": "CFC",
+   "data": "2026-12-15T18:47:12+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Presidente do CFC aborda qualidade do gasto público em artigo publicado no Congresso em Foco",
+   "link": "https://cfc.org.br/noticias/presidente-do-cfc-aborda-qualidade-do-gasto-publico-em-artigo-publicado-no-congresso-em-foco/",
+   "resumo": "A necessidade de conhecer os custos das políticas públicas brasileiras e a contribuição da contabilidade para o aprimoramento da gestão governamental são temas do artigo “O Brasil precisa saber…",
+   "fonte": "CFC",
+   "data": "2026-12-15T17:46:12+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
   },
   {
    "titulo": "Na sucessão familiar, quem consegue explicar por que o pedido mudou?",
@@ -127,330 +433,6 @@
    "resumo": "Revisão do Orçamento de 2027 incorpora receitas de medidas do pacote fiscal, como Cide-Digital, aumento da CSLL dos bancos e tributação de investimentos. Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-15T16:30:01-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "SC divulga índices municipais do IBS para 2027",
-   "link": "https://www.contabeis.com.br/noticias/81826/sc-divulga-indices-municipais-do-ibs-para-2027/",
-   "resumo": "Portaria publica índices de participação dos municípios catarinenses na arrecadação do IBS . Leia mais em https://www.contabeis.com.br/noticias/81826/sc-divulga-indices-municipais-do-ibs-para-2027/",
-   "fonte": "Contábeis",
-   "data": "2026-12-15T16:15:02-03:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "Desaprovação de Lula supera aprovação em dezembro, diz AtlasIntel",
-   "link": "https://www.jota.info/executivo/desaprovacao-de-lula-supera-aprovacao-em-dezembro-diz-atlasintel",
-   "resumo": "Aprovação do presidente recua para 46,8%, mas percepção da economia e expectativas para os próximos meses ficam menos pessimistas",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-16T10:00:56+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Golpes com IA entram na lista de preocupações dos pequenos negócios",
-   "link": "https://valor.globo.com/conteudo-de-marca/claro-empresas/noticia/2026/12/16/golpes-com-ia-entram-na-lista-de-preocupacoes-dos-pequenos-negocios.ghtml",
-   "resumo": "Uma mensagem de áudio com a voz do dono da empresa pede uma transferência via Pix. Uma invasão ao sistema de gestão interrompe a emissão de notas fiscais. Um ataque tira do ar a loja virtual a poucas…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T10:00:01+00:00",
-   "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "Pedido de quebra de sigilo sem fundamentação não afasta obrigação de banco, diz Carf",
-   "link": "https://www.jota.info/tributos/pedido-de-quebra-de-sigilo-sem-fundamentacao-nao-afasta-obrigacao-de-banco-diz-carf",
-   "resumo": "Conselho mantém multa isolada por atraso nas respostas de três pedidos da Receita Federal",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-16T09:36:38+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Antes de votar lei da IA, Câmara precisa medir seu impacto",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/radar-de-evidencias/antes-de-votar-lei-da-ia-camara-precisa-medir-seu-impacto",
-   "resumo": "PL 2.338 obriga reguladores a medir custos e benefícios antes de agir, mas escolhas da própria lei não passaram por esse teste",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-16T08:30:52+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "O ajuste fiscal que entra pela porta da reforma do consumo",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-ajuste-fiscal-que-entra-pela-porta-da-reforma-do-consumo",
-   "resumo": "EC 143/26 condiciona a compensação, adia o Imposto Seletivo e cria uma Cide-Digital; princípios da EC 132 ficam pelo caminho",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-16T08:30:33+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Bancas ‘full AI’ e limites da atuação profissional diante do caso Enter vs OAB-SP",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/bancas-full-ai-e-limites-da-atuacao-profissional-diante-do-caso-enter-vs-oab-sp",
-   "resumo": "Ação civil pública discute até onde a inteligência artificial pode atuar nos serviços jurídicos",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-16T08:20:33+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Cuidar de quem serve: assédio, burocracia e a capacidade de entrega do Estado",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/gestao-politica-sociedade/cuidar-de-quem-serve-assedio-burocracia-e-a-capacidade-de-entrega-do-estado",
-   "resumo": "Em quatro anos, o combate ao assédio no serviço público avançou, mas falta institucionalizá-lo",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-16T08:10:11+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "STF forma maioria contra adiamento da escala 5x2; nova jornada vale a partir de hoje",
-   "link": "https://valor.globo.com/impresso/noticia/2026/12/16/stf-forma-maioria-contra-adiamento-da-escala-5x2-nova-jornada-vale-a-partir-de-hoje.ghtml",
-   "resumo": "A maioria dos ministros do Supremo Tribunal Federal (STF) votou ontem para que o fim da jornada de trabalho 6x1 tenha efeito a partir de hoje, como previsto pela emenda constitucional aprovada em…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T08:00:02+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Impostos cobrados de empresas voltam a subir em 2026",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/16/impostos-cobrados-de-empresas-voltam-a-subir-em-2026.ghtml",
-   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T08:00:02+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "PL do teto do Simples Nacional preocupa equipe econômica",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/16/pl-do-teto-do-simples-nacional-preocupa-equipe-economica.ghtml",
-   "resumo": "O relator do projeto que amplia o teto de faturamento do Simples Nacional, deputado Jorge Goetten (Republicanos-SC), articula para que a proposta seja votada ainda nesta semana, antes do início do…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T08:00:01+00:00",
-   "categoria": "Simples Nacional",
-   "principal": false
-  },
-  {
-   "titulo": "O novo round da reforma tributária",
-   "link": "https://valor.globo.com/brasil/coluna/o-novo-round-da-reforma-tributaria.ghtml",
-   "resumo": "A reforma tributária tem um novo round programado para 2027. No fim de maio, começam as discussões no Congresso Nacional sobre o Imposto Seletivo, também chamado “do pecado” por recair sobre produtos…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T08:00:01+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Pescadoras têm múltiplas jornadas, mas ganham 27% menos que homens",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/16/pescadoras-tem-multiplas-jornadas-mas-ganham-27-menos-que-homens.ghtml",
-   "resumo": "Sidneia Lusia da Silva: cantadas, brincadeiras de mau gosto, convites maliciosos e dúvidas sobre sua capacidade de exercer a pesca em alto-mar Christian Braga/Oceana O Brasil possui cerca de 1,8…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T08:00:01+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Ajuste fiscal é condição para retomada da economia brasileira, dizem especialistas",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/16/ajuste-fiscal-e-condicao-para-retomada-da-economia-brasileira-dizem-especialistas.ghtml",
-   "resumo": "Elena Landau, Henrique Meirelles e Pedro Cavalcanti: soluções para o Brasil ser uma economia mais competitiva Fabiano Rocha/Agência O Globo O ajuste fiscal é condição básica e inicial para que o…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T08:00:01+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Arbitragem tributária: um tribunal para poucos",
-   "link": "https://valor.globo.com/legislacao/coluna/arbitragem-tributaria-um-tribunal-para-poucos.ghtml",
-   "resumo": "A recente Lei Complementar (LC) nº 236/2026 alterou o Código Tributário Nacional (CTN) para prever, pela primeira vez, a arbitragem como meio de solução de disputas tributárias. E o momento é…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T08:00:01+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Receita divulga regras para uso de créditos de PIS/Cofins em 2027",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/16/receita-divulga-regras-para-uso-de-creditos-de-pis-cofins-em-2027.ghtml",
-   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T08:00:01+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Propag alivia pressão sobre o governo, mas não garante solução",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/16/propag-alivia-pressao-sobre-o-governo-mas-nao-garante-solucao.ghtml",
-   "resumo": "Regulamentado pelo governo federal há pouco mais de um ano e meio, o Programa de Pleno Pagamento de Dívidas dos Estados (Propag) tem aliviado um problema fiscal histórico da União: os empréstimos…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T08:00:01+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Empresas ajustam equipe para fim da 6x1",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/16/empresas-ajustam-equipe-para-fim-da-6x1.ghtml",
-   "resumo": "Com o início da nova jornada de trabalho nesta quarta-feira (16), empresas de diferentes setores ajustaram escalas e equipes para se adaptar à redução da carga horária. A Suzano já prepara a…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T08:00:00+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Escala 5x2: veja o que muda a partir desta quarta-feira",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira",
-   "resumo": "A escala 5x2 começa a valer no Brasil nesta quarta-feira (16). Com a mudança, os trabalhadores passam a ter direito a dois dias de descanso remunerado por semana, e a jornada máxima semanal será…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-16T06:35:00-03:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Câmara aprova PL que prevê repasse de 70% de taxa do Inmetro a Estados",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/15/cmara-aprova-pl-que-prev-repasse-de-70-pontos-percentuais-de-taxa-do-inmetro-a-estados.ghtml",
-   "resumo": "A Câmara dos Deputados aprovou nesta terça-feira (15) um projeto de lei que destina aos Estados e ao Distrito Federal 70% do valor arrecadado com a Taxa de Serviços Metrológicos quando a cobrança…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T01:39:28+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Senado aprova PL que define papel de BC, CVM e CMN na fiscalização do mercado de capitais",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/15/senado-aprova-pl-que-define-papel-de-bc-cvm-e-cmn-na-fiscalizao-do-mercado-de-capitais.ghtml",
-   "resumo": "O plenário do Senado aprovou nesta terça-feira (15) um projeto de lei que estabelece o novo marco legal para as infraestruturas do mercado financeiro no âmbito do Sistema de Pagamentos Brasileiro…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T01:37:44+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Deputados rejeitam destaques e aprovam projeto de lei do Desenrola 3.0",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/15/deputados-rejeitam-destaques-e-aprovam-projeto-de-lei-do-desenrola-30.ghtml",
-   "resumo": "A Câmara dos Deputados aprovou nesta terça-feira (15) o projeto de lei de conversão (PLV) da medida provisória que institui o Desenrola Brasil 3.0. O texto, relatado pelo senador Cid Gomes (PSB-CE),…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T00:35:27+00:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "FMI libera US$ 900 milhões para a Argentina",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/15/fmi-libera-us-900-milhes-para-a-argentina.ghtml",
-   "resumo": "O Fundo Monetário Internacional (FMI) informou, nesta terça-feira (15), que concluiu a terceira revisão do programa de empréstimo de US$ 20 bilhões da Argentina, permitindo que o país tenha acesso…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T00:13:58+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Imposto Seletivo pode favorecer equilíbrio fiscal entre diferentes setores",
-   "link": "https://www.jota.info/coberturas-especiais/imposto-seletivo-pode-favorecer-equilibrio-fiscal-entre-diferentes-setores",
-   "resumo": "Encontro promovido pela ACT Promoção da Saúde aponta que o tributo pode reduzir a carga de outros produtos",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-15T22:15:19+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
-   "resumo": "A Diretoria Executiva da Empresa Brasil de Comunicação (EBC) publicou portaria, nesta terça-feira (15), estabelecendo os procedimentos internos para garantir o fim da escala 6x1 desde o primeiro dia…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-15T21:55:00-03:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Não caia em golpe! Pix MEI de até R$ 5 mil ainda não está liberado",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/nao-caia-em-golpe-pix-mei-de-ate-r-5-mil-ainda-nao-esta-liberado/",
-   "resumo": "Tem golpe novo mirando os microempreendedores individuais (MEI). Está circulando na Internet a informação falsa de que está liberado o Pix MEI, apoio financeiro do governo federal de até R$ 5 mil,…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-15T20:02:03+00:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "Tempo médio de espera do INSS cai para 21 dias em dezembro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tempo-medio-de-espera-do-inss-cai-para-21-dias-em-dezembro",
-   "resumo": "O tempo médio de espera por uma decisão do Instituto Nacional do Seguro Social (INSS) caiu para 21 dias em dezembro, segundo balanço apresentado nesta terça-feira (15) pelo Conselho Nacional da…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-15T18:50:00-03:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Prazo para recursos contra o gabarito preliminar do 3º Exame de Suficiência de 2026 segue até quinta-feira (17)",
-   "link": "https://cfc.org.br/noticias/prazo-para-recursos-contra-o-gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-segue-ate-quinta-feira-17/",
-   "resumo": "Teve início, às 12h desta terça-feira (15), o período para interposição de recursos contra o gabarito preliminar da terceira edição de 2026 do Exame de Suficiência do Conselho Federal de…",
-   "fonte": "CFC",
-   "data": "2026-12-15T18:47:12+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "A um dia da mudança, mais da metade de acordos prevê escala 5x2",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2",
-   "resumo": "Mais da metade dos acordos e convenções coletivas de trabalho em vigor no país já está adaptada às novas regras da jornada 5x2, que começam a valer nesta quarta-feira (16). Segundo dados do…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-15T18:38:00-03:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Especialistas defendem Imposto Seletivo para prevenir doenças e reduzir custos no SUS",
-   "link": "https://www.jota.info/coberturas-especiais/especialistas-defendem-imposto-seletivo-para-prevenir-doencas-e-reduzir-custos-no-sus",
-   "resumo": "Encontro promovido pela ACT Promoção da Saúde apontou a política tributária como uma das medidas mais eficazes para diminuir o consumo de produtos nocivos",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-15T18:29:04+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Presidente do CFC aborda qualidade do gasto público em artigo publicado no Congresso em Foco",
-   "link": "https://cfc.org.br/noticias/presidente-do-cfc-aborda-qualidade-do-gasto-publico-em-artigo-publicado-no-congresso-em-foco/",
-   "resumo": "A necessidade de conhecer os custos das políticas públicas brasileiras e a contribuição da contabilidade para o aprimoramento da gestão governamental são temas do artigo “O Brasil precisa saber…",
-   "fonte": "CFC",
-   "data": "2026-12-15T17:46:12+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Teresina: Programa de Recuperação Fiscal termina dia 22",
-   "link": "https://www.contabeis.com.br/noticias/81812/teresina-programa-de-recuperacao-fiscal-termina-dia-22/",
-   "resumo": "Programa oferece descontos de até 100% em juros e multas para regularização de débitos municipais. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-15T16:00:01-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Senado analisa aumento de dedução do IR para reciclagem",
-   "link": "https://www.contabeis.com.br/noticias/81820/senado-analisa-aumento-de-deducao-do-ir-para-reciclagem/",
-   "resumo": "Projeto eleva de 1% para 4% o limite de dedução do IRPJ para empresas que financiam projetos de reciclagem e torna incentivo permanente. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-15T15:30:02-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "ECF 12.2.9: Receita libera nova versão do programa",
-   "link": "https://www.contabeis.com.br/noticias/81810/ecf-12-2-9-receita-libera-nova-versao-do-programa/",
-   "resumo": "Atualização corrige erros em relatórios, Perfil B e validações da LC 224/25, além de melhorar o desempenho. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-15T15:15:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Pernambuco limita isenção de IPVA para carros elétricos",
-   "link": "https://www.contabeis.com.br/noticias/81818/pernambuco-limita-isencao-de-ipva-para-carros-eletricos/",
-   "resumo": "Lei estadual mantém isenção para elétricos de até R$ 150 mil e prevê cobrança gradual para modelos acima desse valor a partir de abril de 2027. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-15T15:00:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "SC adia ICMS de empresas atingidas por desastres climáticos",
-   "link": "https://www.contabeis.com.br/noticias/81816/sc-adia-icms-de-empresas-atingidas-por-desastres-climaticos/",
-   "resumo": "Foto: Aldward Castillo / Unsplash · Licença Unsplash Decreto permite prorrogar o imposto até julho de 2027, mas exige comunicação prévia à Fazenda e laudo que comprove os prejuízos. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-15T14:45:01-03:00",
    "categoria": "Tributário",
    "principal": true
   },
@@ -491,12 +473,12 @@
    "principal": false
   },
   {
-   "titulo": "Emissão da NFS-e: conheça as orientações para optantes do Simples Nacional",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/emissao-da-nfs-e-conheca-as-orientacoes-para-optantes-do-simples-nacional/",
-   "resumo": "A transição para o Emissor Nacional da Nota Fiscal de Serviços Eletrônica (NFS-e) trouxe uma nova rotina para os pequenos negócios do setor de serviços enquadrados no Simples Nacional. Desde 1º de…",
+   "titulo": "Sebrae promove quatro sessões sobre pequenos negócios no Encontro Nacional de Economia 2026",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/sebrae-promove-quatro-sessoes-sobre-pequenos-negocios-no-encontro-nacional-de-economia-2026/",
+   "resumo": "O Sebrae participará, entre os dias 15 e 17 de dezembro, do Encontro Nacional de Economia 2026, em Foz do Iguaçu (PR), com uma programação de sessões especiais dedicada aos pequenos negócios. Os…",
    "fonte": "Agência Sebrae",
-   "data": "2026-12-14T12:46:20+00:00",
-   "categoria": "Simples Nacional",
+   "data": "2026-12-14T12:55:17+00:00",
+   "categoria": "Economia",
    "principal": false
   },
   {
@@ -507,24 +489,6 @@
    "data": "2026-12-10T16:10:40-03:00",
    "categoria": "Tributário",
    "principal": true
-  },
-  {
-   "titulo": "Reforma Tributária: 376 mil pedidos de pequenos negócios pelo Simples Nacional foram aceitos",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-376-mil-pedidos-de-pequenos-negocios-pelo-simples-nacional-foram-aceitos/",
-   "resumo": "Seis em cada 10 solicitações de opção pelo Simples Nacional realizadas por microempresas (ME) e empresas de pequeno porte (EPP) foram aceitas pela Receita Federal. No total, 376 mil pedidos de adesão…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-04T13:00:16+00:00",
-   "categoria": "Simples Nacional",
-   "principal": false
-  },
-  {
-   "titulo": "Reforma Tributária e Simples Nacional: saiba quais as novidades o empreendedor terá ao gerar a guia de novembro",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-e-simples-nacional-saiba-quais-as-novidades-o-empreendedor-tera-ao-gerar-a-guia-de-novembro/",
-   "resumo": "As microempresas (ME) e as empresas de pequeno porte (EPP) que estão no Simples Nacional e que forem apurar os tributos a partir do início de dezembro, em relação à competência de novembro deste ano,…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-11-18T12:20:17+00:00",
-   "categoria": "Simples Nacional",
-   "principal": false
   },
   {
    "titulo": "Brasil ganha 3 milhões de novos empreendedores com CNPJ em uma década e formalização cresce sete vezes",
@@ -582,7 +546,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-16T10:06:15.045879+00:00",
+  "atualizado": "2026-12-16T13:16:34.233869+00:00",
   "meses": [
    {
     "ano": 2026,
