@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T01:28:40.401008+00:00",
+ "atualizado": "2026-12-16T03:57:44.839872+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -59,7 +59,7 @@
    "lidas": 40,
    "no_tema": 31,
    "origem": "https://agenciasebrae.com.br/tag/mei/feed/ + simples-nacional (10) + formalizacao (10) + agenciasebrae.com.br (10)",
-   "publicadas": 10
+   "publicadas": 9
   },
   "Agência Brasil": {
    "lidas": 10,
@@ -69,18 +69,18 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 30,
+   "no_tema": 31,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 14
+   "publicadas": 15
   }
  },
  "categorias": {
   "Tributário": 15,
   "Contabilidade": 12,
   "Reforma Tributária": 4,
-  "MEI": 4,
-  "Economia": 4,
   "Trabalhista": 6,
+  "Economia": 4,
+  "MEI": 4,
   "Legalização": 4,
   "Simples Nacional": 4
  },
@@ -140,6 +140,42 @@
    "principal": true
   },
   {
+   "titulo": "Na escala 5x2, que começa a valer nesta quarta, feriado conta como folga?",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/16/na-escala-5x2-que-comeca-a-valer-nesta-quarta-feriado-conta-como-folga.ghtml",
+   "resumo": "A nova escala 5x2 começa a ser implementada nesta quarta-feira (16). A jornada substitui a escala 6x1 e garante a diminuição de 44 para 42 horas semanais e dois dias de descanso remunerado na semana,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T03:00:00+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Mendonça vota por adiamento, mas maioria no STF decide que fim da escala 6x1 começa a valer nesta quarta-feira",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/15/mendonca-vota-por-adiamento-mas-maioria-no-stf-decide-que-fim-da-escala-6x1-comeca-a-valer-nesta-quarta-feira.ghtml",
+   "resumo": "Oito dos dez ministros do Supremo Tribunal Federal (STF) votaram para que o fim da escala 6x1 já tenha efeitos a partir desta quarta-feira. O julgamento foi concluído há pouco, com o voto do ministro…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T02:01:24+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Câmara aprova PL que prevê repasse de 70% de taxa do Inmetro a Estados",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/15/cmara-aprova-pl-que-prev-repasse-de-70-pontos-percentuais-de-taxa-do-inmetro-a-estados.ghtml",
+   "resumo": "A Câmara dos Deputados aprovou nesta terça-feira (15) um projeto de lei que destina aos Estados e ao Distrito Federal 70% do valor arrecadado com a Taxa de Serviços Metrológicos quando a cobrança…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T01:39:28+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Senado aprova PL que define papel de BC, CVM e CMN na fiscalização do mercado de capitais",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/15/senado-aprova-pl-que-define-papel-de-bc-cvm-e-cmn-na-fiscalizao-do-mercado-de-capitais.ghtml",
+   "resumo": "O plenário do Senado aprovou nesta terça-feira (15) um projeto de lei que estabelece o novo marco legal para as infraestruturas do mercado financeiro no âmbito do Sistema de Pagamentos Brasileiro…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-16T01:37:44+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
    "titulo": "Senado aprova PL que aplica sanções administrativas a bancos por ‘discriminação’ contra pessoas politicamente expostas",
    "link": "https://valor.globo.com/financas/noticia/2026/12/15/senado-aprova-pl-que-aplica-sanes-administrativas-a-bancos-por-discriminao-contra-pessoas-politicamente-expostas.ghtml",
    "resumo": "O plenário do Senado aprovou nesta terça-feira (15) o projeto de lei que aplica punições administrativas a bancos por se recusarem a abrir contas e cederem crédito a pessoas politicamente expostas,…",
@@ -158,9 +194,9 @@
    "principal": false
   },
   {
-   "titulo": "STF forma maioria para extinguir ação do PSD que pede segundo turno no Rio",
+   "titulo": "STF extingue ação do PSD que pede segundo turno no Rio de Janeiro",
    "link": "https://valor.globo.com/politica/noticia/2026/12/15/stf-forma-maioria-para-extinguir-ao-do-psd-que-pede-segundo-turno-no-rio.ghtml",
-   "resumo": "O Supremo Tribunal Federal (STF) formou maioria, na terça-feira (15), para extinguir a ação em que o PSD, partido do candidato derrotado ao governo do Rio Eduardo Paes, pede a realização de um…",
+   "resumo": "O Supremo Tribunal Federal (STF) extinguiu nesta terça-feira (15), por 7 votos a 3, a ação em que o PSD, partido do candidato derrotado ao governo do Rio Eduardo Paes, pede a realização de um segundo…",
    "fonte": "Valor Econômico",
    "data": "2026-12-16T00:15:25+00:00",
    "categoria": "Contabilidade",
@@ -187,7 +223,7 @@
   {
    "titulo": "Câmara amplia benefícios tributários à reciclagem e antecipa recursos do Fundo Social para saúde e educação",
    "link": "https://valor.globo.com/politica/noticia/2026/12/15/cmara-amplia-benefcios-tributrios-reciclagem-e-antecipa-recursos-do-fundo-social-para-sade-e-educao.ghtml",
-   "resumo": "A Câmara dos Deputados aprovou, nesta terça-feira (15), um projeto que amplia benefícios tributários concedidos à cadeia produtiva da reciclagem no âmbito da reforma tributária. O texto aprovado…",
+   "resumo": "A Câmara dos Deputados aprovou, nesta terça-feira (15), um projeto que amplia benefícios tributários concedidos à cadeia produtiva da reciclagem no âmbito da reforma tributária e que recebeu uma…",
    "fonte": "Valor Econômico",
    "data": "2026-12-15T23:34:48+00:00",
    "categoria": "Tributário",
@@ -263,42 +299,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-15T21:42:47+00:00",
    "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Ibovespa encerra em queda e dólar termina estável",
-   "link": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml",
-   "resumo": "Ibovespa encerra em queda e dólar termina estável NY estende perdas e investidores buscam Treasuries como proteção Dólar à vista encerra perto da estabilidade em dia de liquidez mais baixa. Juros…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T21:31:16+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Ibovespa perde os 163 mil pontos e apaga ganhos recentes do ‘efeito Trabuco’",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/15/ibovespa-perde-os-163-mil-pontos-e-apaga-ganhos-recentes-do-efeito-trabuco.ghtml",
-   "resumo": "Depois de oscilar entre perdas e ganhos durante metade do pregão, o Ibovespa se firmou em queda na reta final da sessão, diante do recuo mais intenso dos índices acionários americanos e das perdas…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T21:27:40+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Governo propõe cortar R$ 17,8 bi nas despesas previstas no Orçamento de 2027",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/15/governo-propoe-cortar-r-178-bi-nas-despesas-previstas-no-orcamento-de-2027.ghtml",
-   "resumo": "O governo propõe reduzir em R$ 17,8 bilhões as despesas previstas na versão inicial do Projeto de Lei Orçamentária Anual (PLOA) de 2027, após a aprovação da proposta de emenda à Constituição (PEC) do…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-15T21:13:01+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Guia prático da escala 5×2: o que muda a partir de amanhã",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/guia-pratico-da-escala-5x2-o-que-muda-a-partir-de-amanha/",
-   "resumo": "Os ministros do Supremo Tribunal Federal (STF) formaram maioria nesta terça-feira (15) para manter o início da nova jornada de trabalho com o modelo da escala 5 x 2 a partir de amanhã (16). Com a…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-15T20:59:32+00:00",
-   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -564,7 +564,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-16T01:28:59.950102+00:00",
+  "atualizado": "2026-12-16T03:58:07.048159+00:00",
   "meses": [
    {
     "ano": 2026,
