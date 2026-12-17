@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T15:54:49.737815+00:00",
+ "atualizado": "2026-12-17T19:00:45.416733+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -59,7 +59,7 @@
    "lidas": 40,
    "no_tema": 29,
    "origem": "https://agenciasebrae.com.br/tag/mei/feed/ + simples-nacional (10) + formalizacao (10) + agenciasebrae.com.br (10)",
-   "publicadas": 9
+   "publicadas": 6
   },
   "Agência Brasil": {
    "lidas": 10,
@@ -69,92 +69,218 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 19,
+   "no_tema": 25,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 12
+   "publicadas": 10
   }
  },
  "categorias": {
-  "Trabalhista": 9,
-  "Tributário": 11,
-  "Reforma Tributária": 5,
-  "Contabilidade": 10,
+  "Tributário": 9,
+  "Contabilidade": 12,
   "MEI": 4,
-  "Economia": 4,
+  "Trabalhista": 4,
+  "Economia": 5,
+  "Reforma Tributária": 4,
   "Simples Nacional": 4,
   "Legalização": 4
  },
  "itens": [
   {
-   "titulo": "Senado aprova direitos para trabalhadores de cozinhas industriais",
-   "link": "https://www.contabeis.com.br/noticias/81887/senado-aprova-direitos-para-trabalhadores-de-cozinhas-industriais/",
-   "resumo": "Projeto prevê piso salarial, jornada e proteção à saúde para profissionais de refeições coletivas. Leia mais em…",
+   "titulo": "Governo propõe comitê para avaliar benefícios fiscais",
+   "link": "https://www.contabeis.com.br/noticias/81901/governo-propoe-comite-para-avaliar-beneficios-fiscais/",
+   "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash Grupo de trabalho da Fazenda e do Planejamento discute modelo de governança, metas e critérios para monitorar incentivos tributários concedidos pela…",
    "fonte": "Contábeis",
-   "data": "2026-12-17T12:00:02-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "EFD-Contribuições: versão 6.2.1 do PGE corrige erro em SCP",
-   "link": "https://www.contabeis.com.br/noticias/81894/efd-contribuicoes-versao-6-2-1-do-pge-corrige-erro-em-scp/",
-   "resumo": "A Receita Federal liberou o PGE 6.2.1 da EFD-Contribuições para corrigir falha na apuração de SCP. A versão anterior pode ser usada até 27 de dezembro. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-17T11:45:02-03:00",
+   "data": "2026-12-17T16:00:01-03:00",
    "categoria": "Tributário",
    "principal": true
   },
   {
-   "titulo": "Escala 5x2 pode mudar valores de VR, VA e VT?",
-   "link": "https://www.contabeis.com.br/noticias/81891/escala-5x2-pode-mudar-valores-de-vr-va-e-vt/",
-   "resumo": "Mudança na jornada não autoriza corte automático de benefícios; regras dependem da forma de concessão e de negociação coletiva. Leia mais em…",
+   "titulo": "SC atualiza PMPF de bebidas para ICMS-ST",
+   "link": "https://www.contabeis.com.br/noticias/81899/sc-atualiza-pmpf-de-bebidas-para-icms-st/",
+   "resumo": "Ato DIAT altera valores de referência para cervejas, chopes, refrigerantes e energéticos em 2027. Leia mais em https://www.contabeis.com.br/noticias/81899/sc-atualiza-pmpf-de-bebidas-para-icms-st/",
    "fonte": "Contábeis",
-   "data": "2026-12-17T11:30:01-03:00",
-   "categoria": "Trabalhista",
+   "data": "2026-12-17T15:45:02-03:00",
+   "categoria": "Tributário",
    "principal": true
   },
   {
-   "titulo": "STJ discute hoje (17) competência judicial para ações de IBS e CBS",
-   "link": "https://www.contabeis.com.br/noticias/81881/stj-discute-hoje-17-competencia-judicial-para-acoes-de-ibs-e-cbs/",
-   "resumo": "Observatório do STJ se reúne nesta quinta (17), às 16h, para discutir competência judicial e prevenção de litígios sobre IBS e CBS . Leia mais em…",
+   "titulo": "Senado aprova novas regras para corretoras de criptomoedas",
+   "link": "https://www.contabeis.com.br/noticias/81896/senado-aprova-novas-regras-para-corretoras-de-criptomoedas/",
+   "resumo": "PL 4.932/2023 prevê separação dos recursos de clientes, contas individualizadas e novas exigências para empresas de ativos virtuais. Leia mais em…",
    "fonte": "Contábeis",
-   "data": "2026-12-17T11:15:02-03:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "Desenrola 3.0 vai à sanção com inclusão de MEIs",
-   "link": "https://www.contabeis.com.br/noticias/81884/desenrola-3-0-vai-a-sancao-com-inclusao-de-meis/",
-   "resumo": "Câmara rejeita emenda do Senado e conclui votação do Desenrola 3.0. Texto mantém MEIs na renegociação, mas aprovação não abre adesão automática. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-17T11:00:02-03:00",
+   "data": "2026-12-17T15:30:02-03:00",
    "categoria": "Contabilidade",
    "principal": true
   },
   {
-   "titulo": "Fim da escala 6x1 também reduz jornada de quem faz 5x2",
-   "link": "https://www.contabeis.com.br/noticias/81890/fim-da-escala-6x1-tambem-reduz-jornada-de-quem-faz-5x2/",
-   "resumo": "Trabalhadores que atuam de segunda a sexta-feira também terão redução da carga horária semanal, sem diminuição salarial. Leia mais em…",
+   "titulo": "Contratação de MEI pode gerar nova contribuição previdenciária",
+   "link": "https://www.contabeis.com.br/noticias/81898/contratacao-de-mei-pode-gerar-nova-contribuicao-previdenciaria/",
+   "resumo": "Relatório do PLP 108/2021 prevê ampliar a cobrança da contribuição patronal sobre serviços prestados por microempreendedores individuais. Leia mais em…",
    "fonte": "Contábeis",
-   "data": "2026-12-17T10:45:02-03:00",
+   "data": "2026-12-17T15:15:02-03:00",
+   "categoria": "MEI",
+   "principal": true
+  },
+  {
+   "titulo": "Escala 5x2: feriado conta como folga? Veja as regras",
+   "link": "https://www.contabeis.com.br/noticias/81888/escala-5x2-feriado-conta-como-folga-veja-as-regras/",
+   "resumo": "Entenda quando o feriado coincide com a folga na escala 5x2, como ficam Natal e Ano Novo e em quais situações há compensação ou pagamento em dobro. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-17T15:00:02-03:00",
    "categoria": "Trabalhista",
    "principal": true
   },
   {
-   "titulo": "Tarcísio terá de ‘engrossar o couro’ para chegar forte em 2030",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/coluna-do-bombig/tarcisio-tera-de-engrossar-o-couro-para-chegar-forte-em-2030",
-   "resumo": "Governador pode se espelhar em Covas, engenheiro como ele, mas que nunca abriu mão da política para enfrentar crises",
+   "titulo": "Senado avança com regulamentação do Conselho de Gestão Fiscal",
+   "link": "https://www.contabeis.com.br/noticias/81892/senado-avanca-com-regulamentacao-do-conselho-de-gestao-fiscal/",
+   "resumo": "PL prevê 15 integrantes e define atribuições do Conselho de Gestão Fiscal previsto na LRF. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-17T14:30:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Gestora francesa Ardian sofre ataque cibernético de grandes proporções",
+   "link": "https://valor.globo.com/inovacao/noticia/2026/12/17/gestora-francesa-ardian-sofre-ataque-cibernetico-de-grandes-proporcoes.ghtml",
+   "resumo": "A gestora de investimentos francesa Ardian informou nesta quinta-feira (17) que está respondendo a um incidente de segurança cibernética de grandes proporções. Um grupo hacker afirma ter roubado mais…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T18:47:18+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Durigan diz que governo encerraria 2026 com superávit primário não fosse subvenção ao diesel e à gasolina",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/17/durigan-diz-que-governo-encerraria-2026-com-superavit-primario-nao-fosse-subvencao-ao-diesel-e-a-gasolina.ghtml",
+   "resumo": "O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira (17) que o governo federal encerraria 2026 com superávit primário não fossem as medidas de subvenção ao diesel e à gasolina adotadas…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T18:45:34+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Alíquota de CBS e IBS pode subir 0,5 ponto percentual por causa de projeto aprovado no Senado, diz Durigan",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/17/aliquota-de-cbs-e-ibs-pode-subir-05-ponto-percentual-por-causa-de-projeto-aprovado-no-senado-diz-durigan.ghtml",
+   "resumo": "A alíquota da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) podem subir até 0,5 ponto percentual, caso seja aprovado o projeto de lei complementar que autoriza o…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T18:39:33+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Durigan propôs a Trabuco secretaria para tratar de tributação corporativa",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/17/durigan-props-a-trabuco-secretaria-para-tratar-de-tributao-corporativa.ghtml",
+   "resumo": "O ministro da Fazenda, Dario Durigan, disse que propôs a seu sucessor a criação de uma secretaria extraordinária para discutir a tributação corporativa. \"Quando você faz uma espécie de sobrevoo sobre…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T18:35:39+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Durigan afirma que ‘nada está fora da mesa’ nas discussões sobre o ajuste fiscal em 2027",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/17/durigan-afirma-que-nada-est-fora-da-mesa-nas-discusses-sobre-o-ajuste-fiscal-em-2027.ghtml",
+   "resumo": "O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira (17) que “nada está fora da mesa” nas discussões sobre o ajuste fiscal no próximo ano. Em café de encerramento do ano com jornalistas,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T18:29:32+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Mendonça prorroga suspensão de multas por descumprimento de norma sobre saúde mental",
+   "link": "https://www.jota.info/trabalho/mendonca-prorroga-suspensao-de-multas-por-descumprimento-de-norma-sobre-saude-mental",
+   "resumo": "Prazo que barra sanções por riscos psicossociais acabava em 23/12; governo precisa informar sobre conciliação",
    "fonte": "JOTA Tributos",
-   "data": "2026-12-17T15:43:20+00:00",
+   "data": "2026-12-17T18:28:10+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "CMO aprova Orçamento 2027 com previsão de R$ 68,7 bi em emendas parlamentares",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/17/cmo-aprova-orcamento-2027-com-previsao-de-r-687-bi-em-emendas-parlamentares.ghtml",
+   "resumo": "A Comissão Mista de Orçamento (CMO) aprovou nesta quinta-feira o relatório final do Projeto de Lei Orçamentária Anual (Ploa) de 2027, que prevê R$ 68,7 bilhões em emendas parlamentares e um superávit…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T18:27:30+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Durigan diz que impacto da ampliação do Simples pode chegar a R$ 100 bi a partir de 2029",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/17/durigan-diz-que-impacto-da-ampliacao-do-simples-pode-chegar-a-r-100-bi-a-partir-de-2029.ghtml",
+   "resumo": "O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira (17) que a ampliação dos limites de faturamento do Simples Nacional pode provocar uma perda de arrecadação de até R$ 100 bilhões a…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T18:26:36+00:00",
+   "categoria": "Simples Nacional",
+   "principal": false
+  },
+  {
+   "titulo": "Brasileiros estão mais otimistas com a situação familiar do que com a economia em 2027",
+   "link": "https://www.jota.info/tributos-e-empresas/mercado/brasileiros-estao-mais-otimistas-com-a-situacao-familiar-do-que-com-a-economia-em-2027",
+   "resumo": "Otimismo com a economia chega a 54% entre lulistas e petistas, mas cai para 31% entre eleitores de Flávio Bolsonaro",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-17T17:52:48+00:00",
    "categoria": "Contabilidade",
    "principal": false
   },
   {
-   "titulo": "Nome de confiança de Lula e com trajetória no PT-SP, Padilha seguirá no comando da Saúde",
-   "link": "https://www.jota.info/executivo/nome-de-confianca-de-lula-e-com-trajetoria-no-pt-sp-padilha-seguira-no-comando-da-saude",
-   "resumo": "Médico infectologista e filiado ao partido desde 1988, Padilha já comandou a Saúde no governo Dilma e chefiou a articulação política",
+   "titulo": "Relatório do Orçamento 2027 prevê R$ 13 bilhões para investimentos estruturantes",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/17/relatorio-do-orcamento-2027-preve-r-13-bilhoes-para-investimentos-estruturantes.ghtml",
+   "resumo": "O relatório-geral do Projeto de Lei Orçamentária Anual (PLOA) de 2027, apresentado nesta quinta-feira (17) pelo senador Eduardo Braga (MDB-AM), prevê R$ 13 bilhões para o financiamento de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T17:43:16+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Governo pode devolver valor investido em outorgas para dar ‘ponto final’ em bets, diz Durigan",
+   "link": "https://www.jota.info/executivo/governo-pode-devolver-valor-investido-em-outorgas-para-dar-ponto-final-em-bets-diz-durigan",
+   "resumo": "Ministro diz que governo vai insistir na proibição total das apostas",
    "fonte": "JOTA Tributos",
-   "data": "2026-12-17T15:34:31+00:00",
+   "data": "2026-12-17T17:32:57+00:00",
    "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Desenrola 3.0: renegociação de dívidas bancárias do MEI segue para sanção do presidente da República",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/desenrola-3-0-renegociacao-de-dividas-bancarias-do-mei-segue-para-sancao-do-presidente-da-republica/",
+   "resumo": "Falta pouco: a sanção do presidente da República, Luiz Inácio Lula da Silva, para que as regras de renegociação de dívidas do microempreendedor individual (MEI) com descontos a partir de 90% entrem…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-17T17:31:42+00:00",
+   "categoria": "MEI",
+   "principal": false
+  },
+  {
+   "titulo": "TSE aprova federação PSB-PDT, mas não discute efeito sobre cláusula de desempenho",
+   "link": "https://www.jota.info/legislativo/tse-aprova-federacao-psb-pdt-mas-nao-discute-efeito-sobre-clausula-de-desempenho",
+   "resumo": "As duas siglas perderão parlamentares na próxima legislatura; PDT não cumpriu cláusula",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-17T17:25:19+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Maioria no TSE barra candidatura de Dallagnol, mas Mendonça pede vista",
+   "link": "https://www.jota.info/eleicoes/eleicoes-2026/maioria-no-tse-barra-candidatura-de-dallagnol-mas-mendonca-pede-vista",
+   "resumo": "Situação permite que o ex-procurador seja diplomado para o cargo de senador na tarde desta quinta-feira (17/12)",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-17T17:21:16+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026",
+   "resumo": "Influenciadas pelos gastos com a guerra no Oriente Médio, as contas do governo federal devem encerrar 2026 com déficit primário de R$ 50 bilhões a R$ 60 bilhões, disse nesta quinta-feira (17) o…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-17T15:17:00-03:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Bradsaúde prevê maior pressão em 2027, mas vê setor de saúde menos vulnerável à desaceleração econômica",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/17/bradsaude-preve-maior-pressao-em-2027-mas-ve-setor-de-saude-menos-vulneravel-a-desaceleracao-economica.ghtml",
+   "resumo": "A Bradsaúde, grupo que reúne as empresas de saúde da seguradora Bradesco, acredita que o setor será mais pressionado em 2027, mas deve manter uma resiliência por ser considerado um serviço essencial,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T15:16:40+00:00",
+   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -167,30 +293,21 @@
    "principal": false
   },
   {
-   "titulo": "Quem é Márcio Elias Rosa, confirmado como ministro da Defesa do Lula 4",
-   "link": "https://www.jota.info/executivo/quem-e-marcio-elias-rosa-confirmado-ministro-da-defesa-do-lula-4",
-   "resumo": "Aliado de Geraldo Alckmin, atual titular do MDIC participou das negociações comerciais com os EUA e é visto como defensor da indústria nacional de defesa",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-17T15:09:22+00:00",
-   "categoria": "Contabilidade",
+   "titulo": "Governo pode devolver outorgas para facilitar fim das bets",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-pode-devolver-outorgas-para-facilitar-fim-das-bets",
+   "resumo": "O governo está aberto a negociar a devolução das outorgas pagas pelas empresas de apostas esportivas, as chamadas bets , disse nesta quinta-feira (17) o ministro da Fazenda, Dario Durigan. Segundo…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-17T14:31:00-03:00",
+   "categoria": "Economia",
    "principal": false
   },
   {
-   "titulo": "STF AO VIVO – Exigências para esterilização voluntária – 17/12/2026",
-   "link": "https://www.jota.info/stf/do-supremo/stf-ao-vivo-exigencias-para-esterilizacao-voluntaria-17-12-2026",
-   "resumo": "Supremo julga ação que contesta exigências previstas para a esterilização voluntária na Lei do Planejamento Familiar",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-17T14:46:13+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Grant Thornton alcança US$ 11,75 bi em receitas combinadas",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/17/grant-thornton-alcanca-us-1175-bi-em-receitas-combinadas-1.ghtml",
-   "resumo": "Após a aquisição da CBIZ, a receita da rede Grant Thornton International Ltda passou a ser estimada em US$ 11,75 bilhões. Anunciada em julho de 2026 e concluída logo após o encerramento do ano…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T14:30:14+00:00",
-   "categoria": "Tributário",
+   "titulo": "Durigan estima impacto de R$ 100 bi de aumento do teto do Simples",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-estima-impacto-de-r-100-bi-de-aumento-do-teto-do-simples",
+   "resumo": "A eventual elevação do teto do Simples Nacional para R$ 7 milhões por ano pode gerar impacto fiscal de até R$ 100 bilhões por ano, disse nesta sexta-feira (17) o ministro da Fazenda, Dario Durigan.…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-17T14:21:00-03:00",
+   "categoria": "MEI",
    "principal": false
   },
   {
@@ -203,58 +320,22 @@
    "principal": false
   },
   {
-   "titulo": "Premiê britânico propõe reforma que substitui tradicional Câmara dos Lordes por Senado",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/17/premi-britnico-prope-reforma-que-substitui-tradicional-cmara-dos-lordes-por-senado.ghtml",
-   "resumo": "Andy Burnham prometeu nesta quinta-feira apresentar uma proposta de lei para substituir a tradicional Câmara dos Lordes por um novo ”Senado das Nações e Regiões” antes das próximas eleições, ao expor…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T14:15:33+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
+   "titulo": "Taxação das big techs: entenda os efeitos para consumidores",
+   "link": "https://www.contabeis.com.br/noticias/81895/taxacao-das-big-techs-entenda-os-efeitos-para-consumidores/",
+   "resumo": "Lei cria contribuição de 5% sobre receitas de grandes plataformas digitais a partir de abril de 2027; eventual repasse pode afetar preços e comissões. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-17T14:15:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
-   "titulo": "PF amplia investigação do caso Master e mira privatização feita por Rui Costa na Bahia",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/17/pf-amplia-investigacao-do-caso-master-e-mira-privatizacao-feita-por-rui-costa-na-bahia.ghtml",
-   "resumo": "A Polícia Federal (PF) requisitou uma perícia para investigar suposto direcionamento da privatização da Empresa Baiana de Alimentos (Ebal) ao empresário Augusto Lima. A operação, realizada pelo…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T14:14:13+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Green card de talentos fica mais seletivo, e previdência vira ponto cego",
-   "link": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/17/green-card-de-talentos-fica-mais-seletivo-e-previdencia-vira-ponto-cego-1.ghtml",
-   "resumo": "O EB-2 NIW, modalidade de green card que dispensa oferta de emprego e o patrocínio de uma empresa nos Estados Unidos, tornou-se uma das vias mais procuradas por profissionais brasileiros qualificados…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T14:08:36+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Planejamento financeiro: comece 2027 sem dívidas",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/17/planejamento-financeiro-comece-2027-sem-dividas-1.ghtml",
-   "resumo": "Com a chegada das festas de fim de ano, o orçamento das famílias brasileiras enfrenta um período de maior pressão. Gastos com presentes, confraternizações e férias se somam às despesas tradicionais…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T13:35:19+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "XP Empresas integra serviços financeiros e consultoria para atender PMEs",
-   "link": "https://valor.globo.com/conteudo-de-marca/xp-empresas/noticia/2026/12/17/xp-empresas-integra-servicos-financeiros-e-consultoria-para-atender-pmes.ghtml",
-   "resumo": "A rotina de quem administra uma pequena ou média empresa costuma envolver tarefas simultâneas em diferentes frentes: conferir vendas, pagar fornecedores, acompanhar gastos da equipe, fechar câmbio,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T13:30:11+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Accenture registra alta no lucro e na receita do 1º trimestre fiscal, mas reduz projeções anuais",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/17/accenture-registra-alta-no-lucro-e-na-receita-do-1o-trimestre-fiscal-mas-reduz-projecoes-anuais.ghtml",
-   "resumo": "A Accenture registrou lucro e receita maiores no primeiro trimestre fiscal, impulsionados pela demanda contínua em cada um de seus mercados geográficos e setores de clientes. Matéria exclusiva para…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T13:14:53+00:00",
-   "categoria": "Economia",
-   "principal": false
+   "titulo": "Venda de precatórios passa a exigir escritura pública",
+   "link": "https://www.contabeis.com.br/noticias/81885/venda-de-precatorios-passa-a-exigir-escritura-publica/",
+   "resumo": "Regra do CNJ vale a partir de 17 de dezembro para novas cessões. Entenda os custos, a transição do registro eletrônico e o tratamento de contratos antigos. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-17T14:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Você sabe quando deve comunicar uma operação ao Coaf?",
@@ -263,15 +344,6 @@
    "fonte": "CFC",
    "data": "2026-12-17T13:08:23+00:00",
    "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Base apresenta estratégias para vender em marketplaces",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/17/base-apresenta-estrategias-para-vender-em-marketplaces-1.ghtml",
-   "resumo": "A Base, plataforma de integração, automação e gestão para e-commerce usada por mais de 30 mil empresas, conecta os principais marketplaces do país em uma única operação, com catálogo, estoque e…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T13:01:11+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -293,49 +365,13 @@
    "principal": false
   },
   {
-   "titulo": "Do maior Réveillon do mundo à posse presidencial, pequenos negócios se preparam para ampliar faturamento",
-   "link": "https://agenciasebrae.com.br/cultura-empreendedora/do-maior-reveillon-do-mundo-a-posse-presidencial-pequenos-negocios-se-preparam-para-ampliar-faturamento/",
-   "resumo": "Do maior Réveillon do mundo, na praia de Copacabana (RJ), à posse presidencial, em Brasília (DF), os grandes eventos de fim de ano e início de 2027 devem aquecer as vendas dos pequenos negócios. Na…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-17T12:45:07+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Liquidada pelo BC, fintech BK Bank foi descrita pela PF como ‘banco paralelo do PCC’",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/17/liquidada-pelo-bc-fintech-bk-bank-foi-descrita-pela-pf-como-banco-paralelo-do-pcc.ghtml",
-   "resumo": "Liquidada nesta quinta-feira pelo Banco Central (BC), a fintech BK Bank foi alvo da megaoperação Carbono Oculto e chegou a ser descrita pela Polícia Federal como “banco paralelo do PCC”. Ela fazia…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T12:12:09+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "SpaceX desenvolve chip de IA próprio em parceria com Broadcom, dizem fontes",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/17/spacex-desenvolve-chip-de-ia-prprio-em-parceria-com-broadcom-dizem-fontes.ghtml",
-   "resumo": "A SpaceX está desenvolvendo um chip de inteligência artificial (IA) em parceria com a Broadcom, segundo duas fontes a par dos planos, em uma iniciativa que poderia reduzir a dependência da SpaceX em…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T11:29:21+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Myke Oliveira Gomes aponta que investidores observam muito mais do que balanços na hora de decidir onde aplicar recursos",
-   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/17/myke-oliveira-gomes-aponta-que-investidores-observam-muito-mais-do-que-balancos-na-hora-de-decidir-onde-aplicar-recursos-1.ghtml",
-   "resumo": "O Brasil voltou a atrair capital estrangeiro em volume relevante. Nos 12 meses encerrados em maio de 2026, o investimento direto no país somou US$ 83,3 bilhões, o equivalente a 3,4% do PIB e o maior…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T10:59:34+00:00",
+   "titulo": "STJ discute hoje (17) competência judicial para ações de IBS e CBS",
+   "link": "https://www.contabeis.com.br/noticias/81881/stj-discute-hoje-17-competencia-judicial-para-acoes-de-ibs-e-cbs/",
+   "resumo": "Observatório do STJ se reúne nesta quinta (17), às 16h, para discutir competência judicial e prevenção de litígios sobre IBS e CBS . Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-17T11:15:02-03:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027",
-   "resumo": "O Banco Central (BC) reduziu pela metade a projeção de crescimento da economia brasileira em 2027, de 1,4% para 0,7%. A revisão ocorre em um cenário de desaceleração da atividade econômica, que…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-17T10:44:00-03:00",
-   "categoria": "Trabalhista",
-   "principal": false
+   "principal": true
   },
   {
    "titulo": "Simples Nacional: resolução esclarece regras de receita",
@@ -347,38 +383,11 @@
    "principal": true
   },
   {
-   "titulo": "IR de 5% preserva títulos integralizados até 2026",
-   "link": "https://www.contabeis.com.br/noticias/81883/ir-de-5-preserva-titulos-integralizados-ate-2026/",
-   "resumo": "Novas emissões de LCIs, LCAs, CRIs, CRAs e LIGs terão IR de 5% a partir de 2027. Leia mais em https://www.contabeis.com.br/noticias/81883/ir-de-5-preserva-titulos-integralizados-ate-2026/",
-   "fonte": "Contábeis",
-   "data": "2026-12-17T10:15:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Plataforma Fim da 6x1: sistema do governo reúne regras da nova jornada",
-   "link": "https://www.contabeis.com.br/noticias/81889/plataforma-fim-da-6x1-sistema-do-governo-reune-regras-da-nova-jornada/",
-   "resumo": "MTE lança a plataforma Fim da 6x1, com regras, acordos coletivos, perguntas frequentes e orientações sobre a transição para a nova jornada. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-17T10:00:02-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
    "titulo": "Imposto Seletivo terá regras transitórias em fevereiro",
    "link": "https://www.contabeis.com.br/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/",
    "resumo": "Lei 15.588 define 2 de fevereiro de 2027 como início do regime gradual do Imposto Seletivo. Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-17T09:45:02-03:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "CBS e IBS 2027: ato adia pagamento e exige antecipação",
-   "link": "https://www.contabeis.com.br/noticias/81886/cbs-e-ibs-2027-ato-adia-pagamento-e-exige-antecipacao/",
-   "resumo": "Ato Conjunto RFB/CGIBS nº 15/2026 amplia prazos da CBS e do IBS em 2027, mas exige antecipação de saldo estimado. Veja calendário e regras. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-17T09:30:01-03:00",
    "categoria": "Reforma Tributária",
    "principal": true
   },
@@ -392,39 +401,12 @@
    "principal": true
   },
   {
-   "titulo": "Marcio Pochmann defende criação de big tech pública brasileira",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marcio-pochmann-defende-criacao-de-big-tech-publica-brasileira",
-   "resumo": "O Brasil tem 78% dos dados nacionais processados e armazenados por empresas estrangeiras, o que coloca em risco a soberania digital do Estado e da sociedade brasileira. A advertência é do economista…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-17T08:02:00-03:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "PLP do Simples deve impor contribuição previdenciária a quem contratar MEI",
-   "link": "https://www.jota.info/tributos/plp-do-simples-deve-impor-contribuicao-previdenciaria-a-quem-contratar-mei",
-   "resumo": "Projeto de lei, relatado por Jorge Goetten, enfrenta resistência do governo federal, de estados e municípios",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-16T21:47:37+00:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
    "titulo": "RBC n.º 282 apresenta os desafios da transformação digital na Contabilidade",
    "link": "https://cfc.org.br/noticias/rbc-n-o-282-apresenta-os-desafios-da-transformacao-digital-na-contabilidade/",
    "resumo": "Automação, análise instantânea de dados e execução de multitarefas passaram a integrar, cada vez mais, os processos contábeis por meio da inteligência artificial (IA), já presente no cotidiano de…",
    "fonte": "CFC",
    "data": "2026-12-16T20:51:12+00:00",
    "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias",
-   "resumo": "O Comitê-Executivo de Gestão da Câmara de Comércio Exterior (Gecex-Camex) decidiu nesta quarta-feira (16) manter em 12% a alíquota do Imposto de Exportação sobre petróleo bruto e minerais betuminosos…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-16T20:47:00-03:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -446,15 +428,6 @@
    "principal": false
   },
   {
-   "titulo": "MEI pode se cadastrar pelo WhatsApp para oferecer serviços para o governo",
-   "link": "https://agenciasebrae.com.br/cultura-empreendedora/mei-pode-se-cadastrar-pelo-whatsapp-para-oferecer-servicos-para-o-governo/",
-   "resumo": "Uma novidade vai facilitar a vida dos microempreendedores individuais (MEI) que pretendem fornecer para os órgãos públicos federais, estaduais e municipais. Já está disponível o cadastro destes…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-15T12:33:42+00:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
    "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-viabiliza-destinacao-de-mais-de-7-mil-itens-para-acoes-sociais-da-ufpe-em-parceria-com-a-seap",
    "resumo": "A Receita Federal e a Secretaria de Administração Penitenciária e Ressocialização de Pernambuco (Seap/PE) realizaram ontem (9) a destinação de mais de 7 mil itens à Universidade Federal de Pernambuco…",
@@ -462,24 +435,6 @@
    "data": "2026-12-10T16:10:40-03:00",
    "categoria": "Tributário",
    "principal": true
-  },
-  {
-   "titulo": "Brasil está a um passo de bater o recorde de abertura de pequenos negócios",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/brasil-esta-a-um-passo-de-bater-o-recorde-de-abertura-de-pequenos-negocios/",
-   "resumo": "O Brasil está perto de bater um novo recorde anual de abertura de pequenos negócios. Segundo levantamento do Sebrae realizado com base no Cadastro Nacional da Pessoa Jurídica (CNPJ) da Receita…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-09T11:59:26+00:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "Reforma Tributária: 376 mil pedidos de pequenos negócios pelo Simples Nacional foram aceitos",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-376-mil-pedidos-de-pequenos-negocios-pelo-simples-nacional-foram-aceitos/",
-   "resumo": "Seis em cada 10 solicitações de opção pelo Simples Nacional realizadas por microempresas (ME) e empresas de pequeno porte (EPP) foram aceitas pela Receita Federal. No total, 376 mil pedidos de adesão…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-04T13:00:16+00:00",
-   "categoria": "Simples Nacional",
-   "principal": false
   },
   {
    "titulo": "Brasil ganha 3 milhões de novos empreendedores com CNPJ em uma década e formalização cresce sete vezes",
@@ -546,7 +501,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-17T15:55:11.400847+00:00",
+  "atualizado": "2026-12-17T19:01:10.671602+00:00",
   "meses": [
    {
     "ano": 2026,
