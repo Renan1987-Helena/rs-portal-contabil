@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T07:18:49.391599+00:00",
+ "atualizado": "2026-12-17T10:00:55.400065+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 5
+   "publicadas": 8
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -59,7 +59,7 @@
    "lidas": 40,
    "no_tema": 29,
    "origem": "https://agenciasebrae.com.br/tag/mei/feed/ + simples-nacional (10) + formalizacao (10) + agenciasebrae.com.br (10)",
-   "publicadas": 4
+   "publicadas": 6
   },
   "Agência Brasil": {
    "lidas": 10,
@@ -69,20 +69,20 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 31,
+   "no_tema": 22,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 21
+   "publicadas": 14
   }
  },
  "categorias": {
-  "Trabalhista": 5,
-  "Contabilidade": 13,
+  "Trabalhista": 6,
+  "Contabilidade": 11,
   "Tributário": 15,
-  "MEI": 4,
-  "Legalização": 4,
+  "Economia": 4,
   "Reforma Tributária": 4,
-  "Economia": 5,
-  "Simples Nacional": 4
+  "Simples Nacional": 4,
+  "MEI": 4,
+  "Legalização": 4
  },
  "itens": [
   {
@@ -140,6 +140,168 @@
    "principal": true
   },
   {
+   "titulo": "Do Pix aos pagamentos agênticos: quando a IA paga, mas o cliente manda",
+   "link": "https://valor.globo.com/inovacao/noticia/2026/12/17/do-pix-aos-pagamentos-agenticos-quando-a-ia-paga-mas-o-cliente-manda.ghtml",
+   "resumo": "Das transformações que acompanhei no sistema financeiro brasileiro na última década, nenhuma foi tão visível para as pessoas quanto o Pix. Segundo o Banco Central, 154 milhões de pessoas usaram o…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T09:00:01+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Escala 5×2: uma perspectiva trabalhista no setor de supermercados",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/escala-5x2-uma-perspectiva-trabalhista-no-setor-de-supermercados",
+   "resumo": "Rede em Brasília adotou escala nove meses antes da exigência legal e registrou redução de faltas e aumento de 6% na produtividade",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-17T08:30:44+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "O custo das definições adiadas",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/elas-no-jota/o-custo-das-definicoes-adiadas",
+   "resumo": "Um ano de transições legislativas, julgamentos adiados e uma cadeira vazia no Supremo",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-17T08:30:18+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Contencioso tributário brasileiro e uma leitura a partir do relatório da OCDE",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/radar-reforma-tributaria/contencioso-tributario-brasileiro-e-uma-leitura-a-partir-do-relatorio-da-ocde",
+   "resumo": "Por que a capacidade de administrar controvérsias deve integrar a avaliação do sucesso da reforma tributária brasileira",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-17T08:25:01+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Do analógico ao digital: criadores precisam estar no centro das novas regras do streaming",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/do-analogico-ao-digital-criadores-precisam-estar-no-centro-das-novas-regras-do-streaming",
+   "resumo": "Se as plataformas pagam a nova Condecine, criadores também devem acessar recursos do FSA",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-17T08:20:59+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Quando a prática avança mais rápido que os guias",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/observatorio-agencias-reguladoras/quando-a-pratica-avanca-mais-rapido-que-os-guias",
+   "resumo": "Atualização do Guia de TCC do Cade é oportunidade para sistematizar aprendizado institucional e dar visibilidade à evolução dos acordos",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-17T08:20:26+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Confidencialidade na arbitragem e seguros",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/constituicao-empresa-e-mercado/confidencialidade-na-arbitragem-e-seguros",
+   "resumo": "A regulamentação da Lei de Seguros e os riscos do sigilo para a arbitragem e para o próprio mercado",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-17T08:10:37+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "O custo social do adiamento da reforma tributária",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-custo-social-do-adiamento-da-reforma-tributaria",
+   "resumo": "Debate sobre prazos de adaptação do setor produtivo precisa incorporar impacto redistributivo da devolução de impostos aos mais pobres",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-17T08:10:15+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Cenário global em 2027 e o nó fiscal brasileiro",
+   "link": "https://valor.globo.com/brasil/coluna/cenario-global-em-2027-e-o-no-fiscal-brasileiro.ghtml",
+   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T08:00:04+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Empresas terão 2027 difícil, com 5x2, reforma tributária e juro alto",
+   "link": "https://valor.globo.com/opiniao/coluna/empresas-terao-2027-dificil-com-5x2-reforma-tributaria-e-juro-alto.ghtml",
+   "resumo": "J Studios / Getty Images As empresas brasileiras terão que enfrentar em 2027 um ambiente marcado por uma série de desafios. Para começar, o setor privado terá de se adaptar ao mesmo tempo à escala de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T08:00:02+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "STF coloca previsibilidade no centro do debate trabalhista",
+   "link": "https://valor.globo.com/legislacao/coluna/stf-coloca-previsibilidade-no-centro-do-debate-trabalhista.ghtml",
+   "resumo": "A discussão sobre os valores atribuídos aos pedidos em reclamações trabalhistas sempre esteve no centro de um dilema processual. De um lado, a necessidade de dar clareza à demanda, permitir o…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T08:00:02+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Imposto do petróleo vai durar mais 2 meses",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/17/imposto-do-petroleo-vai-durar-mais-2-meses.ghtml",
+   "resumo": "A Câmara de Comércio Exterior (Camex), do governo federal, aprovou nesta quarta-feira (16) a prorrogação por dois meses da alíquota de 12% do Imposto de Exportação sobre o petróleo. A vigência…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T08:00:02+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Estratégia flexível dos fundos long biased e long & short ajuda a enfrentar cenários voláteis",
+   "link": "https://valor.globo.com/guia-de-fundos/fundos-de-investimento/noticia/2026/12/17/estrategia-flexivel-dos-fundos-long-biased-e-long-and-short-ajuda-a-enfrentar-cenarios-volateis.ghtml",
+   "resumo": "Estar exposto à Bolsa com estratégias mais flexíveis do que as dos fundos tradicionais de ações é a proposta dos fundos long biased e long & short (L&S). Embora mantenham viés comprado em Bolsa, os…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T08:00:01+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Aplicação em dólar reduz riscos internos",
+   "link": "https://valor.globo.com/guia-de-fundos/fundos-de-investimento/noticia/2026/12/17/aplicacao-em-dolar-reduz-riscos-internos.ghtml",
+   "resumo": "Fatia mínima no exterior para proteger poder de compra vai de 16% a 18%, diz William Eid Divulgação Com juros entre os mais altos do mundo no Brasil e a lembrança de um longo período de taxas muito…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T08:00:01+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Retorno reduzido provoca intensificação de resgates em debêntures incentivadas",
+   "link": "https://valor.globo.com/guia-de-fundos/fundos-de-investimento/noticia/2026/12/17/retorno-reduzido-provoca-intensificacao-de-resgates-em-debentures-incentivadas.ghtml",
+   "resumo": "Helena Lage, da Inter Asset, atribui virada a fatores regulatórios e de mercado Divulgação Assim como aconteceu no crédito privado tradicional, a persistência de uma Selic em patamar elevado fez…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T08:00:01+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Gestor espera ano melhor para fundos de renda variável, mas ainda sem calmaria",
+   "link": "https://valor.globo.com/guia-de-fundos/fundos-de-investimento/noticia/2026/12/17/gestor-espera-ano-melhor-para-fundos-de-renda-variavel-mas-ainda-sem-calmaria.ghtml",
+   "resumo": "João Mamede: “A tendência é de consolidação das assets menores, por meio de fusões ou fechamentos” Rogerio Vieira/Valor Expressões como “vários anos em um só” ou “da euforia ao pessimismo” foram…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T08:00:01+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Cautela permanece e garante o protagonismo da renda fixa nos fundos em 2027",
+   "link": "https://valor.globo.com/guia-de-fundos/fundos-de-investimento/noticia/2026/12/17/cautela-permanece-e-garante-o-protagonismo-da-renda-fixa-nos-fundos-em-2027.ghtml",
+   "resumo": "Alex Silva/Valor As expectativas do mercado financeiro em relação ao cenário econômico para 2027 vêm mudando com rapidez nas últimas semanas. Sem definições estruturais mais claras sobre o equilíbrio…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T08:00:01+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Prefixado volta ao radar, mas exige tolerância ao risco",
+   "link": "https://valor.globo.com/guia-de-fundos/fundos-de-investimento/noticia/2026/12/17/prefixado-volta-ao-radar-mas-exige-tolerancia-ao-risco.ghtml",
+   "resumo": "As expectativas de queda gradual dos juros, a partir de meados de 2027, aumentam as perspectivas para os fundos prefixados, avaliam os especialistas. Esta alternativa de aplicação financeira tem taxa…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T08:00:00+00:00",
+   "categoria": "Simples Nacional",
+   "principal": false
+  },
+  {
    "titulo": "Câmara rejeita mudanças dos senadores e derruba jabutis na MP do Desenrola",
    "link": "https://valor.globo.com/politica/noticia/2026/12/17/cmara-rejeita-mudanas-dos-senadores-e-derruba-jabutis-na-mp-do-desenrola.ghtml",
    "resumo": "A Câmara dos Deputados rejeitou, na madrugada desta quinta-feira (17), as mudanças feitas pelos senadores na Medida Provisória (MP) que institui o Desenrola 3.0 e retomou o texto já aprovado…",
@@ -149,27 +311,9 @@
    "principal": false
   },
   {
-   "titulo": "STF: Mendonça autoriza auditor que acessou dados de ex-mulher de Gilmar a voltar à Receita Federal",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/17/stf-mendona-autoriza-auditor-que-acessou-dados-de-ex-mulher-de-gilmar-a-voltar-receita-federal.ghtml",
-   "resumo": "O ministro André Mendonça, do Supremo Tribunal Federal (STF), autorizou nesta quarta-feira (16) um auditor fiscal que foi afastado da Receita Federal após ser investigado por suspeita de consultar…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T03:49:45+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Câmara aprova CNH a partir de 16 anos e exame psicológico para todos os motoristas; texto vai ao Senado",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/17/cmara-aprova-cnh-a-partir-de-16-anos-e-exame-psicolgico-para-todos-os-motoristas-texto-vai-ao-senado.ghtml",
-   "resumo": "A Câmara dos Deputados aprovou um projeto de lei que reformula o Código de Trânsito Brasileiro (CTB). O relatório do deputado Aureo Ribeiro (Solidariedade-RJ) reduziu de 18 para 16 anos a idade…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T03:25:23+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Salário mínimo vai a R$ 1.743 em 2027? Governo diz que decreto deve sair em 23 de dezembro",
+   "titulo": "Salário mínimo vai a R$ 1.743 em 2027? Ministério estima possível data que decreto deve sair",
    "link": "https://valor.globo.com/brasil/noticia/2026/12/17/salario-minimo-vai-a-r-1743-em-2027-governo-diz-que-decreto-deve-sair-em-23-de-dezembro.ghtml",
-   "resumo": "O decreto com o valor oficial do salário mínimo de 2027 deve ser publicado no dia 23 de dezembro, afirmou o Ministério do Planejamento e Orçamento ao Valor. A data segue a publicação da remuneração…",
+   "resumo": "O decreto com o valor oficial do salário mínimo de 2027 deve ser publicado por volta do dia 23 de dezembro, afirmou o Ministério do Planejamento e Orçamento ao Valor. A data segue a publicação da…",
    "fonte": "Valor Econômico",
    "data": "2026-12-17T03:00:00+00:00",
    "categoria": "Trabalhista",
@@ -185,138 +329,12 @@
    "principal": false
   },
   {
-   "titulo": "Câmara aprova PL que proíbe discriminação contra pessoas politicamente expostas",
-   "link": "https://www.jota.info/legislativo/camara-aprova-pl-que-proibe-discriminacao-contra-pessoas-politicamente-expostas",
-   "resumo": "Bancos terão de justificar por escrito, em até cinco dias úteis, a recusa de conta ou crédito a PEPs; texto vai à sanção",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-17T01:58:34+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Câmara aprova inclusão de consumidores em rateio de custos de sistemas de energia em baterias",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/16/cmara-aprova-incluso-de-consumidores-em-rateio-de-custos-de-sistemas-de-energia-em-baterias.ghtml",
-   "resumo": "A Câmara dos Deputados aprovou nesta quarta-feira (16) projeto de lei que inclui os consumidores de energia elétrica no rateio dos custos da contratação de sistemas de armazenamento de energia em…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T01:42:55+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Mantendo jabutis, Senado amplia benefícios tributários à reciclagem e antecipa recursos do Fundo Social",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/16/mantendo-jabutis-senado-amplia-benefcios-tributrios-reciclagem-e-antecipa-recursos-do-fundo-social.ghtml",
-   "resumo": "O plenário do Senado aprovou nesta quarta-feira (16) o projeto de lei complementar que amplia benefícios tributários concedidos à cadeia produtiva da reciclagem no âmbito da reforma tributária e…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T01:29:38+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Senado aprova MP do programa Desenrola 3.0 com jabutis",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/16/senado-aprova-mp-do-programa-desenrola-30-com-jabutis.ghtml",
-   "resumo": "O Senado aprovou, nesta quarta-feira (16), a medida provisória (MP) que institui o Desenrola 3.0. Relatado pelo senador Cid Gomes (PSB-CE), o texto amplia o alcance do programa de renegociação de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T01:25:20+00:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "Relator propõe elevar teto de faturamento do Simples para até R$ 7 milhões, em 2029",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/16/relator-propoe-elevar-teto-de-faturamento-do-simples-para-ate-r-7-milhoes-em-2029.ghtml",
-   "resumo": "O relator do projeto que amplia os limites de faturamento do Simples Nacional, deputado Jorge Goetten (Republicanos-SC), propõe elevar o teto da sexta e última faixa dos atuais R$ 4,8 milhões para R$…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T00:24:40+00:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "Assembleia de SP aprova orçamento de 2027 com previsão de alta de 7,5% na receita",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/16/assembleia-de-sp-aprova-oramento-de-2027-com-previso-de-alta-de-75-pontos-percentuais-na-receita.ghtml",
-   "resumo": "A Assembleia Legislativa do Estado de São Paulo (Alesp) aprovou nesta quarta-feira (16) o orçamento estadual para 2027, com receita prevista pelo governo Tarcísio de Freitas (Republicanos) de R$…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T00:07:43+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "DF pede que Fux obrigue União e FGC a destravar empréstimo de R$ 6,6 bi para salvar BRB e depois desiste de ação",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/16/df-pede-que-fux-obrigue-unio-e-fgc-a-destravar-emprstimo-de-r-66-bilhes-para-salvar-brb.ghtml",
-   "resumo": "O Governo do Distrito Federal (GDF) pediu nesta quarta-feira (16) que o ministro do Supremo Tribunal Federal (STF) Luiz Fux obrigue a União a conceder garantia a um empréstimo de até R$ 6,6 bilhões…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T23:36:34+00:00",
-   "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "Anvisa suspende importação de insumos para manipulação de canetas emagrecedoras",
-   "link": "https://www.jota.info/saude/anvisa-suspende-importacao-de-insumos-para-manipulacao-de-canetas-emagrecedoras",
-   "resumo": "Medida cautelar suspende por 270 dias a importação de insumos dos medicamentos agonistas e coagonistas de GLP-1",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-16T23:27:13+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Promessa de Fachin, Código de Ética do STF fica para 2027",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/coluna-flavia-maia/promessa-de-fachin-codigo-de-etica-do-stf-fica-para-2027",
-   "resumo": "Caso Master e divisão no Supremo dificultaram avanço de proposta que presidente da Corte quer deixar como legado",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-16T23:02:20+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Pré-candidatos à Presidência do Senado de oposição veem perseguição política no caso Dallagnol",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/16/pr-candidatos-de-oposio-presidncia-do-senado-veem-perseguio-poltica-no-caso-dallagnol.ghtml",
-   "resumo": "Os senadores Rogério Marinho (PL-RN) e Tereza Cristina (PP-MS), pré-candidatos à Presidência do Senado em 2027, classificaram como perseguição política a decisão do ministro Flávio Dino, do Supremo…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T22:43:37+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Aneel aprova orçamento de R$ 56,4 bi para subsídios ao setor elétrico, em 2027",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/16/aneel-aprova-orcamento-de-r-564-bi-para-subsidios-ao-setor-eletrico-em-2027.ghtml",
-   "resumo": "A Agência Nacional de Energia Elétrica (Aneel) aprovou. nesta quarta-feira (16). o orçamento de R$ 56,4 bilhões da Conta de Desenvolvimento Energético (CDE) para 2027, valor 7% superior ao deste ano,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T22:14:07+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Vereador do Rio é escolhido para programa de intercâmbio nos EUA que reúne lideranças de diferentes países",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/16/vereador-do-rio-escolhido-para-programa-de-intercmbio-nos-eua-que-rene-lideranas-de-diferentes-pases.ghtml",
-   "resumo": "O vereador Pedro Duarte (PSD), do Rio de Janeiro, foi selecionado para a edição de 2027 do Global Program, intercâmbio promovido pela organização americana Eisenhower Fellowships. O programa reúne 25…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T22:02:07+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "PLP do Simples deve impor contribuição previdenciária a quem contratar MEI",
    "link": "https://www.jota.info/tributos/plp-do-simples-deve-impor-contribuicao-previdenciaria-a-quem-contratar-mei",
    "resumo": "Projeto de lei, relatado por Jorge Goetten, enfrenta resistência do governo federal, de estados e municípios",
    "fonte": "JOTA Tributos",
    "data": "2026-12-16T21:47:37+00:00",
    "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "Senado aprova PL das big techs, que regula concorrência no setor",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/16/senado-aprova-texto-base-do-projeto-que-regulamenta-concorrencia-de-big-techs.ghtml",
-   "resumo": "O plenário do Senado aprovou na quarta-feira (16), por 39 votos a 34, o projeto de lei (PL) que dá ao Conselho Administrativo de Defesa Econômica (Cade) a competência de regular as grandes empresas…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T21:30:57+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Bares e restaurantes entram na nova escala 5x2 'atônitos' e preveem cardápio mais caro, diz Abrasel",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/16/bares-e-restaurantes-entram-na-nova-escala-atonitos-e-preveem-cardapio-mais-caro-diz-abrasel.ghtml",
-   "resumo": "O consumidor deve pagar mais caro ao participar de confraternizações no fim de ano, além de encontrar bares e restaurantes com horário reduzido e menos gente no atendimento, segundo a Associação…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T21:12:59+00:00",
-   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -344,60 +362,6 @@
    "fonte": "Agência Brasil",
    "data": "2026-12-16T20:45:00-03:00",
    "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Dólar à vista termina perto da estabilidade mesmo com moeda americana forte no exterior",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/16/dolar-a-vista-termina-perto-da-estabilidade-mesmo-com-moeda-americana-forte-no-exterior.ghtml",
-   "resumo": "O dólar à vista encerrou o pregão de hoje perto da estabilidade, em um movimento descolado do que se observou na maioria dos mercados mais líquidos no exterior. Operadores não viram um motivo para…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T20:22:04+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Relator defende combater 'pejotização' como compensação a aumento do limite do Simples Nacional",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/16/relator-defende-combater-pejotizacao-como-compensacao-a-aumento-do-limite-do-simples-nacional.ghtml",
-   "resumo": "Uma das medidas em discussão para compensar a renúncia fiscal decorrente da ampliação dos limites do Simples Nacional é o endurecimento das regras para combater a “pejotização”. O projeto que aumenta…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T20:04:28+00:00",
-   "categoria": "Simples Nacional",
-   "principal": false
-  },
-  {
-   "titulo": "Sebrae atinge nota recorde de imagem junto à sociedade brasileira em 2026",
-   "link": "https://agenciasebrae.com.br/cultura-empreendedora/sebrae-atinge-nota-recorde-de-imagem-junto-a-sociedade-brasileira-em-2026/",
-   "resumo": "A atuação do Sebrae em apoio aos donos de pequenos negócios conquistou um reconhecimento histórico por parte dos brasileiros em 2026. A nova edição da Pesquisa de Imagem Sebrae junto à Sociedade,…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-16T19:37:56+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Câmara aprova reajuste para servidores da Casa e da Defensoria Pública da União",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/16/cmara-aprova-reajuste-para-servidores-da-casa-e-da-defensoria-pblica-da-unio.ghtml",
-   "resumo": "Após a aprovação do pacote fiscal do governo, os deputados aprovaram, nesta quarta-feira (16) projetos de reajuste salarial para servidores da Câmara dos Deputados e da Defensoria Pública da União…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T19:14:03+00:00",
-   "categoria": "Simples Nacional",
-   "principal": false
-  },
-  {
-   "titulo": "Mercado ilegal de cigarros volta a crescer após seis anos",
-   "link": "https://valor.globo.com/conteudo-de-marca/bat/noticia/2026/12/16/mercado-ilegal-de-cigarros-volta-a-crescer-apos-seis-anos.ghtml",
-   "resumo": "Um em cada três cigarros consumidos no Brasil é ilegal. Após seis anos em queda, o mercado clandestino voltou a crescer no país: sua participação passou de 27% para 30% em apenas um trimestre de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T19:00:00+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Governo Trump afirma que a IA, até o momento, está mudando empregos, e não os eliminando, segundo levantamento",
-   "link": "https://valor.globo.com/inovacao/noticia/2026/12/16/governo-trump-afirma-que-a-ia-ate-o-momento-esta-mudando-empregos-e-nao-os-eliminando-segundo-levantamento.ghtml",
-   "resumo": "O governo Trump lançou na quarta-feira uma iniciativa para monitorar como a inteligência artificial está remodelando a economia dos EUA — um esforço para tentar tranquilizar um público cético sobre…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-16T18:22:37+00:00",
-   "categoria": "Legalização",
    "principal": false
   },
   {
@@ -437,39 +401,12 @@
    "principal": true
   },
   {
-   "titulo": "Justiça decreta falência de rede varejista no RN",
-   "link": "https://www.contabeis.com.br/noticias/81854/justica-decreta-falencia-de-rede-varejista-no-rn/",
-   "resumo": "Empresa acumulou mais de R$ 150 milhões em prejuízos e estava em recuperação judicial desde 2016. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-16T15:15:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
    "titulo": "Brasil criou 5,6 milhões de empregos com carteira desde 2023, diz MTE",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-criou-56-milhoes-de-empregos-com-carteira-desde-2023-diz-mte",
    "resumo": "O Brasil registrou saldo positivo de 5,665 milhões de empregos com carteira assinada entre janeiro de 2023 e outubro de 2026. O resultado consta do balanço dos quatro anos de gestão apresentado nesta…",
    "fonte": "Agência Brasil",
    "data": "2026-12-16T15:01:00-03:00",
    "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "55% dos brasileiros terminam o mês sem dinheiro",
-   "link": "https://www.contabeis.com.br/noticias/81858/55-dos-brasileiros-terminam-o-mes-sem-dinheiro/",
-   "resumo": "Pesquisa da MindMiners mostra que 55% não conseguem pagar todas as contas ou ficam sem dinheiro após quitar despesas; 56% não têm reserva. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-16T15:00:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Dias Toffoli nega liminar para adiar cobrança da CBS e do IBS em 2027",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-nega-liminar-para-adiar-cobranca-da-cbs-e-do-ibs-em-2027",
-   "resumo": "Decisão será submetida ao referendo do plenário virtual a partir das 11 horas de quinta-feira (17/12)",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-16T12:45:41+00:00",
-   "categoria": "Reforma Tributária",
    "principal": false
   },
   {
@@ -489,6 +426,33 @@
    "data": "2026-12-16T11:15:01-03:00",
    "categoria": "Simples Nacional",
    "principal": true
+  },
+  {
+   "titulo": "Receita Federal migra serviços digitais do MEI e desativará aplicativo da categoria",
+   "link": "https://www.contabeis.com.br/noticias/81841/receita-federal-migra-servicos-digitais-do-mei-e-desativara-aplicativo-da-categoria/",
+   "resumo": "Serviços do MEI serão migrados para o aplicativo da Receita Federal. Restituições serão feitas por Pix e sistemas serão unificados em 2027. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-16T10:15:02-03:00",
+   "categoria": "MEI",
+   "principal": true
+  },
+  {
+   "titulo": "Simples Nacional: prazo para cancelar opção termina dia 20",
+   "link": "https://www.contabeis.com.br/noticias/81843/simples-nacional-prazo-para-cancelar-opcao-termina-dia-20/",
+   "resumo": "Prazo para cancelar a opção pelo Simples Nacional em 2027 e pelo regime regular de IBS e CBS termina em 20 de dezembro, segundo a Receita Federal. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-16T10:00:02-03:00",
+   "categoria": "Simples Nacional",
+   "principal": true
+  },
+  {
+   "titulo": "Não caia em golpe! Pix MEI de até R$ 5 mil ainda não está liberado",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/nao-caia-em-golpe-pix-mei-de-ate-r-5-mil-ainda-nao-esta-liberado/",
+   "resumo": "Tem golpe novo mirando os microempreendedores individuais (MEI). Está circulando na Internet a informação falsa de que está liberado o Pix MEI, apoio financeiro do governo federal de até R$ 5 mil,…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-15T20:02:03+00:00",
+   "categoria": "MEI",
+   "principal": false
   },
   {
    "titulo": "Prazo para recursos contra o gabarito preliminar do 3º Exame de Suficiência de 2026 segue até quinta-feira (17)",
@@ -570,10 +534,28 @@
    "data": "2026-07-20T16:54:16-03:00",
    "categoria": "Tributário",
    "principal": true
+  },
+  {
+   "titulo": "Formalização abre oportunidades para quadrilhas juninas, que impulsionam a economia criativa no Brasil",
+   "link": "https://agenciasebrae.com.br/cultura-empreendedora/formalizacao-abre-oportunidades-para-quadrilhas-juninas-que-impulsionam-a-economia-criativa-no-brasil/",
+   "resumo": "Por trás das bandeirinhas, dos figurinos coloridos e das apresentações que encantam milhões de brasileiros, existe uma engrenagem que funciona o ano inteiro. Uma pesquisa inédita da Quaest, em…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-06-23T11:03:31+00:00",
+   "categoria": "Legalização",
+   "principal": false
+  },
+  {
+   "titulo": "Campanha orienta MEIs sobre vantagens da formalização e acesso a direitos",
+   "link": "https://agenciasebrae.com.br/cultura-empreendedora/campanha-orienta-meis-sobre-vantagens-da-formalizacao-e-acesso-a-direitos/",
+   "resumo": "O presidente do Sebrae, Rodrigo Soares, fez uma visita especial a Ceilândia, cidade a cerca de 30 km de Brasília, nesta quinta-feira (18). Ele foi recebido em um dos pontos de venda do Dindin Gourmet…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-06-22T19:28:43+00:00",
+   "categoria": "Legalização",
+   "principal": false
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-17T07:19:07.904351+00:00",
+  "atualizado": "2026-12-17T10:01:22.854374+00:00",
   "meses": [
    {
     "ano": 2026,
