@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T10:00:55.400065+00:00",
+ "atualizado": "2026-12-17T13:18:24.995224+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -20,9 +20,9 @@
    "publicadas": 0
   },
   "ContNews": {
-   "lidas": 3,
+   "lidas": 0,
    "no_tema": 0,
-   "origem": "https://www.contnews.com.br/feed/",
+   "origem": "falhou (URLError)",
    "publicadas": 0
   },
   "Jornal Contábil": {
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 8
+   "publicadas": 5
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -50,16 +50,16 @@
    "publicadas": 0
   },
   "Receita Federal": {
-   "lidas": 10,
-   "no_tema": 4,
-   "origem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/atom.xml",
-   "publicadas": 4
+   "lidas": 0,
+   "no_tema": 0,
+   "origem": "falhou (URLError)",
+   "publicadas": 0
   },
   "Agência Sebrae": {
    "lidas": 40,
    "no_tema": 29,
    "origem": "https://agenciasebrae.com.br/tag/mei/feed/ + simples-nacional (10) + formalizacao (10) + agenciasebrae.com.br (10)",
-   "publicadas": 6
+   "publicadas": 8
   },
   "Agência Brasil": {
    "lidas": 10,
@@ -69,22 +69,67 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 22,
+   "no_tema": 19,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 14
+   "publicadas": 10
   }
  },
  "categorias": {
   "Trabalhista": 6,
-  "Contabilidade": 11,
-  "Tributário": 15,
-  "Economia": 4,
   "Reforma Tributária": 4,
+  "Contabilidade": 8,
   "Simples Nacional": 4,
+  "Economia": 4,
+  "Tributário": 9,
   "MEI": 4,
   "Legalização": 4
  },
  "itens": [
+  {
+   "titulo": "Plataforma Fim da 6x1: sistema do governo reúne regras da nova jornada",
+   "link": "https://www.contabeis.com.br/noticias/81889/plataforma-fim-da-6x1-sistema-do-governo-reune-regras-da-nova-jornada/",
+   "resumo": "MTE lança a plataforma Fim da 6x1, com regras, acordos coletivos, perguntas frequentes e orientações sobre a transição para a nova jornada. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-17T10:00:02-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "Imposto Seletivo terá regras transitórias em fevereiro",
+   "link": "https://www.contabeis.com.br/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/",
+   "resumo": "Lei 15.588 define 2 de fevereiro de 2027 como início do regime gradual do Imposto Seletivo. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-17T09:45:02-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "CBS e IBS 2027: ato adia pagamento e exige antecipação",
+   "link": "https://www.contabeis.com.br/noticias/81886/cbs-e-ibs-2027-ato-adia-pagamento-e-exige-antecipacao/",
+   "resumo": "Ato Conjunto RFB/CGIBS nº 15/2026 amplia prazos da CBS e do IBS em 2027, mas exige antecipação de saldo estimado. Veja calendário e regras. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-17T09:30:01-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Cide-Digital de 5% é sancionada e começa em abril de 2027",
+   "link": "https://www.contabeis.com.br/noticias/81865/cide-digital-de-5-e-sancionada-e-comeca-em-abril-de-2027/",
+   "resumo": "Lei 15.588 cria a CIDE-Digital sobre receitas de grandes plataformas e prevê retenção no Brasil em pagamentos ao exterior. Confira os limites e os prazos. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-17T09:15:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Simples Nacional terá crédito de CBS sobre estoques em 2027",
+   "link": "https://www.contabeis.com.br/noticias/81877/simples-nacional-tera-credito-de-cbs-sobre-estoques-em-2027/",
+   "resumo": "Receita confirma que empresas do Simples que recolherem CBS pelo regime regular poderão aproveitar crédito presumido sobre estoques, conforme requisitos legais. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-17T09:00:02-03:00",
+   "categoria": "Simples Nacional",
+   "principal": true
+  },
   {
    "titulo": "Pagamentos em 2027: 5 tendências para o mercado",
    "link": "https://www.contabeis.com.br/noticias/81860/pagamentos-em-2027-5-tendencias-para-o-mercado/",
@@ -95,74 +140,128 @@
    "principal": true
   },
   {
-   "titulo": "Contratação PJ sazonal exige gestão organizada",
-   "link": "https://www.contabeis.com.br/noticias/81831/contratacao-pj-sazonal-exige-gestao-organizada/",
-   "resumo": "Foto: Resume Genius / Unsplash · Licença Unsplash Pesquisa estima 130 mil vagas no fim do ano; empresas que contratam profissionais PJ precisam organizar contratos, documentos, notas fiscais e…",
-   "fonte": "Contábeis",
-   "data": "2026-12-16T18:00:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "SC muda regras para benefícios e créditos de ICMS",
-   "link": "https://www.contabeis.com.br/noticias/81867/sc-muda-regras-para-beneficios-e-creditos-de-icms/",
-   "resumo": "Lei condiciona prorrogação de incentivos fiscais e altera regras sobre estoque e subfaturamento no ICMS . Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-16T17:15:02-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "PDP do SUS: Câmara aprova benefício de IRPJ e CSLL",
-   "link": "https://www.contabeis.com.br/noticias/81863/pdp-do-sus-camara-aprova-beneficio-de-irpj-e-csll/",
-   "resumo": "Projeto permite excluir receitas ligadas a investimentos em parcerias do SUS das bases de cálculo do IRPJ e da CSLL . Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-16T16:45:02-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "SC define destino do saldo de ICMS no fechamento de empresas",
-   "link": "https://www.contabeis.com.br/noticias/81861/sc-define-destino-do-saldo-de-icms-no-fechamento-de-empresas/",
-   "resumo": "Lei 20.140/2026 determina estorno de créditos do estoque e cancelamento de saldo credor residual no encerramento de estabelecimentos. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-16T16:30:01-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "SC prorroga benefícios fiscais de ICMS",
-   "link": "https://www.contabeis.com.br/noticias/81857/sc-prorroga-beneficios-fiscais-de-icms/",
-   "resumo": "Foto: Sasun Bughdaryan / Unsplash · Licença Unsplash Projetos aprovados pela Alesc ampliam incentivos para setores como alimentos, indústria e transporte. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-16T16:15:02-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Do Pix aos pagamentos agênticos: quando a IA paga, mas o cliente manda",
-   "link": "https://valor.globo.com/inovacao/noticia/2026/12/17/do-pix-aos-pagamentos-agenticos-quando-a-ia-paga-mas-o-cliente-manda.ghtml",
-   "resumo": "Das transformações que acompanhei no sistema financeiro brasileiro na última década, nenhuma foi tão visível para as pessoas quanto o Pix. Segundo o Banco Central, 154 milhões de pessoas usaram o…",
+   "titulo": "Accenture registra alta no lucro e na receita do 1º trimestre fiscal, mas reduz projeções anuais",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/17/accenture-registra-alta-no-lucro-e-na-receita-do-1o-trimestre-fiscal-mas-reduz-projecoes-anuais.ghtml",
+   "resumo": "A Accenture registrou lucro e receita maiores no primeiro trimestre fiscal, impulsionados pela demanda contínua em cada um de seus mercados geográficos e setores de clientes. Matéria exclusiva para…",
    "fonte": "Valor Econômico",
-   "data": "2026-12-17T09:00:01+00:00",
+   "data": "2026-12-17T13:14:53+00:00",
    "categoria": "Economia",
    "principal": false
   },
   {
-   "titulo": "Escala 5×2: uma perspectiva trabalhista no setor de supermercados",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/escala-5x2-uma-perspectiva-trabalhista-no-setor-de-supermercados",
-   "resumo": "Rede em Brasília adotou escala nove meses antes da exigência legal e registrou redução de faltas e aumento de 6% na produtividade",
+   "titulo": "Você sabe quando deve comunicar uma operação ao Coaf?",
+   "link": "https://cfc.org.br/noticias/voce-sabe-quando-deve-comunicar-uma-operacao-ao-coaf/",
+   "resumo": "Resolução CFC nº 1.721/2024 estabelece as situações que exigem comunicação, os prazos e os procedimentos que devem ser observados pelos profissionais da contabilidade e pelas organizações contábeis.…",
+   "fonte": "CFC",
+   "data": "2026-12-17T13:08:23+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Base apresenta estratégias para vender em marketplaces",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/17/base-apresenta-estrategias-para-vender-em-marketplaces-1.ghtml",
+   "resumo": "A Base, plataforma de integração, automação e gestão para e-commerce usada por mais de 30 mil empresas, conecta os principais marketplaces do país em uma única operação, com catálogo, estoque e…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T13:01:11+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Receita regulamenta uso de créditos de PIS/Cofins para abater CBS",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/receita-regulamenta-como-sera-o-uso-de-creditos-de-pis-cofins-para-abater-cbs",
+   "resumo": "IN cria pedido prévio para aproveitamento dos saldos credores; advogados apontam restrições para créditos judiciais e riscos de fluxo de caixa",
    "fonte": "JOTA Tributos",
-   "data": "2026-12-17T08:30:44+00:00",
+   "data": "2026-12-17T12:58:55+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Fachin determina que PGR se manifeste sobre julgamento de ministros citados no caso Master",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/17/fachin-determina-que-pgr-se-manifeste-sobre-julgamento-de-ministros-citados-no-caso-master.ghtml",
+   "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, determinou nesta quinta-feira (17) que a Procuradoria-Geral da República (PGR) se manifeste sobre o julgamento que envolve a suposta…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T12:45:32+00:00",
    "categoria": "Trabalhista",
    "principal": false
   },
   {
-   "titulo": "O custo das definições adiadas",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/elas-no-jota/o-custo-das-definicoes-adiadas",
-   "resumo": "Um ano de transições legislativas, julgamentos adiados e uma cadeira vazia no Supremo",
+   "titulo": "Do maior Réveillon do mundo à posse presidencial, pequenos negócios se preparam para ampliar faturamento",
+   "link": "https://agenciasebrae.com.br/cultura-empreendedora/do-maior-reveillon-do-mundo-a-posse-presidencial-pequenos-negocios-se-preparam-para-ampliar-faturamento/",
+   "resumo": "Do maior Réveillon do mundo, na praia de Copacabana (RJ), à posse presidencial, em Brasília (DF), os grandes eventos de fim de ano e início de 2027 devem aquecer as vendas dos pequenos negócios. Na…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-17T12:45:07+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Projeções apontam para queda na economia brasileira em 2027",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/17/projecoes-apontam-para-queda-na-economia-brasileira-em-2027-1.ghtml",
+   "resumo": "O Banco Central divulgou, nesta segunda-feira (14), o Boletim Focus com as estimativas de crescimento da economia do Brasil em 2027. Pela quarta semana seguida, o Índice Nacional de Preços Amplo…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T12:42:19+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Fim da escala 6x1 deve mudar jornadas e rotina nas portarias",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/17/fim-da-escala-6x1-deve-mudar-jornadas-e-rotina-nas-portarias-1.ghtml",
+   "resumo": "A mudança nas regras da jornada de trabalho, estabelecida pela Emenda Constitucional 141/2026, coloca um novo desafio para a gestão dos condomínios: reorganizar escalas, contratos e rotinas de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T12:31:00+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Liquidada pelo BC, fintech BK Bank foi descrita pela PF como ‘banco paralelo do PCC’",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/17/liquidada-pelo-bc-fintech-bk-bank-foi-descrita-pela-pf-como-banco-paralelo-do-pcc.ghtml",
+   "resumo": "Liquidada nesta quinta-feira pelo Banco Central (BC), a fintech BK Bank foi alvo da megaoperação Carbono Oculto e chegou a ser descrita pela Polícia Federal como “banco paralelo do PCC”. Ela fazia…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T12:12:09+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Plataformas de delivery, cláusulas de exclusividade e os limites da justiça comum",
+   "link": "https://www.jota.info/coberturas-especiais/plataformas-de-delivery-clausulas-de-exclusividade-e-os-limites-da-justica-comum",
+   "resumo": "Luís Roberto Barroso analisa os efeitos da concentração no mercado de delivery e defende a autonomia técnica do Cade sobre contratos com restaurantes",
    "fonte": "JOTA Tributos",
-   "data": "2026-12-17T08:30:18+00:00",
+   "data": "2026-12-17T12:00:57+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Inflação acumulada em 12 meses deve superar 6% em fevereiro, diz BC",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/17/inflacao-acumulada-em-12-meses-deve-superar-6percent-em-fevereiro-diz-bc.ghtml",
+   "resumo": "O Banco Central (BC) informou nesta quinta-feira (17), em seu Relatório de Política Monetária (RPM), que projeta o Índice de Preços ao Consumidor Amplo (IPCA) em 0,91% para dezembro, 0,83% para…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T11:49:12+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "SpaceX desenvolve chip de IA próprio em parceria com Broadcom, dizem fontes",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/17/spacex-desenvolve-chip-de-ia-prprio-em-parceria-com-broadcom-dizem-fontes.ghtml",
+   "resumo": "A SpaceX está desenvolvendo um chip de inteligência artificial (IA) em parceria com a Broadcom, segundo duas fontes a par dos planos, em uma iniciativa que poderia reduzir a dependência da SpaceX em…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T11:29:21+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Myke Oliveira Gomes aponta que investidores observam muito mais do que balanços na hora de decidir onde aplicar recursos",
+   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/17/myke-oliveira-gomes-aponta-que-investidores-observam-muito-mais-do-que-balancos-na-hora-de-decidir-onde-aplicar-recursos-1.ghtml",
+   "resumo": "O Brasil voltou a atrair capital estrangeiro em volume relevante. Nos 12 meses encerrados em maio de 2026, o investimento direto no país somou US$ 83,3 bilhões, o equivalente a 3,4% do PIB e o maior…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T10:59:34+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Receita aumenta valores para transações e passa a controlar negociações parciais",
+   "link": "https://www.jota.info/tributos/receita-aumenta-valores-para-transacoes-e-passa-a-controlar-negociacoes-parciais",
+   "resumo": "Normativo promoveu mudanças no uso de prejuízo fiscal e base negativa de CSLL e manteve prazos processuais",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-17T10:04:22+00:00",
    "categoria": "Contabilidade",
    "principal": false
   },
@@ -176,66 +275,12 @@
    "principal": false
   },
   {
-   "titulo": "Do analógico ao digital: criadores precisam estar no centro das novas regras do streaming",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/do-analogico-ao-digital-criadores-precisam-estar-no-centro-das-novas-regras-do-streaming",
-   "resumo": "Se as plataformas pagam a nova Condecine, criadores também devem acessar recursos do FSA",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-17T08:20:59+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Quando a prática avança mais rápido que os guias",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/observatorio-agencias-reguladoras/quando-a-pratica-avanca-mais-rapido-que-os-guias",
-   "resumo": "Atualização do Guia de TCC do Cade é oportunidade para sistematizar aprendizado institucional e dar visibilidade à evolução dos acordos",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-17T08:20:26+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Confidencialidade na arbitragem e seguros",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/constituicao-empresa-e-mercado/confidencialidade-na-arbitragem-e-seguros",
-   "resumo": "A regulamentação da Lei de Seguros e os riscos do sigilo para a arbitragem e para o próprio mercado",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-17T08:10:37+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "O custo social do adiamento da reforma tributária",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-custo-social-do-adiamento-da-reforma-tributaria",
-   "resumo": "Debate sobre prazos de adaptação do setor produtivo precisa incorporar impacto redistributivo da devolução de impostos aos mais pobres",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-17T08:10:15+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Cenário global em 2027 e o nó fiscal brasileiro",
-   "link": "https://valor.globo.com/brasil/coluna/cenario-global-em-2027-e-o-no-fiscal-brasileiro.ghtml",
-   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T08:00:04+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Empresas terão 2027 difícil, com 5x2, reforma tributária e juro alto",
-   "link": "https://valor.globo.com/opiniao/coluna/empresas-terao-2027-dificil-com-5x2-reforma-tributaria-e-juro-alto.ghtml",
-   "resumo": "J Studios / Getty Images As empresas brasileiras terão que enfrentar em 2027 um ambiente marcado por uma série de desafios. Para começar, o setor privado terá de se adaptar ao mesmo tempo à escala de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T08:00:02+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "STF coloca previsibilidade no centro do debate trabalhista",
-   "link": "https://valor.globo.com/legislacao/coluna/stf-coloca-previsibilidade-no-centro-do-debate-trabalhista.ghtml",
-   "resumo": "A discussão sobre os valores atribuídos aos pedidos em reclamações trabalhistas sempre esteve no centro de um dilema processual. De um lado, a necessidade de dar clareza à demanda, permitir o…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T08:00:02+00:00",
-   "categoria": "Trabalhista",
+   "titulo": "Marcio Pochmann defende criação de big tech pública brasileira",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marcio-pochmann-defende-criacao-de-big-tech-publica-brasileira",
+   "resumo": "O Brasil tem 78% dos dados nacionais processados e armazenados por empresas estrangeiras, o que coloca em risco a soberania digital do Estado e da sociedade brasileira. A advertência é do economista…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-17T08:02:00-03:00",
+   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -245,87 +290,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-17T08:00:02+00:00",
    "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Estratégia flexível dos fundos long biased e long & short ajuda a enfrentar cenários voláteis",
-   "link": "https://valor.globo.com/guia-de-fundos/fundos-de-investimento/noticia/2026/12/17/estrategia-flexivel-dos-fundos-long-biased-e-long-and-short-ajuda-a-enfrentar-cenarios-volateis.ghtml",
-   "resumo": "Estar exposto à Bolsa com estratégias mais flexíveis do que as dos fundos tradicionais de ações é a proposta dos fundos long biased e long & short (L&S). Embora mantenham viés comprado em Bolsa, os…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T08:00:01+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Aplicação em dólar reduz riscos internos",
-   "link": "https://valor.globo.com/guia-de-fundos/fundos-de-investimento/noticia/2026/12/17/aplicacao-em-dolar-reduz-riscos-internos.ghtml",
-   "resumo": "Fatia mínima no exterior para proteger poder de compra vai de 16% a 18%, diz William Eid Divulgação Com juros entre os mais altos do mundo no Brasil e a lembrança de um longo período de taxas muito…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T08:00:01+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Retorno reduzido provoca intensificação de resgates em debêntures incentivadas",
-   "link": "https://valor.globo.com/guia-de-fundos/fundos-de-investimento/noticia/2026/12/17/retorno-reduzido-provoca-intensificacao-de-resgates-em-debentures-incentivadas.ghtml",
-   "resumo": "Helena Lage, da Inter Asset, atribui virada a fatores regulatórios e de mercado Divulgação Assim como aconteceu no crédito privado tradicional, a persistência de uma Selic em patamar elevado fez…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T08:00:01+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Gestor espera ano melhor para fundos de renda variável, mas ainda sem calmaria",
-   "link": "https://valor.globo.com/guia-de-fundos/fundos-de-investimento/noticia/2026/12/17/gestor-espera-ano-melhor-para-fundos-de-renda-variavel-mas-ainda-sem-calmaria.ghtml",
-   "resumo": "João Mamede: “A tendência é de consolidação das assets menores, por meio de fusões ou fechamentos” Rogerio Vieira/Valor Expressões como “vários anos em um só” ou “da euforia ao pessimismo” foram…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T08:00:01+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Cautela permanece e garante o protagonismo da renda fixa nos fundos em 2027",
-   "link": "https://valor.globo.com/guia-de-fundos/fundos-de-investimento/noticia/2026/12/17/cautela-permanece-e-garante-o-protagonismo-da-renda-fixa-nos-fundos-em-2027.ghtml",
-   "resumo": "Alex Silva/Valor As expectativas do mercado financeiro em relação ao cenário econômico para 2027 vêm mudando com rapidez nas últimas semanas. Sem definições estruturais mais claras sobre o equilíbrio…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T08:00:01+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Prefixado volta ao radar, mas exige tolerância ao risco",
-   "link": "https://valor.globo.com/guia-de-fundos/fundos-de-investimento/noticia/2026/12/17/prefixado-volta-ao-radar-mas-exige-tolerancia-ao-risco.ghtml",
-   "resumo": "As expectativas de queda gradual dos juros, a partir de meados de 2027, aumentam as perspectivas para os fundos prefixados, avaliam os especialistas. Esta alternativa de aplicação financeira tem taxa…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T08:00:00+00:00",
-   "categoria": "Simples Nacional",
-   "principal": false
-  },
-  {
-   "titulo": "Câmara rejeita mudanças dos senadores e derruba jabutis na MP do Desenrola",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/17/cmara-rejeita-mudanas-dos-senadores-e-derruba-jabutis-na-mp-do-desenrola.ghtml",
-   "resumo": "A Câmara dos Deputados rejeitou, na madrugada desta quinta-feira (17), as mudanças feitas pelos senadores na Medida Provisória (MP) que institui o Desenrola 3.0 e retomou o texto já aprovado…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T04:35:38+00:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "Salário mínimo vai a R$ 1.743 em 2027? Ministério estima possível data que decreto deve sair",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/17/salario-minimo-vai-a-r-1743-em-2027-governo-diz-que-decreto-deve-sair-em-23-de-dezembro.ghtml",
-   "resumo": "O decreto com o valor oficial do salário mínimo de 2027 deve ser publicado por volta do dia 23 de dezembro, afirmou o Ministério do Planejamento e Orçamento ao Valor. A data segue a publicação da…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T03:00:00+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Dino devolve para a pauta processo sobre mensagens entre Moraes e Vorcaro",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/16/dino-devolve-para-a-pauta-processo-sobre-mensagens-entre-moraes-e-vorcaro.ghtml",
-   "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), liberou para a pauta o processo que trata das supostas conversas entre o ex-banqueiro Daniel Vorcaro, dono do Master, e Alexandre de Moraes.…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T02:35:02+00:00",
-   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -365,6 +329,15 @@
    "principal": false
   },
   {
+   "titulo": "Contratação PJ sazonal exige gestão organizada",
+   "link": "https://www.contabeis.com.br/noticias/81831/contratacao-pj-sazonal-exige-gestao-organizada/",
+   "resumo": "Foto: Resume Genius / Unsplash · Licença Unsplash Pesquisa estima 130 mil vagas no fim do ano; empresas que contratam profissionais PJ precisam organizar contratos, documentos, notas fiscais e…",
+   "fonte": "Contábeis",
+   "data": "2026-12-16T18:00:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
    "titulo": "Acervo da Biblioteca Nacional será usado para criar IA brasileira",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/acervo-da-biblioteca-nacional-sera-usado-para-criar-ia-brasileira",
    "resumo": "O vasto acervo da Fundação Biblioteca Nacional (FBN) será usado na criação de uma inteligência artificial (IA) brasileira. O protocolo de intenções que marca o início do projeto foi firmado nesta…",
@@ -374,40 +347,22 @@
    "principal": false
   },
   {
-   "titulo": "Americanas usará créditos fiscais para quitar dívida de R$ 7,5 bi",
-   "link": "https://www.contabeis.com.br/noticias/81862/americanas-usara-creditos-fiscais-para-quitar-divida-de-r-7-5-bi/",
-   "resumo": "Acordo com a Receita prevê cerca de R$ 3,5 bilhões em descontos, uso de R$ 2,8 bilhões em créditos fiscais e pagamento de R$ 1,2 bilhão em até dez anos. Leia mais em…",
+   "titulo": "SC muda regras para benefícios e créditos de ICMS",
+   "link": "https://www.contabeis.com.br/noticias/81867/sc-muda-regras-para-beneficios-e-creditos-de-icms/",
+   "resumo": "Lei condiciona prorrogação de incentivos fiscais e altera regras sobre estoque e subfaturamento no ICMS . Leia mais em…",
    "fonte": "Contábeis",
-   "data": "2026-12-16T16:00:01-03:00",
-   "categoria": "Contabilidade",
+   "data": "2026-12-16T17:15:02-03:00",
+   "categoria": "Tributário",
    "principal": true
   },
   {
-   "titulo": "Passagens aéreas terão regra para IBS e CBS",
-   "link": "https://www.contabeis.com.br/noticias/81855/passagens-aereas-terao-regra-para-ibs-e-cbs/",
-   "resumo": "Projeto define que alíquotas serão as da data de emissão do bilhete aéreo. Leia mais em https://www.contabeis.com.br/noticias/81855/passagens-aereas-terao-regra-para-ibs-e-cbs/",
+   "titulo": "PDP do SUS: Câmara aprova benefício de IRPJ e CSLL",
+   "link": "https://www.contabeis.com.br/noticias/81863/pdp-do-sus-camara-aprova-beneficio-de-irpj-e-csll/",
+   "resumo": "Projeto permite excluir receitas ligadas a investimentos em parcerias do SUS das bases de cálculo do IRPJ e da CSLL . Leia mais em…",
    "fonte": "Contábeis",
-   "data": "2026-12-16T15:45:02-03:00",
-   "categoria": "Reforma Tributária",
+   "data": "2026-12-16T16:45:02-03:00",
+   "categoria": "Tributário",
    "principal": true
-  },
-  {
-   "titulo": "Câmara preserva incentivos fiscais à cultura e ao esporte",
-   "link": "https://www.contabeis.com.br/noticias/81859/camara-preserva-incentivos-fiscais-a-cultura-e-ao-esporte/",
-   "resumo": "PLP 321/2026 exclui benefícios culturais, esportivos e audiovisuais do corte de 10% previsto na LC 224/2025; texto segue para o Senado. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-16T15:30:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Brasil criou 5,6 milhões de empregos com carteira desde 2023, diz MTE",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-criou-56-milhoes-de-empregos-com-carteira-desde-2023-diz-mte",
-   "resumo": "O Brasil registrou saldo positivo de 5,665 milhões de empregos com carteira assinada entre janeiro de 2023 e outubro de 2026. O resultado consta do balanço dos quatro anos de gestão apresentado nesta…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-16T15:01:00-03:00",
-   "categoria": "Trabalhista",
-   "principal": false
   },
   {
    "titulo": "Reforma Tributária: entenda a atualização das regras para o Simples Nacional",
@@ -446,15 +401,6 @@
    "principal": true
   },
   {
-   "titulo": "Não caia em golpe! Pix MEI de até R$ 5 mil ainda não está liberado",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/nao-caia-em-golpe-pix-mei-de-ate-r-5-mil-ainda-nao-esta-liberado/",
-   "resumo": "Tem golpe novo mirando os microempreendedores individuais (MEI). Está circulando na Internet a informação falsa de que está liberado o Pix MEI, apoio financeiro do governo federal de até R$ 5 mil,…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-15T20:02:03+00:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
    "titulo": "Prazo para recursos contra o gabarito preliminar do 3º Exame de Suficiência de 2026 segue até quinta-feira (17)",
    "link": "https://cfc.org.br/noticias/prazo-para-recursos-contra-o-gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-segue-ate-quinta-feira-17/",
    "resumo": "Teve início, às 12h desta terça-feira (15), o período para interposição de recursos contra o gabarito preliminar da terceira edição de 2026 do Exame de Suficiência do Conselho Federal de…",
@@ -473,22 +419,22 @@
    "principal": false
   },
   {
-   "titulo": "Conselhão faz balanço de 2026 e debate prioridades para 2027",
-   "link": "https://cfc.org.br/noticias/conselhao-faz-balanco-de-2026-e-debate-prioridades-para-2027/",
-   "resumo": "A apresentação dos resultados de 2026, a definição de prioridades para 2027 e o debate sobre os desafios institucionais dos conselhos profissionais marcaram a 132ª Reunião Ordinária do Fórum dos…",
-   "fonte": "CFC",
-   "data": "2026-12-14T17:14:21+00:00",
-   "categoria": "Contabilidade",
+   "titulo": "MEI pode se cadastrar pelo WhatsApp para oferecer serviços para o governo",
+   "link": "https://agenciasebrae.com.br/cultura-empreendedora/mei-pode-se-cadastrar-pelo-whatsapp-para-oferecer-servicos-para-o-governo/",
+   "resumo": "Uma novidade vai facilitar a vida dos microempreendedores individuais (MEI) que pretendem fornecer para os órgãos públicos federais, estaduais e municipais. Já está disponível o cadastro destes…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-15T12:33:42+00:00",
+   "categoria": "MEI",
    "principal": false
   },
   {
-   "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-viabiliza-destinacao-de-mais-de-7-mil-itens-para-acoes-sociais-da-ufpe-em-parceria-com-a-seap",
-   "resumo": "A Receita Federal e a Secretaria de Administração Penitenciária e Ressocialização de Pernambuco (Seap/PE) realizaram ontem (9) a destinação de mais de 7 mil itens à Universidade Federal de Pernambuco…",
-   "fonte": "Receita Federal",
-   "data": "2026-12-10T16:10:40-03:00",
-   "categoria": "Tributário",
-   "principal": true
+   "titulo": "Brasil está a um passo de bater o recorde de abertura de pequenos negócios",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/brasil-esta-a-um-passo-de-bater-o-recorde-de-abertura-de-pequenos-negocios/",
+   "resumo": "O Brasil está perto de bater um novo recorde anual de abertura de pequenos negócios. Segundo levantamento do Sebrae realizado com base no Cadastro Nacional da Pessoa Jurídica (CNPJ) da Receita…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-09T11:59:26+00:00",
+   "categoria": "MEI",
+   "principal": false
   },
   {
    "titulo": "Brasil ganha 3 milhões de novos empreendedores com CNPJ em uma década e formalização cresce sete vezes",
@@ -500,15 +446,6 @@
    "principal": false
   },
   {
-   "titulo": "Notícias da Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
-   "resumo": "Últimas notícias da Receita Federal.",
-   "fonte": "Receita Federal",
-   "data": "2026-09-02T22:40:02-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
    "titulo": "Formalização eleva renda de empreendedores ao maior patamar da história, impulsionada pelo avanço da escolaridade",
    "link": "https://agenciasebrae.com.br/dados/formalizacao-eleva-renda-de-empreendedores-ao-maior-patamar-da-historia-impulsionada-pelo-avanco-da-escolaridade/",
    "resumo": "A formalização elevou o rendimento médio dos negócios brasileiros ao maior patamar da série histórica no Brasil. Segundo a pesquisa “Empreendedorismo Informal Sob a Ótica da PNAD Contínua”, realizada…",
@@ -516,24 +453,6 @@
    "data": "2026-08-24T14:29:08+00:00",
    "categoria": "Legalização",
    "principal": false
-  },
-  {
-   "titulo": "Receita Federal disponibilizará a versão web da DITR 2026",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-disponibilizara-a-versao-web-da-ditr-2026",
-   "resumo": "Serviço permite preencher, transmitir, retificar e consultar a Declaração do Imposto sobre a Propriedade Territorial Rural de forma on-line.",
-   "fonte": "Receita Federal",
-   "data": "2026-07-22T13:51:56-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Receita Federal informa parada programada do Sistema de Leilão Eletrônico",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-informa-parada-programada-do-sistema-de-leilao-eletronico",
-   "resumo": "Serviço ficará indisponível no dia 23 de julho de 2026, das 6h às 16h, para implantação do CNPJ Alfanumérico",
-   "fonte": "Receita Federal",
-   "data": "2026-07-20T16:54:16-03:00",
-   "categoria": "Tributário",
-   "principal": true
   },
   {
    "titulo": "Formalização abre oportunidades para quadrilhas juninas, que impulsionam a economia criativa no Brasil",
@@ -555,173 +474,14 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-17T10:01:22.854374+00:00",
+  "atualizado": "2026-12-17T13:23:25.243952+00:00",
   "meses": [
    {
     "ano": 2026,
     "mes": 12,
     "nome": "Dezembro de 2026",
-    "receita_mes": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro",
+    "receita_mes": null,
     "dias": [
-     {
-      "data": "2026-12-03",
-      "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-03-12-2026",
-      "tributos": [
-       {
-        "grupo": "IOF",
-        "regimes": [],
-        "itens": [
-         {
-          "codigo": "1150",
-          "descricao": "Operações de Crédito - Pessoa Jurídica",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "7893",
-          "descricao": "Operações de Crédito - Pessoa Física",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "4290",
-          "descricao": "Operações de Câmbio - Entrada de moeda",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "5220",
-          "descricao": "Operações de Câmbio - Saída de moeda",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "6854",
-          "descricao": "Aplicações Financeiras",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "6895",
-          "descricao": "Factoring",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "3467",
-          "descricao": "Seguros",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "4028",
-          "descricao": "Ouro, Ativo Financeiro",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "IRRF",
-        "regimes": [
-         "simples",
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "8053",
-          "descricao": "Rendimentos de Capital - Títulos de renda fixa - Pessoa Física",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "3426",
-          "descricao": "Rendimentos de Capital - Títulos de renda fixa - Pessoa Jurídica",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "6800",
-          "descricao": "Rendimentos de Capital - Fundo de Investimento sujeito à tributação periódica",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "6813",
-          "descricao": "Rendimentos de Capital - Fundo de Investimento em Ações",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "5273",
-          "descricao": "Rendimentos de Capital - Operações de swap",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "8468",
-          "descricao": "Rendimentos de Capital - Day-Trade - Operações em Bolsas",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "5557",
-          "descricao": "Rendimentos de Capital - Ganhos líquidos em operações em bolsas e assemelhados",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "5706",
-          "descricao": "Rendimentos de Capital - Juros remuneratórios do capital próprio",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "5232",
-          "descricao": "Rendimentos de Capital - Fundos de Investimento Imobiliário (FII) e Fundos de Investimento nas Cadeias Produtivas do Agronegócio (Fiagro) - Resgate ou amortização de cotas ou distribuição de rendimentos",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0924",
-          "descricao": "Rendimentos de Capital - Demais rendimentos de capital",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "3699",
-          "descricao": "Rendimentos de Capital - Aplicações financeiras em ativos de infraestrutura - Tributação Exclusiva",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "5029",
-          "descricao": "Rendimentos de Capital - Ganho de Capital - Integralização de Cotas com Ativos",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "5035",
-          "descricao": "Rendimentos de Capital - Fundos de Investimento",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1605",
-          "descricao": "Rendimentos de Capital - Fundo de Investimento em Participações (FIP), Fundo de Investimento em Índice de Mercado (Exchange Traded Fund - ETF), Fundo de Investimento em Direitos Creditórios (FIDC) e Fundo Multimercado (FIM)",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "5286",
-          "descricao": "Rendimentos de Residentes ou Domiciliados no Exterior - Aplicações Financeiras",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "9453",
-          "descricao": "Rendimentos de Residentes ou Domiciliados no Exterior - Juros remuneratórios de capital próprio",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0916",
-          "descricao": "Outros Rendimentos - Prêmios obtidos em concursos e sorteios",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "8673",
-          "descricao": "Outros Rendimentos - Prêmios obtidos em bingos",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "9385",
-          "descricao": "Outros Rendimentos - Multas e vantagens",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         }
-        ]
-       }
-      ],
-      "declaracoes": [],
-      "calculados": []
-     },
      {
       "data": "2026-12-05",
       "receita": null,
@@ -741,738 +501,10 @@
       ]
      },
      {
-      "data": "2026-12-07",
-      "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-07-12-2026",
-      "tributos": [
-       {
-        "grupo": "CPSS",
-        "regimes": [],
-        "itens": [
-         {
-          "codigo": "1661",
-          "descricao": "CPSS - Servidor Civil Ativo",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1700",
-          "descricao": "CPSS - Servidor Civil Inativo",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1717",
-          "descricao": "CPSS - Pensionista Civil",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1769",
-          "descricao": "CPSS - Patronal - Servidor Civil Ativo - Operação Intra-Orçamentária",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1814",
-          "descricao": "CPSS - Patronal - Servidor no Exterior - Operação Intra-Orçamentária",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1723",
-          "descricao": "CPSS - Servidor Civil Ativo - Precatório Judicial e Requisição de Pequeno Valor",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1730",
-          "descricao": "CPSS - Servidor Civil Inativo - Precatório Judicial e Requisição de Pequeno Valor",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1752",
-          "descricao": "CPSS - Pensionista - Precatório Judicial e Requisição de Pequeno Valor",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         }
-        ]
-       }
-      ],
-      "declaracoes": [],
-      "calculados": []
-     },
-     {
-      "data": "2026-12-10",
-      "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-10-12-2026",
-      "tributos": [
-       {
-        "grupo": "IPI",
-        "regimes": [
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "1020",
-          "descricao": "Cigarros Contendo Tabaco (Cigarros do código 2402.20.00 da Tipi)",
-          "periodo": "Mês Anterior (30/11/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "IRRF",
-        "regimes": [
-         "simples",
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "5299",
-          "descricao": "Juros de empréstimos externos (Instituição autorizada a operar no mercado de câmbio pelo Banco Central do Brasil)",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0610",
-          "descricao": "Rendimentos Prestação Serviços Transporte Rodoviário Internacional de Carga, Pagos Por PJ Domiciliada no País, Auferidos por Transportador Autônomo PF Residente no Paraguai",
-          "periodo": "Mês Anterior (30/11/2026)"
-         }
-        ]
-       }
-      ],
-      "declaracoes": [
-       {
-        "nome": "SisObraPrefWeb – Envio, pelo Município, da relação de todos os alvarás para construção civil e documentos de habite-se concedidos.",
-        "interessado": "PJ",
-        "periodo": "Novembro/2026",
-        "regimes": []
-       }
-      ],
-      "calculados": []
-     },
-     {
-      "data": "2026-12-14",
-      "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-14-12-2026",
-      "tributos": [],
-      "declaracoes": [
-       {
-        "nome": "EFD-Contribuições – Escrituração Fiscal Digital das Contribuições incidentes sobre a Receita",
-        "interessado": "PJ",
-        "periodo": "Outubro/2026",
-        "regimes": [
-         "presumido",
-         "real"
-        ]
-       }
-      ],
-      "calculados": []
-     },
-     {
-      "data": "2026-12-15",
-      "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-15-12-2026",
-      "tributos": [
-       {
-        "grupo": "CPSS",
-        "regimes": [],
-        "itens": [
-         {
-          "codigo": "1661",
-          "descricao": "CPSS - Servidor Civil Ativo",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "1700",
-          "descricao": "CPSS - Servidor Civil Inativo",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "1717",
-          "descricao": "CPSS - Pensionista Civil",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "1769",
-          "descricao": "CPSS - Patronal - Servidor Civil Ativo - Operação Intra-Orçamentária",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "1814",
-          "descricao": "CPSS - Patronal - Servidor no Exterior - Operação Intra-Orçamentária",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "1723",
-          "descricao": "CPSS - Servidor Civil Ativo - Precatório Judicial e Requisição de Pequeno Valor",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "1730",
-          "descricao": "CPSS - Servidor Civil Inativo - Precatório Judicial e Requisição de Pequeno Valor",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "1752",
-          "descricao": "CPSS - Pensionista - Precatório Judicial e Requisição de Pequeno Valor",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "Cide - Combustíveis",
-        "regimes": [],
-        "itens": [
-         {
-          "codigo": "9331",
-          "descricao": "Contribuição de Intervenção no Domínio Econômico incidente sobre a comercialização de petróleo e seus derivados, gás natural, exceto sob a forma liquefeita, e seus derivados, e álcool etílico combustível.",
-          "periodo": "Mês Anterior (30/11/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "Cide - Remessas ao Exterior",
-        "regimes": [],
-        "itens": [
-         {
-          "codigo": "8741",
-          "descricao": "Contribuição de Intervenção no Domínio Econômico incidente sobre a remessa de importâncias ao exterior",
-          "periodo": "Mês Anterior (30/11/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "Cofins",
-        "regimes": [
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "3746",
-          "descricao": "Retenção - Aquisição de autopeças",
-          "periodo": "2ª quinzena mês anterior (30/11/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "Contribuição Previdenciária",
-        "regimes": [
-         "simples",
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "1007",
-          "descricao": "Contribuinte Individual - recolhimento mensal NIT/PIS/Pasep",
-          "periodo": "Mês Anterior (11/2026)"
-         },
-         {
-          "codigo": "1120",
-          "descricao": "Contribuinte Individual - recolhimento mensal - com dedução de 45% (Lei nº 9.876/99) - NIT/PIS/Pasep",
-          "periodo": "Mês Anterior (11/2026)"
-         },
-         {
-          "codigo": "1163",
-          "descricao": "Contribuinte Individual - Opção: aposentadoria apenas por idade - recolhimento Mensal - NIT/PIS/Pasep",
-          "periodo": "Mês Anterior (11/2026)"
-         },
-         {
-          "codigo": "1406",
-          "descricao": "Segurado Facultativo - recolhimento mensal - NIT/PIS/Pasep",
-          "periodo": "Mês Anterior (11/2026)"
-         },
-         {
-          "codigo": "1473",
-          "descricao": "Facultativo - Opção: aposentadoria apenas por idade - recolhimento mensal - NIT/PIS/Pasep",
-          "periodo": "Mês Anterior (11/2026)"
-         },
-         {
-          "codigo": "1503",
-          "descricao": "Segurado Especial - recolhimento mensal - NIT/PIS/Pasep",
-          "periodo": "Mês Anterior (11/2026)"
-         },
-         {
-          "codigo": "1830",
-          "descricao": "Facultativo Baixa Renda - recolhimento mensal - Complemento para Plano Simplificado da Previdência Social - PSPS - Lei nº 12.470/2011",
-          "periodo": "Mês Anterior (11/2026)"
-         },
-         {
-          "codigo": "1910",
-          "descricao": "MEI - Complementação Mensal",
-          "periodo": "Mês Anterior (11/2026)"
-         },
-         {
-          "codigo": "1929",
-          "descricao": "Facultativo Baixa Renda - recolhimento mensal - NIT/PIS/Pasep",
-          "periodo": "Mês Anterior (11/2026)"
-         },
-         {
-          "codigo": "1945",
-          "descricao": "Facultativo Baixa Renda - recolhimento mensal - Complemento",
-          "periodo": "Mês Anterior (11/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "IOF",
-        "regimes": [],
-        "itens": [
-         {
-          "codigo": "1150",
-          "descricao": "Operações de Crédito - Pessoa Jurídica",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "7893",
-          "descricao": "Operações de Crédito - Pessoa Física",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "4290",
-          "descricao": "Operações de Câmbio - Entrada de moeda",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "5220",
-          "descricao": "Operações de Câmbio - Saída de moeda",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "6854",
-          "descricao": "Aplicações Financeiras",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "6895",
-          "descricao": "Factoring",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "3467",
-          "descricao": "Seguros",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "4028",
-          "descricao": "Ouro, Ativo Financeiro",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "1150",
-          "descricao": "Operações de Crédito - Pessoa Jurídica",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "7893",
-          "descricao": "Operações de Crédito - Pessoa Física",
-          "periodo": "Mês Anterior (30/11/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "IRRF",
-        "regimes": [
-         "simples",
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "8053",
-          "descricao": "Rendimentos de Capital - Títulos de renda fixa - Pessoa Física",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "3426",
-          "descricao": "Rendimentos de Capital - Títulos de renda fixa - Pessoa Jurídica",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "6800",
-          "descricao": "Rendimentos de Capital - Fundo de Investimento sujeito à tributação periódica",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "6813",
-          "descricao": "Rendimentos de Capital - Fundo de Investimento em Ações",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "5273",
-          "descricao": "Rendimentos de Capital - Operações de swap",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "8468",
-          "descricao": "Rendimentos de Capital - Day-Trade - Operações em Bolsas",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "5557",
-          "descricao": "Rendimentos de Capital - Ganhos líquidos em operações em bolsas e assemelhados",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "5706",
-          "descricao": "Rendimentos de Capital - Juros remuneratórios do capital próprio",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "5232",
-          "descricao": "Rendimentos de Capital - Fundos de Investimento Imobiliário (FII) e Fundos de Investimento nas Cadeias Produtivas do Agronegócio (Fiagro) - Resgate ou amortização de cotas ou distribuição de rendimentos",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "0924",
-          "descricao": "Rendimentos de Capital - Demais rendimentos de capital",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "3699",
-          "descricao": "Rendimentos de Capital - Aplicações financeiras em ativos de infraestrutura - Tributação Exclusiva",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "5029",
-          "descricao": "Rendimentos de Capital - Ganho de Capital - Integralização de Cotas com Ativos",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "5035",
-          "descricao": "Rendimentos de Capital - Fundos de Investimento",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "1605",
-          "descricao": "Rendimentos de Capital - Fundo de Investimento em Participações (FIP), Fundo de Investimento em Índice de Mercado (Exchange Traded Fund - ETF), Fundo de Investimento em Direitos Creditórios (FIDC) e Fundo Multimercado (FIM)",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "5286",
-          "descricao": "Rendimentos de Residentes ou Domiciliados no Exterior - Aplicações Financeiras",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "9453",
-          "descricao": "Rendimentos de Residentes ou Domiciliados no Exterior - Juros remuneratórios de capital próprio",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "0916",
-          "descricao": "Outros Rendimentos - Prêmios obtidos em concursos e sorteios",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "8673",
-          "descricao": "Outros Rendimentos - Prêmios obtidos em bingos",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         },
-         {
-          "codigo": "9385",
-          "descricao": "Outros Rendimentos - Multas e vantagens",
-          "periodo": "1º decêndio mês atual (10/12/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "PIS/Pasep",
-        "regimes": [
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "3770",
-          "descricao": "Retenção - Aquisição de autopeças",
-          "periodo": "2ª quinzena mês anterior (30/11/2026)"
-         }
-        ]
-       }
-      ],
-      "declaracoes": [
-       {
-        "nome": "DeRe - Declaração de Regimes Específicos",
-        "interessado": "PJ",
-        "periodo": "Novembro/2026",
-        "regimes": []
-       },
-       {
-        "nome": "EFD-Reinf – Escrituração Fiscal Digital de Retenções e Outras informações Fiscais",
-        "interessado": "PJ/PF",
-        "periodo": "Novembro/2026",
-        "regimes": [
-         "simples",
-         "presumido",
-         "real"
-        ]
-       }
-      ],
-      "calculados": []
-     },
-     {
       "data": "2026-12-18",
-      "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-18-12-2026",
-      "tributos": [
-       {
-        "grupo": "CSRF",
-        "regimes": [],
-        "itens": [
-         {
-          "codigo": "5952",
-          "descricao": "Retenção de contribuições - pagamentos de PJ a PJ de direito privado (Cofins, PIS/Pasep, CSLL)",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "5979",
-          "descricao": "Retenção PIS/Pasep - pagamentos de PJ a PJ de direito privado",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "5960",
-          "descricao": "Retenção Cofins - pagamentos de PJ a PJ de direito privado",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "5987",
-          "descricao": "Retenção CSLL - pagamentos de PJ a PJ de direito privado",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0067",
-          "descricao": "Produtos - Retenção em Pagamentos por Órgãos Públicos - Operações Intra Orçamentárias",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0070",
-          "descricao": "Transporte de Passageiros - Retenção em Pagamentos por Órgãos Públicos - Operações Intra Orçamentárias",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0082",
-          "descricao": "Financeiras - Retenção em Pagamentos por Órgãos Públicos - Operações Intra Orçamentárias",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0095",
-          "descricao": "Serviços - Retenção em Pagamentos por Órgãos Públicos - Operações Intra Orçamentárias",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0110",
-          "descricao": "Medicamentos Adquiridos do Distribuidor ou Varejista - Retido por Órgão Público - Operações Intra Orçamentárias",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0122",
-          "descricao": "Transporte Internacional de Passageiros-Empresas Nacionais - Retido por Órgão Público-Operações Intra Orçamentárias",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0123",
-          "descricao": "Bens e serviços adquiridos de sociedades cooperativas e associações profissionais ou assemelhadas - Retido por órgão público - Operações Intra-orçamentárias",
-          "periodo": "Mês Anterior (30/11/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "Cofins",
-        "regimes": [
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "7987",
-          "descricao": "Entidades financeiras e equiparadas",
-          "periodo": "Mês Anterior (30/11/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "Contribuição Previdenciária",
-        "regimes": [
-         "simples",
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "2985",
-          "descricao": "Contribuição Previdenciária Sobre Receita Bruta",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "2991",
-          "descricao": "Contribuição Previdenciária Sobre Receita Bruta",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1082",
-          "descricao": "Contribuição previdenciária descontada de segurados empregados e avulsos e de trabalhadores rurais contratados por pequeno prazo",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1099",
-          "descricao": "Contribuição Previdenciária descontada de segurados contribuintes individuais",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1138",
-          "descricao": "Contribuição empresa, inclusive SIMPLES concomitante, s/ remuner empregados, avulsos e contrib. individuais, MEI s/ remuner empregado, empregador doméstico s/sal contrib doméstico.",
-          "periodo": "Mês Anterior (30/11/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "IRRF",
-        "regimes": [
-         "simples",
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "3208",
-          "descricao": "Rendimentos de Capital - Aluguéis e royalties pagos a pessoa física",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "3277",
-          "descricao": "Rendimentos de Capital - Rendimentos de partes beneficiárias ou de fundador",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "3223",
-          "descricao": "Rendimentos de Capital - Resgate Previdência Complementar/Modalidade Contribuição Definida/Variável - Não Optante Tributação Exclusiva",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "3556",
-          "descricao": "Rendimentos de Capital - Resgate Previdência Complementar/Modalidade Benefício Definido - Não Optante Tributação Exclusiva",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "3579",
-          "descricao": "Rendimentos de Capital - Resgate Previdência Complementar - Optante Tributação Exclusiva",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "3540",
-          "descricao": "Rendimentos de Capital - Benefício Previdência Complementar - Não Optante Tributação Exclusiva",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "5565",
-          "descricao": "Rendimentos de Capital - Benefício Previdência Complementar - Optante Tributação Exclusiva",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0561",
-          "descricao": "Rendimentos do Trabalho - Trabalho assalariado (exceto Trabalhador Doméstico)",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0588",
-          "descricao": "Rendimentos do Trabalho - Trabalho sem vínculo empregatício",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "3533",
-          "descricao": "Rendimentos do Trabalho - Aposentadoria Regime Geral ou do Servidor Público",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "3562",
-          "descricao": "Rendimentos do Trabalho - Participação nos Lucros ou Resultados - PLR",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "5936",
-          "descricao": "Rendimentos do Trabalho - Rendimentos decorrentes de decisão da Justiça do Trabalho, exceto o disposto no art. 12-A da Lei nº 7.713, de 1988",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1889",
-          "descricao": "Rendimentos do Trabalho - Rendimentos Acumulados",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1708",
-          "descricao": "Outros Rendimentos - Remuneração de serviços prestados por pessoa jurídica",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "5944",
-          "descricao": "Outros Rendimentos - Pagamentos de PJ a PJ por serviços de factoring",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "3280",
-          "descricao": "Outros Rendimentos - Pagamento PJ a cooperativa de trabalho",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "5204",
-          "descricao": "Outros Rendimentos - Juros e indenizações de lucros cessantes",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "6891",
-          "descricao": "Outros Rendimentos - Vida Gerador de Benefício Livre (VGBL)",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "6904",
-          "descricao": "Outros Rendimentos - Indenização por danos morais",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "5928",
-          "descricao": "Outros Rendimentos - Rendimentos decorrentes de decisão da Justiça Federal, exceto o disposto no art. 12-A da Lei nº 7.713, de 1988",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1895",
-          "descricao": "Outros Rendimentos - Rendimentos decorrentes de decisão da Justiça dos Estados/Distrito Federal, exceto o disposto no art. 12-A da Lei nº 7.713, de 1988",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "8045",
-          "descricao": "Outros Rendimentos - Demais rendimentos",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1841",
-          "descricao": "Lucros ou Dividendos - residentes no país",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0039",
-          "descricao": "Remuneração Serviços Prestados por Pessoa Jurídica - Operações Intra Orçamentárias",
-          "periodo": "Mês Anterior (30/11/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "PIS/Pasep",
-        "regimes": [
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "4574",
-          "descricao": "Entidades financeiras e equiparadas",
-          "periodo": "Mês Anterior (30/11/2026)"
-         }
-        ]
-       }
-      ],
-      "declaracoes": [
-       {
-        "nome": "DCTFWeb Anual",
-        "interessado": "PJ/PF",
-        "periodo": "Ano-Calendário 2026",
-        "regimes": [
-         "simples",
-         "presumido",
-         "real"
-        ]
-       }
-      ],
+      "receita": null,
+      "tributos": [],
+      "declaracoes": [],
       "calculados": [
        {
         "nome": "FGTS Digital",
@@ -1485,23 +517,6 @@
         ]
        }
       ]
-     },
-     {
-      "data": "2026-12-20",
-      "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-20-12-2026",
-      "tributos": [],
-      "declaracoes": [
-       {
-        "nome": "Dirbi – Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária",
-        "interessado": "PJ",
-        "periodo": "Outubro/2026",
-        "regimes": [
-         "presumido",
-         "real"
-        ]
-       }
-      ],
-      "calculados": []
      },
      {
       "data": "2026-12-21",
@@ -1524,844 +539,6 @@
         ]
        }
       ]
-     },
-     {
-      "data": "2026-12-23",
-      "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-23-12-2026",
-      "tributos": [
-       {
-        "grupo": "IOF",
-        "regimes": [],
-        "itens": [
-         {
-          "codigo": "1150",
-          "descricao": "Operações de Crédito - Pessoa Jurídica",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "7893",
-          "descricao": "Operações de Crédito - Pessoa Física",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "4290",
-          "descricao": "Operações de Câmbio - Entrada de moeda",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5220",
-          "descricao": "Operações de Câmbio - Saída de moeda",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "6854",
-          "descricao": "Aplicações Financeiras",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "6895",
-          "descricao": "Factoring",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "3467",
-          "descricao": "Seguros",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "4028",
-          "descricao": "Ouro, Ativo Financeiro",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "IRRF",
-        "regimes": [
-         "simples",
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "8053",
-          "descricao": "Rendimentos de Capital - Títulos de renda fixa - Pessoa Física",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "3426",
-          "descricao": "Rendimentos de Capital - Títulos de renda fixa - Pessoa Jurídica",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "6800",
-          "descricao": "Rendimentos de Capital - Fundo de Investimento sujeito à tributação periódica",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "6813",
-          "descricao": "Rendimentos de Capital - Fundo de Investimento em Ações",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5273",
-          "descricao": "Rendimentos de Capital - Operações de swap",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "8468",
-          "descricao": "Rendimentos de Capital - Day-Trade - Operações em Bolsas",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5557",
-          "descricao": "Rendimentos de Capital - Ganhos líquidos em operações em bolsas e assemelhados",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5706",
-          "descricao": "Rendimentos de Capital - Juros remuneratórios do capital próprio",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5232",
-          "descricao": "Rendimentos de Capital - Fundos de Investimento Imobiliário (FII) e Fundos de Investimento nas Cadeias Produtivas do Agronegócio (Fiagro) - Resgate ou amortização de cotas ou distribuição de rendimentos",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "0924",
-          "descricao": "Rendimentos de Capital - Demais rendimentos de capital",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "3699",
-          "descricao": "Rendimentos de Capital - Aplicações financeiras em ativos de infraestrutura - Tributação Exclusiva",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5029",
-          "descricao": "Rendimentos de Capital - Ganho de Capital - Integralização de Cotas com Ativos",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5035",
-          "descricao": "Rendimentos de Capital - Fundos de Investimento",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "1605",
-          "descricao": "Rendimentos de Capital - Fundo de Investimento em Participações (FIP), Fundo de Investimento em Índice de Mercado (Exchange Traded Fund - ETF), Fundo de Investimento em Direitos Creditórios (FIDC) e Fundo Multimercado (FIM)",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5286",
-          "descricao": "Rendimentos de Residentes ou Domiciliados no Exterior - Aplicações Financeiras",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "9453",
-          "descricao": "Rendimentos de Residentes ou Domiciliados no Exterior - Juros remuneratórios de capital próprio",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "0916",
-          "descricao": "Outros Rendimentos - Prêmios obtidos em concursos e sorteios",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "8673",
-          "descricao": "Outros Rendimentos - Prêmios obtidos em bingos",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "9385",
-          "descricao": "Outros Rendimentos - Multas e vantagens",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         }
-        ]
-       }
-      ],
-      "declaracoes": [],
-      "calculados": []
-     },
-     {
-      "data": "2026-12-24",
-      "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-24-12-2026",
-      "tributos": [
-       {
-        "grupo": "Cofins",
-        "regimes": [
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "2172",
-          "descricao": "Demais Entidades",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "8645",
-          "descricao": "Fabricantes/Importadores de veículos em substituição tributária",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "6840",
-          "descricao": "Combustíveis",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "5856",
-          "descricao": "Não-cumulativa",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1840",
-          "descricao": "Vendas à Zona Franca de Manaus (ZFM) - Substituição Tributária",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0760",
-          "descricao": "Cervejas - Tributação de Bebidas Frias",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0776",
-          "descricao": "Demais bebidas - Tributação de Bebidas Frias",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0929",
-          "descricao": "Álcool - Regime Especial de Apuração e Pagamento",
-          "periodo": "Mês Anterior (30/11/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "IPI",
-        "regimes": [
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "0676",
-          "descricao": "Automóveis",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1097",
-          "descricao": "Máquinas, Aparelhos e Material de Transporte",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "5110",
-          "descricao": "Tabaco e seus Sucedâneos Manufaturados, Exceto Cigarros Contendo Tabaco",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "5123",
-          "descricao": "Todos os produtos, com exceção de: bebidas (Capítulo 22), Tabaco e seus Sucedâneos Manufaturados (Capítulo 24) e os das posições 84.29, 84.32, 84.33, 87.01 a 87.06 e 87.11 da Tipi",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0668",
-          "descricao": "Bebidas do capítulo 22 da Tipi",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0821",
-          "descricao": "Cervejas - Tributação de Bebidas Frias",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0838",
-          "descricao": "Demais bebidas - Tributação de Bebidas Frias",
-          "periodo": "Mês Anterior (30/11/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "PIS/Pasep",
-        "regimes": [
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "8109",
-          "descricao": "Faturamento",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "8301",
-          "descricao": "Folha de salários",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "3703",
-          "descricao": "Pessoa jurídica de direito público",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "8496",
-          "descricao": "Fabricantes/Importadores de veículos em substituição tributária",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "6824",
-          "descricao": "Combustíveis",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "6912",
-          "descricao": "Não-cumulativa",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1921",
-          "descricao": "Vendas à Zona Franca de Manaus (ZFM) - Substituição Tributária",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0679",
-          "descricao": "Cervejas - Tributação de Bebidas Frias",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0691",
-          "descricao": "Demais bebidas - Tributação de Bebidas Frias",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0906",
-          "descricao": "Álcool - Regime Especial de Apuração e Pagamento",
-          "periodo": "Mês Anterior (30/11/2026)"
-         }
-        ]
-       }
-      ],
-      "declaracoes": [],
-      "calculados": []
-     },
-     {
-      "data": "2026-12-28",
-      "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-28-12-2026",
-      "tributos": [
-       {
-        "grupo": "CPSS",
-        "regimes": [],
-        "itens": [
-         {
-          "codigo": "1661",
-          "descricao": "CPSS - Servidor Civil Ativo",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "1700",
-          "descricao": "CPSS - Servidor Civil Inativo",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "1717",
-          "descricao": "CPSS - Pensionista Civil",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "1769",
-          "descricao": "CPSS - Patronal - Servidor Civil Ativo - Operação Intra-Orçamentária",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "1814",
-          "descricao": "CPSS - Patronal - Servidor no Exterior - Operação Intra-Orçamentária",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "1723",
-          "descricao": "CPSS - Servidor Civil Ativo - Precatório Judicial e Requisição de Pequeno Valor",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "1730",
-          "descricao": "CPSS - Servidor Civil Inativo - Precatório Judicial e Requisição de Pequeno Valor",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "1752",
-          "descricao": "CPSS - Pensionista - Precatório Judicial e Requisição de Pequeno Valor",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         }
-        ]
-       }
-      ],
-      "declaracoes": [],
-      "calculados": []
-     },
-     {
-      "data": "2026-12-30",
-      "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-30-12-2026",
-      "tributos": [
-       {
-        "grupo": "CSLL",
-        "regimes": [
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "2469",
-          "descricao": "Entidades Financeiras - Estimativa Mensal",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "2484",
-          "descricao": "Demais Entidades - Estimativa Mensal",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "2030",
-          "descricao": "Entidades Financeiras - Balanço Trimestral (Quota)",
-          "periodo": "Trimestre anterior (30/09/2026)"
-         },
-         {
-          "codigo": "6012",
-          "descricao": "Demais Entidades - Balanço Trimestral (Quota)",
-          "periodo": "Trimestre anterior (30/09/2026)"
-         },
-         {
-          "codigo": "2372",
-          "descricao": "Lucro Presumido ou Arbitrado (Quota)",
-          "periodo": "Trimestre anterior (30/09/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "Cofins",
-        "regimes": [
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "3746",
-          "descricao": "Retenção - Aquisição de autopeças",
-          "periodo": "1ª quinzena mês atual (15/12/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "IOF",
-        "regimes": [],
-        "itens": [
-         {
-          "codigo": "2927",
-          "descricao": "Contrato de Derivativos",
-          "periodo": "Mês Anterior (30/11/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "IRPF",
-        "regimes": [],
-        "itens": [
-         {
-          "codigo": "0211",
-          "descricao": "Imposto apurado na Declaração de Ajuste Anual (Quota)",
-          "periodo": "Ano-calendário anterior (31/12/2025)"
-         }
-        ]
-       },
-       {
-        "grupo": "IRPJ",
-        "regimes": [
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "2319",
-          "descricao": "Entidades Financeiras - Estimativa Mensal",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "2362",
-          "descricao": "Demais Entidades - Estimativa Mensal",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "5993",
-          "descricao": "Optantes pelo Lucro Real - Estimativa Mensal",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "3317",
-          "descricao": "IRPJ - Ganhos Líquidos em Operações na Bolsa - Lucro Real",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0231",
-          "descricao": "IRPJ - Ganhos Líquidos em Operações na Bolsa - Lucro Presumido ou Arbitrado",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0507",
-          "descricao": "Ganho de Capital - Alienação de Ativos de ME/EPP optantes pelo Simples Nacional",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1599",
-          "descricao": "Entidades Financeiras - Balanço Trimestral (Quota)",
-          "periodo": "Trimestre anterior (30/09/2026)"
-         },
-         {
-          "codigo": "0220",
-          "descricao": "Demais Entidades - Balanço Trimestral (Quota)",
-          "periodo": "Trimestre anterior (30/09/2026)"
-         },
-         {
-          "codigo": "3373",
-          "descricao": "Optantes pelo Lucro Real - Balanço Trimestral (Quota)",
-          "periodo": "Trimestre anterior (30/09/2026)"
-         },
-         {
-          "codigo": "2089",
-          "descricao": "Lucro Presumido (Quota)",
-          "periodo": "Trimestre anterior (30/09/2026)"
-         },
-         {
-          "codigo": "5625",
-          "descricao": "Lucro Arbitrado (Quota)",
-          "periodo": "Trimestre anterior (30/09/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "IRRF",
-        "regimes": [
-         "simples",
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "5232",
-          "descricao": "Fundos de investimento imobiliário - rendimentos e ganhos de capital distribuídos semestralmente",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0473",
-          "descricao": "Rendimentos de PJ no Exterior – Ganhos de capital de alienação de bens e direitos do ativo circulante localizados no Brasil",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "0190",
-          "descricao": "Recolhimento mensal (Carnê Leão)",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "4600",
-          "descricao": "Ganhos de capital na alienação de bens e direitos",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "8523",
-          "descricao": "Ganhos de Capital na Alienação de Bens e Direitos Localizados no Exterior",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "6015",
-          "descricao": "Ganhos líquidos em operações em bolsa",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "6371",
-          "descricao": "Ganhos de Capital de Depósito em Conta Corrente, Cartão de Crédito ou Débito no Exterior",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "8960",
-          "descricao": "Ganho de capital na alienação de moeda estrangeira mantida em espécie",
-          "periodo": "Mês Anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1897",
-          "descricao": "Ganho de capital na alienação de criptoativos",
-          "periodo": "Mês Anterior (30/11/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "ITR",
-        "regimes": [],
-        "itens": [
-         {
-          "codigo": "1070",
-          "descricao": "Imposto apurado na Declaração do Imposto sobre a Propriedade Territorial Rural (Quota)",
-          "periodo": "Exercício (2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "PIS/Pasep",
-        "regimes": [
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "3770",
-          "descricao": "Retenção - Aquisição de autopeças",
-          "periodo": "1ª quinzena mês atual (15/12/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "Parcelamento",
-        "regimes": [],
-        "itens": [
-         {
-          "codigo": "9100",
-          "descricao": "Refis - Parcelamento vinculado à receita bruta",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "9222",
-          "descricao": "Refis - Parcelamento alternativo",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "9113",
-          "descricao": "Refis - ITR/Exercícios até 1996",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "9126",
-          "descricao": "Refis - ITR/Exercícios a partir de 1997",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "7042",
-          "descricao": "Paes - Pessoa Física",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "7093",
-          "descricao": "Paes - Microempresa",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "7114",
-          "descricao": "Paes - Empresa de Pequeno Porte",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "7122",
-          "descricao": "Paes - Demais Pessoas Jurídicas",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "7288",
-          "descricao": "Paes - ITR",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "1136",
-          "descricao": "PGFN - Débitos Previdenciários - Parcelamento de Dívidas Não Parceladas Anteriormente",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "1165",
-          "descricao": "PGFN - Débitos Previdenciários - Parcelamento de Saldo Remanescente dos Programas Refis, Paes, Paex e Parcelamentos Ordinários",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "1194",
-          "descricao": "PGFN - Demais Débitos - Parcelamento de Dívidas Não Parceladas Anteriormente",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "1204",
-          "descricao": "PGFN - Demais Débitos - Parcelamento de Saldo Remanescente dos Programas Refis, Paes, Paex e Parcelamentos Ordinários",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "1210",
-          "descricao": "PGFN - Parcelamento Dívida Decorrente de Aproveitamento Indevido de Créditos de IPI",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "1233",
-          "descricao": "RFB - Débitos Previdenciários - Parcelamento de Dívidas Não Parceladas Anteriormente",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "1240",
-          "descricao": "RFB - Débitos Previdenciários - Parcelamento de Saldo Remanescente dos Programas Refis, Paes, Paex e Parcelamentos Ordinários",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "1279",
-          "descricao": "RFB - Demais Débitos - Parcelamento de Dívidas Não Parceladas Anteriormente",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "1285",
-          "descricao": "RFB - Demais Débitos - Parcelamento de Saldo Remanescente dos Programas Refis, Paes, Paex e Parcelamentos Ordinários",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "1291",
-          "descricao": "RFB - Parcelamento Dívida Decorrente de Aproveitamento Indevido de Créditos de IPI",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "3780",
-          "descricao": "Reabertura Lei nº 11.941, de 2009 - PGFN - Débitos Previdenciários Parcelamento de Dívidas Não Parceladas Anteriormente - Art. 1º",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "3796",
-          "descricao": "Reabertura Lei nº 11.941, de 2009 - PGFN - Débitos Previdenciários Parcelamento de Dívidas Não Parceladas Anteriormente - Art. 1º",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "3835",
-          "descricao": "Reabertura Lei nº 11.941, de 2009 - PGFN - Débitos Previdenciários Parcelamento de Saldo Remanescente dos Programas Refis, Paes, Paex e Parcelamentos Ordinários - Art. 3º",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "3841",
-          "descricao": "Reabertura Lei nº 11.941, de 2009 - PGFN - Demais Débitos - Parcelamento de Dívidas Não Parceladas Anteriormente - Art. 1º",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "3858",
-          "descricao": "Reabertura Lei nº 11.941, de 2009 - PGFN - Demais Débitos - Parcelamento de Saldo Remanescente dos Programas Refis, Paes, Paex e Parcelamentos Ordinários - Art. 3º",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "3870",
-          "descricao": "Reabertura Lei nº 11.941, de 2009 - PGFN - Parcelamento Dívida Decorrente de Aproveitamento Indevido de Créditos de IPI - Art. 2º",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "3887",
-          "descricao": "Reabertura Lei nº 11.941, de 2009 - RFB - Débitos Previdenciários Parcelamento de Dívidas Não Parceladas Anteriormente - Art. 1º",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "3926",
-          "descricao": "Reabertura Lei nº 11.941, de 2009 - RFB - Débitos Previdenciários Parcelamento de Saldo Remanescente dos Programas Refis, Paes, Paex e Parcelamentos Ordinários - Art. 3º",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "3932",
-          "descricao": "Reabertura Lei nº 11.941, de 2009 - RFB - Demais Débitos - Parcelamento de Dívidas Não Parceladas Anteriormente - Art. 1º",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "3955",
-          "descricao": "Reabertura Lei nº 11.941, de 2009 - RFB - Demais Débitos - Parcelamento de Saldo Remanescente dos Programas Refis, Paes, Paex e Parcelamentos Ordinários - Art. 3º",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "4720",
-          "descricao": "PGFN - Débitos Previdenciários",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "4737",
-          "descricao": "PGFN - Demais Débitos",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "4743",
-          "descricao": "RFB - Débitos Previdenciários",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "4750",
-          "descricao": "RFB - Demais Débitos",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "4059",
-          "descricao": "RFB - Parcelamento IRPJ/CSLL",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "4065",
-          "descricao": "PGFN - Parcelamento IRPJ/CSLL",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "4007",
-          "descricao": "RFB - Parcelamento - PIS/Cofins - Instituições Financeiras e Cia Seguradoras",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "4013",
-          "descricao": "PGFN - Parcelamento - PIS/Cofins - Instituições Financeiras e Cia Seguradoras",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "4020",
-          "descricao": "RFB - Parcelamento PIS/Cofins",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "4042",
-          "descricao": "PGFN - Parcelamento PIS/Cofins",
-          "periodo": "Mês Atual (31/12/2026)"
-         },
-         {
-          "codigo": "5161",
-          "descricao": "Programa de Regularização Tributária Rural (PRR)",
-          "periodo": "Mês Atual (31/12/2026)"
-         }
-        ]
-       }
-      ],
-      "declaracoes": [
-       {
-        "nome": "DCTFWeb – Declaração de Débitos e Créditos Tributários Federais",
-        "interessado": "PJ/PF",
-        "periodo": "Novembro/2026",
-        "regimes": [
-         "simples",
-         "presumido",
-         "real"
-        ]
-       },
-       {
-        "nome": "DeCripto – Declaração de Criptoativos",
-        "interessado": "PJ/PF",
-        "periodo": "Novembro/2026",
-        "regimes": []
-       },
-       {
-        "nome": "DME – Declaração de Operações Liquidadas com Moeda em Espécie",
-        "interessado": "PJ/PF",
-        "periodo": "Novembro/2026",
-        "regimes": []
-       }
-      ],
-      "calculados": []
-     },
-     {
-      "data": "2026-12-31",
-      "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-31-12-2026",
-      "tributos": [],
-      "declaracoes": [
-       {
-        "nome": "DOI – Declaração sobre Operações Imobiliárias",
-        "interessado": "PJ/PF",
-        "periodo": "Novembro/2026",
-        "regimes": []
-       }
-      ],
-      "calculados": []
      }
     ]
    },
