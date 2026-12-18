@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T04:00:24.972340+00:00",
+ "atualizado": "2026-12-18T07:23:05.487839+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -69,7 +69,7 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 34,
+   "no_tema": 33,
    "origem": "https://pox.globo.com/rss/valor/",
    "publicadas": 21
   }
@@ -138,6 +138,15 @@
    "data": "2026-12-17T16:15:02-03:00",
    "categoria": "Tributário",
    "principal": true
+  },
+  {
+   "titulo": "Foxconn relata furto de chips de IA da Nvidia em Taiwan",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/18/foxconn-relata-furto-de-chips-de-ia-da-nvidia-em-taiwan.ghtml",
+   "resumo": "Chips da Nvidia, sujeitos a rigorosos controles de exportação dos Estados Unidos, foram furtados por funcionários de uma importante subsidiária da Foxconn dedicada a servidores em Taiwan. A gigante…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T04:53:42+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
    "titulo": "Olympus deixará Irã por instabilidade gerada pela guerra contra EUA e Israel",
@@ -356,15 +365,6 @@
    "principal": false
   },
   {
-   "titulo": "Para gestores, tributação de títulos bancários deve beneficiar fundos de infra, aponta pesquisa",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/17/para-gestores-tributacao-de-titulos-bancarios-deve-beneficiar-fundos-de-infra-aponta-pesquisa.ghtml",
-   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T19:54:34+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular termina no domingo (20)",
    "link": "https://agenciasebrae.com.br/economia-e-politica/prazo-para-cancelar-a-opcao-pelo-simples-nacional-ou-pelo-regime-regular-termina-no-domingo-20/",
    "resumo": "Atenção, microempresas (ME) e empresas de pequeno porte (EPP)! Termina no próximo domingo (20) o prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular de recolhimento do Imposto…",
@@ -564,7 +564,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-18T04:01:16.532000+00:00",
+  "atualizado": "2026-12-18T07:23:30.972541+00:00",
   "meses": [
    {
     "ano": 2026,
@@ -748,6 +748,60 @@
         ]
        }
       ]
+     },
+     {
+      "data": "2026-12-07",
+      "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-07-12-2026",
+      "tributos": [
+       {
+        "grupo": "CPSS",
+        "regimes": [],
+        "itens": [
+         {
+          "codigo": "1661",
+          "descricao": "CPSS - Servidor Civil Ativo",
+          "periodo": "3º decêndio mês anterior (30/11/2026)"
+         },
+         {
+          "codigo": "1700",
+          "descricao": "CPSS - Servidor Civil Inativo",
+          "periodo": "3º decêndio mês anterior (30/11/2026)"
+         },
+         {
+          "codigo": "1717",
+          "descricao": "CPSS - Pensionista Civil",
+          "periodo": "3º decêndio mês anterior (30/11/2026)"
+         },
+         {
+          "codigo": "1769",
+          "descricao": "CPSS - Patronal - Servidor Civil Ativo - Operação Intra-Orçamentária",
+          "periodo": "3º decêndio mês anterior (30/11/2026)"
+         },
+         {
+          "codigo": "1814",
+          "descricao": "CPSS - Patronal - Servidor no Exterior - Operação Intra-Orçamentária",
+          "periodo": "3º decêndio mês anterior (30/11/2026)"
+         },
+         {
+          "codigo": "1723",
+          "descricao": "CPSS - Servidor Civil Ativo - Precatório Judicial e Requisição de Pequeno Valor",
+          "periodo": "3º decêndio mês anterior (30/11/2026)"
+         },
+         {
+          "codigo": "1730",
+          "descricao": "CPSS - Servidor Civil Inativo - Precatório Judicial e Requisição de Pequeno Valor",
+          "periodo": "3º decêndio mês anterior (30/11/2026)"
+         },
+         {
+          "codigo": "1752",
+          "descricao": "CPSS - Pensionista - Precatório Judicial e Requisição de Pequeno Valor",
+          "periodo": "3º decêndio mês anterior (30/11/2026)"
+         }
+        ]
+       }
+      ],
+      "declaracoes": [],
+      "calculados": []
      },
      {
       "data": "2026-12-10",
