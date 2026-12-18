@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T21:52:32.410434+00:00",
+ "atualizado": "2026-12-18T01:17:38.290479+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 5
+   "publicadas": 4
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,22 +69,40 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 25,
+   "no_tema": 30,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 17
+   "publicadas": 19
   }
  },
  "categorias": {
-  "Reforma Tributária": 4,
+  "Reforma Tributária": 5,
   "Tributário": 14,
-  "Contabilidade": 8,
+  "Contabilidade": 7,
+  "Simples Nacional": 4,
   "Trabalhista": 7,
   "Economia": 5,
-  "Legalização": 4,
-  "Simples Nacional": 4,
-  "MEI": 4
+  "MEI": 5,
+  "Legalização": 4
  },
  "itens": [
+  {
+   "titulo": "STF mantém início da CBS e do IBS em 2027",
+   "link": "https://www.contabeis.com.br/noticias/81904/stf-mantem-inicio-da-cbs-e-do-ibs-em-2027/",
+   "resumo": "Dias Toffoli negou pedido para adiar a cobrança da CBS e do IBS , prevista para 1º de janeiro de 2027. Decisão ainda será analisada pelo Plenário. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-17T20:30:01-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Arrecadação recorde e impostos elevam temor de recessão",
+   "link": "https://www.contabeis.com.br/noticias/81878/arrecadacao-recorde-e-impostos-elevam-temor-de-recessao/",
+   "resumo": "Economista avalia que arrecadação recorde, juros altos e novas medidas tributárias podem pressionar a atividade econômica e ampliar o risco de recessão em 2027. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-17T19:00:01-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
   {
    "titulo": "Reforma Tributária exige análise de contratos públicos",
    "link": "https://www.contabeis.com.br/noticias/81913/reforma-tributaria-exige-analise-de-contratos-publicos/",
@@ -122,22 +140,139 @@
    "principal": true
   },
   {
-   "titulo": "Governo propõe comitê para avaliar benefícios fiscais",
-   "link": "https://www.contabeis.com.br/noticias/81901/governo-propoe-comite-para-avaliar-beneficios-fiscais/",
-   "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash Grupo de trabalho da Fazenda e do Planejamento discute modelo de governança, metas e critérios para monitorar incentivos tributários concedidos pela…",
-   "fonte": "Contábeis",
-   "data": "2026-12-17T16:00:01-03:00",
-   "categoria": "Tributário",
-   "principal": true
+   "titulo": "Fux derruba decisão de Floriano e mantém diplomação de Dallagnol como senador",
+   "link": "https://www.jota.info/stf/do-supremo/fux-derruba-decisao-de-floriano-e-mantem-diplomacao-de-dallagnol-como-senador",
+   "resumo": "Decisão fica mantida até conclusão do julgamento da Justiça Eleitoral, tema acirrou conflito entre TSE e STF",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-18T00:56:07+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
   },
   {
-   "titulo": "SC atualiza PMPF de bebidas para ICMS-ST",
-   "link": "https://www.contabeis.com.br/noticias/81899/sc-atualiza-pmpf-de-bebidas-para-icms-st/",
-   "resumo": "Ato DIAT altera valores de referência para cervejas, chopes, refrigerantes e energéticos em 2027. Leia mais em https://www.contabeis.com.br/noticias/81899/sc-atualiza-pmpf-de-bebidas-para-icms-st/",
-   "fonte": "Contábeis",
-   "data": "2026-12-17T15:45:02-03:00",
+   "titulo": "Hugo Motta adia análise do PLP que atualiza o Simples Nacional",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/17/hugo-motta-anuncia-adiamento-da-analise-do-plp-que-atualiza-o-simples-nacional.ghtml",
+   "resumo": "O presidente da Câmara dos Deputados, deputado Hugo Motta (Republicanos-PB), anunciou o adiamento da votação do projeto de lei complementar (PLP) que atualiza as regras do Simples Nacional. De acordo…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T00:21:07+00:00",
+   "categoria": "Simples Nacional",
+   "principal": false
+  },
+  {
+   "titulo": "Sempre que precisar eu vou no Lula e ele vai ser muito bem recebido aqui, diz Cleitinho",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/17/sempre-que-precisar-eu-vou-no-lula-e-ele-vai-ser-muito-bem-recebido-aqui-diz-cleitinho.ghtml",
+   "resumo": "Governador eleito de Minas Gerais, Cleitinho exibe diploma em cerimônia do TRE-MG, em Belo Horizonte Reprodução/YouTube - Assembleia de MG Governador eleito de Minas Gerais, Cleitinho Azevedo…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T00:17:29+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Alcolumbre vai propor a Motta votar marco regulatório da inteligência artificial na próxima semana",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/17/motta-convoca-para-esta-sexta-feira-sessao-para-votar-marco-regulatorio-da-inteligencia-artificial.ghtml",
+   "resumo": "O presidente do Senado Federal, Davi Alcolumbre (União-AP), afirmou que vai propor um acordo ao presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), para votar o projeto de lei (PL) do…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T00:03:50+00:00",
    "categoria": "Tributário",
-   "principal": true
+   "principal": false
+  },
+  {
+   "titulo": "Peso dos precatórios no Orçamento cai R$ 20,3 bilhões em 2027",
+   "link": "https://www.jota.info/executivo/peso-dos-precatorios-no-orcamento-cai-r-203-bilhoes-em-2027",
+   "resumo": "Despesas com sentenças judiciais recuam de R$ 119,9 bi para R$ 99,5 bi; Previdência ainda lidera pagamentos",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-18T00:00:13+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Congresso derruba vetos e confirma reajustes a servidores do Judiciário, MPU, Senado e TCU",
+   "link": "https://www.jota.info/legislativo/congresso-derruba-vetos-e-confirma-reajustes-a-servidores-do-judiciario-mpu-senado-e-tcu",
+   "resumo": "Acordo liberou reajustes até 2029, mas manteve vetos a retroativos e a benefícios que poderiam superar o teto constitucional",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-17T23:56:25+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Últimas semanas para o cumprimento do PEPC",
+   "link": "https://cfc.org.br/noticias/ultimas-semanas-para-o-cumprimento-do-pepc/",
+   "resumo": "Os profissionais obrigados ao Programa de Educação Profissional Continuada (PEPC) têm até o dia 31 de dezembro para cumprirem os 40 pontos anuais. Os cursos concluídos após essa data não serão…",
+   "fonte": "CFC",
+   "data": "2026-12-17T23:50:23+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Reforma tributária: STF forma maioria para negar adiamento da aplicação da CBS e IBS",
+   "link": "https://www.jota.info/tributos/reforma-tributaria-stf-forma-maioria-para-negar-adiamento-da-aplicacao-da-cbs-e-ibs",
+   "resumo": "Ministros validaram a liminar do ministro Dias Toffoli; com o resultado, CBS começa a valer em 1º de janeiro",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-17T23:48:41+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Congresso derruba vetos de Lula e mantém aumento a servidores do Senado, Judiciário, MP e TCU",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-derruba-vetos-de-lula-e-mantem-aumento-a-servidores-do-senado-judiciario-mp-e-tcu.ghtml",
+   "resumo": "O Congresso Nacional derrubou nesta quinta-feira (17) vetos presidenciais a reajustes salariais de servidores do Poder Judiciário da União, do Senado Federal, do Ministério Público da União (MPU) e…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T23:39:37+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Maioria no STF vota para manter cronograma da reforma tributária",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/17/maioria-no-stf-vota-para-manter-cronograma-da-reforma-tributria.ghtml",
+   "resumo": "Seis dos dez ministros do Supremo Tribunal Federal (STF) votaram para manter o cronograma da reforma tributária, que dará início a cobrança da Contribuição sobre Bens e Serviços (CBS) em janeiro de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T23:37:32+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Congresso mantém regra de concessão do Bolsa Família a trabalhadores safristas",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-mantem-regra-de-concessao-do-bolsa-familia-a-trabalhadores-safristas.ghtml",
+   "resumo": "O Congresso Nacional derrubou o veto do presidente Luiz Inácio Lula da Silva (PT) que proibia que a remuneração de trabalhadores temporários de colheita deixasse de ser considerada no critério de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T23:26:01+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Relator do Simples propõe contribuição patronal de 10% sobre serviços contratados de MEIs",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/17/relator-do-simples-propoe-contribuicao-patronal-de-10percent-sobre-servicos-contratados-de-meis.ghtml",
+   "resumo": "O relator do projeto que atualiza as regras do Simples Nacional, deputado Jorge Goetten (Republicanos-SC), apresentou, nesta quinta-feira (17), um substitutivo que eleva gradualmente o teto de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T23:16:44+00:00",
+   "categoria": "MEI",
+   "principal": false
+  },
+  {
+   "titulo": "Receita e lucro da Nike caem, enquanto recuperação avança lentamente",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/17/receita-e-lucro-da-nike-caem-enquanto-recuperao-avana-lentamente.ghtml",
+   "resumo": "A Nike registrou queda na receita e no lucro de seu segundo trimestre fiscal, enquanto a administração prevê que os esforços para ajustar suas operações levarão vários trimestres até começarem a…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T22:39:39+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "CVM acusa Ambipar e ex-diretor de impedir fiscalização na sede da companhia",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/17/cvm-acusa-ambipar-e-ex-diretor-de-impedir-fiscalizao-na-sede-da-companhia.ghtml",
+   "resumo": "A Comissão de Valores Mobiliários (CVM) formulou acusações contra a Ambipar, em recuperação judicial, e seu então diretor de relações com investidores (DRI) Renato Ferreira dos Santos por embaraço à…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T21:53:28+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Ibovespa recupera os 165 mil pontos com maior apetite por risco e alta da Petrobras",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/17/ibovespa-recupera-os-165-mil-pontos-com-maior-apetite-por-risco-e-alta-da-petrobras.ghtml",
+   "resumo": "Em um dia de liquidez reduzida, o maior apetite por risco no exterior e a alta forte dos papéis da Petrobras deram suporte para o Ibovespa voltar aos 165 mil pontos. O desempenho do mercado acionário…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17T21:21:40+00:00",
+   "categoria": "Economia",
+   "principal": false
   },
   {
    "titulo": "CFC divulgará resultado final do EQT 2/2026 no dia 22 de dezembro",
@@ -158,24 +293,6 @@
    "principal": false
   },
   {
-   "titulo": "Juros futuros têm queda forte com melhor sentimento por risco no Brasil e no exterior",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/17/juros-futuros-tem-queda-forte-com-melhor-sentimento-por-risco-no-brasil-e-no-exterior.ghtml",
-   "resumo": "Os juros futuros encerraram o pregão desta quinta-feira em forte baixa, depois de operarem mais perto dos ajustes da véspera em boa parte da sessão. A melhora ocorreu à medida que outros ativos…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T20:36:58+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Previc aprova incorporação do fundo Mais Futuro pela Fundação Copel",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/17/previc-aprova-incorporao-do-fundo-mais-futuro-pela-fundao-copel.ghtml",
-   "resumo": "A Superintendência Nacional de Previdência Complementar (Previc) aprovou a incorporação do Fundo de Previdência Mais Futuro pela Fundação Copel. Anunciada em agosto de 2025, a operação envolve seis…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T20:28:55+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "EverBlue viabiliza operação do SAP Customer Checkout com integração ao Pix",
    "link": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/17/everblue-viabiliza-operacao-do-sap-customer-checkout-com-integracao-ao-pix-1.ghtml",
    "resumo": "A EverBlue Partners, consultoria internacional especializada em projetos SAP, anuncia sua entrada no mercado brasileiro com uma solução tecnológica que viabiliza a utilização do SAP Customer Checkout…",
@@ -190,15 +307,6 @@
    "resumo": "O Conselho Curador do Fundo de Garantia do Tempo de Serviço (FGTS) aprovou mudanças nas condições de financiamento do programa Minha Casa, Minha Vida (MCMV), com redução dos juros para parte das…",
    "fonte": "Valor Econômico",
    "data": "2026-12-17T20:06:34+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "CashMe compara tipos de crédito e destaca garantia de imóvel",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/17/cashme-compara-tipos-de-credito-e-destaca-garantia-de-imovel-1.ghtml",
-   "resumo": "Escolher a linha de crédito certa pode mudar muito o custo final de um empréstimo. Para orientar quem vai buscar crédito neste fim de ano, a CashMe, fintech especializada em crédito com garantia de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T20:00:56+00:00",
    "categoria": "Trabalhista",
    "principal": false
   },
@@ -239,63 +347,9 @@
    "principal": false
   },
   {
-   "titulo": "Gestora francesa Ardian sofre ataque cibernético de grandes proporções",
-   "link": "https://valor.globo.com/inovacao/noticia/2026/12/17/gestora-francesa-ardian-sofre-ataque-cibernetico-de-grandes-proporcoes.ghtml",
-   "resumo": "A gestora de investimentos francesa Ardian informou nesta quinta-feira (17) que está respondendo a um incidente de segurança cibernética de grandes proporções. Um grupo hacker afirma ter roubado mais…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T18:47:18+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Durigan diz que governo encerraria 2026 com superávit primário não fosse subvenção ao diesel e à gasolina",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/17/durigan-diz-que-governo-encerraria-2026-com-superavit-primario-nao-fosse-subvencao-ao-diesel-e-a-gasolina.ghtml",
-   "resumo": "O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira (17) que o governo federal encerraria 2026 com superávit primário não fossem as medidas de subvenção ao diesel e à gasolina adotadas…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T18:45:34+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Alíquota de CBS e IBS pode subir 0,5 ponto percentual por causa de projeto aprovado no Senado, diz Durigan",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/17/aliquota-de-cbs-e-ibs-pode-subir-05-ponto-percentual-por-causa-de-projeto-aprovado-no-senado-diz-durigan.ghtml",
-   "resumo": "A alíquota da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) podem subir até 0,5 ponto percentual, caso seja aprovado o projeto de lei complementar que autoriza o…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T18:39:33+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Durigan propôs a Trabuco secretaria para tratar de tributação corporativa",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/17/durigan-props-a-trabuco-secretaria-para-tratar-de-tributao-corporativa.ghtml",
-   "resumo": "O ministro da Fazenda, Dario Durigan, disse que propôs a seu sucessor a criação de uma secretaria extraordinária para discutir a tributação corporativa. \"Quando você faz uma espécie de sobrevoo sobre…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T18:35:39+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Durigan afirma que ‘nada está fora da mesa’ nas discussões sobre o ajuste fiscal em 2027",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/17/durigan-afirma-que-nada-est-fora-da-mesa-nas-discusses-sobre-o-ajuste-fiscal-em-2027.ghtml",
-   "resumo": "O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira (17) que “nada está fora da mesa” nas discussões sobre o ajuste fiscal no próximo ano. Em café de encerramento do ano com jornalistas,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T18:29:32+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Mendonça prorroga suspensão de multas por descumprimento de norma sobre saúde mental",
-   "link": "https://www.jota.info/trabalho/mendonca-prorroga-suspensao-de-multas-por-descumprimento-de-norma-sobre-saude-mental",
-   "resumo": "Prazo que barra sanções por riscos psicossociais acabava em 23/12; governo precisa informar sobre conciliação",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-17T18:28:10+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "CMO aprova Orçamento 2027 com previsão de R$ 68,7 bi em emendas parlamentares",
+   "titulo": "Comissão Mista de Orçamento aprova R$ 68,7 bilhões em emendas parlamentares",
    "link": "https://valor.globo.com/politica/noticia/2026/12/17/cmo-aprova-orcamento-2027-com-previsao-de-r-687-bi-em-emendas-parlamentares.ghtml",
-   "resumo": "A Comissão Mista de Orçamento (CMO) aprovou nesta quinta-feira (17) o relatório final do Projeto de Lei Orçamentária Anual (PLOA) de 2027, que prevê R$ 68,7 bilhões para o atendimento de emendas…",
+   "resumo": "Em meio ao desafio do governo federal de estabilizar a dívida e reorganizar as contas públicas, a Comissão Mista de Orçamento (CMO) aprovou, na quinta-feira (17), o relatório final do Projeto de Lei…",
    "fonte": "Valor Econômico",
    "data": "2026-12-17T18:27:30+00:00",
    "categoria": "MEI",
@@ -320,24 +374,6 @@
    "principal": false
   },
   {
-   "titulo": "Brasileiros estão mais otimistas com a situação familiar do que com a economia em 2027",
-   "link": "https://www.jota.info/tributos-e-empresas/mercado/brasileiros-estao-mais-otimistas-com-a-situacao-familiar-do-que-com-a-economia-em-2027",
-   "resumo": "Otimismo com a economia chega a 54% entre lulistas e petistas, mas cai para 31% entre eleitores de Flávio Bolsonaro",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-17T17:52:48+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Governo pode devolver valor investido em outorgas para dar ‘ponto final’ em bets, diz Durigan",
-   "link": "https://www.jota.info/executivo/governo-pode-devolver-valor-investido-em-outorgas-para-dar-ponto-final-em-bets-diz-durigan",
-   "resumo": "Ministro diz que governo vai insistir na proibição total das apostas",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-17T17:32:57+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Desenrola 3.0: renegociação de dívidas bancárias do MEI segue para sanção do presidente da República",
    "link": "https://agenciasebrae.com.br/economia-e-politica/desenrola-3-0-renegociacao-de-dividas-bancarias-do-mei-segue-para-sancao-do-presidente-da-republica/",
    "resumo": "Falta pouco: a sanção do presidente da República, Luiz Inácio Lula da Silva, para que as regras de renegociação de dívidas do microempreendedor individual (MEI) com descontos a partir de 90% entrem…",
@@ -353,15 +389,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-17T17:28:51+00:00",
    "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "TSE aprova federação PSB-PDT, mas não discute efeito sobre cláusula de desempenho",
-   "link": "https://www.jota.info/legislativo/tse-aprova-federacao-psb-pdt-mas-nao-discute-efeito-sobre-clausula-de-desempenho",
-   "resumo": "As duas siglas perderão parlamentares na próxima legislatura; PDT não cumpriu cláusula",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-17T17:25:19+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -390,6 +417,24 @@
    "data": "2026-12-17T16:07:00-03:00",
    "categoria": "Trabalhista",
    "principal": false
+  },
+  {
+   "titulo": "Governo propõe comitê para avaliar benefícios fiscais",
+   "link": "https://www.contabeis.com.br/noticias/81901/governo-propoe-comite-para-avaliar-beneficios-fiscais/",
+   "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash Grupo de trabalho da Fazenda e do Planejamento discute modelo de governança, metas e critérios para monitorar incentivos tributários concedidos pela…",
+   "fonte": "Contábeis",
+   "data": "2026-12-17T16:00:01-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "SC atualiza PMPF de bebidas para ICMS-ST",
+   "link": "https://www.contabeis.com.br/noticias/81899/sc-atualiza-pmpf-de-bebidas-para-icms-st/",
+   "resumo": "Ato DIAT altera valores de referência para cervejas, chopes, refrigerantes e energéticos em 2027. Leia mais em https://www.contabeis.com.br/noticias/81899/sc-atualiza-pmpf-de-bebidas-para-icms-st/",
+   "fonte": "Contábeis",
+   "data": "2026-12-17T15:45:02-03:00",
+   "categoria": "Tributário",
+   "principal": true
   },
   {
    "titulo": "Senado aprova novas regras para corretoras de criptomoedas",
@@ -428,30 +473,12 @@
    "principal": true
   },
   {
-   "titulo": "Senado avança com regulamentação do Conselho de Gestão Fiscal",
-   "link": "https://www.contabeis.com.br/noticias/81892/senado-avanca-com-regulamentacao-do-conselho-de-gestao-fiscal/",
-   "resumo": "PL prevê 15 integrantes e define atribuições do Conselho de Gestão Fiscal previsto na LRF. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-17T14:30:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
    "titulo": "Você sabe quando deve comunicar uma operação ao Coaf?",
    "link": "https://cfc.org.br/noticias/voce-sabe-quando-deve-comunicar-uma-operacao-ao-coaf/",
    "resumo": "Resolução CFC nº 1.721/2024 estabelece as situações que exigem comunicação, os prazos e os procedimentos que devem ser observados pelos profissionais da contabilidade e pelas organizações contábeis.…",
    "fonte": "CFC",
    "data": "2026-12-17T13:08:23+00:00",
    "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Receita regulamenta uso de créditos de PIS/Cofins para abater CBS",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/receita-regulamenta-como-sera-o-uso-de-creditos-de-pis-cofins-para-abater-cbs",
-   "resumo": "IN cria pedido prévio para aproveitamento dos saldos credores; advogados apontam restrições para créditos judiciais e riscos de fluxo de caixa",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-17T12:58:55+00:00",
-   "categoria": "Reforma Tributária",
    "principal": false
   },
   {
@@ -462,24 +489,6 @@
    "data": "2026-12-17T10:30:16-03:00",
    "categoria": "Simples Nacional",
    "principal": true
-  },
-  {
-   "titulo": "Simples Nacional terá crédito de CBS sobre estoques em 2027",
-   "link": "https://www.contabeis.com.br/noticias/81877/simples-nacional-tera-credito-de-cbs-sobre-estoques-em-2027/",
-   "resumo": "Receita confirma que empresas do Simples que recolherem CBS pelo regime regular poderão aproveitar crédito presumido sobre estoques, conforme requisitos legais. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-17T09:00:02-03:00",
-   "categoria": "Simples Nacional",
-   "principal": true
-  },
-  {
-   "titulo": "RBC n.º 282 apresenta os desafios da transformação digital na Contabilidade",
-   "link": "https://cfc.org.br/noticias/rbc-n-o-282-apresenta-os-desafios-da-transformacao-digital-na-contabilidade/",
-   "resumo": "Automação, análise instantânea de dados e execução de multitarefas passaram a integrar, cada vez mais, os processos contábeis por meio da inteligência artificial (IA), já presente no cotidiano de…",
-   "fonte": "CFC",
-   "data": "2026-12-16T20:51:12+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
   },
   {
    "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
@@ -537,7 +546,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-17T21:52:56.230110+00:00",
+  "atualizado": "2026-12-18T01:18:05.064593+00:00",
   "meses": [
    {
     "ano": 2026,
