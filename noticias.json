@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T07:23:05.487839+00:00",
+ "atualizado": "2026-12-18T09:59:41.570626+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 4
+   "publicadas": 6
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -59,7 +59,7 @@
    "lidas": 40,
    "no_tema": 29,
    "origem": "https://agenciasebrae.com.br/tag/mei/feed/ + simples-nacional (10) + formalizacao (10) + agenciasebrae.com.br (10)",
-   "publicadas": 4
+   "publicadas": 5
   },
   "Agência Brasil": {
    "lidas": 10,
@@ -69,18 +69,18 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 33,
+   "no_tema": 27,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 21
+   "publicadas": 18
   }
  },
  "categorias": {
-  "Reforma Tributária": 5,
+  "Reforma Tributária": 6,
   "Tributário": 15,
   "Economia": 5,
-  "MEI": 6,
-  "Trabalhista": 7,
-  "Contabilidade": 7,
+  "Contabilidade": 8,
+  "Trabalhista": 6,
+  "MEI": 5,
   "Simples Nacional": 4,
   "Legalização": 4
  },
@@ -140,21 +140,129 @@
    "principal": true
   },
   {
+   "titulo": "As novas dimensões da insegurança digital",
+   "link": "https://valor.globo.com/inovacao/coluna/as-novas-dimensoes-da-inseguranca-digital.ghtml",
+   "resumo": "A invasão da plataforma de computação em nuvem que abriga sistemas logísticos e militares da Força Aérea dos Estados Unidos, revelada no final de novembro, mostrou que nem mesmo as instituições mais…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T09:00:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "É essencial preservar os limites da essencialidade no agro",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/e-essencial-preservar-os-limites-da-essencialidade-no-agro",
+   "resumo": "Recuperação judicial protege continuidade da atividade produtiva, mas não transforma estoques agrícolas em bens de capital",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-18T08:30:45+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Data centers: o Brasil precisa de mais do que incentivos fiscais",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/data-centers-o-brasil-precisa-de-mais-do-que-incentivos-fiscais",
+   "resumo": "Incertezas ambientais, regulatórias e tributárias podem comprometer competitividade do país na disputa por investimentos em infraestrutura digital",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-18T08:10:44+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Reforma tributária e contratos públicos: o desafio do reequilíbrio",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/women-in-tax-brazil/reforma-tributaria-e-contratos-publicos-o-desafio-do-reequilibrio",
+   "resumo": "LC 214/2025 fixa critérios e prazo de 90 dias para a revisão de contratos diante da reforma",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-18T08:00:48+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Quem faz a Justiça funcionar?",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/quem-faz-a-justica-funcionar-2",
+   "resumo": "Enquanto o Judiciário celebra recordes de produtividade, seu maior segmento funcional enfrenta desigualdade remuneratória, invisibilidade e fragilização de suas atribuições",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-18T08:00:08+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Disputas judiciais e administrativas de 53 companhias somam R$ 1,3 tri",
+   "link": "https://valor.globo.com/impresso/noticia/2026/12/18/disputas-judiciais-e-administrativas-de-53-companhias-somam-r-13-tri.ghtml",
+   "resumo": "Contenciosos judiciais e administrativos de 53 empresas abertas brasileiras somam R$ 1,3 trilhão, com quase dois terços relativos a tributos. Enquanto esse estoque aguarda solução, advogados e…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T08:00:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "‘Políticas não devem ser setoriais’",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/18/politicas-nao-devem-ser-setoriais.ghtml",
+   "resumo": "Pedro Cavalcanti Ferreira afirma que a reforma tributária foi conquista extraordinária Fabiano Rocha/Agência O Globo Políticas industriais devem se voltar para a economia como um todo e não para…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T08:00:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "BC traça cenário indigesto para 2027, com mais inflação e menos PIB",
+   "link": "https://valor.globo.com/opiniao/coluna/bc-traca-cenario-indigesto-para-2027-com-mais-inflacao-e-menos-pib.ghtml",
+   "resumo": "Arthur Menescal/Bloomberg No Relatório de Política Monetária divulgado ontem, o Banco Central (BC) traça um cenário indigesto para o ano que vem, com mais inflação, menos crescimento e muitas…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T08:00:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Equilíbrio das contas públicas é base para retomar crescimento",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/18/equilibrio-das-contas-publicas-e-base-para-retomar-crescimento.ghtml",
+   "resumo": "Francisco Góes (esq.), do Valor, os economistas Elena Landau, Henrique Meirelles e Pedro Cavalcanti, e Luciana Casemiro, do Globo, durante debate realizado no Rio Fabiano Rocha/Agência O Globo As…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T08:00:00+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "CNC defende equilíbrio e segurança na transição tributária",
+   "link": "https://valor.globo.com/conteudo-de-marca/cnc/noticia/2026/12/18/cnc-defende-equilibrio-e-seguranca-na-transicao-tributaria.ghtml",
+   "resumo": "O início da cobrança da Contribuição sobre Bens e Serviços (CBS), previsto para janeiro de 2027 em substituição ao Programa de Integração Social (PIS) e à Contribuição para o Financiamento da…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T08:00:00+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Incertezas sobre regulação limitam atração de recursos",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/18/incertezas-sobre-regulacao-limitam-atracao-de-recursos.ghtml",
+   "resumo": "Elena Landau vê “desmonte” de agências Fabiano Rocha/Agência O Globo Em pelo menos um dos fatores importantes para melhorar a competitividade e a produtividade da economia, a regulação, há chances de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T08:00:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "IA cria uma disputa milionária de artistas pela ‘alma’ da música",
+   "link": "https://valor.globo.com/eu-e/noticia/2026/12/18/ia-cria-uma-disputa-milionaria-de-artistas-pela-alma-da-musica.ghtml",
+   "resumo": "Curly/Getty Images Março de 2025, sede da gravadora Kuarup, São Paulo. Renato Teixeira conversa no jardim com o amigo pianista Antonio Adolfo, parceiro no álbum que estavam lançando naquela noite,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T08:00:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "‘Nada está fora da mesa’ no ajuste fiscal, afirma Durigan",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/18/nada-esta-fora-da-mesa-no-ajuste-fiscal-afirma-durigan.ghtml",
+   "resumo": "De saída do Ministério da Fazenda, o ministro Dario Durigan disse nesta quinta-feira (17) que “nada está fora da mesa” nas discussões sobre o ajuste fiscal no próximo ano. Respondia a uma pergunta…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T08:00:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
    "titulo": "Foxconn relata furto de chips de IA da Nvidia em Taiwan",
    "link": "https://valor.globo.com/mundo/noticia/2026/12/18/foxconn-relata-furto-de-chips-de-ia-da-nvidia-em-taiwan.ghtml",
    "resumo": "Chips da Nvidia, sujeitos a rigorosos controles de exportação dos Estados Unidos, foram furtados por funcionários de uma importante subsidiária da Foxconn dedicada a servidores em Taiwan. A gigante…",
    "fonte": "Valor Econômico",
    "data": "2026-12-18T04:53:42+00:00",
    "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Olympus deixará Irã por instabilidade gerada pela guerra contra EUA e Israel",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/18/olympus-deixar-ir-por-instabilidade-gerada-pela-guerra-contra-eua-e-israel.ghtml",
-   "resumo": "A fabricante japonesa de equipamentos médicos Olympus vai se retirar do Irã, uma vez que a instabilidade na região tem complicado as operações comerciais, apurou o “Nikkei Asia”. Essa parece ser a…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T03:46:54+00:00",
-   "categoria": "Economia",
    "principal": false
   },
   {
@@ -182,15 +290,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-18T03:00:00+00:00",
    "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Governo prepara nova política para atrair data centers e visa regiões com excedente de energia renovável",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/17/governo-prepara-nova-poltica-para-atrair-data-centers-e-visa-regies-com-excedente-de-energia-renovvel.ghtml",
-   "resumo": "O governo federal prepara uma nova política para incentivar a instalação de data centers no Brasil. Uma das principais frentes da iniciativa será direcionar os investimentos para regiões do país com…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T01:56:02+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -230,29 +329,11 @@
    "principal": false
   },
   {
-   "titulo": "Alcolumbre vai propor a Motta votar marco regulatório da inteligência artificial na próxima semana",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/17/motta-convoca-para-esta-sexta-feira-sessao-para-votar-marco-regulatorio-da-inteligencia-artificial.ghtml",
-   "resumo": "O presidente do Senado Federal, Davi Alcolumbre (União-AP), afirmou que vai propor um acordo ao presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), para votar o projeto de lei (PL) do…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T00:03:50+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Peso dos precatórios no Orçamento cai R$ 20,3 bilhões em 2027",
    "link": "https://www.jota.info/executivo/peso-dos-precatorios-no-orcamento-cai-r-203-bilhoes-em-2027",
    "resumo": "Despesas com sentenças judiciais recuam de R$ 119,9 bi para R$ 99,5 bi; Previdência ainda lidera pagamentos",
    "fonte": "JOTA Tributos",
    "data": "2026-12-18T00:00:13+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Congresso derruba vetos e confirma reajustes a servidores do Judiciário, MPU, Senado e TCU",
-   "link": "https://www.jota.info/legislativo/congresso-derruba-vetos-e-confirma-reajustes-a-servidores-do-judiciario-mpu-senado-e-tcu",
-   "resumo": "Acordo liberou reajustes até 2029, mas manteve vetos a retroativos e a benefícios que poderiam superar o teto constitucional",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-17T23:56:25+00:00",
    "categoria": "Contabilidade",
    "principal": false
   },
@@ -263,33 +344,6 @@
    "fonte": "CFC",
    "data": "2026-12-17T23:50:23+00:00",
    "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Reforma tributária: STF forma maioria para negar adiamento da aplicação da CBS e IBS",
-   "link": "https://www.jota.info/tributos/reforma-tributaria-stf-forma-maioria-para-negar-adiamento-da-aplicacao-da-cbs-e-ibs",
-   "resumo": "Ministros validaram a liminar do ministro Dias Toffoli; com o resultado, CBS começa a valer em 1º de janeiro",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-17T23:48:41+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Congresso derruba vetos de Lula e mantém aumento a servidores do Senado, Judiciário, MP e TCU",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-derruba-vetos-de-lula-e-mantem-aumento-a-servidores-do-senado-judiciario-mp-e-tcu.ghtml",
-   "resumo": "O Congresso Nacional derrubou nesta quinta-feira (17) vetos presidenciais a reajustes salariais de servidores do Poder Judiciário da União, do Senado Federal, do Ministério Público da União (MPU) e…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T23:39:37+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Maioria no STF vota para manter cronograma da reforma tributária",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/17/maioria-no-stf-vota-para-manter-cronograma-da-reforma-tributria.ghtml",
-   "resumo": "Seis dos dez ministros do Supremo Tribunal Federal (STF) votaram para manter o cronograma da reforma tributária, que dará início a cobrança da Contribuição sobre Bens e Serviços (CBS) em janeiro de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T23:37:32+00:00",
-   "categoria": "Reforma Tributária",
    "principal": false
   },
   {
@@ -311,24 +365,6 @@
    "principal": false
   },
   {
-   "titulo": "Receita e lucro da Nike caem, enquanto recuperação avança lentamente",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/17/receita-e-lucro-da-nike-caem-enquanto-recuperao-avana-lentamente.ghtml",
-   "resumo": "A Nike registrou queda na receita e no lucro de seu segundo trimestre fiscal, enquanto a administração prevê que os esforços para ajustar suas operações levarão vários trimestres até começarem a…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T22:39:39+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "CVM acusa Ambipar e ex-diretor de impedir fiscalização na sede da companhia",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/17/cvm-acusa-ambipar-e-ex-diretor-de-impedir-fiscalizao-na-sede-da-companhia.ghtml",
-   "resumo": "A Comissão de Valores Mobiliários (CVM) formulou acusações contra a Ambipar, em recuperação judicial, e seu então diretor de relações com investidores (DRI) Renato Ferreira dos Santos por embaraço à…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T21:53:28+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "CFC divulgará resultado final do EQT 2/2026 no dia 22 de dezembro",
    "link": "https://cfc.org.br/noticias/cfc-divulgara-resultado-final-do-eqt-2-2026-no-dia-22-de-dezembro/",
    "resumo": "O Conselho Federal de Contabilidade (CFC) informa que o resultado final da 2ª edição do Exame de Qualificação Técnica (EQT) de 2026 será publicado no dia 22 de dezembro, em adequação ao cronograma…",
@@ -338,56 +374,11 @@
    "principal": false
   },
   {
-   "titulo": "Google critica 'pressa' do Congresso em votações sobre IA e big techs",
-   "link": "https://valor.globo.com/inovacao/noticia/2026/12/17/google-critica-pressa-do-congresso-em-votacoes-sobre-ia-e-big-techs.ghtml",
-   "resumo": "O Google criticou nesta quarta-feira (16) o que chama de \"pressa\" do Congresso Nacional para votar projetos que afetam o setor de tecnologia às vésperas do recesso parlamentar. A companhia diz que as…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T20:45:47+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "EverBlue viabiliza operação do SAP Customer Checkout com integração ao Pix",
-   "link": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/17/everblue-viabiliza-operacao-do-sap-customer-checkout-com-integracao-ao-pix-1.ghtml",
-   "resumo": "A EverBlue Partners, consultoria internacional especializada em projetos SAP, anuncia sua entrada no mercado brasileiro com uma solução tecnológica que viabiliza a utilização do SAP Customer Checkout…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T20:10:19+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Cleabedais Mantovani enfatiza a governança na gestão do patrimônio imobiliário",
-   "link": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/17/cleabedais-mantovani-enfatiza-a-governanca-na-gestao-do-patrimonio-imobiliario-1.ghtml",
-   "resumo": "A administração de ativos imobiliários demanda mecanismos de acompanhamento capazes de integrar decisões financeiras, operacionais e patrimoniais. Para empresas que mantêm imóveis em suas carteiras,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T19:56:39+00:00",
-   "categoria": "Legalização",
-   "principal": false
-  },
-  {
    "titulo": "Prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular termina no domingo (20)",
    "link": "https://agenciasebrae.com.br/economia-e-politica/prazo-para-cancelar-a-opcao-pelo-simples-nacional-ou-pelo-regime-regular-termina-no-domingo-20/",
    "resumo": "Atenção, microempresas (ME) e empresas de pequeno porte (EPP)! Termina no próximo domingo (20) o prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular de recolhimento do Imposto…",
    "fonte": "Agência Sebrae",
    "data": "2026-12-17T19:50:17+00:00",
-   "categoria": "Simples Nacional",
-   "principal": false
-  },
-  {
-   "titulo": "Comissão Mista de Orçamento aprova R$ 68,7 bilhões em emendas parlamentares",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/17/cmo-aprova-orcamento-2027-com-previsao-de-r-687-bi-em-emendas-parlamentares.ghtml",
-   "resumo": "Em meio ao desafio do governo federal de estabilizar a dívida e reorganizar as contas públicas, a Comissão Mista de Orçamento (CMO) aprovou, na quinta-feira (17), o relatório final do Projeto de Lei…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T18:27:30+00:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "Durigan diz que impacto da ampliação do Simples pode chegar a R$ 100 bi a partir de 2029",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/17/durigan-diz-que-impacto-da-ampliacao-do-simples-pode-chegar-a-r-100-bi-a-partir-de-2029.ghtml",
-   "resumo": "O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira (17) que a ampliação dos limites de faturamento do Simples Nacional pode provocar uma perda de arrecadação de até R$ 100 bilhões a…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T18:26:36+00:00",
    "categoria": "Simples Nacional",
    "principal": false
   },
@@ -482,15 +473,6 @@
    "principal": false
   },
   {
-   "titulo": "Escala 5x2: feriado conta como folga? Veja as regras",
-   "link": "https://www.contabeis.com.br/noticias/81888/escala-5x2-feriado-conta-como-folga-veja-as-regras/",
-   "resumo": "Entenda quando o feriado coincide com a folga na escala 5x2, como ficam Natal e Ano Novo e em quais situações há compensação ou pagamento em dobro. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-17T15:00:02-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
    "titulo": "Você sabe quando deve comunicar uma operação ao Coaf?",
    "link": "https://cfc.org.br/noticias/voce-sabe-quando-deve-comunicar-uma-operacao-ao-coaf/",
    "resumo": "Resolução CFC nº 1.721/2024 estabelece as situações que exigem comunicação, os prazos e os procedimentos que devem ser observados pelos profissionais da contabilidade e pelas organizações contábeis.…",
@@ -505,6 +487,15 @@
    "resumo": "Entenda os efeitos do fim do regime de caixa e da inclusão de juros e multas Leia mais em https://www.contabeis.com.br/noticias/81893/simples-nacional-resolucao-esclarece-regras-de-receita/",
    "fonte": "Contábeis",
    "data": "2026-12-17T10:30:16-03:00",
+   "categoria": "Simples Nacional",
+   "principal": true
+  },
+  {
+   "titulo": "Simples Nacional terá crédito de CBS sobre estoques em 2027",
+   "link": "https://www.contabeis.com.br/noticias/81877/simples-nacional-tera-credito-de-cbs-sobre-estoques-em-2027/",
+   "resumo": "Receita confirma que empresas do Simples que recolherem CBS pelo regime regular poderão aproveitar crédito presumido sobre estoques, conforme requisitos legais. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-17T09:00:02-03:00",
    "categoria": "Simples Nacional",
    "principal": true
   },
@@ -561,10 +552,19 @@
    "data": "2026-07-20T16:54:16-03:00",
    "categoria": "Tributário",
    "principal": true
+  },
+  {
+   "titulo": "Formalização abre oportunidades para quadrilhas juninas, que impulsionam a economia criativa no Brasil",
+   "link": "https://agenciasebrae.com.br/cultura-empreendedora/formalizacao-abre-oportunidades-para-quadrilhas-juninas-que-impulsionam-a-economia-criativa-no-brasil/",
+   "resumo": "Por trás das bandeirinhas, dos figurinos coloridos e das apresentações que encantam milhões de brasileiros, existe uma engrenagem que funciona o ano inteiro. Uma pesquisa inédita da Quaest, em…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-06-23T11:03:31+00:00",
+   "categoria": "Legalização",
+   "principal": false
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-18T07:23:30.972541+00:00",
+  "atualizado": "2026-12-18T10:00:02.483296+00:00",
   "meses": [
    {
     "ano": 2026,
