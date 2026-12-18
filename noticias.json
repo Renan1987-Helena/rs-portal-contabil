@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T01:17:38.290479+00:00",
+ "atualizado": "2026-12-18T04:00:24.972340+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -69,19 +69,19 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 30,
+   "no_tema": 34,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 19
+   "publicadas": 21
   }
  },
  "categorias": {
   "Reforma Tributária": 5,
-  "Tributário": 14,
+  "Tributário": 15,
+  "Economia": 5,
+  "MEI": 6,
+  "Trabalhista": 7,
   "Contabilidade": 7,
   "Simples Nacional": 4,
-  "Trabalhista": 7,
-  "Economia": 5,
-  "MEI": 5,
   "Legalização": 4
  },
  "itens": [
@@ -138,6 +138,60 @@
    "data": "2026-12-17T16:15:02-03:00",
    "categoria": "Tributário",
    "principal": true
+  },
+  {
+   "titulo": "Olympus deixará Irã por instabilidade gerada pela guerra contra EUA e Israel",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/18/olympus-deixar-ir-por-instabilidade-gerada-pela-guerra-contra-eua-e-israel.ghtml",
+   "resumo": "A fabricante japonesa de equipamentos médicos Olympus vai se retirar do Irã, uma vez que a instabilidade na região tem complicado as operações comerciais, apurou o “Nikkei Asia”. Essa parece ser a…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T03:46:54+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "EUA preveem novas regras para rastreamento de chips nas próximas semanas, diz Lutnick",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/18/eua-preveem-novas-regras-para-rastreamento-de-chips-nas-prximas-semanas-diz-lutnick.ghtml",
+   "resumo": "Novas regras que exigem que fabricantes de chips instalem softwares de verificação de localização em chips avançados poderão ser introduzidas nas próximas semanas, afirmou o secretário de Comércio…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T03:33:04+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Congresso aprova Orçamento com recorde de R$ 68,7 bilhões em emendas parlamentares",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/18/congresso-aprova-oramento-com-recorde-de-r-687-bilhes-em-emendas-parlamentares.ghtml",
+   "resumo": "O Congresso aprovou na quinta-feira (17), em sessão conjunta, o Orçamento de 2027 com um volume recorde de emendas parlamentares e uma previsão de superávit primário de R$ 108,5 bilhões. Os textos…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T03:16:30+00:00",
+   "categoria": "MEI",
+   "principal": false
+  },
+  {
+   "titulo": "Segunda parcela do décimo terceiro é paga hoje; entenda descontos",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/18/segunda-parcela-do-decimo-terceiro-e-paga-hoje-entenda-descontos.ghtml",
+   "resumo": "Esta sexta-feira (18) é o último dia para que a segunda parcela do décimo terceiro seja paga. Para esse pagamento, os brasileiros podem esperar um valor menor que a primeira parcela devido aos…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T03:00:00+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Governo prepara nova política para atrair data centers e visa regiões com excedente de energia renovável",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/17/governo-prepara-nova-poltica-para-atrair-data-centers-e-visa-regies-com-excedente-de-energia-renovvel.ghtml",
+   "resumo": "O governo federal prepara uma nova política para incentivar a instalação de data centers no Brasil. Uma das principais frentes da iniciativa será direcionar os investimentos para regiões do país com…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T01:56:02+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Congresso aprova PLOA 2027 com R$ 68,7 bilhões para emendas parlamentares",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-aprova-ploa-2027-com-r-687-bilhes-para-emendas-parlamentares.ghtml",
+   "resumo": "O Congresso Nacional aprovou nesta quinta-feira (17) o Projeto de Lei Orçamentária Anual (PLOA) de 2027, que prevê R$ 68,7 bilhões para o atendimento de emendas parlamentares e um superávit primário…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T01:50:43+00:00",
+   "categoria": "MEI",
+   "principal": false
   },
   {
    "titulo": "Fux derruba decisão de Floriano e mantém diplomação de Dallagnol como senador",
@@ -266,15 +320,6 @@
    "principal": false
   },
   {
-   "titulo": "Ibovespa recupera os 165 mil pontos com maior apetite por risco e alta da Petrobras",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/17/ibovespa-recupera-os-165-mil-pontos-com-maior-apetite-por-risco-e-alta-da-petrobras.ghtml",
-   "resumo": "Em um dia de liquidez reduzida, o maior apetite por risco no exterior e a alta forte dos papéis da Petrobras deram suporte para o Ibovespa voltar aos 165 mil pontos. O desempenho do mercado acionário…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T21:21:40+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "CFC divulgará resultado final do EQT 2/2026 no dia 22 de dezembro",
    "link": "https://cfc.org.br/noticias/cfc-divulgara-resultado-final-do-eqt-2-2026-no-dia-22-de-dezembro/",
    "resumo": "O Conselho Federal de Contabilidade (CFC) informa que o resultado final da 2ª edição do Exame de Qualificação Técnica (EQT) de 2026 será publicado no dia 22 de dezembro, em adequação ao cronograma…",
@@ -302,15 +347,6 @@
    "principal": false
   },
   {
-   "titulo": "Conselho do FGTS aprova redução de juros e aumento dos limites em faixas do Minha Casa, Minha Vida",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/17/conselho-do-fgts-aprova-reducao-de-juros-e-aumento-dos-limites-em-faixas-do-minha-casa-minha-vida.ghtml",
-   "resumo": "O Conselho Curador do Fundo de Garantia do Tempo de Serviço (FGTS) aprovou mudanças nas condições de financiamento do programa Minha Casa, Minha Vida (MCMV), com redução dos juros para parte das…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T20:06:34+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
    "titulo": "Cleabedais Mantovani enfatiza a governança na gestão do patrimônio imobiliário",
    "link": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/17/cleabedais-mantovani-enfatiza-a-governanca-na-gestao-do-patrimonio-imobiliario-1.ghtml",
    "resumo": "A administração de ativos imobiliários demanda mecanismos de acompanhamento capazes de integrar decisões financeiras, operacionais e patrimoniais. Para empresas que mantêm imóveis em suas carteiras,…",
@@ -335,15 +371,6 @@
    "fonte": "Agência Sebrae",
    "data": "2026-12-17T19:50:17+00:00",
    "categoria": "Simples Nacional",
-   "principal": false
-  },
-  {
-   "titulo": "Líder do PT quer tributar grandes rendimentos para compensar ampliação do Simples",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/17/lider-do-pt-quer-tributar-grandes-rendimentos-para-compensar-ampliacao-do-simples.ghtml",
-   "resumo": "O líder do Partido dos Trabalhadores (PT) na Câmara dos Deputados, Pedro Uczai (SC), apresentou uma proposta de tributação voltada a grandes rendimentos para compensar a perda financeira decorrente…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T19:27:07+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -379,15 +406,6 @@
    "resumo": "Falta pouco: a sanção do presidente da República, Luiz Inácio Lula da Silva, para que as regras de renegociação de dívidas do microempreendedor individual (MEI) com descontos a partir de 90% entrem…",
    "fonte": "Agência Sebrae",
    "data": "2026-12-17T17:31:42+00:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "Fábrica de suplementos white label publica preço por pote, a partir de R$ 12,90",
-   "link": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/17/fabrica-de-suplementos-white-label-publica-preco-por-pote-a-partir-de-r-1290-1.ghtml",
-   "resumo": "Quem pesquisa quanto custa lançar um suplemento com marca própria costuma encontrar um botão de \"solicite um orçamento\". A Deprol, fábrica de suplementos alimentares para marca própria, decidiu…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17T17:28:51+00:00",
    "categoria": "MEI",
    "principal": false
   },
@@ -546,7 +564,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-18T01:18:05.064593+00:00",
+  "atualizado": "2026-12-18T04:01:16.532000+00:00",
   "meses": [
    {
     "ano": 2026,
@@ -730,60 +748,6 @@
         ]
        }
       ]
-     },
-     {
-      "data": "2026-12-07",
-      "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-07-12-2026",
-      "tributos": [
-       {
-        "grupo": "CPSS",
-        "regimes": [],
-        "itens": [
-         {
-          "codigo": "1661",
-          "descricao": "CPSS - Servidor Civil Ativo",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1700",
-          "descricao": "CPSS - Servidor Civil Inativo",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1717",
-          "descricao": "CPSS - Pensionista Civil",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1769",
-          "descricao": "CPSS - Patronal - Servidor Civil Ativo - Operação Intra-Orçamentária",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1814",
-          "descricao": "CPSS - Patronal - Servidor no Exterior - Operação Intra-Orçamentária",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1723",
-          "descricao": "CPSS - Servidor Civil Ativo - Precatório Judicial e Requisição de Pequeno Valor",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1730",
-          "descricao": "CPSS - Servidor Civil Inativo - Precatório Judicial e Requisição de Pequeno Valor",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         },
-         {
-          "codigo": "1752",
-          "descricao": "CPSS - Pensionista - Precatório Judicial e Requisição de Pequeno Valor",
-          "periodo": "3º decêndio mês anterior (30/11/2026)"
-         }
-        ]
-       }
-      ],
-      "declaracoes": [],
-      "calculados": []
      },
      {
       "data": "2026-12-10",
