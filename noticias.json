@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T15:52:20.701125+00:00",
+ "atualizado": "2026-12-18T19:03:50.135824+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -26,10 +26,10 @@
    "publicadas": 0
   },
   "Jornal Contábil": {
-   "lidas": 0,
-   "no_tema": 0,
-   "origem": "falhou (HTTPError) + falhou: https://jornalcontabil.com.br/categoria/mei/feed/ + falhou: https://jornalcontabil.com.br/tag/simples-nacional/feed/ + falhou: https://jornalcontabil.com.br/tag/abertura-de-empresa/feed/ + falhou: https://jornalcontabil.com.br/tag/cnpj/feed/ + falhou: https://jornalcontabil.com.br/tag/baixa-de-empresa/feed/",
-   "publicadas": 0
+   "lidas": 50,
+   "no_tema": 40,
+   "origem": "https://jornalcontabil.com.br/feed/ + mei (10) + simples-nacional (10) + abertura-de-empresa (10) + cnpj (10) + falhou: https://jornalcontabil.com.br/tag/baixa-de-empresa/feed/",
+   "publicadas": 12
   },
   "CFC": {
    "lidas": 10,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 6
+   "publicadas": 4
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -59,7 +59,7 @@
    "lidas": 40,
    "no_tema": 31,
    "origem": "https://agenciasebrae.com.br/tag/mei/feed/ + simples-nacional (10) + formalizacao (10) + agenciasebrae.com.br (10)",
-   "publicadas": 10
+   "publicadas": 6
   },
   "Agência Brasil": {
    "lidas": 10,
@@ -69,75 +69,147 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 21,
+   "no_tema": 19,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 15
+   "publicadas": 11
   }
  },
  "categorias": {
-  "Contabilidade": 12,
-  "Tributário": 12,
-  "Reforma Tributária": 5,
-  "Trabalhista": 9,
+  "MEI": 4,
+  "Trabalhista": 8,
+  "Reforma Tributária": 6,
+  "Tributário": 14,
+  "Contabilidade": 13,
   "Economia": 4,
-  "Legalização": 5,
   "Simples Nacional": 4,
-  "MEI": 4
+  "Legalização": 4
  },
  "itens": [
   {
-   "titulo": "Teto do Simples: ministro estima impacto de até R$ 100 bi ao ano",
-   "link": "https://www.contabeis.com.br/noticias/81927/teto-do-simples-ministro-estima-impacto-de-ate-r-100-bi-ao-ano/",
-   "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash Estimativa considera o teto de R$ 7 milhões previsto para 2029 no parecer em análise na Câmara. Limite vigente do Simples segue em R$ 4,8 milhões. Leia…",
-   "fonte": "Contábeis",
-   "data": "2026-12-18T12:00:01-03:00",
-   "categoria": "Contabilidade",
+   "titulo": "Promessa de Pix de R$ 5 mil para MEI esconde perigo. Veja o alerta",
+   "link": "https://jornalcontabil.com.br/noticia/promessa-de-pix-de-r-5-mil-para-mei-esconde-perigo-veja-o-alerta/",
+   "resumo": "Microempreendedores não devem clicar em links suspeitos nem pagar taxas para receber o dinheiro O post Promessa de Pix de R$ 5 mil para MEI esconde perigo. Veja o alerta apareceu primeiro em Jornal…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-18T19:00:16+00:00",
+   "categoria": "MEI",
    "principal": true
   },
   {
-   "titulo": "Receita atualiza regras de entrega da DeCripto para 2027",
-   "link": "https://www.contabeis.com.br/noticias/81937/receita-atualiza-regras-de-entrega-da-decripto-para-2027/",
-   "resumo": "Novo leiaute da declaração de criptoativos traz ajustes no reporte de informações internacionais e exige adequações dos prestadores de serviços. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-18T11:45:01-03:00",
-   "categoria": "Tributário",
+   "titulo": "Empresa pode reduzir o expediente entre Natal e Ano-Novo? Confira!",
+   "link": "https://jornalcontabil.com.br/noticia/empresa-pode-reduzir-o-expediente-entre-natal-e-ano-novo-confira/",
+   "resumo": "Nova jornada 5x2 exige atenção redobrada na organização das escalas O post Empresa pode reduzir o expediente entre Natal e Ano-Novo? Confira! apareceu primeiro em Jornal Contábil - Independência e…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-18T18:02:24+00:00",
+   "categoria": "Trabalhista",
    "principal": true
   },
   {
-   "titulo": "Reporto: Receita e CGIBS regulamentam transferência de bens",
-   "link": "https://www.contabeis.com.br/noticias/81933/reporto-receita-e-cgibs-regulamentam-transferencia-de-bens/",
-   "resumo": "Ato conjunto estabelece regras para transferir bens adquiridos com suspensão de IBS e CBS . Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-18T11:30:02-03:00",
+   "titulo": "Autônomo pode perder a qualidade de segurado mesmo pagando INSS?",
+   "link": "https://jornalcontabil.com.br/noticia/autonomo-pode-perder-a-qualidade-de-segurado-mesmo-pagando-inss/",
+   "resumo": "Pagamentos em atraso, valores abaixo do mínimo e interrupções nas contribuições podem comprometer a proteção previdenciária O post Autônomo pode perder a qualidade de segurado mesmo pagando INSS?…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-18T17:35:13+00:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "CBS em 2027: 6 passos para o contador preparar seus clientes",
+   "link": "https://jornalcontabil.com.br/noticia/cbs-em-2027-6-passos-para-o-contador-preparar-seus-clientes/",
+   "resumo": "Revisão de cadastros, documentos fiscais, créditos e fluxo de caixa precisa entrar na rotina antes das primeiras apurações da CBS O post CBS em 2027: 6 passos para o contador preparar seus clientes…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-18T16:30:51+00:00",
    "categoria": "Reforma Tributária",
    "principal": true
   },
   {
-   "titulo": "Câmara aprova regras para registro digital de imóveis",
-   "link": "https://www.contabeis.com.br/noticias/81932/camara-aprova-regras-para-registro-digital-de-imoveis/",
-   "resumo": "Projeto regulamenta a tokenização de direitos imobiliários e prevê registro em cartório para dar validade jurídica às operações digitais. Leia mais em…",
+   "titulo": "Bahia encerra prazo para negociar dívidas com até 95% de desconto",
+   "link": "https://www.contabeis.com.br/noticias/81944/bahia-encerra-prazo-para-negociar-dividas-com-ate-95-de-desconto/",
+   "resumo": "Contribuintes têm até 18 de dezembro para aderir à transação tributária estadual, que reduz multas e juros de débitos inscritos em dívida ativa. Leia mais em…",
    "fonte": "Contábeis",
-   "data": "2026-12-18T11:15:02-03:00",
+   "data": "2026-12-18T16:00:02-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "Entidades pedem prazo para analisar marco da IA",
+   "link": "https://www.contabeis.com.br/noticias/81951/entidades-pedem-prazo-para-analisar-marco-da-ia/",
+   "resumo": "Carta aberta questiona mudanças no PL da IA e pede 15 dias para análise antes da votação. Leia mais em https://www.contabeis.com.br/noticias/81951/entidades-pedem-prazo-para-analisar-marco-da-ia/",
+   "fonte": "Contábeis",
+   "data": "2026-12-18T15:45:01-03:00",
    "categoria": "Contabilidade",
    "principal": true
   },
   {
-   "titulo": "CFC adia resultado do Exame de Qualificação Técnica",
-   "link": "https://www.contabeis.com.br/noticias/81931/cfc-adia-resultado-do-exame-de-qualificacao-tecnica/",
-   "resumo": "Resultado final da 2ª edição do EQT 2026 será divulgado em 22 de dezembro. Leia mais em https://www.contabeis.com.br/noticias/81931/cfc-adia-resultado-do-exame-de-qualificacao-tecnica/",
-   "fonte": "Contábeis",
-   "data": "2026-12-18T11:00:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Segunda parcela do 13º salário deve ser paga nesta sexta",
-   "link": "https://www.contabeis.com.br/noticias/81928/segunda-parcela-do-13o-salario-deve-ser-paga-nesta-sexta/",
-   "resumo": "Empresas têm até 18 de dezembro para depositar a segunda parcela do décimo terceiro; pagamento inclui descontos de INSS e Imposto de Renda , quando aplicáveis. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-18T10:45:01-03:00",
+   "titulo": "CIN será obrigatória para quem recebe INSS e Bolsa Família em 2027? Entenda",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/18/cin-sera-obrigatoria-para-quem-recebe-inss-e-bolsa-familia-em-2027-entenda.ghtml",
+   "resumo": "Beneficiários de programas sociais do governo e do Instituto Nacional de Seguro Social (INSS) que não tenham biometria cadastrada precisarão da Carteira de Identidade Nacional (CIN) para continuar…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T18:51:55+00:00",
    "categoria": "Trabalhista",
-   "principal": true
+   "principal": false
+  },
+  {
+   "titulo": "Figueiredo & Associados celebra 40 anos com ações sociais",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/18/figueiredo-associados-celebra-40-anos-com-acoes-sociais-1.ghtml",
+   "resumo": "A Figueiredo & Associados, consultoria multidisciplinar especializada em assessoria técnica para prevenção e resolução de disputas, escolheu a solidariedade para celebrar seus 40 anos. Em vez de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T18:42:16+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Moraes reduz pena de Débora do batom após Lei da Dosimetria",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/18/moraes-reduz-pena-de-debora-do-batom-apos-lei-da-dosimetria.ghtml",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu nesta sexta-feira (18) a pena aplicada à Débora Rodrigues, que ficou conhecida como “Débora do batom”, por ter pichado a…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T17:47:13+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "CFC cria grupos de trabalho voltados às normas de Contabilidade e de Sustentabilidade",
+   "link": "https://cfc.org.br/noticias/cfc-cria-grupos-de-trabalho-voltados-as-normas-de-contabilidade-e-de-sustentabilidade/",
+   "resumo": "O Conselho Federal de Contabilidade (CFC) cria os grupos de trabalho voltados para o apoio às atividades desenvolvidas pelo Comitê de Pronunciamentos Contábeis (CPC) e pelo Comitê Brasileiro de…",
+   "fonte": "CFC",
+   "data": "2026-12-18T17:25:32+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Lula leva Trabuco à Expocatadores e diz: 'um metalúrgico e um banqueiro vão resolver os problemas do país'",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/18/lula-leva-trabuco-ao-natal-dos-catadores-e-diz-que-um-metalurgico-e-um-banqueiro-vao-resolver-os-problemas-do-pais.ghtml",
+   "resumo": "A uma plateia de catadores, integrantes de movimentos populares e de partidos de esquerda, o presidente Luiz Inácio Lula da Silva (PT) defendeu nesta sexta-feira (18) o ajuste fiscal e afirmou que…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T17:11:16+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "STF mantém início da reforma tributária em janeiro",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/18/stf-mantem-inicio-da-reforma-tributaria-em-janeiro.ghtml",
+   "resumo": "O Supremo Tribunal Federal (STF) decidiu manter o cronograma da reforma tributária, que dará início a cobrança da Contribuição sobre Bens e Serviços (CBS) em janeiro de 2027. O julgamento foi…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T16:49:02+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Setor de data centers do Brasil vê perdas de US$ 15 bi em investimentos com demora do Redata",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/18/setor-de-data-centers-do-brasil-v-perdas-de-us-15-bi-em-investimentos-com-demora-do-redata.ghtml",
+   "resumo": "O Brasil perdeu cerca de US$ 5 bilhões em investimentos em projetos de novos data centers nos últimos seis meses e pode ver outros US$ 10 bilhões migrarem para outros países, se a regulamentação do…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T16:48:22+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Saúde suplementar vai depender dos juros em 2027, prevê Anahp",
+   "link": "https://www.jota.info/saude/saude-suplementar-vai-depender-dos-juros-em-2027-preve-anahp",
+   "resumo": "Leitura é de que o lucro tende a vir de aplicações financeiras, considerando a economia em desaceleração",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-18T16:22:29+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
   },
   {
    "titulo": "Tarifas de energia elétrica subiram, em média, 9,3% em 2026, aponta Aneel",
@@ -167,6 +239,15 @@
    "principal": false
   },
   {
+   "titulo": "Drawback dispensa habilitação extra para IBS e CBS até 2027",
+   "link": "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/",
+   "resumo": "Ato conjunto da Receita e do Comitê Gestor do IBS permite usar ato concessório válido para suspender os tributos até junho de 2027. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-18T15:30:02-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
    "titulo": "Macke Consultoria movimenta R$ 4 bilhões em 2026",
    "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/18/macke-consultoria-movimenta-r-4-bilhoes-em-2026-1.ghtml",
    "resumo": "Em 2026, a Macke Consultoria superou o recorde do ano anterior e movimentou aproximadamente R$ 4 bilhões em captação de recursos e incentivos fiscais para inovação no Brasil. O volume representa um…",
@@ -185,6 +266,24 @@
    "principal": false
   },
   {
+   "titulo": "Transporte público terá novas regras de financiamento",
+   "link": "https://www.contabeis.com.br/noticias/81950/transporte-publico-tera-novas-regras-de-financiamento/",
+   "resumo": "Congresso derruba vetos ao marco legal e libera novas fontes de recursos para o transporte coletivo. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-18T15:15:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Certidões vencidas podem impedir empresas de fechar negócios em 2027",
+   "link": "https://jornalcontabil.com.br/noticia/certidoes-vencidas-podem-impedir-empresas-de-fechar-negocios-em-2027/",
+   "resumo": "Empresa pode perder contratos em 2027 por causa de certidão vencida? Veja o que conferir O post Certidões vencidas podem impedir empresas de fechar negócios em 2027 apareceu primeiro em Jornal…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-18T15:08:00+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
    "titulo": "Fachin ficará na presidência durante todo o recesso e não vai revezar com Moraes",
    "link": "https://www.jota.info/stf/do-supremo/fachin-ficara-na-presidencia-durante-todo-o-recesso-e-nao-vai-revezar-com-moraes",
    "resumo": "Ministro Luiz Fux é o único que vai tirar férias. Os demais vão trabalhar de forma integral ou parcial",
@@ -194,58 +293,40 @@
    "principal": false
   },
   {
-   "titulo": "Governo arrecadou R$ 7,397 bi no ano com IR sobre dividendos, diz Receita",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/18/de-janeiro-a-novembro-arrecadacao-e-de-r-7397-bi-com-dividendos-do-irrf-diz-receita.ghtml",
-   "resumo": "O governo federal arrecadou R$ 7,397 bilhões de janeiro a novembro deste ano com a retenção do Imposto de Renda na fonte (IRRF) sobre o pagamento de dividendos, informou a Receita Federal nesta…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T15:06:32+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Bradesco lança simulador da reforma tributária para apoiar gestão de PMEs",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/18/bradesco-lanca-simulador-da-reforma-tributaria-para-apoiar-gestao-de-pmes.ghtml",
-   "resumo": "O Bradesco está lançando um simulador da reforma tributária no aplicativo Bradesco Empresas, ampliando a oferta de soluções voltadas à gestão de micro, pequenas e médias empresas. Segundo o banco, a…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T15:01:32+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Medidas de ajuste aprovadas em 2026 são insuficientes para estabilizar dívida pública, diz IFI",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/18/medidas-de-ajuste-aprovadas-em-2026-sao-insuficientes-para-estabilizar-divida-publica-diz-ifi.ghtml",
-   "resumo": "As medidas de ajuste nas contas públicas aprovadas neste final de ano ajudam de forma \"limitada\" a execução do orçamento, mas não são suficientes para estabilizar a dívida pública, que segue em…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T14:57:41+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Bolsas em NY abrem perto da estabilidade após alta recente e em pregão de maior volatilidade",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/18/bolsas-em-ny-abrem-perto-da-estabilidade-apos-alta-recente-e-em-pregao-de-maior-volatilidade.ghtml",
-   "resumo": "Os principais índices de ações de Nova York abriram perto da estabilidade nesta sexta-feira, após uma forte valorização vista nos últimos dois dias. Os participantes do mercado repercutem os…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T14:55:10+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Arrecadação federal total soma R$ 253,92 bi em novembro, recorde para o mês na série histórica",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/18/arrecadacao-federal-total-soma-r-25392-bilhoes-em-novembro.ghtml",
-   "resumo": "A arrecadação federal de impostos alcançou R$ 253,92 bilhões em novembro de 2026 e registrou alta real de 6,84% na comparação com o mesmo período do ano anterior. Os dados foram divulgados nesta…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T14:25:58+00:00",
+   "titulo": "STF amplia prazo sem multas por riscos psicossociais na NR-1",
+   "link": "https://www.contabeis.com.br/noticias/81943/stf-amplia-prazo-sem-multas-por-riscos-psicossociais-na-nr-1/",
+   "resumo": "André Mendonça prorrogou por 90 dias a suspensão de sanções relacionadas às regras de saúde mental no trabalho; empresas continuam obrigadas a cumprir medidas preventivas. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-18T15:00:03-03:00",
    "categoria": "Tributário",
-   "principal": false
+   "principal": true
   },
   {
-   "titulo": "Congresso aprova Orçamento de 2027 com superávit efetivo de R$ 43,8 bilhões",
-   "link": "https://www.jota.info/executivo/congresso-aprova-orcamento-de-2027-com-superavit-efetivo-de-r-438-bilhoes",
-   "resumo": "Superávit primário de R$ 108,5 bilhões é calculado após R$ 64,7 bi de deduções legais",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-18T14:15:44+00:00",
+   "titulo": "Bets têm até 15 de fevereiro para obrigações finais",
+   "link": "https://www.contabeis.com.br/noticias/81936/bets-tem-ate-15-de-fevereiro-para-obrigacoes-finais/",
+   "resumo": "Foto: Niek Doup / Unsplash · Licença Unsplash Portaria estabelece prazo para operadoras cumprirem obrigações regulatórias, contábeis e fiscais. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-18T14:45:02-03:00",
    "categoria": "Contabilidade",
-   "principal": false
+   "principal": true
+  },
+  {
+   "titulo": "Empresas podem destinar parte do IR a projetos sociais",
+   "link": "https://www.contabeis.com.br/noticias/81941/empresas-podem-destinar-parte-do-ir-a-projetos-sociais/",
+   "resumo": "Empresas do Lucro Real podem direcionar parte do Imposto de Renda devido a fundos e projetos incentivados, respeitando os limites legais. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-18T14:30:01-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "STF mantém cronograma da CBS e do IBS para 2027",
+   "link": "https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027/",
+   "resumo": "STF rejeita pedido de adiamento e mantém a cobrança integral da CBS e a etapa do IBS previstas para 1º de janeiro de 2027. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-18T14:15:02-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
   },
   {
    "titulo": "Japão acelera maior expansão militar desde pós-guerra para fazer frente à China",
@@ -257,6 +338,15 @@
    "principal": false
   },
   {
+   "titulo": "Senado aprova novas vantagens fiscais. Veja quem será beneficiado",
+   "link": "https://jornalcontabil.com.br/noticia/senado-aprova-novas-vantagens-fiscais-veja-quem-sera-beneficiado/",
+   "resumo": "Projetos ampliam incentivos para reciclagem, permitem adiar tributos sobre produtos rurais e preservam créditos fiscais O post Senado aprova novas vantagens fiscais. Veja quem será beneficiado…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-18T14:05:48+00:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
    "titulo": "Banco Mundial recomenda simplificar fiscalização dos fundos de pensão no Brasil",
    "link": "https://valor.globo.com/financas/noticia/2026/12/18/banco-mundial-recomenda-simplificar-fiscalizao-dos-fundos-de-penso-no-brasil.ghtml",
    "resumo": "O Banco Mundial publicou relatório em que recomenda uma revisão do modelo de fiscalização dos fundos de pensão brasileiros, hoje submetidos, no caso das entidades com patrocínio público, à supervisão…",
@@ -266,22 +356,13 @@
    "principal": false
   },
   {
-   "titulo": "Governo alega bomba fiscal e consegue barrar reajuste do Simples",
-   "link": "https://www.jota.info/legislativo/governo-alega-bomba-fiscal-e-consegue-barrar-reajuste-do-simples",
-   "resumo": "Impacto estimado do projeto ia de R$ 20 bilhões a R$ 100 bilhões por ano; relator não foi reeleito e Casa terá de indicar novo nome",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-18T14:01:07+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Tecnologia impulsiona gestão do crédito consignado no setor público",
-   "link": "https://valor.globo.com/conteudo-de-marca/econsig-da-serasa-experian/noticia/2026/12/18/tecnologia-impulsiona-gestao-do-credito-consignado-no-setor-publico.ghtml",
-   "resumo": "Os juros elevados e a pressão sobre o orçamento das famílias brasileiras abrem espaço para transformar o crédito consignado em alternativa de financiamento. Segundo dados do Banco Central (BC), o…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T13:39:51+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
+   "titulo": "Simples Nacional: governo tenta adiar votação do teto",
+   "link": "https://www.contabeis.com.br/noticias/81934/simples-nacional-governo-tenta-adiar-votacao-do-teto/",
+   "resumo": "Projeto prevê elevar o limite de faturamento do Simples de R$ 4,8 milhões para R$ 7 milhões. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-18T14:00:02-03:00",
+   "categoria": "Simples Nacional",
+   "principal": true
   },
   {
    "titulo": "Sebrae faz 15 painéis e entrega Prêmio de Economia em encontro da Anpec",
@@ -293,40 +374,13 @@
    "principal": false
   },
   {
-   "titulo": "Economia do Irã está sob cerco, mas resiste ao colapso",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/18/economia-do-ir-est-sob-cerco-mas-resiste-ao-colapso.ghtml",
-   "resumo": "A economia do Irã sobreviveu a algumas das sanções mais severas de sua história, a quase dez meses de guerra e a um bloqueio naval dos Estados Unidos que praticamente interrompeu as exportações de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T13:19:09+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Marco Legal da IA ganha urgência com 16 usos de alto risco",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/18/marco-legal-da-ia-ganha-urgencia-com-16-usos-de-alto-risco-1.ghtml",
-   "resumo": "Por 298 votos a 154, a Câmara dos Deputados aprovou a urgência do marco legal da inteligência artificial em 16 de dezembro de 2026. No mesmo dia, procuradores-gerais de quatro estados dos EUA pediram…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T13:13:24+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Setor de saneamento teme bitributação e aumento de preços com a reforma tributária em 2027",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/setor-de-saneamento-teme-bitributacao-e-aumento-de-precos-com-a-reforma-tributaria-em-2027",
-   "resumo": "Associação envia ofícios ao governo e pede medidas emergenciais sobre cashback e cobrança da CBS em janeiro",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-18T13:07:29+00:00",
+   "titulo": "Dirbi ganha 38 novos itens e amplia lista de benefícios fiscais em 2027",
+   "link": "https://jornalcontabil.com.br/noticia/dirbi-ganha-38-novos-itens-e-amplia-lista-de-beneficios-fiscais-em-2027/",
+   "resumo": "Atualização da Receita Federal eleva de 173 para 211 o número de itens da declaração, inclui a CBS e exige atenção O post Dirbi ganha 38 novos itens e amplia lista de benefícios fiscais em 2027…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-18T12:53:24+00:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Maioria de jovens mulheres vive em união conjugal, diz IBGE",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/18/maioria-de-jovens-mulheres-vive-em-uniao-conjugal-diz-ibge.ghtml",
-   "resumo": "Mais da metade das jovens mulheres no país, de 15 anos a 49 anos, vive em união conjugal. O dado consta da Pesquisa Nacional de Demografia e Saúde (PNDS) 2023, veiculada nesta sexta-feira (18) pelo…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T13:00:01+00:00",
-   "categoria": "Legalização",
-   "principal": false
+   "principal": true
   },
   {
    "titulo": "Reforma Tributária: sistema já permite cadastro de ‘CNPJ técnico’ para pessoas físicas",
@@ -365,13 +419,22 @@
    "principal": false
   },
   {
-   "titulo": "Rotinas de DP com PJ: Managefy mapeia o que ainda é manual",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/18/rotinas-de-dp-com-pj-managefy-mapeia-o-que-ainda-e-manual-1.ghtml",
-   "resumo": "Quem contrata prestadores pessoa jurídica (PJ) mantém uma rotina de departamento pessoal (DP), e a Managefy executa essa rotina como plataforma de gestão de PJ. Na Folha PJ da Managefy, a rotina…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T12:01:07+00:00",
-   "categoria": "Legalização",
-   "principal": false
+   "titulo": "Receita Federal lança versão 2.0 do leiaute da DeCripto",
+   "link": "https://jornalcontabil.com.br/noticia/receita-federal-lanca-versao-2-0-do-leiaute-da-decripto/",
+   "resumo": "Mudanças valem para o período de apuração de dezembro de 2026, com entrega em janeiro de 2027 O post Receita Federal lança versão 2.0 do leiaute da DeCripto apareceu primeiro em Jornal Contábil -…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-18T12:16:25+00:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "Teto do Simples: ministro estima impacto de até R$ 100 bi ao ano",
+   "link": "https://www.contabeis.com.br/noticias/81927/teto-do-simples-ministro-estima-impacto-de-ate-r-100-bi-ao-ano/",
+   "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash Estimativa considera o teto de R$ 7 milhões previsto para 2029 no parecer em análise na Câmara. Limite vigente do Simples segue em R$ 4,8 milhões. Leia…",
+   "fonte": "Contábeis",
+   "data": "2026-12-18T12:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
@@ -383,12 +446,12 @@
    "principal": false
   },
   {
-   "titulo": "Escala 5x2: como calcular VR, VA e VT na primeira recarga",
-   "link": "https://www.contabeis.com.br/noticias/81926/escala-5x2-como-calcular-vr-va-e-vt-na-primeira-recarga/",
-   "resumo": "Veja como o DP deve conferir dias de trabalho, deslocamentos e cláusulas coletivas antes de calcular os vales na transição para a escala 5x2. Leia mais em…",
+   "titulo": "Receita atualiza regras de entrega da DeCripto para 2027",
+   "link": "https://www.contabeis.com.br/noticias/81937/receita-atualiza-regras-de-entrega-da-decripto-para-2027/",
+   "resumo": "Novo leiaute da declaração de criptoativos traz ajustes no reporte de informações internacionais e exige adequações dos prestadores de serviços. Leia mais em…",
    "fonte": "Contábeis",
-   "data": "2026-12-18T10:30:01-03:00",
-   "categoria": "Trabalhista",
+   "data": "2026-12-18T11:45:01-03:00",
+   "categoria": "Tributário",
    "principal": true
   },
   {
@@ -407,33 +470,6 @@
    "fonte": "Contábeis",
    "data": "2026-12-18T10:15:03-03:00",
    "categoria": "Legalização",
-   "principal": true
-  },
-  {
-   "titulo": "CFC anuncia suspensão temporária de sistemas online",
-   "link": "https://www.contabeis.com.br/noticias/81925/cfc-anuncia-suspensao-temporaria-de-sistemas-online/",
-   "resumo": "Foto: Scott Graham / Unsplash · Licença Unsplash CFC anuncia pausa preventiva nos sistemas web após atualizações de segurança da Microsoft. Comunicado não informa prazo de retorno. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-18T10:00:03-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Dirbi passa a incluir 38 novos benefícios fiscais",
-   "link": "https://www.contabeis.com.br/noticias/81929/dirbi-passa-a-incluir-38-novos-beneficios-fiscais/",
-   "resumo": "Receita Federal atualiza lista da Dirbi e estabelece novas informações obrigatórias a partir de 2027. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-18T09:30:02-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "DANFSe: versão 1.03.01 corrige ajustes do ISSQN",
-   "link": "https://www.contabeis.com.br/noticias/81922/danfse-versao-1-03-01-corrige-ajustes-do-issqn/",
-   "resumo": "Foto: SumUp / Unsplash · Licença Unsplash Revisão da NT 008 corrige a fórmula de deduções e reduções do ISSQN no DANFSe. Confira o ajuste e o que verificar nos sistemas emissores Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-18T09:15:02-03:00",
-   "categoria": "Contabilidade",
    "principal": true
   },
   {
@@ -473,6 +509,15 @@
    "principal": false
   },
   {
+   "titulo": "Nanoempreendedor pode trabalhar sem CNPJ e nota fiscal. Veja as regras",
+   "link": "https://jornalcontabil.com.br/noticia/nanoempreendedor-pode-trabalhar-sem-cnpj-e-nota-fiscal-veja-as-regras/",
+   "resumo": "Decreto dispensa pequenos trabalhadores por conta própria de algumas obrigações fiscais O post Nanoempreendedor pode trabalhar sem CNPJ e nota fiscal. Veja as regras apareceu primeiro em Jornal…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-17T18:30:46+00:00",
+   "categoria": "Legalização",
+   "principal": true
+  },
+  {
    "titulo": "Desenrola 3.0: renegociação de dívidas bancárias do MEI segue para sanção do presidente da República",
    "link": "https://agenciasebrae.com.br/economia-e-politica/desenrola-3-0-renegociacao-de-dividas-bancarias-do-mei-segue-para-sancao-do-presidente-da-republica/",
    "resumo": "Falta pouco: a sanção do presidente da República, Luiz Inácio Lula da Silva, para que as regras de renegociação de dívidas do microempreendedor individual (MEI) com descontos a partir de 90% entrem…",
@@ -482,22 +527,31 @@
    "principal": false
   },
   {
-   "titulo": "Contratação de MEI pode gerar nova contribuição previdenciária",
-   "link": "https://www.contabeis.com.br/noticias/81898/contratacao-de-mei-pode-gerar-nova-contribuicao-previdenciaria/",
-   "resumo": "Relatório do PLP 108/2021 prevê ampliar a cobrança da contribuição patronal sobre serviços prestados por microempreendedores individuais. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-17T15:15:02-03:00",
+   "titulo": "MEI precisa conferir faturamento agora para evitar problemas em 2027",
+   "link": "https://jornalcontabil.com.br/noticia/mei-precisa-conferir-faturamento-agora-para-evitar-problemas-em-2027/",
+   "resumo": "Novo teto de R$ 110 mil começa a valer em janeiro de 2027 O post MEI precisa conferir faturamento agora para evitar problemas em 2027 apareceu primeiro em Jornal Contábil - Independência e…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-17T16:21:07+00:00",
    "categoria": "MEI",
    "principal": true
   },
   {
-   "titulo": "Destinação do Imposto de Renda pode transformar vidas sem custos adicionais para empresas",
-   "link": "https://cfc.org.br/noticias/destinacao-do-imposto-de-renda-pode-transformar-vidas-sem-custos-adicionais-para-empresas/",
-   "resumo": "Parte do imposto que já seria pago aos cofres públicos pode se transformar em oportunidades, proteção e melhores condições de vida para crianças, adolescentes e pessoas idosas. Até o último dia do…",
-   "fonte": "CFC",
-   "data": "2026-12-17T15:10:32+00:00",
-   "categoria": "Tributário",
-   "principal": false
+   "titulo": "PGDAS-D muda em 2027: Receita libera documentação para adaptação",
+   "link": "https://jornalcontabil.com.br/noticia/pgdas-d-muda-em-2027-receita-libera-documentacao-para-adaptacao/",
+   "resumo": "Contadores e desenvolvedores já podem consultar as especificações técnicas e preparar as adaptações para a Reforma O post PGDAS-D muda em 2027: Receita libera documentação para adaptação apareceu…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-16T17:51:36+00:00",
+   "categoria": "Simples Nacional",
+   "principal": true
+  },
+  {
+   "titulo": "MEI terá novos serviços no aplicativo da Receita. Veja o que muda em 2027",
+   "link": "https://jornalcontabil.com.br/noticia/mei-tera-novos-servicos-no-aplicativo-da-receita-veja-o-que-muda-em-2027/",
+   "resumo": "Receita vai concentrar funcionalidades em uma única plataforma, mudar a forma de receber restituições e integrar sistemas usados para emitir o DAS O post MEI terá novos serviços no aplicativo da…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-16T14:22:49+00:00",
+   "categoria": "MEI",
+   "principal": true
   },
   {
    "titulo": "Reforma Tributária: entenda a atualização das regras para o Simples Nacional",
@@ -509,15 +563,6 @@
    "principal": false
   },
   {
-   "titulo": "MEI pode se cadastrar pelo WhatsApp para oferecer serviços para o governo",
-   "link": "https://agenciasebrae.com.br/cultura-empreendedora/mei-pode-se-cadastrar-pelo-whatsapp-para-oferecer-servicos-para-o-governo/",
-   "resumo": "Uma novidade vai facilitar a vida dos microempreendedores individuais (MEI) que pretendem fornecer para os órgãos públicos federais, estaduais e municipais. Já está disponível o cadastro destes…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-15T12:33:42+00:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
    "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-viabiliza-destinacao-de-mais-de-7-mil-itens-para-acoes-sociais-da-ufpe-em-parceria-com-a-seap",
    "resumo": "A Receita Federal e a Secretaria de Administração Penitenciária e Ressocialização de Pernambuco (Seap/PE) realizaram ontem (9) a destinação de mais de 7 mil itens à Universidade Federal de Pernambuco…",
@@ -525,33 +570,6 @@
    "data": "2026-12-10T16:10:40-03:00",
    "categoria": "Tributário",
    "principal": true
-  },
-  {
-   "titulo": "Brasil está a um passo de bater o recorde de abertura de pequenos negócios",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/brasil-esta-a-um-passo-de-bater-o-recorde-de-abertura-de-pequenos-negocios/",
-   "resumo": "O Brasil está perto de bater um novo recorde anual de abertura de pequenos negócios. Segundo levantamento do Sebrae realizado com base no Cadastro Nacional da Pessoa Jurídica (CNPJ) da Receita…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-09T11:59:26+00:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "Reforma Tributária: 376 mil pedidos de pequenos negócios pelo Simples Nacional foram aceitos",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-376-mil-pedidos-de-pequenos-negocios-pelo-simples-nacional-foram-aceitos/",
-   "resumo": "Seis em cada 10 solicitações de opção pelo Simples Nacional realizadas por microempresas (ME) e empresas de pequeno porte (EPP) foram aceitas pela Receita Federal. No total, 376 mil pedidos de adesão…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-04T13:00:16+00:00",
-   "categoria": "Simples Nacional",
-   "principal": false
-  },
-  {
-   "titulo": "Reforma Tributária e Simples Nacional: saiba quais as novidades o empreendedor terá ao gerar a guia de novembro",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-e-simples-nacional-saiba-quais-as-novidades-o-empreendedor-tera-ao-gerar-a-guia-de-novembro/",
-   "resumo": "As microempresas (ME) e as empresas de pequeno porte (EPP) que estão no Simples Nacional e que forem apurar os tributos a partir do início de dezembro, em relação à competência de novembro deste ano,…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-11-18T12:20:17+00:00",
-   "categoria": "Simples Nacional",
-   "principal": false
   },
   {
    "titulo": "Notícias da Receita Federal",
@@ -582,7 +600,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-18T15:52:44.524826+00:00",
+  "atualizado": "2026-12-18T19:04:16.208712+00:00",
   "meses": [
    {
     "ano": 2026,
