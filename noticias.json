@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T21:50:20.860878+00:00",
+ "atualizado": "2026-12-19T01:17:15.392768+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -63,13 +63,13 @@
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 9,
+   "no_tema": 8,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 4
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 19,
+   "no_tema": 22,
    "origem": "https://pox.globo.com/rss/valor/",
    "publicadas": 17
   }
@@ -77,9 +77,9 @@
  "categorias": {
   "Contabilidade": 14,
   "MEI": 4,
-  "Trabalhista": 9,
+  "Trabalhista": 8,
   "Reforma Tributária": 7,
-  "Economia": 4,
+  "Economia": 5,
   "Tributário": 14,
   "Simples Nacional": 4,
   "Legalização": 4
@@ -140,9 +140,54 @@
    "principal": true
   },
   {
+   "titulo": "Salário mínimo será de R$ 1.743 em 2027, com aumento de R$ 122",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/18/salrio-mnimo-ser-de-r-1743-em-2027-com-aumento-de-r-122.ghtml",
+   "resumo": "O salário mínimo do Brasil a partir de 1º de janeiro de 2027 será de R$ 1.743, cifra que representa um aumento de R$ 122 (ou de 7,5%, em termos nominais) na comparação com o valor de 2026. O novo…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-19T00:05:48+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "STF aprova, por unanimidade, proposta para conter pautas-bomba",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/18/stf-aprova-por-unanimidade-proposta-para-conter-pautas-bomba.ghtml",
+   "resumo": "O Supremo Tribunal Federal (STF) aprovou nesta sexta-feira (18), por unanimidade, a proposta de súmula vinculante apresentada pelo ministro Gilmar Mendes para conter as chamadas “pautas-bomba”,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T23:54:31+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Ao escolher não revezar com Moraes, Fachin busca proteger STF dele mesmo",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/coluna-flavia-maia/ao-escolher-nao-revezar-com-moraes-fachin-busca-proteger-stf-dele-mesmo",
+   "resumo": "Presidente da Corte evita que colega citado no caso Master assuma comando das investigações",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-18T22:33:30+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Luigi Mangione é condenado a 35 anos e cinco meses de prisão por matar CEO de plano de saúde",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/18/luigi-mangione-condenado-a-35-anos-e-cinco-meses-de-priso-por-matar-ceo-de-plano-de-sade.ghtml",
+   "resumo": "Luigi Mangione foi condenado nesta sexta-feira (18) a mais de 35 anos de prisão por perseguir e matar a tiros um executivo de uma operadora de planos de saúde em uma calçada de Manhattan, em Nova…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-18T22:27:42+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Projeto busca ampliar acesso a remédios orais para doenças raras e autoimunes",
+   "link": "https://www.jota.info/coberturas-especiais/projeto-busca-ampliar-acesso-a-remedios-orais-para-doencas-raras-e-autoimunes",
+   "resumo": "PL 4973/2025 permite à ANS avaliar a cobertura de medicamentos domiciliares para doenças como artrite reumatoide e psoríase",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-18T22:24:15+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
    "titulo": "Bolsas em NY sobem pelo 3º dia consecutivo com recuperação de ‘techs’",
    "link": "https://valor.globo.com/financas/noticia/2026/12/18/bolsas-em-ny-sobem-pelo-3o-dia-consecutivo-com-recuperacao-de-techs.ghtml",
-   "resumo": "Após certa volatilidade na abertura, os principais índices de ações de Nova York apresentaram firme alta nesta sexta-feira, estendendo a recuperação vista nos últimos dois dias, com impulso do setor…",
+   "resumo": "Estendendo a recuperação vista nos últimos dias, os principais índices de ações de Nova York terminaram em alta pelo terceiro dia consecutivo nesta sexta-feira, com impulso do setor de tecnologia. Os…",
    "fonte": "Valor Econômico",
    "data": "2026-12-18T21:20:51+00:00",
    "categoria": "Economia",
@@ -239,6 +284,15 @@
    "principal": false
   },
   {
+   "titulo": "BC limita repasses de dinheiro à noite e nos fins de semana",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
+   "resumo": "A partir de março, a movimentação de dinheiro durante o período noturno, nos fins de semana e nos feriados terá restrições para prevenir fraudes em transações de pagamento no Brasil. O Banco Central…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-18T19:46:00-03:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
    "titulo": "BC da Colômbia eleva taxa de juros de referência em 0,25 ponto percentual, para 12,50%",
    "link": "https://valor.globo.com/financas/noticia/2026/12/18/bc-da-colmbia-eleva-taxa-de-juros-de-referncia-em-025-ponto-percentual-para-1250-pontos-percentuais.ghtml",
    "resumo": "O Banco de la República (Banrep), o banco central da Colômbia, anunciou um aumento de 0,25 ponto percentual na sua taxa de juros de referência, que subiu para 12,50%. A decisão surpreendeu os…",
@@ -248,21 +302,21 @@
    "principal": false
   },
   {
-   "titulo": "Quem é Audo Faleiro, escolhido por Lula para comandar Itamaraty no quarto mandato",
-   "link": "https://www.jota.info/legislativo/quem-e-audo-faleiro-escolhido-por-lula-para-comandar-itamaraty-no-quarto-mandato",
-   "resumo": "Assessor de Lula e nome ligado a Celso Amorim deve dar continuidade à política externa de Lula",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-18T19:32:04+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Agilize integra serviços ao ChatGPT, Claude e Gemini",
    "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/18/agilize-integra-servicos-ao-chatgpt-claude-e-gemini-1.ghtml",
    "resumo": "Consultar e emitir notas fiscais por meio de conversas com assistentes de inteligência artificial, sem precisar acessar diretamente uma plataforma de contabilidade, é a proposta de uma integração…",
    "fonte": "Valor Econômico",
    "data": "2026-12-18T19:27:20+00:00",
    "categoria": "Simples Nacional",
+   "principal": false
+  },
+  {
+   "titulo": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565",
+   "resumo": "O mercado financeiro brasileiro encerrou a sexta-feira (18) com movimentos moderados. O dólar caiu cerca de 0,3%, para perto de R$ 5,66, apesar da valorização da moeda estadunidense no exterior. Na…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-18T19:20:00-03:00",
+   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -284,15 +338,6 @@
    "principal": false
   },
   {
-   "titulo": "Moraes reduz pena de Débora do batom após Lei da Dosimetria",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/18/moraes-reduz-pena-de-debora-do-batom-apos-lei-da-dosimetria.ghtml",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu nesta sexta-feira (18) a pena aplicada à Débora Rodrigues, que ficou conhecida como “Débora do batom”, por ter pichado a…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T17:47:13+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
    "titulo": "CFC cria grupos de trabalho voltados às normas de Contabilidade e de Sustentabilidade",
    "link": "https://cfc.org.br/noticias/cfc-cria-grupos-de-trabalho-voltados-as-normas-de-contabilidade-e-de-sustentabilidade/",
    "resumo": "O Conselho Federal de Contabilidade (CFC) cria os grupos de trabalho voltados para o apoio às atividades desenvolvidas pelo Comitê de Pronunciamentos Contábeis (CPC) e pelo Comitê Brasileiro de…",
@@ -302,39 +347,12 @@
    "principal": false
   },
   {
-   "titulo": "Lula leva Trabuco à Expocatadores e diz: 'um metalúrgico e um banqueiro vão resolver os problemas do país'",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/18/lula-leva-trabuco-ao-natal-dos-catadores-e-diz-que-um-metalurgico-e-um-banqueiro-vao-resolver-os-problemas-do-pais.ghtml",
-   "resumo": "A uma plateia de catadores, integrantes de movimentos populares e de partidos de esquerda, o presidente Luiz Inácio Lula da Silva (PT) defendeu nesta sexta-feira (18) o ajuste fiscal e afirmou que…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T17:11:16+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "STF mantém início da reforma tributária em janeiro",
    "link": "https://valor.globo.com/legislacao/noticia/2026/12/18/stf-mantem-inicio-da-reforma-tributaria-em-janeiro.ghtml",
    "resumo": "O Supremo Tribunal Federal (STF) decidiu manter o cronograma da reforma tributária, que dará início a cobrança da Contribuição sobre Bens e Serviços (CBS) em janeiro de 2027. O julgamento foi…",
    "fonte": "Valor Econômico",
    "data": "2026-12-18T16:49:02+00:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Setor de data centers do Brasil vê perdas de US$ 15 bi em investimentos com demora do Redata",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/18/setor-de-data-centers-do-brasil-v-perdas-de-us-15-bi-em-investimentos-com-demora-do-redata.ghtml",
-   "resumo": "O Brasil perdeu cerca de US$ 5 bilhões em investimentos em projetos de novos data centers nos últimos seis meses e pode ver outros US$ 10 bilhões migrarem para outros países, se a regulamentação do…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T16:48:22+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Saúde suplementar vai depender dos juros em 2027, prevê Anahp",
-   "link": "https://www.jota.info/saude/saude-suplementar-vai-depender-dos-juros-em-2027-preve-anahp",
-   "resumo": "Leitura é de que o lucro tende a vir de aplicações financeiras, considerando a economia em desaceleração",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-18T16:22:29+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -509,15 +527,6 @@
    "principal": false
   },
   {
-   "titulo": "Contas externas têm déficit de US$ 4,4 bilhões em novembro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro",
-   "resumo": "As contas externas brasileiras registraram déficit de US$ 4,4 bilhões em novembro de 2026, acima dos US$ 3,4 bilhões observados no mesmo mês do ano passado. Os dados foram divulgados nesta…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-18T10:27:00-03:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
    "titulo": "Receita lança consulta de obrigatoriedade ao novo CNPJ Técnico",
    "link": "https://www.contabeis.com.br/noticias/81930/receita-lanca-consulta-de-obrigatoriedade-ao-novo-cnpj-tecnico/",
    "resumo": "Veja quem precisa solicitar o CNPJ técnico em 2027, quais são os critérios para pessoas físicas e como fazer a inscrição na Receita Federal. Leia mais em…",
@@ -525,15 +534,6 @@
    "data": "2026-12-18T10:15:03-03:00",
    "categoria": "Legalização",
    "principal": true
-  },
-  {
-   "titulo": "Empresas têm até esta sexta para pagar segunda parcela do 13º",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/empresas-tem-ate-esta-sexta-para-pagar-segunda-parcela-do-13o",
-   "resumo": "Empresas e órgãos públicos têm até esta sexta-feira (18) para pagar a segunda parcela do décimo terceiro salário de 2026 a 99,7 milhões de trabalhadores com direito ao benefício. A gratificação…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-18T07:02:00-03:00",
-   "categoria": "Trabalhista",
-   "principal": false
   },
   {
    "titulo": "Últimas semanas para o cumprimento do PEPC",
@@ -627,7 +627,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-18T21:50:42.217448+00:00",
+  "atualizado": "2026-12-19T01:17:39.365819+00:00",
   "meses": [
    {
     "ano": 2026,
