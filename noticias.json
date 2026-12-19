@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T15:47:16.295558+00:00",
+ "atualizado": "2026-12-19T18:55:44.459148+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 4
+   "publicadas": 5
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -78,7 +78,7 @@
   "Contabilidade": 11,
   "Tributário": 12,
   "Trabalhista": 8,
-  "Reforma Tributária": 7,
+  "Reforma Tributária": 8,
   "MEI": 4,
   "Economia": 5,
   "Simples Nacional": 4,
@@ -138,6 +138,24 @@
    "data": "2026-12-18T19:00:16+00:00",
    "categoria": "MEI",
    "principal": true
+  },
+  {
+   "titulo": "Receita e Comitê ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/receita-e-comite-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+   "resumo": "Tributaristas avaliam que medida dá fôlego ao caixa das empresas, mas apontam dúvidas sobre o uso de créditos",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-19T18:14:16+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Congresso da Colômbia aprova lei fiscal insuficiente para equilibrar contas públicas",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/19/congresso-da-colmbia-aprova-lei-fiscal-insuficiente-para-equilibrar-contas-pblicas.ghtml",
+   "resumo": "O Congresso da Colômbia aprovou, à meia-noite de sexta-feira (18), um projeto de lei de ajuste fiscal que prevê o aumento da arrecadação tributária e concede poderes extraordinários ao presidente…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-19T17:41:45+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
   },
   {
    "titulo": "Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027",
@@ -272,15 +290,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-18T21:20:51+00:00",
    "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Setor imobiliário cresce em 2026, mas prevê recuo em 2027",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/18/setor-imobiliario-cresce-em-2026-mas-preve-recuo-em-2027-1.ghtml",
-   "resumo": "O mercado imobiliário brasileiro encerra 2026 com crescimento nas vendas e nos lançamentos, mas o desempenho varia entre os segmentos. Enquanto o Minha Casa, Minha Vida (MCMV) sustenta a expansão do…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T21:11:03+00:00",
-   "categoria": "Reforma Tributária",
    "principal": false
   },
   {
@@ -582,7 +591,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-19T15:47:43.044559+00:00",
+  "atualizado": "2026-12-19T18:56:08.081675+00:00",
   "meses": [
    {
     "ano": 2026,
