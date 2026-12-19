@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T09:51:14.110221+00:00",
+ "atualizado": "2026-12-19T13:01:55.435319+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 6
+   "publicadas": 5
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -63,28 +63,46 @@
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 8,
+   "no_tema": 6,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 4
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 22,
+   "no_tema": 23,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 14
+   "publicadas": 13
   }
  },
  "categorias": {
-  "Contabilidade": 14,
+  "Trabalhista": 9,
+  "Reforma Tributária": 7,
+  "Contabilidade": 12,
   "MEI": 4,
-  "Trabalhista": 8,
-  "Reforma Tributária": 6,
-  "Tributário": 15,
   "Economia": 5,
+  "Tributário": 13,
   "Simples Nacional": 4,
   "Legalização": 4
  },
  "itens": [
+  {
+   "titulo": "Jornada 5x2 pode elevar quadro de funcionários em 20%",
+   "link": "https://www.contabeis.com.br/noticias/81869/jornada-5x2-pode-elevar-quadro-de-funcionarios-em-20/",
+   "resumo": "Simulação aponta que empresas podem precisar ampliar contratações para manter operações com a escala 5x2. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-19T10:00:02-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "CBS 2027: empresas do mesmo setor podem pagar impostos diferentes",
+   "link": "https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/",
+   "resumo": "A alíquota da CBS será de 10,4% em 2027, mas o valor a pagar depende dos créditos, dos custos e do regime tributário de cada empresa. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-19T09:00:01-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
   {
    "titulo": "Imóvel pronto ou na planta? O que pesa na decisão de quem compra alto padrão em São Paulo",
    "link": "https://jornalcontabil.com.br/noticia/imovel-pronto-ou-na-planta-o-que-pesa-na-decisao-de-quem-compra-alto-padrao-em-sao-paulo/",
@@ -122,22 +140,49 @@
    "principal": true
   },
   {
-   "titulo": "CBS em 2027: 6 passos para o contador preparar seus clientes",
-   "link": "https://jornalcontabil.com.br/noticia/cbs-em-2027-6-passos-para-o-contador-preparar-seus-clientes/",
-   "resumo": "Revisão de cadastros, documentos fiscais, créditos e fluxo de caixa precisa entrar na rotina antes das primeiras apurações da CBS O post CBS em 2027: 6 passos para o contador preparar seus clientes…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-18T16:30:51+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
+   "titulo": "CFC lança Guia da Profissão Contábil de Diversidade, Equidade e Inclusão para fortalecer a cultura institucional do Sistema CFC/CRCs",
+   "link": "https://cfc.org.br/noticias/cfc-lanca-guia-de-diversidade-equidade-e-inclusao-para-fortalecer-a-cultura-institucional-do-sistema-cfc-crcs/",
+   "resumo": "O Conselho Federal de Contabilidade (CFC) dá mais um importante passo para aprimorar o relacionamento do público que integra a instituição na capital da República e nos estados. Está sendo lançado,…",
+   "fonte": "CFC",
+   "data": "2026-12-19T12:44:23+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
   },
   {
-   "titulo": "Primeiro emprego terá FGTS reduzido e menor contribuição patronal",
-   "link": "https://www.contabeis.com.br/noticias/81946/primeiro-emprego-tera-fgts-reduzido-e-menor-contribuicao-patronal/",
-   "resumo": "Congresso derruba veto ao contrato de primeiro emprego, que prevê FGTS de 2% a 6% e contribuição previdenciária patronal de 10% para jovens. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-18T16:30:01-03:00",
+   "titulo": "Impasse sobre Irã ameaça travar projeto de defesa dos EUA pela 1ª vez em 65 anos",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/19/impasse-sobre-ir-ameaa-travar-projeto-de-defesa-dos-eua-pela-1-vez-em-65-anos.ghtml",
+   "resumo": "As divergências entre republicanos e democratas sobre a guerra contra o Irã ameaçam impedir a aprovação do projeto anual de política de defesa dos Estados Unidos pela primeira vez em 65 anos. Como…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-19T12:32:42+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
+   "link": "https://cfc.org.br/noticias/cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a-reforma-tributaria/",
+   "resumo": "O Conselho Federal de Contabilidade (CFC) publicou novas orientações técnicas referentes com a Reforma Tributária, esclarecendo dúvidas acerca dos aspectos contábeis relacionados ao Imposto sobre…",
+   "fonte": "CFC",
+   "data": "2026-12-19T11:58:29+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Análise: Arrecadação e contas externas sinalizam PIB desacelerando",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/19/analise-arrecadacao-e-contas-externas-sinalizam-pib-desacelerando.ghtml",
+   "resumo": "A arrecadação federal de impostos e as estatísticas das contas externas do Brasil, divulgadas na sexta-feira (18), dão novos sinais de que o crescimento do Produto Interno Bruto (PIB) continua…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-19T11:20:40+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "‘Armadilha de baixos salários’ alimenta a raiva na França afetada por protestos",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/19/armadilha-de-baixos-salarios-alimenta-a-raiva-na-franca-afetada-por-protestos.ghtml",
+   "resumo": "À medida que a França se recupera de semanas de protestos contra o custo de vida, um sistema pouco conhecido de isenções fiscais sobre a folha de pagamento para empregadores enfrenta crescente…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-19T11:00:00+00:00",
    "categoria": "Trabalhista",
-   "principal": true
+   "principal": false
   },
   {
    "titulo": "Carf mantém contribuição previdenciária por atuação de médicos em sociedade em conta de participação",
@@ -146,6 +191,15 @@
    "fonte": "JOTA Tributos",
    "data": "2026-12-19T09:19:22+00:00",
    "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51",
+   "resumo": "Os aeroportos brasileiros devem movimentar mais de 8,5 milhões de passageiros deste sábado (19) até 5 de janeiro de 2027. A estimativa é do Ministério do Turismo, com base em projeções das principais…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-19T08:32:00-03:00",
+   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -181,15 +235,6 @@
    "resumo": "Remover anúncios não basta: titulares de direitos precisam mirar fabricantes, importadores e distribuidores",
    "fonte": "JOTA Tributos",
    "data": "2026-12-19T08:00:35+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Caso Theranos: o que foi visto e não deve ser esquecido",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/caso-theranos-o-que-foi-visto-e-nao-deve-ser-esquecido",
-   "resumo": "Documentário reacende caso que expôs riscos de tecnologias diagnósticas sem validação científica",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-19T08:00:19+00:00",
    "categoria": "Contabilidade",
    "principal": false
   },
@@ -230,15 +275,6 @@
    "principal": false
   },
   {
-   "titulo": "Luigi Mangione é condenado a 35 anos e cinco meses de prisão por matar CEO de plano de saúde",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/18/luigi-mangione-condenado-a-35-anos-e-cinco-meses-de-priso-por-matar-ceo-de-plano-de-sade.ghtml",
-   "resumo": "Luigi Mangione foi condenado nesta sexta-feira (18) a mais de 35 anos de prisão por perseguir e matar a tiros um executivo de uma operadora de planos de saúde em uma calçada de Manhattan, em Nova…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T22:27:42+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Bolsas em NY sobem pelo 3º dia consecutivo com recuperação de ‘techs’",
    "link": "https://valor.globo.com/financas/noticia/2026/12/18/bolsas-em-ny-sobem-pelo-3o-dia-consecutivo-com-recuperacao-de-techs.ghtml",
    "resumo": "Estendendo a recuperação vista nos últimos dias, os principais índices de ações de Nova York terminaram em alta pelo terceiro dia consecutivo nesta sexta-feira, com impulso do setor de tecnologia. Os…",
@@ -254,15 +290,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-18T21:11:03+00:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Juros futuros recuam após Tesouro divulgar PAF e cronograma de leilões",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/18/juros-futuros-recuam-apos-tesouro-divulgar-paf-e-cronograma-de-leiloes.ghtml",
-   "resumo": "Os juros futuros se ajustaram em queda no pregão desta sexta-feira, estendendo o bom momento do mercado local de renda fixa. O movimento de hoje se concentrou nos vértices de longo prazo da curva a…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T20:45:02+00:00",
-   "categoria": "Economia",
    "principal": false
   },
   {
@@ -293,15 +320,6 @@
    "principal": false
   },
   {
-   "titulo": "BC da Colômbia eleva taxa de juros de referência em 0,25 ponto percentual, para 12,50%",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/18/bc-da-colmbia-eleva-taxa-de-juros-de-referncia-em-025-ponto-percentual-para-1250-pontos-percentuais.ghtml",
-   "resumo": "O Banco de la República (Banrep), o banco central da Colômbia, anunciou um aumento de 0,25 ponto percentual na sua taxa de juros de referência, que subiu para 12,50%. A decisão surpreendeu os…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T19:41:03+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
    "titulo": "Agilize integra serviços ao ChatGPT, Claude e Gemini",
    "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/18/agilize-integra-servicos-ao-chatgpt-claude-e-gemini-1.ghtml",
    "resumo": "Consultar e emitir notas fiscais por meio de conversas com assistentes de inteligência artificial, sem precisar acessar diretamente uma plataforma de contabilidade, é a proposta de uma integração…",
@@ -329,15 +347,6 @@
    "principal": false
   },
   {
-   "titulo": "CIN será obrigatória para quem recebe INSS e Bolsa Família em 2027? Entenda",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/18/cin-sera-obrigatoria-para-quem-recebe-inss-e-bolsa-familia-em-2027-entenda.ghtml",
-   "resumo": "Beneficiários de programas sociais do governo e do Instituto Nacional de Seguro Social (INSS) que não tenham biometria cadastrada precisarão da Carteira de Identidade Nacional (CIN) para continuar…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T18:51:55+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
    "titulo": "CFC cria grupos de trabalho voltados às normas de Contabilidade e de Sustentabilidade",
    "link": "https://cfc.org.br/noticias/cfc-cria-grupos-de-trabalho-voltados-as-normas-de-contabilidade-e-de-sustentabilidade/",
    "resumo": "O Conselho Federal de Contabilidade (CFC) cria os grupos de trabalho voltados para o apoio às atividades desenvolvidas pelo Comitê de Pronunciamentos Contábeis (CPC) e pelo Comitê Brasileiro de…",
@@ -345,6 +354,24 @@
    "data": "2026-12-18T17:25:32+00:00",
    "categoria": "Contabilidade",
    "principal": false
+  },
+  {
+   "titulo": "CBS em 2027: 6 passos para o contador preparar seus clientes",
+   "link": "https://jornalcontabil.com.br/noticia/cbs-em-2027-6-passos-para-o-contador-preparar-seus-clientes/",
+   "resumo": "Revisão de cadastros, documentos fiscais, créditos e fluxo de caixa precisa entrar na rotina antes das primeiras apurações da CBS O post CBS em 2027: 6 passos para o contador preparar seus clientes…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-18T16:30:51+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Primeiro emprego terá FGTS reduzido e menor contribuição patronal",
+   "link": "https://www.contabeis.com.br/noticias/81946/primeiro-emprego-tera-fgts-reduzido-e-menor-contribuicao-patronal/",
+   "resumo": "Congresso derruba veto ao contrato de primeiro emprego, que prevê FGTS de 2% a 6% e contribuição previdenciária patronal de 10% para jovens. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-18T16:30:01-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
   },
   {
    "titulo": "REFIS do ICMS 2026 termina nesta sexta-feira (18)",
@@ -416,24 +443,6 @@
    "fonte": "Contábeis",
    "data": "2026-12-18T14:45:02-03:00",
    "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Empresas podem destinar parte do IR a projetos sociais",
-   "link": "https://www.contabeis.com.br/noticias/81941/empresas-podem-destinar-parte-do-ir-a-projetos-sociais/",
-   "resumo": "Empresas do Lucro Real podem direcionar parte do Imposto de Renda devido a fundos e projetos incentivados, respeitando os limites legais. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-18T14:30:01-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "STF mantém cronograma da CBS e do IBS para 2027",
-   "link": "https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027/",
-   "resumo": "STF rejeita pedido de adiamento e mantém a cobrança integral da CBS e a etapa do IBS previstas para 1º de janeiro de 2027. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-18T14:15:02-03:00",
-   "categoria": "Reforma Tributária",
    "principal": true
   },
   {
@@ -509,15 +518,6 @@
    "principal": true
   },
   {
-   "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
-   "resumo": "A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. O resultado é o maior registrado para meses de…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-18T11:52:00-03:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Receita lança consulta de obrigatoriedade ao novo CNPJ Técnico",
    "link": "https://www.contabeis.com.br/noticias/81930/receita-lanca-consulta-de-obrigatoriedade-ao-novo-cnpj-tecnico/",
    "resumo": "Veja quem precisa solicitar o CNPJ técnico em 2027, quais são os critérios para pessoas físicas e como fazer a inscrição na Receita Federal. Leia mais em…",
@@ -525,24 +525,6 @@
    "data": "2026-12-18T10:15:03-03:00",
    "categoria": "Legalização",
    "principal": true
-  },
-  {
-   "titulo": "Últimas semanas para o cumprimento do PEPC",
-   "link": "https://cfc.org.br/noticias/ultimas-semanas-para-o-cumprimento-do-pepc/",
-   "resumo": "Os profissionais obrigados ao Programa de Educação Profissional Continuada (PEPC) têm até o dia 31 de dezembro para cumprirem os 40 pontos anuais. Os cursos concluídos após essa data não serão…",
-   "fonte": "CFC",
-   "data": "2026-12-17T23:50:23+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "CFC divulgará resultado final do EQT 2/2026 no dia 22 de dezembro",
-   "link": "https://cfc.org.br/noticias/cfc-divulgara-resultado-final-do-eqt-2-2026-no-dia-22-de-dezembro/",
-   "resumo": "O Conselho Federal de Contabilidade (CFC) informa que o resultado final da 2ª edição do Exame de Qualificação Técnica (EQT) de 2026 será publicado no dia 22 de dezembro, em adequação ao cronograma…",
-   "fonte": "CFC",
-   "data": "2026-12-17T20:51:42+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
   },
   {
    "titulo": "Sem a nova identidade, será possível pedir aposentadoria em 2027?",
@@ -627,7 +609,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-19T09:51:40.828613+00:00",
+  "atualizado": "2026-12-19T13:02:18.066992+00:00",
   "meses": [
    {
     "ano": 2026,
