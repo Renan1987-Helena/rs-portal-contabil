@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T03:56:24.302188+00:00",
+ "atualizado": "2026-12-19T07:07:17.478675+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -53,7 +53,7 @@
    "lidas": 10,
    "no_tema": 4,
    "origem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/atom.xml",
-   "publicadas": 3
+   "publicadas": 4
   },
   "Agência Sebrae": {
    "lidas": 40,
@@ -71,16 +71,16 @@
    "lidas": 100,
    "no_tema": 22,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 17
+   "publicadas": 16
   }
  },
  "categorias": {
   "Contabilidade": 14,
   "MEI": 4,
   "Trabalhista": 8,
-  "Reforma Tributária": 7,
-  "Tributário": 14,
+  "Reforma Tributária": 6,
   "Economia": 5,
+  "Tributário": 15,
   "Simples Nacional": 4,
   "Legalização": 4
  },
@@ -138,6 +138,15 @@
    "data": "2026-12-18T16:30:01-03:00",
    "categoria": "Trabalhista",
    "principal": true
+  },
+  {
+   "titulo": "Lula deve manter Messias na AGU e avalia advogados para Controladoria-Geral da União",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/19/lula-deve-manter-messias-na-agu-e-avalia-advogados-para-controladoria-geral-da-unio.ghtml",
+   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) deve manter Jorge Messias à frente da Advocacia-Geral da União (AGU) no seu próximo mandato. Além de contar com o ministro de confiança na equipe, a…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-19T05:50:11+00:00",
+   "categoria": "Economia",
+   "principal": false
   },
   {
    "titulo": "Lula anuncia Alencar Santana (PT-SP) como líder do governo na Câmara",
@@ -266,15 +275,6 @@
    "principal": false
   },
   {
-   "titulo": "Champs Open Solidário reúne beach tennis em Botucatu",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/18/champs-open-solidario-reune-beach-tennis-em-botucatu-1.ghtml",
-   "resumo": "No sábado, 19 de dezembro, o CT Summer, em Botucatu, sediou o Champs Open Solidário, torneio de beach tennis que reuniu oito duplas de Brasil, França e Itália, com entrada gratuita e arrecadação de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T20:11:20+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "Em ano difícil, a IA vai separar as empresas que crescem das que ficam para trás",
    "link": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/18/em-ano-dificil-a-ia-vai-separar-as-empresas-que-crescem-das-que-ficam-para-tras-1.ghtml",
    "resumo": "Por Anndrêa Franco, fundadora e CEO da Work.In As empresas brasileiras entram em 2027 com quatro pressões ao mesmo tempo. O mercado projeta crescimento de 0,71% para o PIB, inflação de 5,32% e Selic…",
@@ -344,15 +344,6 @@
    "fonte": "CFC",
    "data": "2026-12-18T17:25:32+00:00",
    "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "STF mantém início da reforma tributária em janeiro",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/18/stf-mantem-inicio-da-reforma-tributaria-em-janeiro.ghtml",
-   "resumo": "O Supremo Tribunal Federal (STF) decidiu manter o cronograma da reforma tributária, que dará início a cobrança da Contribuição sobre Bens e Serviços (CBS) em janeiro de 2027. O julgamento foi…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T16:49:02+00:00",
-   "categoria": "Reforma Tributária",
    "principal": false
   },
   {
@@ -624,10 +615,19 @@
    "data": "2026-07-22T13:51:56-03:00",
    "categoria": "Tributário",
    "principal": true
+  },
+  {
+   "titulo": "Receita Federal informa parada programada do Sistema de Leilão Eletrônico",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-informa-parada-programada-do-sistema-de-leilao-eletronico",
+   "resumo": "Serviço ficará indisponível no dia 23 de julho de 2026, das 6h às 16h, para implantação do CNPJ Alfanumérico",
+   "fonte": "Receita Federal",
+   "data": "2026-07-20T16:54:16-03:00",
+   "categoria": "Tributário",
+   "principal": true
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-19T03:57:07.915055+00:00",
+  "atualizado": "2026-12-19T07:07:37.579270+00:00",
   "meses": [
    {
     "ano": 2026,
