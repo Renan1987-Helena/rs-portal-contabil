@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T07:07:17.478675+00:00",
+ "atualizado": "2026-12-19T09:51:14.110221+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 4
+   "publicadas": 6
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -71,7 +71,7 @@
    "lidas": 100,
    "no_tema": 22,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 16
+   "publicadas": 14
   }
  },
  "categorias": {
@@ -79,8 +79,8 @@
   "MEI": 4,
   "Trabalhista": 8,
   "Reforma Tributária": 6,
-  "Economia": 5,
   "Tributário": 15,
+  "Economia": 5,
   "Simples Nacional": 4,
   "Legalização": 4
  },
@@ -140,6 +140,60 @@
    "principal": true
   },
   {
+   "titulo": "Carf mantém contribuição previdenciária por atuação de médicos em sociedade em conta de participação",
+   "link": "https://www.jota.info/tributos/carf-mantem-contribuicao-previdenciaria-por-atuacao-de-medicos-em-sociedade-em-conta-de-participacao",
+   "resumo": "Colegiado entendeu que participação dos médicos configurava prestação de serviço a hospital",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-19T09:19:22+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Novas fronteiras do petróleo: quando adotar a concessão ou a partilha?",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/novas-fronteiras-do-petroleo-quando-adotar-a-concessao-ou-a-partilha",
+   "resumo": "Evolução do conhecimento geológico, não a geografia, deve definir o regime mais adequado a cada área",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-19T08:30:49+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Transação tributária exige transparência no cálculo da capacidade de pagamento",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/transacao-tributaria-exige-transparencia-no-calculo-da-capacidade-de-pagamento",
+   "resumo": "Em um ambiente de crescente cooperação entre Fisco e contribuinte, efetividade da negociação depende de critérios compreensíveis",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-19T08:20:45+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Do bilhete ao transporte: a curiosa disputa em torno dos recursos arrecadados",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/do-bilhete-ao-transporte-a-curiosa-disputa-em-torno-dos-recursos-arrecadados",
+   "resumo": "Artesp e TCE-SP têm papel central na apuração do uso de saldos de passagens e rendimentos financeiros no transporte metropolitano",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-19T08:10:50+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Comércio eletrônico e contrafação: os desafios da proteção à propriedade intelectual",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/regulacao-e-novas-tecnologias/comercio-eletronico-e-contrafacao-os-desafios-da-protecao-a-propriedade-intelectual",
+   "resumo": "Remover anúncios não basta: titulares de direitos precisam mirar fabricantes, importadores e distribuidores",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-19T08:00:35+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Caso Theranos: o que foi visto e não deve ser esquecido",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/caso-theranos-o-que-foi-visto-e-nao-deve-ser-esquecido",
+   "resumo": "Documentário reacende caso que expôs riscos de tecnologias diagnósticas sem validação científica",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-19T08:00:19+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
    "titulo": "Lula deve manter Messias na AGU e avalia advogados para Controladoria-Geral da União",
    "link": "https://valor.globo.com/politica/noticia/2026/12/19/lula-deve-manter-messias-na-agu-e-avalia-advogados-para-controladoria-geral-da-unio.ghtml",
    "resumo": "O presidente Luiz Inácio Lula da Silva (PT) deve manter Jorge Messias à frente da Advocacia-Geral da União (AGU) no seu próximo mandato. Além de contar com o ministro de confiança na equipe, a…",
@@ -176,30 +230,12 @@
    "principal": false
   },
   {
-   "titulo": "Ao escolher não revezar com Moraes, Fachin busca proteger STF dele mesmo",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/coluna-flavia-maia/ao-escolher-nao-revezar-com-moraes-fachin-busca-proteger-stf-dele-mesmo",
-   "resumo": "Presidente da Corte evita que colega citado no caso Master assuma comando das investigações",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-18T22:33:30+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Luigi Mangione é condenado a 35 anos e cinco meses de prisão por matar CEO de plano de saúde",
    "link": "https://valor.globo.com/empresas/noticia/2026/12/18/luigi-mangione-condenado-a-35-anos-e-cinco-meses-de-priso-por-matar-ceo-de-plano-de-sade.ghtml",
    "resumo": "Luigi Mangione foi condenado nesta sexta-feira (18) a mais de 35 anos de prisão por perseguir e matar a tiros um executivo de uma operadora de planos de saúde em uma calçada de Manhattan, em Nova…",
    "fonte": "Valor Econômico",
    "data": "2026-12-18T22:27:42+00:00",
    "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Projeto busca ampliar acesso a remédios orais para doenças raras e autoimunes",
-   "link": "https://www.jota.info/coberturas-especiais/projeto-busca-ampliar-acesso-a-remedios-orais-para-doencas-raras-e-autoimunes",
-   "resumo": "PL 4973/2025 permite à ANS avaliar a cobertura de medicamentos domiciliares para doenças como artrite reumatoide e psoríase",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-18T22:24:15+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -212,48 +248,12 @@
    "principal": false
   },
   {
-   "titulo": "TST encerra 2026 com 578 mil processos julgados e 93 IRRs pendentes",
-   "link": "https://www.jota.info/trabalho/tst-encerra-2026-com-578-mil-processos-julgados-e-93-irrs-pendentes",
-   "resumo": "Foram apreciados neste ano 23 IRRs, com fixação de 22 de teses jurídicas e uma desafetação de tema",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-18T21:19:03+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "PGBL até 30 de dezembro: quem pode deduzir no Imposto de Renda e o que avaliar",
-   "link": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/18/pgbl-ate-30-de-dezembro-quem-pode-deduzir-no-imposto-de-renda-e-o-que-avaliar-1.ghtml",
-   "resumo": "Dezembro é o mês em que muita gente lembra da previdência privada. Além do 13º e, para alguns, do bônus, o fim do ano marca o prazo para um aporte no PGBL contar na declaração do Imposto de Renda do…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T21:12:31+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Fux homologa acordo entre União e BRB e prevê empresa pública do DF para passivos ‘problemáticos’",
-   "link": "https://www.jota.info/stf/do-supremo/fux-homologa-acordo-entre-uniao-e-brb-e-preve-empresa-publica-do-df-para-passivos-problematicos",
-   "resumo": "Volume com passivos a serem pagos por causa de depósitos judiciais gira em torno de R$ 24 bilhões",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-18T21:11:30+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Setor imobiliário cresce em 2026, mas prevê recuo em 2027",
    "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/18/setor-imobiliario-cresce-em-2026-mas-preve-recuo-em-2027-1.ghtml",
    "resumo": "O mercado imobiliário brasileiro encerra 2026 com crescimento nas vendas e nos lançamentos, mas o desempenho varia entre os segmentos. Enquanto o Minha Casa, Minha Vida (MCMV) sustenta a expansão do…",
    "fonte": "Valor Econômico",
    "data": "2026-12-18T21:11:03+00:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Bolívia aprova lei de investimentos para atrair capital privado",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/18/bolvia-aprova-lei-de-investimentos-para-atrair-capital-privado.ghtml",
-   "resumo": "O governo da Bolívia sancionou nesta sexta-feira uma ampla lei de investimentos que oferece incentivos fiscais, isenções tarifárias e proteção contra desapropriações, em uma das medidas mais…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T21:00:45+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -627,7 +627,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-19T07:07:37.579270+00:00",
+  "atualizado": "2026-12-19T09:51:40.828613+00:00",
   "meses": [
    {
     "ano": 2026,
