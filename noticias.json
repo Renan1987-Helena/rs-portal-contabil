@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T01:17:15.392768+00:00",
+ "atualizado": "2026-12-19T03:56:24.302188+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -79,8 +79,8 @@
   "MEI": 4,
   "Trabalhista": 8,
   "Reforma Tributária": 7,
-  "Economia": 5,
   "Tributário": 14,
+  "Economia": 5,
   "Simples Nacional": 4,
   "Legalização": 4
  },
@@ -138,6 +138,15 @@
    "data": "2026-12-18T16:30:01-03:00",
    "categoria": "Trabalhista",
    "principal": true
+  },
+  {
+   "titulo": "Lula anuncia Alencar Santana (PT-SP) como líder do governo na Câmara",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/18/lula-anuncia-alencar-santana-pt-sp-como-lder-do-governo-da-cmara.ghtml",
+   "resumo": "O presidente Luiz Inácio Lula da Silva anunciou nesta sexta-feira (18), em São Bernardo do Campo (SP), que o deputado Alencar Santana (PT-SP) será o líder do governo na Câmara a partir de 2027. O…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-19T01:15:16+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
    "titulo": "Salário mínimo será de R$ 1.743 em 2027, com aumento de R$ 122",
@@ -235,15 +244,6 @@
    "resumo": "O governo da Bolívia sancionou nesta sexta-feira uma ampla lei de investimentos que oferece incentivos fiscais, isenções tarifárias e proteção contra desapropriações, em uma das medidas mais…",
    "fonte": "Valor Econômico",
    "data": "2026-12-18T21:00:45+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Farmácias de manipulação faturam R$ 13,2 bi e crescem acima do PIB",
-   "link": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/18/farmacias-de-manipulacao-faturam-r-132-bi-e-crescem-acima-do-pib-1.ghtml",
-   "resumo": "As farmácias de manipulação faturaram R$ 13,2 bilhões em 2025, com crescimento real de 29,3% entre 2021 e 2025, acima da alta do PIB no mesmo período. Os números são do Panorama Setorial 2026,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T20:48:12+00:00",
    "categoria": "Tributário",
    "principal": false
   },
@@ -627,7 +627,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-19T01:17:39.365819+00:00",
+  "atualizado": "2026-12-19T03:57:07.915055+00:00",
   "meses": [
    {
     "ano": 2026,
