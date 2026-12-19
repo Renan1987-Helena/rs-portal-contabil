@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T13:01:55.435319+00:00",
+ "atualizado": "2026-12-19T15:47:16.295558+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 5
+   "publicadas": 4
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,22 +69,40 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 23,
+   "no_tema": 22,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 13
+   "publicadas": 11
   }
  },
  "categorias": {
-  "Trabalhista": 9,
+  "Contabilidade": 11,
+  "Tributário": 12,
+  "Trabalhista": 8,
   "Reforma Tributária": 7,
-  "Contabilidade": 12,
   "MEI": 4,
   "Economia": 5,
-  "Tributário": 13,
   "Simples Nacional": 4,
   "Legalização": 4
  },
  "itens": [
+  {
+   "titulo": "NRs: empresas devem se preparar para mudanças em 2027",
+   "link": "https://www.contabeis.com.br/noticias/81871/nrs-empresas-devem-se-preparar-para-mudancas-em-2027/",
+   "resumo": "Atualizações nas NRs 18, 35 e 38 e regras sobre riscos psicossociais exigem revisão de treinamentos, equipamentos e gestão de segurança. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-19T12:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "EFD-Reinf: como lançar nota de dezembro paga em janeiro",
+   "link": "https://www.contabeis.com.br/noticias/81806/efd-reinf-como-lancar-nota-de-dezembro-paga-em-janeiro/",
+   "resumo": "Foto: Kelly Sikkema / Unsplash · Licença Unsplash Nota de prestador PJ emitida em dezembro e paga em janeiro pode gerar registros em duas competências. Veja como separar IRRF, INSS e CSLL . Leia mais…",
+   "fonte": "Contábeis",
+   "data": "2026-12-19T11:00:01-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
   {
    "titulo": "Jornada 5x2 pode elevar quadro de funcionários em 20%",
    "link": "https://www.contabeis.com.br/noticias/81869/jornada-5x2-pode-elevar-quadro-de-funcionarios-em-20/",
@@ -122,22 +140,13 @@
    "principal": true
   },
   {
-   "titulo": "Empresa pode reduzir o expediente entre Natal e Ano-Novo? Confira!",
-   "link": "https://jornalcontabil.com.br/noticia/empresa-pode-reduzir-o-expediente-entre-natal-e-ano-novo-confira/",
-   "resumo": "Nova jornada 5x2 exige atenção redobrada na organização das escalas O post Empresa pode reduzir o expediente entre Natal e Ano-Novo? Confira! apareceu primeiro em Jornal Contábil - Independência e…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-18T18:02:24+00:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Autônomo pode perder a qualidade de segurado mesmo pagando INSS?",
-   "link": "https://jornalcontabil.com.br/noticia/autonomo-pode-perder-a-qualidade-de-segurado-mesmo-pagando-inss/",
-   "resumo": "Pagamentos em atraso, valores abaixo do mínimo e interrupções nas contribuições podem comprometer a proteção previdenciária O post Autônomo pode perder a qualidade de segurado mesmo pagando INSS?…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-18T17:35:13+00:00",
-   "categoria": "Trabalhista",
-   "principal": true
+   "titulo": "Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/sete-unidades-federativas-defendem-inclusao-do-ibs-e-da-cbs-na-base-do-icms-em-2027",
+   "resumo": "Entre as capitais, apenas São Paulo se manifestou pela inclusão dos novos tributos na base do ISS",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-19T13:12:56+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
   },
   {
    "titulo": "CFC lança Guia da Profissão Contábil de Diversidade, Equidade e Inclusão para fortalecer a cultura institucional do Sistema CFC/CRCs",
@@ -155,6 +164,15 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-19T12:32:42+00:00",
    "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
+   "resumo": "Os gastos de turistas internacionais no Brasil injetaram R$ 55,5 bilhões (US$ 10,1 bilhões) na economia brasileira entre janeiro e novembro de 2026, segundo dados divulgados pelo Ministério do…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-19T12:05:00-03:00",
+   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -221,39 +239,12 @@
    "principal": false
   },
   {
-   "titulo": "Do bilhete ao transporte: a curiosa disputa em torno dos recursos arrecadados",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/do-bilhete-ao-transporte-a-curiosa-disputa-em-torno-dos-recursos-arrecadados",
-   "resumo": "Artesp e TCE-SP têm papel central na apuração do uso de saldos de passagens e rendimentos financeiros no transporte metropolitano",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-19T08:10:50+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Comércio eletrônico e contrafação: os desafios da proteção à propriedade intelectual",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/regulacao-e-novas-tecnologias/comercio-eletronico-e-contrafacao-os-desafios-da-protecao-a-propriedade-intelectual",
-   "resumo": "Remover anúncios não basta: titulares de direitos precisam mirar fabricantes, importadores e distribuidores",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-19T08:00:35+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Lula deve manter Messias na AGU e avalia advogados para Controladoria-Geral da União",
    "link": "https://valor.globo.com/politica/noticia/2026/12/19/lula-deve-manter-messias-na-agu-e-avalia-advogados-para-controladoria-geral-da-unio.ghtml",
    "resumo": "O presidente Luiz Inácio Lula da Silva (PT) deve manter Jorge Messias à frente da Advocacia-Geral da União (AGU) no seu próximo mandato. Além de contar com o ministro de confiança na equipe, a…",
    "fonte": "Valor Econômico",
    "data": "2026-12-19T05:50:11+00:00",
    "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Lula anuncia Alencar Santana (PT-SP) como líder do governo na Câmara",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/18/lula-anuncia-alencar-santana-pt-sp-como-lder-do-governo-da-cmara.ghtml",
-   "resumo": "O presidente Luiz Inácio Lula da Silva anunciou nesta sexta-feira (18), em São Bernardo do Campo (SP), que o deputado Alencar Santana (PT-SP) será o líder do governo na Câmara a partir de 2027. O…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-19T01:15:16+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -302,15 +293,6 @@
    "principal": false
   },
   {
-   "titulo": "Em ano difícil, a IA vai separar as empresas que crescem das que ficam para trás",
-   "link": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/18/em-ano-dificil-a-ia-vai-separar-as-empresas-que-crescem-das-que-ficam-para-tras-1.ghtml",
-   "resumo": "Por Anndrêa Franco, fundadora e CEO da Work.In As empresas brasileiras entram em 2027 com quatro pressões ao mesmo tempo. O mercado projeta crescimento de 0,71% para o PIB, inflação de 5,32% e Selic…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T19:53:33+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
    "titulo": "BC limita repasses de dinheiro à noite e nos fins de semana",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
    "resumo": "A partir de março, a movimentação de dinheiro durante o período noturno, nos fins de semana e nos feriados terá restrições para prevenir fraudes em transações de pagamento no Brasil. O Banco Central…",
@@ -345,6 +327,24 @@
    "data": "2026-12-18T19:14:30+00:00",
    "categoria": "Legalização",
    "principal": false
+  },
+  {
+   "titulo": "Empresa pode reduzir o expediente entre Natal e Ano-Novo? Confira!",
+   "link": "https://jornalcontabil.com.br/noticia/empresa-pode-reduzir-o-expediente-entre-natal-e-ano-novo-confira/",
+   "resumo": "Nova jornada 5x2 exige atenção redobrada na organização das escalas O post Empresa pode reduzir o expediente entre Natal e Ano-Novo? Confira! apareceu primeiro em Jornal Contábil - Independência e…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-18T18:02:24+00:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "Autônomo pode perder a qualidade de segurado mesmo pagando INSS?",
+   "link": "https://jornalcontabil.com.br/noticia/autonomo-pode-perder-a-qualidade-de-segurado-mesmo-pagando-inss/",
+   "resumo": "Pagamentos em atraso, valores abaixo do mínimo e interrupções nas contribuições podem comprometer a proteção previdenciária O post Autônomo pode perder a qualidade de segurado mesmo pagando INSS?…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-18T17:35:13+00:00",
+   "categoria": "Trabalhista",
+   "principal": true
   },
   {
    "titulo": "CFC cria grupos de trabalho voltados às normas de Contabilidade e de Sustentabilidade",
@@ -428,24 +428,6 @@
    "principal": true
   },
   {
-   "titulo": "STF amplia prazo sem multas por riscos psicossociais na NR-1",
-   "link": "https://www.contabeis.com.br/noticias/81943/stf-amplia-prazo-sem-multas-por-riscos-psicossociais-na-nr-1/",
-   "resumo": "André Mendonça prorrogou por 90 dias a suspensão de sanções relacionadas às regras de saúde mental no trabalho; empresas continuam obrigadas a cumprir medidas preventivas. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-18T15:00:03-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Bets têm até 15 de fevereiro para obrigações finais",
-   "link": "https://www.contabeis.com.br/noticias/81936/bets-tem-ate-15-de-fevereiro-para-obrigacoes-finais/",
-   "resumo": "Foto: Niek Doup / Unsplash · Licença Unsplash Portaria estabelece prazo para operadoras cumprirem obrigações regulatórias, contábeis e fiscais. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-18T14:45:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
    "titulo": "Senado aprova novas vantagens fiscais. Veja quem será beneficiado",
    "link": "https://jornalcontabil.com.br/noticia/senado-aprova-novas-vantagens-fiscais-veja-quem-sera-beneficiado/",
    "resumo": "Projetos ampliam incentivos para reciclagem, permitem adiar tributos sobre produtos rurais e preservam créditos fiscais O post Senado aprova novas vantagens fiscais. Veja quem será beneficiado…",
@@ -479,15 +461,6 @@
    "fonte": "Agência Sebrae",
    "data": "2026-12-18T12:46:05+00:00",
    "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "Salário mínimo deve chegar a R$ 1.743 em 2027",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
-   "resumo": "O salário mínimo de 2027 deve ficar em R$ 1.743, considerando as regras de reajuste usadas para o piso brasileiro. A projeção leva em conta o Índice Nacional de Preços ao Consumidor (INPC) acumulado…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-18T12:43:00-03:00",
-   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -609,7 +582,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-19T13:02:18.066992+00:00",
+  "atualizado": "2026-12-19T15:47:43.044559+00:00",
   "meses": [
    {
     "ano": 2026,
