@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T01:15:26.369683+00:00",
+ "atualizado": "2026-12-20T03:56:03.012953+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -69,16 +69,16 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 27,
+   "no_tema": 28,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 12
+   "publicadas": 13
   }
  },
  "categorias": {
   "Contabilidade": 9,
   "Tributário": 12,
   "Trabalhista": 7,
-  "Reforma Tributária": 12,
+  "Reforma Tributária": 13,
   "MEI": 4,
   "Economia": 4,
   "Simples Nacional": 4,
@@ -138,6 +138,15 @@
    "data": "2026-12-18T19:00:16+00:00",
    "categoria": "MEI",
    "principal": true
+  },
+  {
+   "titulo": "Não podemos decidir o futuro do Brasil por décadas em questão de horas",
+   "link": "https://valor.globo.com/expressao-de-opiniao/associacao-pelo-livre-mercado/noticia/2026/12/19/nao-podemos-decidir-o-futuro-do-brasil-por-decadas-em-questao-de-horas.ghtml",
+   "resumo": "Um texto novo, conhecido em horas O PL 2.338/2023 foi aprovado pelo Senado em dezembro de 2024, depois de mais de um ano de debates, audiências e ajustes. Na Câmara, o caminho tem sido outro. Na…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-20T01:15:29+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
    "titulo": "Tributária: acordo do governo muda cenário no STF e aumenta chance de adiamento",
@@ -257,6 +266,15 @@
    "principal": false
   },
   {
+   "titulo": "Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/sete-unidades-federativas-defendem-inclusao-do-ibs-e-da-cbs-na-base-do-icms-em-2027",
+   "resumo": "Entre as capitais, apenas São Paulo se manifestou pela inclusão dos novos tributos na base do ISS",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-19T13:12:56+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
    "titulo": "CFC lança Guia da Profissão Contábil de Diversidade, Equidade e Inclusão para fortalecer a cultura institucional do Sistema CFC/CRCs",
    "link": "https://cfc.org.br/noticias/cfc-lanca-guia-de-diversidade-equidade-e-inclusao-para-fortalecer-a-cultura-institucional-do-sistema-cfc-crcs/",
    "resumo": "O Conselho Federal de Contabilidade (CFC) dá mais um importante passo para aprimorar o relacionamento do público que integra a instituição na capital da República e nos estados. Está sendo lançado,…",
@@ -299,15 +317,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-19T11:00:00+00:00",
    "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Carf mantém contribuição previdenciária por atuação de médicos em sociedade em conta de participação",
-   "link": "https://www.jota.info/tributos/carf-mantem-contribuicao-previdenciaria-por-atuacao-de-medicos-em-sociedade-em-conta-de-participacao",
-   "resumo": "Colegiado entendeu que participação dos médicos configurava prestação de serviço a hospital",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-19T09:19:22+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -591,7 +600,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-20T01:15:49.915374+00:00",
+  "atualizado": "2026-12-20T03:56:24.125232+00:00",
   "meses": [
    {
     "ano": 2026,
