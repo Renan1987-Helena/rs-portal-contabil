@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T07:12:06.330441+00:00",
+ "atualizado": "2026-12-20T09:49:56.443607+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 4
+   "publicadas": 6
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -75,10 +75,10 @@
   }
  },
  "categorias": {
-  "Contabilidade": 9,
-  "Tributário": 12,
+  "Contabilidade": 12,
+  "Tributário": 13,
   "Trabalhista": 7,
-  "Reforma Tributária": 13,
+  "Reforma Tributária": 11,
   "MEI": 4,
   "Economia": 4,
   "Simples Nacional": 4,
@@ -138,6 +138,51 @@
    "data": "2026-12-18T19:00:16+00:00",
    "categoria": "MEI",
    "principal": true
+  },
+  {
+   "titulo": "Arbitragem tributária no CTN",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/pauta-fiscal/arbitragem-tributaria-no-ctn",
+   "resumo": "Desafio é transformá-la em uma alternativa efetiva ao contencioso",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-20T08:30:43+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Segurança jurídica também é infraestrutura",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/seguranca-juridica-tambem-e-infraestrutura",
+   "resumo": "Regular IA e novas tecnologias com pragmatismo é o que permite proteger cidadãos sem afastar investimentos",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-20T08:30:05+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Quem investiga um ministro do STF? A lacuna de rito à luz do caso Master",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/quem-investiga-um-ministro-do-stf-a-lacuna-de-rito-a-luz-do-caso-master",
+   "resumo": "Decisões ad hoc da presidência da Corte escancaram falta de regras claras",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-20T08:20:36+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "O preço da relevância: as novas custas do STJ e o paradoxo do recurso especial",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-preco-da-relevancia-as-novas-custas-do-stj-e-o-paradoxo-do-recurso-especial",
+   "resumo": "Cobrança proporcional ao valor da causa transforma preparo recursal em filtro de acesso ao Superior Tribunal de Justiça",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-20T08:10:38+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "A gestão pública e os princípios constitucionais",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/a-gestao-publica-e-os-principios-constitucionais",
+   "resumo": "Rigor técnico e compromisso social devem guiar quem ocupa cargos de comando no novo governo",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-20T08:00:55+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
   },
   {
    "titulo": "Não podemos decidir o futuro do Brasil por décadas em questão de horas",
@@ -212,15 +257,6 @@
    "principal": false
   },
   {
-   "titulo": "BC altera restrição para emissão de duplicatas em sistemas previamente autorizados",
-   "link": "https://www.jota.info/tributos-e-empresas/mercado/bc-altera-restricao-para-emissao-de-duplicatas-em-sistemas-previamente-autorizados",
-   "resumo": "Regulador também atualizou regras de ativos virtuais e arranjos de pagamento",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-19T19:12:57+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Prestação de contas do PEPC referente a 2026 será realizada em fevereiro de 2027",
    "link": "https://cfc.org.br/noticias/prestacao-de-contas-do-pepc-referente-a-2026-sera-realizada-em-fevereiro-de-2027/",
    "resumo": "Profissionais da contabilidade sujeitos ao cumprimento do Programa deverão apresentar as informações relativas às atividades de educação profissional continuada desenvolvidas ao longo de 2026. O…",
@@ -239,15 +275,6 @@
    "principal": false
   },
   {
-   "titulo": "Receita e Comitê ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/receita-e-comite-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
-   "resumo": "Tributaristas avaliam que medida dá fôlego ao caixa das empresas, mas apontam dúvidas sobre o uso de créditos",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-19T18:14:16+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
    "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
    "resumo": "O presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (STF), ministro Edson Fachin, criou nesta sexta-feira (18) a Câmara de Conformidade de Precatórios, novo órgão que…",
@@ -262,15 +289,6 @@
    "resumo": "O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal…",
    "fonte": "Agência Brasil",
    "data": "2026-12-19T17:26:00-03:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/sete-unidades-federativas-defendem-inclusao-do-ibs-e-da-cbs-na-base-do-icms-em-2027",
-   "resumo": "Entre as capitais, apenas São Paulo se manifestou pela inclusão dos novos tributos na base do ISS",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-19T13:12:56+00:00",
    "categoria": "Reforma Tributária",
    "principal": false
   },
@@ -600,7 +618,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-20T07:12:27.232778+00:00",
+  "atualizado": "2026-12-20T09:50:17.020541+00:00",
   "meses": [
    {
     "ano": 2026,
