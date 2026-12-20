@@ -165,6 +165,7 @@ tr.best td{background:#F2FBF6;font-weight:600}
 .cnae-box .t{font-weight:600;color:var(--navy);font-size:.92rem}
 .cnae-box .chips{display:flex;flex-wrap:wrap;gap:6px}
 .cnae-box .obs{font-size:.82rem;color:var(--muted)}
+.fr-box{font-size:.86rem;background:#FFF7E0;border-radius:8px;padding:10px 12px;color:#5A4300}
 .enq-h:not(:first-child){margin-top:22px}
 .enq-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .enq-col{border:1px solid var(--line);border-radius:12px;padding:16px;background:#FBFCFE;border-top:4px solid var(--blue);display:flex;flex-direction:column;gap:12px;min-width:0}
@@ -506,10 +507,10 @@ nav.menu a:hover,nav.menu a.active,.mm-t:hover{background:#EEF3FA;color:var(--na
             <option value="servIII">Serviço Anexo III (ISS)</option>
             <option value="servIV">Serviço Anexo IV (ISS · INSS fora do DAS)</option>
           </select></div>
-        <div class="field"><label for="eRec">Receita bruta por mês</label><input id="eRec" class="money" value="50000" required oninput="enqIcmsInfo()"></div>
-        <div class="field"><label for="eRbt">Receita dos últimos 12 meses <span class="hint">em branco = mensal × 12</span></label><input id="eRbt" class="money" placeholder="0,00"></div>
-        <div class="field"><label for="eSal">Salários dos empregados por mês</label><input id="eSal" class="money" value="9000"></div>
-        <div class="field"><label for="ePro">Pró-labore dos sócios por mês</label><input id="ePro" class="money" value="3000"></div>
+        <div class="field"><label for="eRec">Receita bruta por mês</label><input id="eRec" class="money" value="50000" required oninput="enqIcmsInfo();enqFrLive()"></div>
+        <div class="field"><label for="eRbt">Receita dos últimos 12 meses <span class="hint">em branco = mensal × 12</span></label><input id="eRbt" class="money" oninput="enqFrLive()" placeholder="0,00"></div>
+        <div class="field"><label for="eSal">Salários dos empregados por mês</label><input id="eSal" class="money" oninput="enqFrLive()" value="9000"></div>
+        <div class="field"><label for="ePro">Pró-labore dos sócios por mês</label><input id="ePro" class="money" oninput="enqFrLive()" value="3000"></div>
       </div>
       <h3 class="enq-h">2. Informações de cada regime</h3>
       <div class="enq-cols">
@@ -867,7 +868,7 @@ const CNAES = [
   ["7311-4/00","Agências de publicidade","III/V",true,false],
   ["8630-5/03","Atividade médica ambulatorial restrita a consultas","III/V",true,false],
   ["8630-5/04","Atividade odontológica","III/V",true,false],
-  ["8650-0/04","Atividades de fisioterapia","III",false,false],
+  ["8650-0/04","Atividades de fisioterapia","III/V",true,false],
   ["6911-7/01","Serviços advocatícios","IV",false,false],
   ["4120-4/00","Construção de edifícios","IV",false,false],
   ["8121-4/00","Limpeza em prédios e em domicílios","IV",false,false],
@@ -879,7 +880,7 @@ const CNAES = [
   ["4520-0/01","Serviços de manutenção e reparação mecânica de veículos automotores","III",false,true],
   ["9511-8/00","Reparação e manutenção de computadores e de equipamentos periféricos","III",false,true],
   ["7420-0/01","Atividades de produção de fotografias, exceto aérea e submarina","III",false,true],
-  ["9313-1/00","Atividades de condicionamento físico","III",false,false],
+  ["9313-1/00","Atividades de condicionamento físico","III/V",true,false],
   ["4930-2/02","Transporte rodoviário de carga, exceto produtos perigosos e mudanças, intermunicipal","III",false,null],
   ["8599-6/04","Treinamento em desenvolvimento profissional e gerencial","III",false,false]
 ];
@@ -1028,21 +1029,21 @@ const ANEXO_REGRAS=[
  ["4922",null,"Transporte intermunicipal ou interestadual de passageiros só pode optar em casos específicos (fretamento contínuo, características urbanas ou fluvial)."],["4929",null,"Transporte intermunicipal ou interestadual de passageiros só pode optar em casos específicos."],["49","III"],["50","III"],["51","III"],["52","III"],["53","III"],
  ["55","III"],["59","III"],["62","FR"],["631","FR"],
  ["6622","III"],["64","VED","Atividades financeiras (bancos, crédito, factoring) são vedadas no Simples."],["65","VED","Seguradoras e previdência complementar são vedadas no Simples."],["66",null,"Atividades auxiliares financeiras têm várias vedações no Simples (corretoras de valores, câmbio, gestão de recursos). Corretagem de seguros pode optar."],
- ["681","VED","Compra, venda, incorporação e aluguel de imóveis próprios são vedados no Simples."],["682","III"],
+ ["681","VED","Compra, venda, incorporação e aluguel de imóveis próprios são vedados no Simples."],["682","FR"],
  ["6911","IV"],["6920","III"],["702","FR"],["711","FR"],["712","FR"],["72","FR"],["73","FR"],["741","FR"],["742","III"],["75","FR"],
  ["77","III"],["78",null,"Cessão ou locação de mão de obra é vedada no Simples. Seleção e agenciamento de pessoal podem optar."],["79","III"],["80","IV"],["812","IV"],["813","IV"],["811","III"],["82","III"],
  ["85","III"],["865","FR"],["86","FR"],["87","III"],["88","III"],["90","III"],["91","III"],["92",null,"Jogos de azar e loterias têm restrições. Confirme com um especialista."],["93","III"],["95","III"],["96","III"],
  ["84","NA","Administração pública não opta pelo Simples."],["94","NA","Associações e entidades sem fins lucrativos não optam pelo Simples."],["97","NA","Serviços domésticos não se aplicam."],["99","NA","Organismos internacionais não se aplicam."]
 ];
 ANEXO_REGRAS.sort((x,y)=>y[0].length-x[0].length);
-const ANEXO_EXATO={"8650004":"III","8650003":"FR","8650006":"FR","8650007":"FR","8690901":"FR"};
+const ANEXO_EXATO={"8650004":"FR","8650003":"FR","8650006":"FR","8650007":"FR","8690901":"FR","8591100":"FR","8592901":"FR","9313100":"FR","3250706":"FR","6822600":"FR"};
 function anexoCnae(c){
   const a=ANOT[c.code]; if(a&&a.anexo) return {anexo:a.anexo==="III/V"?"FR":a.anexo, conf:true, obs:""};
   if(ANEXO_EXATO[c.dig]) return {anexo:ANEXO_EXATO[c.dig], conf:false, obs:""};
   const r=ANEXO_REGRAS.find(x=>c.dig.startsWith(x[0]));
   return r?{anexo:r[1], conf:false, obs:r[2]||""}:{anexo:null,conf:false,obs:""};
 }
-const ANEXO_TXT={I:"Anexo I",II:"Anexo II",III:"Anexo III",IV:"Anexo IV",FR:"Anexo III ou V (Fator R)",VED:"Não pode optar pelo Simples",NA:"Não se aplica"};
+const ANEXO_TXT={I:"Anexo I",II:"Anexo II",III:"Anexo III",IV:"Anexo IV",FR:"Anexo V, ou III pelo Fator R",VED:"Não pode optar pelo Simples",NA:"Não se aplica"};
 const ANEXO_ATIV={I:"comercio",II:"industria",III:"servIII",IV:"servIV",FR:"servFR"};
 function enqCnaeSug(){
   const raw=$("eCnae").value.trim(), q=norm(raw), d=q.replace(/\D/g,""), box=$("eCnaeSug");
@@ -1053,17 +1054,26 @@ function enqCnaeSug(){
   box.innerHTML=l.map(c=>{const ax=anexoCnae(c);return `<button type="button" onclick="enqCnaeEscolher('${c.code}')"><b>${c.code}</b> ${c.desc}${ax.anexo&&ax.anexo!=="NA"?` · <span class="hint">${ANEXO_TXT[ax.anexo]}</span>`:""}</button>`;}).join("")||'<p class="hint" style="padding:10px">Nenhuma atividade encontrada.</p>';
   box.hidden=false;
 }
+function enqFrLive(){
+  const el=$("eFrLive"); if(!el) return;
+  const rec=num("eRec"), rbt=num("eRbt")||rec*12, fol=(num("eSal")*1.08+num("ePro"))*12;
+  if(rbt<=0){el.innerHTML="";return;}
+  const fr=fol/rbt, ok=fr>=.28, falta=Math.max(0,.28*rbt-fol)/12;
+  el.innerHTML=`<p style="margin-top:8px">Com os valores informados abaixo: Fator R de <b>${pct(fr)}</b> → <b>${ok?"Anexo III":"Anexo V"}</b>.${ok?"":` Faltam cerca de ${brl(falta)} por mês de folha (por exemplo, em pró-labore) para chegar a 28%. Veja se compensa na <a href="#fator-r">calculadora de Fator R</a>.`}</p>`;
+}
 function enqCnaeEscolher(code){
   const c=CNAE_IDX.find(x=>x.code===code); if(!c) return;
   $("eCnae").value=c.code+" · "+c.desc; $("eCnaeSug").hidden=true;
   const ax=anexoCnae(c), mei=MEI_SET.has(c.code);
-  const cls=ax.anexo==="VED"||ax.anexo==="NA"?"ved":(!ax.anexo||!ax.conf&&ax.obs)?"duv":"";
+  const cls=ax.anexo==="VED"||ax.anexo==="NA"?"ved":(!ax.anexo||ax.anexo==="FR"||!ax.conf&&ax.obs)?"duv":"";
   let chips=ax.anexo?`<span class="pill ${ax.anexo==="VED"||ax.anexo==="NA"?"no":"mid"}">${ANEXO_TXT[ax.anexo]}</span>`:`<span class="pill mid">Anexo a confirmar</span>`;
   chips+=`<span class="pill rat${c.rat}">RAT ${c.rat}%</span>`+(mei?`<span class="pill ok">Permitida ao MEI</span>`:`<span class="pill no">Não é MEI</span>`);
   const fonte=ax.conf?"Anexo conferido para esta atividade.":ax.anexo?"Pela regra geral do setor na LC 123/2006.":"Esta atividade precisa de análise caso a caso.";
   const pergunta=wa(`Olá! Vim pelo portal e gostaria de falar com um contador.\nQuero confirmar o anexo do Simples da atividade ${c.code} (${c.desc}).`);
   $("eCnaeInfo").innerHTML=`<div class="cnae-box ${cls}"><div class="t">${c.code} · ${c.desc}</div><div class="chips">${chips}</div>
+    ${ax.anexo==="FR"?`<div class="fr-box"><b>Atividade sujeita ao Fator R.</b> Ela é tributada pelo <b>Anexo V</b> (a partir de 15,5%) e só passa para o <b>Anexo III</b> (a partir de 6%) quando a folha dos últimos 12 meses (salários, pró-labore e FGTS) chega a <b>28% ou mais</b> da receita bruta do mesmo período (LC 123/2006, art. 18, §§ 5º-J e 5º-M).<div id="eFrLive"></div></div>`:""}
     <div class="obs">${ax.obs?ax.obs+" ":""}${fonte} <a href="${pergunta}" target="_blank" rel="noopener">Confirmar com um especialista ↗</a></div></div>`;
+  enqFrLive();
   const at=ANEXO_ATIV[ax.anexo];
   if(at){ $("eAtiv").value=at; $("eAtivHint").textContent="preenchido pelo CNAE"; enqAtiv(); }
   if(c.dig.startsWith("56")){ $("eIcmsModo").value="rest"; enqIcmsModo(); } else if(at==="comercio"||at==="industria"){ if($("eIcmsModo").value==="rest"){ $("eIcmsModo").value="dc"; enqIcmsModo(); } }
@@ -1221,8 +1231,8 @@ let cnaeLimit=40;
 function cnaeTags(c){
   const a=ANOT[c.code], ax=anexoCnae(c); let t="";
   if(ax.anexo==="VED") t+=`<span class="pill no" title="${ax.obs}">Vedada no Simples</span>`;
-  else if(ax.anexo&&ax.anexo!=="NA") t+=`<span class="pill mid" title="${ax.conf?"Conferido":"Regra geral do setor"}${ax.obs?": "+ax.obs:""}">${ax.anexo==="FR"?"Anexo III ou V":(ax.conf?"":"Em regra ")+"Anexo "+ax.anexo}</span>`;
-  if(ax.anexo==="FR") t+=`<span class="pill mid">Fator R</span>`;
+  else if(ax.anexo&&ax.anexo!=="NA") t+=`<span class="pill mid" title="${ax.conf?"Conferido":"Regra geral do setor"}${ax.obs?": "+ax.obs:""}">${ax.anexo==="FR"?"Anexo V ou III":(ax.conf?"":"Em regra ")+"Anexo "+ax.anexo}</span>`;
+  if(ax.anexo==="FR") t+=`<span class="pill mid" title="Anexo V; passa para o III se a folha for 28% ou mais da receita">Fator R ≥ 28% → Anexo III</span>`;
   t+=`<a class="pill rat${c.rat}" href="#rat-fap" onclick="setTimeout(()=>{$('rfCnae').value='${c.code}';calcRat()},60)" title="Com o FAP, a alíquota fica entre ${fmtP(c.rat*0.5)} e ${fmtP(c.rat*2)}">RAT ${c.rat}%</a>`;
   if(MEI_SET.has(c.code)) t+=`<a class="pill ok" href="#mei" onclick="setTimeout(()=>{$('meiQ').value='${c.code}';meiFil='';renderMeiList();$('meiOcup').scrollIntoView({behavior:'smooth'})},80)">Tem ocupação MEI</a>`;
   else t+=`<span class="pill no">Não é MEI</span>`;
