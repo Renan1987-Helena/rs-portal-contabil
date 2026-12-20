@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T13:05:52.992202+00:00",
+ "atualizado": "2026-12-20T15:52:17.683391+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 7
+   "publicadas": 6
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,22 +69,58 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 30,
+   "no_tema": 28,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 11
+   "publicadas": 9
   }
  },
  "categorias": {
+  "Reforma Tributária": 11,
+  "Contabilidade": 11,
+  "Tributário": 10,
   "Simples Nacional": 4,
   "Trabalhista": 7,
-  "Contabilidade": 11,
-  "Tributário": 13,
-  "Reforma Tributária": 11,
   "Economia": 4,
   "MEI": 4,
   "Legalização": 4
  },
  "itens": [
+  {
+   "titulo": "Adiamento da reforma tributária: governo propõe ao STF cobrança a partir de março de 2027",
+   "link": "https://jornalcontabil.com.br/noticia/adiamento-da-reforma-tributaria-marco-2027/",
+   "resumo": "O governo vai propor ao STF prorrogar os testes da reforma por dois meses. Enquanto isso, porém, o calendário de 1º de janeiro continua valendo. O post Adiamento da reforma tributária: governo propõe…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-20T13:22:13+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "ChatGPT é usado como prova para manter justa causa",
+   "link": "https://www.contabeis.com.br/noticias/81876/chatgpt-e-usado-como-prova-para-manter-justa-causa/",
+   "resumo": "Justiça do Trabalho aceitou histórico de IA em processo sobre adulteração de atestado médico. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-20T12:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "IBS e CBS por fora: como recalcular preço e margem",
+   "link": "https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/",
+   "resumo": "Veja como calcular IBS e CBS por fora, simular o preço final e medir a perda de margem quando a empresa mantém o valor cobrado do cliente. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-20T11:00:01-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "IRPF 2026: Receita abre consulta a 141.594 restituições em 22 de dezembro",
+   "link": "https://www.contabeis.com.br/noticias/81960/irpf-2026-receita-abre-consulta-a-141-594-restituicoes-em-22-de-dezembro/",
+   "resumo": "Receita abre a consulta ao lote residual do IRPF em 22 de dezembro. Confira quem pode receber, quando ocorre o pagamento e como corrigir falhas no crédito. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-20T10:30:01-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
   {
    "titulo": "Simples Nacional: recursos culturais ficam fora do faturamento",
    "link": "https://www.contabeis.com.br/noticias/81870/simples-nacional-recursos-culturais-ficam-fora-do-faturamento/",
@@ -104,40 +140,13 @@
    "principal": true
   },
   {
-   "titulo": "NRs: empresas devem se preparar para mudanças em 2027",
-   "link": "https://www.contabeis.com.br/noticias/81871/nrs-empresas-devem-se-preparar-para-mudancas-em-2027/",
-   "resumo": "Atualizações nas NRs 18, 35 e 38 e regras sobre riscos psicossociais exigem revisão de treinamentos, equipamentos e gestão de segurança. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-19T12:00:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "EFD-Reinf: como lançar nota de dezembro paga em janeiro",
-   "link": "https://www.contabeis.com.br/noticias/81806/efd-reinf-como-lancar-nota-de-dezembro-paga-em-janeiro/",
-   "resumo": "Foto: Kelly Sikkema / Unsplash · Licença Unsplash Nota de prestador PJ emitida em dezembro e paga em janeiro pode gerar registros em duas competências. Veja como separar IRRF, INSS e CSLL . Leia mais…",
-   "fonte": "Contábeis",
-   "data": "2026-12-19T11:00:01-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Jornada 5x2 pode elevar quadro de funcionários em 20%",
-   "link": "https://www.contabeis.com.br/noticias/81869/jornada-5x2-pode-elevar-quadro-de-funcionarios-em-20/",
-   "resumo": "Simulação aponta que empresas podem precisar ampliar contratações para manter operações com a escala 5x2. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-19T10:00:02-03:00",
+   "titulo": "INSS prepara revisão de norma sobre consignado, diz diretor de Benefícios",
+   "link": "https://www.jota.info/executivo/inss-prepara-revisao-de-norma-sobre-consignado-diz-diretor-de-beneficios",
+   "resumo": "Leonardo Bittencourt disse que o órgão analisou demandas do mercado e tem foco na política pública",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-20T15:12:11+00:00",
    "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "CBS 2027: empresas do mesmo setor podem pagar impostos diferentes",
-   "link": "https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/",
-   "resumo": "A alíquota da CBS será de 10,4% em 2027, mas o valor a pagar depende dos créditos, dos custos e do regime tributário de cada empresa. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-19T09:00:01-03:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
+   "principal": false
   },
   {
    "titulo": "Senado aprova arcabouço jurídico das infraestruturas do mercado financeiro",
@@ -212,29 +221,11 @@
    "principal": false
   },
   {
-   "titulo": "O preço da relevância: as novas custas do STJ e o paradoxo do recurso especial",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-preco-da-relevancia-as-novas-custas-do-stj-e-o-paradoxo-do-recurso-especial",
-   "resumo": "Cobrança proporcional ao valor da causa transforma preparo recursal em filtro de acesso ao Superior Tribunal de Justiça",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-20T08:10:38+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Não podemos decidir o futuro do Brasil por décadas em questão de horas",
    "link": "https://valor.globo.com/expressao-de-opiniao/associacao-pelo-livre-mercado/noticia/2026/12/19/nao-podemos-decidir-o-futuro-do-brasil-por-decadas-em-questao-de-horas.ghtml",
    "resumo": "Um texto novo, conhecido em horas O PL 2.338/2023 foi aprovado pelo Senado em dezembro de 2024, depois de mais de um ano de debates, audiências e ajustes. Na Câmara, o caminho tem sido outro. Na…",
    "fonte": "Valor Econômico",
    "data": "2026-12-20T01:15:29+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Tributária: acordo do governo muda cenário no STF e aumenta chance de adiamento",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/tributaria-acordo-do-governo-muda-cenario-no-stf-e-aumenta-chance-de-adiamento",
-   "resumo": "Interlocutores próximos ao tema enxergam chances de o acordo ser aceito pelo STF; reforma entraria em vigoar apenas em março",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-20T01:14:17+00:00",
    "categoria": "Tributário",
    "principal": false
   },
@@ -245,24 +236,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-19T22:27:30+00:00",
    "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Trabuco está à frente das negociações sobre possível adiamento da reforma tributária",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/19/trabuco-esta-a-frente-das-negociacoes-sobre-possivel-adiamento-da-reforma-tributaria-segundo-fontes.ghtml",
-   "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, vem conduzindo, pelo lado do governo federal, as negociações sobre o possível adiamento do início da reforma tributária, disseram duas fontes ao…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-19T21:42:09+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Prazo maior pode evitar ‘impacto desnecessário’ da reforma tributária na inflação, diz Eduardo Fleury",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/19/prazo-maior-pode-evitar-impacto-desnecessrio-da-reforma-tributria-na-inflao-diz-eduardo-fleury.ghtml",
-   "resumo": "A proposta de composição entre governo e entidades empresariais para adiar em dois meses a implementação da reforma tributária é uma boa notícia não somente para pequenas e médias empresas, mas…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-19T20:37:32+00:00",
-   "categoria": "Reforma Tributária",
    "principal": false
   },
   {
@@ -338,6 +311,24 @@
    "principal": false
   },
   {
+   "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
+   "resumo": "Os gastos de turistas internacionais no Brasil injetaram R$ 55,5 bilhões (US$ 10,1 bilhões) na economia brasileira entre janeiro e novembro de 2026, segundo dados divulgados pelo Ministério do…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-19T12:05:00-03:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "NRs: empresas devem se preparar para mudanças em 2027",
+   "link": "https://www.contabeis.com.br/noticias/81871/nrs-empresas-devem-se-preparar-para-mudancas-em-2027/",
+   "resumo": "Atualizações nas NRs 18, 35 e 38 e regras sobre riscos psicossociais exigem revisão de treinamentos, equipamentos e gestão de segurança. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-19T12:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
    "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
    "link": "https://cfc.org.br/noticias/cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a-reforma-tributaria/",
    "resumo": "O Conselho Federal de Contabilidade (CFC) publicou novas orientações técnicas referentes com a Reforma Tributária, esclarecendo dúvidas acerca dos aspectos contábeis relacionados ao Imposto sobre…",
@@ -345,6 +336,15 @@
    "data": "2026-12-19T11:58:29+00:00",
    "categoria": "Reforma Tributária",
    "principal": false
+  },
+  {
+   "titulo": "EFD-Reinf: como lançar nota de dezembro paga em janeiro",
+   "link": "https://www.contabeis.com.br/noticias/81806/efd-reinf-como-lancar-nota-de-dezembro-paga-em-janeiro/",
+   "resumo": "Foto: Kelly Sikkema / Unsplash · Licença Unsplash Nota de prestador PJ emitida em dezembro e paga em janeiro pode gerar registros em duas competências. Veja como separar IRRF, INSS e CSLL . Leia mais…",
+   "fonte": "Contábeis",
+   "data": "2026-12-19T11:00:01-03:00",
+   "categoria": "Tributário",
+   "principal": true
   },
   {
    "titulo": "‘Armadilha de baixos salários’ alimenta a raiva na França afetada por protestos",
@@ -356,13 +356,22 @@
    "principal": false
   },
   {
-   "titulo": "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51",
-   "resumo": "Os aeroportos brasileiros devem movimentar mais de 8,5 milhões de passageiros deste sábado (19) até 5 de janeiro de 2027. A estimativa é do Ministério do Turismo, com base em projeções das principais…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-19T08:32:00-03:00",
+   "titulo": "Jornada 5x2 pode elevar quadro de funcionários em 20%",
+   "link": "https://www.contabeis.com.br/noticias/81869/jornada-5x2-pode-elevar-quadro-de-funcionarios-em-20/",
+   "resumo": "Simulação aponta que empresas podem precisar ampliar contratações para manter operações com a escala 5x2. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-19T10:00:02-03:00",
    "categoria": "Trabalhista",
-   "principal": false
+   "principal": true
+  },
+  {
+   "titulo": "CBS 2027: empresas do mesmo setor podem pagar impostos diferentes",
+   "link": "https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/",
+   "resumo": "A alíquota da CBS será de 10,4% em 2027, mas o valor a pagar depende dos créditos, dos custos e do regime tributário de cada empresa. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-19T09:00:01-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
   },
   {
    "titulo": "Imóvel pronto ou na planta? O que pesa na decisão de quem compra alto padrão em São Paulo",
@@ -428,33 +437,6 @@
    "principal": true
   },
   {
-   "titulo": "REFIS do ICMS 2026 termina nesta sexta-feira (18)",
-   "link": "https://www.contabeis.com.br/noticias/81952/refis-do-icms-2026-termina-nesta-sexta-feira-18/",
-   "resumo": "Programa da Paraíba oferece descontos de até 100% em multas e juros para débitos de ICMS . Leia mais em https://www.contabeis.com.br/noticias/81952/refis-do-icms-2026-termina-nesta-sexta-feira-18/",
-   "fonte": "Contábeis",
-   "data": "2026-12-18T16:15:01-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Bahia encerra prazo para negociar dívidas com até 95% de desconto",
-   "link": "https://www.contabeis.com.br/noticias/81944/bahia-encerra-prazo-para-negociar-dividas-com-ate-95-de-desconto/",
-   "resumo": "Contribuintes têm até 18 de dezembro para aderir à transação tributária estadual, que reduz multas e juros de débitos inscritos em dívida ativa. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-18T16:00:02-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Entidades pedem prazo para analisar marco da IA",
-   "link": "https://www.contabeis.com.br/noticias/81951/entidades-pedem-prazo-para-analisar-marco-da-ia/",
-   "resumo": "Carta aberta questiona mudanças no PL da IA e pede 15 dias para análise antes da votação. Leia mais em https://www.contabeis.com.br/noticias/81951/entidades-pedem-prazo-para-analisar-marco-da-ia/",
-   "fonte": "Contábeis",
-   "data": "2026-12-18T15:45:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
    "titulo": "Certidões vencidas podem impedir empresas de fechar negócios em 2027",
    "link": "https://jornalcontabil.com.br/noticia/certidoes-vencidas-podem-impedir-empresas-de-fechar-negocios-em-2027/",
    "resumo": "Empresa pode perder contratos em 2027 por causa de certidão vencida? Veja o que conferir O post Certidões vencidas podem impedir empresas de fechar negócios em 2027 apareceu primeiro em Jornal…",
@@ -507,15 +489,6 @@
    "data": "2026-12-18T12:23:19+00:00",
    "categoria": "Legalização",
    "principal": false
-  },
-  {
-   "titulo": "Receita Federal lança versão 2.0 do leiaute da DeCripto",
-   "link": "https://jornalcontabil.com.br/noticia/receita-federal-lanca-versao-2-0-do-leiaute-da-decripto/",
-   "resumo": "Mudanças valem para o período de apuração de dezembro de 2026, com entrega em janeiro de 2027 O post Receita Federal lança versão 2.0 do leiaute da DeCripto apareceu primeiro em Jornal Contábil -…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-18T12:16:25+00:00",
-   "categoria": "Tributário",
-   "principal": true
   },
   {
    "titulo": "Receita lança consulta de obrigatoriedade ao novo CNPJ Técnico",
@@ -609,7 +582,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-20T13:06:16.511292+00:00",
+  "atualizado": "2026-12-20T15:52:36.664676+00:00",
   "meses": [
    {
     "ano": 2026,
