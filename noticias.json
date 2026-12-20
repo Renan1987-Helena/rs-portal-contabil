@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T09:49:56.443607+00:00",
+ "atualizado": "2026-12-20T13:05:52.992202+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 6
+   "publicadas": 7
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,22 +69,40 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 28,
+   "no_tema": 30,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 13
+   "publicadas": 11
   }
  },
  "categorias": {
-  "Contabilidade": 12,
-  "Tributário": 13,
-  "Trabalhista": 7,
-  "Reforma Tributária": 11,
-  "MEI": 4,
-  "Economia": 4,
   "Simples Nacional": 4,
+  "Trabalhista": 7,
+  "Contabilidade": 11,
+  "Tributário": 13,
+  "Reforma Tributária": 11,
+  "Economia": 4,
+  "MEI": 4,
   "Legalização": 4
  },
  "itens": [
+  {
+   "titulo": "Simples Nacional: recursos culturais ficam fora do faturamento",
+   "link": "https://www.contabeis.com.br/noticias/81870/simples-nacional-recursos-culturais-ficam-fora-do-faturamento/",
+   "resumo": "Foto: Jonyl Badana / Unsplash · Licença Unsplash Receita Federal esclarece que valores da Lei Rouanet e de Termos de Execução Cultural não integram a receita bruta, desde que cumpram condições…",
+   "fonte": "Contábeis",
+   "data": "2026-12-20T10:00:01-03:00",
+   "categoria": "Simples Nacional",
+   "principal": true
+  },
+  {
+   "titulo": "Prova de vida: INSS alerta para golpes contra beneficiários",
+   "link": "https://www.contabeis.com.br/noticias/81819/prova-de-vida-inss-alerta-para-golpes-contra-beneficiarios/",
+   "resumo": "O INSS alerta para golpes da prova de vida e orienta beneficiários a identificar mensagens falsas e consultar pendências pelos canais oficiais. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-20T09:00:01-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
   {
    "titulo": "NRs: empresas devem se preparar para mudanças em 2027",
    "link": "https://www.contabeis.com.br/noticias/81871/nrs-empresas-devem-se-preparar-para-mudancas-em-2027/",
@@ -122,22 +140,49 @@
    "principal": true
   },
   {
-   "titulo": "Imóvel pronto ou na planta? O que pesa na decisão de quem compra alto padrão em São Paulo",
-   "link": "https://jornalcontabil.com.br/noticia/imovel-pronto-ou-na-planta-o-que-pesa-na-decisao-de-quem-compra-alto-padrao-em-sao-paulo/",
-   "resumo": "Custo da construção acumula alta de 6,77% em 12 meses e corrige parcelas de lançamentos; prazos de entrega, garantias legais e regras de distrato também entram na conta O post Imóvel pronto ou na…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-18T21:03:43+00:00",
+   "titulo": "Senado aprova arcabouço jurídico das infraestruturas do mercado financeiro",
+   "link": "https://www.jota.info/legislativo/senado-aprova-arcabouco-juridico-das-infraestruturas-do-mercado-financeiro",
+   "resumo": "Texto eleva a nível legal as regras do Sistema de Pagamentos Brasileiro; supervisão será feita pelo BC e pela CVM",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-20T13:00:53+00:00",
    "categoria": "Contabilidade",
-   "principal": true
+   "principal": false
   },
   {
-   "titulo": "Promessa de Pix de R$ 5 mil para MEI esconde perigo. Veja o alerta",
-   "link": "https://jornalcontabil.com.br/noticia/promessa-de-pix-de-r-5-mil-para-mei-esconde-perigo-veja-o-alerta/",
-   "resumo": "Microempreendedores não devem clicar em links suspeitos nem pagar taxas para receber o dinheiro O post Promessa de Pix de R$ 5 mil para MEI esconde perigo. Veja o alerta apareceu primeiro em Jornal…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-18T19:00:16+00:00",
-   "categoria": "MEI",
-   "principal": true
+   "titulo": "O que ainda falta ser definido na reforma tributária. Entenda",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/20/o-que-ainda-falta-ser-definido-na-reforma-tributaria-entenda.ghtml",
+   "resumo": "Várias confederações empresariais firmaram acordo com o Ministério da Fazenda, a Advocacia Geral da União e o Comitê Gestor do IBS para adiar, de janeiro para março, o início da cobrança integral da…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-20T13:00:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Tereza Cristina diz que pode atrair senadores que não votariam em Marinho na disputa pelo comando do Senado; leia entrevista",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/20/tereza-cristina-diz-que-pode-atrair-senadores-que-no-votariam-em-marinho-na-disputa-pelo-comando-do-senado-leia-entrevista.ghtml",
+   "resumo": "Uma das principais lideranças do Senado Federal, a senadora Tereza Cristina (PP-MS) entra na disputa pela presidência da Casa, em 2027, em um movimento que desafia o seu próprio partido e divide o…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-20T12:41:56+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "O que muda com o possível adiamento da reforma tributária, segundo especialistas",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/20/o-que-muda-com-o-adiamento-da-reforma-tributaria-segundo-especialistas.ghtml",
+   "resumo": "O adiamento por dois meses da reforma tributária beneficia empresas de todos os portes e reduz o risco de pressão sobre preços e de problemas na emissão de notas fiscais, segundo dois especialistas…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-20T12:23:46+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Carf derruba cobrança de Cide contra Apple",
+   "link": "https://www.jota.info/tributos/carf-derruba-cobranca-de-cide-contra-apple",
+   "resumo": "Cobrança se refere a remessas ao exterior realizadas em 2020",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-20T10:12:48+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
    "titulo": "Arbitragem tributária no CTN",
@@ -172,15 +217,6 @@
    "resumo": "Cobrança proporcional ao valor da causa transforma preparo recursal em filtro de acesso ao Superior Tribunal de Justiça",
    "fonte": "JOTA Tributos",
    "data": "2026-12-20T08:10:38+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "A gestão pública e os princípios constitucionais",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/a-gestao-publica-e-os-principios-constitucionais",
-   "resumo": "Rigor técnico e compromisso social devem guiar quem ocupa cargos de comando no novo governo",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-20T08:00:55+00:00",
    "categoria": "Contabilidade",
    "principal": false
   },
@@ -226,15 +262,6 @@
    "resumo": "A proposta de composição entre governo e entidades empresariais para adiar em dois meses a implementação da reforma tributária é uma boa notícia não somente para pequenas e médias empresas, mas…",
    "fonte": "Valor Econômico",
    "data": "2026-12-19T20:37:32+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Prazo adicional para reforma tributária pode ser usado para ampla campanha de informação, diz Appy",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/19/prazo-adicional-para-reforma-tributria-pode-ser-usado-para-ampla-campanha-de-informao-diz-appy.ghtml",
-   "resumo": "O acordo entre governo e entidades empresariais para adiar por dois meses a implementação da reforma tributária é positivo, diz Bernard Appy, sócio da E1 Economia e ex-secretário extraordinário da…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-19T20:04:51+00:00",
    "categoria": "Reforma Tributária",
    "principal": false
   },
@@ -320,15 +347,6 @@
    "principal": false
   },
   {
-   "titulo": "Análise: Arrecadação e contas externas sinalizam PIB desacelerando",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/19/analise-arrecadacao-e-contas-externas-sinalizam-pib-desacelerando.ghtml",
-   "resumo": "A arrecadação federal de impostos e as estatísticas das contas externas do Brasil, divulgadas na sexta-feira (18), dão novos sinais de que o crescimento do Produto Interno Bruto (PIB) continua…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-19T11:20:40+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "‘Armadilha de baixos salários’ alimenta a raiva na França afetada por protestos",
    "link": "https://valor.globo.com/mundo/noticia/2026/12/19/armadilha-de-baixos-salarios-alimenta-a-raiva-na-franca-afetada-por-protestos.ghtml",
    "resumo": "À medida que a França se recupera de semanas de protestos contra o custo de vida, um sistema pouco conhecido de isenções fiscais sobre a folha de pagamento para empregadores enfrenta crescente…",
@@ -347,22 +365,13 @@
    "principal": false
   },
   {
-   "titulo": "Lula deve manter Messias na AGU e avalia advogados para Controladoria-Geral da União",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/19/lula-deve-manter-messias-na-agu-e-avalia-advogados-para-controladoria-geral-da-unio.ghtml",
-   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) deve manter Jorge Messias à frente da Advocacia-Geral da União (AGU) no seu próximo mandato. Além de contar com o ministro de confiança na equipe, a…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-19T05:50:11+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Salário mínimo será de R$ 1.743 em 2027, com aumento de R$ 122",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/18/salrio-mnimo-ser-de-r-1743-em-2027-com-aumento-de-r-122.ghtml",
-   "resumo": "O salário mínimo do Brasil a partir de 1º de janeiro de 2027 será de R$ 1.743, cifra que representa um aumento de R$ 122 (ou de 7,5%, em termos nominais) na comparação com o valor de 2026. O novo…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-19T00:05:48+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
+   "titulo": "Imóvel pronto ou na planta? O que pesa na decisão de quem compra alto padrão em São Paulo",
+   "link": "https://jornalcontabil.com.br/noticia/imovel-pronto-ou-na-planta-o-que-pesa-na-decisao-de-quem-compra-alto-padrao-em-sao-paulo/",
+   "resumo": "Custo da construção acumula alta de 6,77% em 12 meses e corrige parcelas de lançamentos; prazos de entrega, garantias legais e regras de distrato também entram na conta O post Imóvel pronto ou na…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-18T21:03:43+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Dólar à vista cai 1,6% na semana com ajustes de fim de ano e ajuda do petróleo",
@@ -374,13 +383,13 @@
    "principal": false
   },
   {
-   "titulo": "Agilize integra serviços ao ChatGPT, Claude e Gemini",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/18/agilize-integra-servicos-ao-chatgpt-claude-e-gemini-1.ghtml",
-   "resumo": "Consultar e emitir notas fiscais por meio de conversas com assistentes de inteligência artificial, sem precisar acessar diretamente uma plataforma de contabilidade, é a proposta de uma integração…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-18T19:27:20+00:00",
-   "categoria": "Simples Nacional",
-   "principal": false
+   "titulo": "Promessa de Pix de R$ 5 mil para MEI esconde perigo. Veja o alerta",
+   "link": "https://jornalcontabil.com.br/noticia/promessa-de-pix-de-r-5-mil-para-mei-esconde-perigo-veja-o-alerta/",
+   "resumo": "Microempreendedores não devem clicar em links suspeitos nem pagar taxas para receber o dinheiro O post Promessa de Pix de R$ 5 mil para MEI esconde perigo. Veja o alerta apareceu primeiro em Jornal…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-18T19:00:16+00:00",
+   "categoria": "MEI",
+   "principal": true
   },
   {
    "titulo": "Empresa pode reduzir o expediente entre Natal e Ano-Novo? Confira!",
@@ -442,24 +451,6 @@
    "resumo": "Carta aberta questiona mudanças no PL da IA e pede 15 dias para análise antes da votação. Leia mais em https://www.contabeis.com.br/noticias/81951/entidades-pedem-prazo-para-analisar-marco-da-ia/",
    "fonte": "Contábeis",
    "data": "2026-12-18T15:45:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Drawback dispensa habilitação extra para IBS e CBS até 2027",
-   "link": "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/",
-   "resumo": "Ato conjunto da Receita e do Comitê Gestor do IBS permite usar ato concessório válido para suspender os tributos até junho de 2027. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-18T15:30:02-03:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "Transporte público terá novas regras de financiamento",
-   "link": "https://www.contabeis.com.br/noticias/81950/transporte-publico-tera-novas-regras-de-financiamento/",
-   "resumo": "Congresso derruba vetos ao marco legal e libera novas fontes de recursos para o transporte coletivo. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-18T15:15:02-03:00",
    "categoria": "Contabilidade",
    "principal": true
   },
@@ -618,7 +609,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-20T09:50:17.020541+00:00",
+  "atualizado": "2026-12-20T13:06:16.511292+00:00",
   "meses": [
    {
     "ano": 2026,
