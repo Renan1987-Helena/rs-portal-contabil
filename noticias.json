@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T15:52:17.683391+00:00",
+ "atualizado": "2026-12-20T19:00:58.022266+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -63,7 +63,7 @@
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 7,
+   "no_tema": 6,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 4
   },
@@ -71,11 +71,11 @@
    "lidas": 100,
    "no_tema": 28,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 9
+   "publicadas": 10
   }
  },
  "categorias": {
-  "Reforma Tributária": 11,
+  "Reforma Tributária": 12,
   "Contabilidade": 11,
   "Tributário": 10,
   "Simples Nacional": 4,
@@ -138,6 +138,15 @@
    "data": "2026-12-20T09:00:01-03:00",
    "categoria": "Trabalhista",
    "principal": true
+  },
+  {
+   "titulo": "Análise: Possível adiamento da reforma tributária dá fôlego ao setor aéreo",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/20/analise-possivel-adiamento-da-reforma-tributaria-da-folego-ao-setor-aereo.ghtml",
+   "resumo": "O possível adiamento por dois meses da reforma tributária foi visto por fontes do setor aéreo como um fôlego adicional ao segmento, sobretudo o internacional. O ano de 2027 vai ser marcado por um…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-20T16:28:47+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
   },
   {
    "titulo": "INSS prepara revisão de norma sobre consignado, diz diretor de Benefícios",
@@ -582,7 +591,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-20T15:52:36.664676+00:00",
+  "atualizado": "2026-12-20T19:01:26.107886+00:00",
   "meses": [
    {
     "ano": 2026,
