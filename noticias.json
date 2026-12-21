@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T13:25:24.786602+00:00",
+ "atualizado": "2026-12-21T16:03:33.066928+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -57,34 +57,52 @@
   },
   "Agência Sebrae": {
    "lidas": 40,
-   "no_tema": 30,
+   "no_tema": 31,
    "origem": "https://agenciasebrae.com.br/tag/mei/feed/ + simples-nacional (10) + formalizacao (10) + agenciasebrae.com.br (10)",
-   "publicadas": 4
+   "publicadas": 5
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 6,
+   "no_tema": 5,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 4
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 22,
+   "no_tema": 19,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 12
+   "publicadas": 11
   }
  },
  "categorias": {
   "Reforma Tributária": 10,
-  "MEI": 4,
-  "Tributário": 6,
-  "Contabilidade": 12,
-  "Simples Nacional": 4,
-  "Trabalhista": 8,
-  "Economia": 5,
-  "Legalização": 5
+  "Tributário": 5,
+  "MEI": 5,
+  "Contabilidade": 15,
+  "Economia": 4,
+  "Legalização": 5,
+  "Trabalhista": 6,
+  "Simples Nacional": 4
  },
  "itens": [
+  {
+   "titulo": "Contratos de fornecimento precisam prever repasse de IBS e CBS?",
+   "link": "https://jornalcontabil.com.br/noticia/contratos-de-fornecimento-precisam-prever-repasse-de-ibs-e-cbs/",
+   "resumo": "Sem cláusulas específicas, fornecedores e clientes podem enfrentar disputas sobre o repasse dos tributos O post Contratos de fornecimento precisam prever repasse de IBS e CBS? apareceu primeiro em…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-21T15:06:07+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Nota de dezembro pode gerar dois lançamentos na EFD-Reinf. Confira!",
+   "link": "https://jornalcontabil.com.br/noticia/nota-de-dezembro-pode-gerar-dois-lancamentos-na-efd-reinf-confira/",
+   "resumo": "Reforma Tributária também altera a retenção de PIS e Cofins a partir de 2027 O post Nota de dezembro pode gerar dois lançamentos na EFD-Reinf. Confira! apareceu primeiro em Jornal Contábil -…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-21T14:10:37+00:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
   {
    "titulo": "Reforma tributária: o que acontece com sua nota fiscal se o STF não decidir até 1º de janeiro",
    "link": "https://jornalcontabil.com.br/noticia/nota-fiscal-na-reforma-tributaria-1-janeiro-stf/",
@@ -122,22 +140,103 @@
    "principal": true
   },
   {
-   "titulo": "Dezembro: prazos de PGDAS-D, DCTFWeb, DeCripto, DME e DOI",
-   "link": "https://www.contabeis.com.br/noticias/81447/dezembro-prazos-de-pgdas-d-dctfweb-decripto-dme-e-doi/",
-   "resumo": "Dezembro termina com prazos para entrega de declarações do Simples Nacional , informações fiscais e operações com criptoativos, dinheiro em espécie e imóveis. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-21T10:00:02-03:00",
-   "categoria": "Simples Nacional",
-   "principal": true
+   "titulo": "STF pode julgar ainda nesta semana acordo para adiar em dois meses reforma tributária",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/21/stf-pode-julgar-ainda-nesta-semana-acordo-para-adiar-em-dois-meses-reforma-tributria.ghtml",
+   "resumo": "O Supremo Tribunal Federal (STF) pode decidir ainda nesta semana se homologa ou não o acordo apresentado pela União com confederações empresariais para adiar em dois meses o início do período de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T15:52:14+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
   },
   {
-   "titulo": "Não recebi o 13º salário em 2026: o que fazer após o prazo?",
-   "link": "https://www.contabeis.com.br/noticias/81347/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/",
-   "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash O prazo da segunda parcela do 13º salário terminou em 20 de dezembro. Veja como conferir o pagamento, cobrar a empresa e registrar uma denúncia. Leia…",
-   "fonte": "Contábeis",
-   "data": "2026-12-21T09:00:02-03:00",
+   "titulo": "Reforma Tributária: proposta de prorrogação para março de 2027 exige atenção dos pequenos negócios",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-proposta-de-prorrogacao-para-marco-de-2027-exige-atencao-dos-pequenos-negocios/",
+   "resumo": "Uma proposta conjunta apresentada pelo Ministério da Fazenda, pela Advocacia-Geral da União (AGU) e pelo Comitê Gestor do Imposto sobre Bens e Serviços (IBS) ao Supremo Tribunal Federal (STF) prevê a…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-21T15:38:32+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Argentina recebe US$ 1,8 bilhão de acordo de swap com a China, diz ministro",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/21/argentina-recebe-us-18-bilho-de-acordo-de-swap-com-a-china-diz-ministro.ghtml",
+   "resumo": "A Argentina recebeu na sexta-feira (18) um desembolso de US$ 1,8 bilhão no âmbito de seu acordo de swap cambial com a China, informou o ministro da Economia, Luis Caputo, na noite de domingo (20).…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T15:24:14+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Quem decidirá o que é alto risco em IA?",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/quem-decidira-o-que-e-alto-risco-em-ia",
+   "resumo": "O descompasso entre a liberdade regulatória do CBIA e das unidades setoriais no PL 2338/2023",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-21T14:43:34+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "VERT, Angá e Orquess em FIDC de R$ 350 mi do Paraná Banco",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/21/vert-anga-e-orquess-em-fidc-de-r-350-mi-do-parana-banco-1.ghtml",
+   "resumo": "A VERT Capital é responsável pela administração fiduciária e custódia da nova operação de R$ 350 milhões do Paraná Banco, realizada por meio do Paraná Banco Consignado INSS V FIDC Resp Limitada.…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T14:40:49+00:00",
+   "categoria": "Legalização",
+   "principal": false
+  },
+  {
+   "titulo": "Litigiosidade e Acesso à Justiça (parte 5)",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/direito-dos-grupos-vulneraveis/litigiosidade-e-acesso-a-justica-parte-5",
+   "resumo": "O 'anverso' da litigância abusiva",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-21T14:39:14+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Receitas de Randoncorp e Frasle em novembro ficam em linha com projeções do Santander",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/21/receitas-de-randoncorp-e-frasle-em-novembro-ficam-em-linha-com-projees-do-santander.ghtml",
+   "resumo": "As cifras de receita obtidas por Randoncorp e Frasle em novembro ficaram em linha com as estimativas do Santander, escrevem os analistas Lucas Barbosa, Gabriel Tinem e Victor Tani num relatório desta…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T14:31:26+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Quem é Esther Dweck, que será novamente ministra da Gestão no novo mandato de Lula",
+   "link": "https://www.jota.info/executivo/quem-e-esther-dweck-que-sera-novamente-ministra-da-gestao-no-novo-mandato-de-lula",
+   "resumo": "No MGI desde o início do Lula 3, economista conduziu o Concurso Público Nacional Unificado e projetos de transformação digital do Estado",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-21T14:20:25+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Negociações da UE para fortalecer indústria automotiva fracassam em meio a divergências",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/21/negociaes-da-ue-para-fortalecer-indstria-automotiva-fracassam-em-meio-a-divergncias.ghtml",
+   "resumo": "As negociações entre os países da União Europeia (UE) sobre um pacote de medidas para fortalecer a indústria automotiva do bloco diante da concorrência chinesa fracassaram nesta segunda-feira (21),…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T14:08:50+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Serasa Experian cria ferramenta para encontrar candidatos que estão fora de sites de emprego",
+   "link": "https://valor.globo.com/conteudo-de-marca/serasa-experian/noticia/2026/12/21/serasa-experian-cria-ferramenta-para-encontrar-candidatos-que-estao-fora-de-sites-de-emprego.ghtml",
+   "resumo": "O desencontro entre oferta e demanda de talentos virou um desafio caro para a área de recursos humanos. Boa parte dos profissionais mais aderentes às vagas não está buscando emprego ativamente nas…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T13:34:37+00:00",
    "categoria": "Trabalhista",
-   "principal": true
+   "principal": false
+  },
+  {
+   "titulo": "Fundos de previdência se aproximam de R$ 2 trilhões, seis anos após alcançarem a marca de R$ 1 trilhão",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/21/fundos-de-previdncia-se-aproximam-de-r-2-trilhes-seis-anos-aps-alcanarem-a-marca-de-r-1-trilho.ghtml",
+   "resumo": "Os fundos de previdência se aproximam da marca de R$ 2 trilhões, seis anos após alcançarem a marca de R$ 1 trilhão. Os dados mostram uma aceleração do crescimento, já que o primeiro trilhão levou 22…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T13:21:55+00:00",
+   "categoria": "Economia",
+   "principal": false
   },
   {
    "titulo": "Advogados deixam Pinheiro Neto depois de uma década para criar uma empresa de IA jurídica",
@@ -167,6 +266,15 @@
    "principal": false
   },
   {
+   "titulo": "Simples Nacional e MEI em 2027: o que muda com a Reforma Tributária",
+   "link": "https://www.contabeis.com.br/noticias/81660/simples-nacional-e-mei-em-2027-o-que-muda-com-a-reforma-tributaria/",
+   "resumo": "Foto: Microsoft 365 / Unsplash · Licença Unsplash Entenda como IBS e CBS entram no Simples Nacional em 2027, quando podem ser recolhidos fora do DAS e quais são as novas regras para o MEI . Leia mais…",
+   "fonte": "Contábeis",
+   "data": "2026-12-21T12:00:02-03:00",
+   "categoria": "MEI",
+   "principal": true
+  },
+  {
    "titulo": "Raízen avança em cisão de negócio de combustíveis; veja agenda",
    "link": "https://valor.globo.com/empresas/noticia/2026/12/21/raizen-avanca-em-cisao-de-negocio-de-combustiveis-veja-agenda.ghtml",
    "resumo": "A Raízen escolheu os bancos de investimento Moelis & Company e Citi para assessorar a venda de sua operação de distribuição de combustíveis, segundo fontes. A intenção, segundo essas fontes, é…",
@@ -185,15 +293,6 @@
    "principal": false
   },
   {
-   "titulo": "Manhã no mercado: Baixa liquidez, relatório Focus e exterior devem marcar sessão",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/21/manha-no-mercado-baixa-liquidez-relatorio-focus-e-exterior-devem-marcar-sessao.ghtml",
-   "resumo": "Na semana do Natal, os agentes devem reduzir as negociações nos mercados globais, por isso é de se esperar que nestes dias anteriores às comemorações a liquidez caía e a volatilidade dos ativos…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-21T11:33:22+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
    "titulo": "Em recuperação judicial, Grupo Casas Bahia tem prejuízo de R$ 4,5 bi no 3º tri",
    "link": "https://valor.globo.com/empresas/noticia/2026/12/21/em-recuperacao-judicial-grupo-casas-bahia-tem-prejuizo-de-r-45-bi-no-3o-tri.ghtml",
    "resumo": "O Grupo Casas Bahia apurou um prejuízo líquido de aproximadamente R$ 4,5 bilhões no terceiro trimestre deste ano, marcado pela entrada da varejista no processo de recuperação judicial. No mesmo…",
@@ -203,22 +302,13 @@
    "principal": false
   },
   {
-   "titulo": "CEO da Microsoft, Satya Nadella, critica preços cobrados por laboratórios de IA para defesa cibernética",
-   "link": "https://valor.globo.com/inovacao/noticia/2026/12/21/ceo-da-microsoft-satya-nadella-critica-precos-cobrados-por-laboratorios-de-ia-para-defesa-cibernetica.ghtml",
-   "resumo": "A crescente preocupação com a segurança cibernética e com a forma como a inteligência artificial está sendo usada para explorar vulnerabilidades tecnológicas levou o CEO da Microsoft, Satya Nadella,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-21T11:11:52+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Ajuste fiscal pode ter efeito de política social no governo Lula 4, diz estudo",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/21/ajuste-fiscal-pode-ter-efeito-de-politica-social-no-governo-lula-4-diz-estudo.ghtml",
-   "resumo": "Um ajuste fiscal bem-sucedido no próximo mandato do presidente Luiz Inácio Lula da Silva pode funcionar como uma das políticas sociais mais eficazes para a população de baixa renda. A tese é…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-21T11:00:00+00:00",
-   "categoria": "Economia",
-   "principal": false
+   "titulo": "Fechamento contábil: 5 erros que empresas devem evitar em 2026",
+   "link": "https://www.contabeis.com.br/noticias/80368/fechamento-contabil-5-erros-que-empresas-devem-evitar-em-2026/",
+   "resumo": "Conciliações pendentes, estoques incorretos e provisões esquecidas podem distorcer o balanço. Veja cinco erros para evitar no fechamento anual. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-21T11:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "BNDES lidera avaliação de transparência pública com nota máxima inédita para o banco",
@@ -230,13 +320,22 @@
    "principal": false
   },
   {
-   "titulo": "Desembargador suspende inclusão de IBS e CBS na base de cálculo do ISS de SP",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/desembargador-suspende-inclusao-de-ibs-e-cbs-na-base-de-calculo-do-iss-de-sp",
-   "resumo": "Decisão concedendo tutela antecipada é a primeira sobre o assunto em segunda instância que se tem conhecimento em SP",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-21T10:21:08+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
+   "titulo": "Se a IA faz em dez minutos, quanto eu cobro?",
+   "link": "https://www.contabeis.com.br/noticias/81352/se-a-ia-faz-em-dez-minutos-quanto-eu-cobro/",
+   "resumo": "Entenda como a IA muda a percepção de valor dos serviços contábeis e o que considerar na precificação além do tempo gasto. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-21T10:30:13-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Dezembro: prazos de PGDAS-D, DCTFWeb, DeCripto, DME e DOI",
+   "link": "https://www.contabeis.com.br/noticias/81447/dezembro-prazos-de-pgdas-d-dctfweb-decripto-dme-e-doi/",
+   "resumo": "Dezembro termina com prazos para entrega de declarações do Simples Nacional , informações fiscais e operações com criptoativos, dinheiro em espécie e imóveis. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-21T10:00:02-03:00",
+   "categoria": "Simples Nacional",
+   "principal": true
   },
   {
    "titulo": "Comunicado: Recesso de fim de ano",
@@ -248,22 +347,13 @@
    "principal": false
   },
   {
-   "titulo": "Adiamento da reforma na contabilidade",
-   "link": "https://valor.globo.com/legislacao/fio-da-meada/post/2026/12/adiamento-da-reforma-na-contabilidade.ghtml",
-   "resumo": "O Ministério da Fazenda anunciou o acordo com as entidades que propuseram ação medida judicial perante o Supremo Tribunal Federal – STF para o adiamento da reforma tributária. Caso o acordo seja…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-21T10:00:00+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Eliseu Alves e a revolução da agricultura brasileira",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/eliseu-alves-e-a-revolucao-da-agricultura-brasileira",
-   "resumo": "Eliseu defendia o Estado que promove a ciência para resolver problemas do cotidiano. A integração com o conhecimento e os mercados de outros países",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-21T09:05:35+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
+   "titulo": "Não recebi o 13º salário em 2026: o que fazer após o prazo?",
+   "link": "https://www.contabeis.com.br/noticias/81347/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/",
+   "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash O prazo da segunda parcela do 13º salário terminou em 20 de dezembro. Veja como conferir o pagamento, cobrar a empresa e registrar uma denúncia. Leia…",
+   "fonte": "Contábeis",
+   "data": "2026-12-21T09:00:02-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
   },
   {
    "titulo": "Agentes de IA nativos no ERP automatizam rotinas operacionais de PMEs",
@@ -280,51 +370,6 @@
    "resumo": "Caso MedTech acende alerta sobre os limites das estratégias empresariais de adaptação à escala 5x2",
    "fonte": "JOTA Tributos",
    "data": "2026-12-21T08:20:25+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Adiamento de reforma tributária é necessário, mas pode ser insuficiente, dizem especialistas",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/21/adiamento-de-reforma-tributaria-e-necessario-mas-pode-ser-insuficiente-dizem-especialistas.ghtml",
-   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-21T08:00:01+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Como manter meu padrão de vida após a aposentadoria?",
-   "link": "https://valor.globo.com/financas/consultorio-financeiro/coluna/como-manter-meu-padrao-de-vida-apos-a-aposentadoria.ghtml",
-   "resumo": "A Previdência Social será suficiente para manter o padrão de vida de profissionais com renda crescente ao longo da carreira? Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-21T08:00:00+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Uma tarefa combinada, uma entrega com hora marcada",
-   "link": "https://valor.globo.com/conteudo-de-marca/chatgpt/noticia/2026/12/21/uma-tarefa-combinada-uma-entrega-com-hora-marcada.ghtml",
-   "resumo": "No caminho de volta para casa, Ricardo Pagano da Costa ouve os e-mails do dia. Ele conversa por voz com o ChatGPT, que lê as mensagens e devolve um resumo. A ligação com o e-mail e a agenda, explica,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-21T03:53:05+00:00",
-   "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "Relatório do Banco Mundial aponta que concentração da B3 aumenta risco sistêmico",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/20/relatorio-do-banco-mundial-aponta-que-concentracao-da-b3-aumenta-risco-sistemico.ghtml",
-   "resumo": "A concentração de diferentes atividades de infraestrutura do mercado financeiro na B3 aumenta o risco sistêmico e tem implicações para a estabilidade financeira do país, na avaliação do Banco…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-21T00:56:13+00:00",
-   "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "INSS prepara revisão de norma sobre consignado, diz diretor de Benefícios",
-   "link": "https://www.jota.info/executivo/inss-prepara-revisao-de-norma-sobre-consignado-diz-diretor-de-beneficios",
-   "resumo": "Leonardo Bittencourt disse que o órgão analisou demandas do mercado e tem foco na política pública",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-20T15:12:11+00:00",
    "categoria": "Trabalhista",
    "principal": false
   },
@@ -446,33 +491,6 @@
    "principal": false
   },
   {
-   "titulo": "NRs: empresas devem se preparar para mudanças em 2027",
-   "link": "https://www.contabeis.com.br/noticias/81871/nrs-empresas-devem-se-preparar-para-mudancas-em-2027/",
-   "resumo": "Atualizações nas NRs 18, 35 e 38 e regras sobre riscos psicossociais exigem revisão de treinamentos, equipamentos e gestão de segurança. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-19T12:00:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "EFD-Reinf: como lançar nota de dezembro paga em janeiro",
-   "link": "https://www.contabeis.com.br/noticias/81806/efd-reinf-como-lancar-nota-de-dezembro-paga-em-janeiro/",
-   "resumo": "Foto: Kelly Sikkema / Unsplash · Licença Unsplash Nota de prestador PJ emitida em dezembro e paga em janeiro pode gerar registros em duas competências. Veja como separar IRRF, INSS e CSLL . Leia mais…",
-   "fonte": "Contábeis",
-   "data": "2026-12-19T11:00:01-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Jornada 5x2 pode elevar quadro de funcionários em 20%",
-   "link": "https://www.contabeis.com.br/noticias/81869/jornada-5x2-pode-elevar-quadro-de-funcionarios-em-20/",
-   "resumo": "Simulação aponta que empresas podem precisar ampliar contratações para manter operações com a escala 5x2. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-19T10:00:02-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
    "titulo": "Imóvel pronto ou na planta? O que pesa na decisão de quem compra alto padrão em São Paulo",
    "link": "https://jornalcontabil.com.br/noticia/imovel-pronto-ou-na-planta-o-que-pesa-na-decisao-de-quem-compra-alto-padrao-em-sao-paulo/",
    "resumo": "Custo da construção acumula alta de 6,77% em 12 meses e corrige parcelas de lançamentos; prazos de entrega, garantias legais e regras de distrato também entram na conta O post Imóvel pronto ou na…",
@@ -500,24 +518,6 @@
    "principal": true
   },
   {
-   "titulo": "Autônomo pode perder a qualidade de segurado mesmo pagando INSS?",
-   "link": "https://jornalcontabil.com.br/noticia/autonomo-pode-perder-a-qualidade-de-segurado-mesmo-pagando-inss/",
-   "resumo": "Pagamentos em atraso, valores abaixo do mínimo e interrupções nas contribuições podem comprometer a proteção previdenciária O post Autônomo pode perder a qualidade de segurado mesmo pagando INSS?…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-18T17:35:13+00:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "CBS em 2027: 6 passos para o contador preparar seus clientes",
-   "link": "https://jornalcontabil.com.br/noticia/cbs-em-2027-6-passos-para-o-contador-preparar-seus-clientes/",
-   "resumo": "Revisão de cadastros, documentos fiscais, créditos e fluxo de caixa precisa entrar na rotina antes das primeiras apurações da CBS O post CBS em 2027: 6 passos para o contador preparar seus clientes…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-18T16:30:51+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
    "titulo": "Simples Nacional: governo tenta adiar votação do teto",
    "link": "https://www.contabeis.com.br/noticias/81934/simples-nacional-governo-tenta-adiar-votacao-do-teto/",
    "resumo": "Projeto prevê elevar o limite de faturamento do Simples de R$ 4,8 milhões para R$ 7 milhões. Leia mais em…",
@@ -527,20 +527,20 @@
    "principal": true
   },
   {
-   "titulo": "Sebrae faz 15 painéis e entrega Prêmio de Economia em encontro da Anpec",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/sebrae-faz-15-paineis-e-entrega-premio-de-economia-em-encontro-da-anpec/",
-   "resumo": "Em sessões especiais no Encontro Nacional de Economia, realizado em Foz do Iguaçu (PR) pela Associação Nacional dos Centros de Pós-Graduação em Economia (Anpec) entre terça (15) e esta sexta-feira…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-18T13:23:51+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "Reforma Tributária: sistema já permite cadastro de ‘CNPJ técnico’ para pessoas físicas",
    "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-sistema-ja-permite-cadastro-de-cnpj-tecnico-para-pessoas-fisicas/",
    "resumo": "A menos de um mês para o início da implementação da Reforma Tributária sobre o Consumo, uma novidade chegou para as pessoas físicas que precisam emitir documentos fiscais. A Receita Federal…",
    "fonte": "Agência Sebrae",
    "data": "2026-12-18T12:46:05+00:00",
+   "categoria": "Legalização",
+   "principal": false
+  },
+  {
+   "titulo": "Número de pequenos negócios em atividade no Brasil cresce e alcança 24,6 milhões",
+   "link": "https://agenciasebrae.com.br/dados/numero-de-pequenos-negocios-em-atividade-no-brasil-cresce-e-alcanca-246-milhoes/",
+   "resumo": "O Brasil alcançou, no terceiro trimestre de 2026, a marca de 24,6 milhões de pequenos negócios com CNPJ ativo. Isso representa um crescimento de 2,3% (+553,6 mil empreendimentos), na comparação com o…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-18T12:23:19+00:00",
    "categoria": "Legalização",
    "principal": false
   },
@@ -573,7 +573,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-21T13:30:25.060116+00:00",
+  "atualizado": "2026-12-21T16:08:33.353927+00:00",
   "meses": [
    {
     "ano": 2026,
