@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T07:42:14.341601+00:00",
+ "atualizado": "2026-12-21T10:15:14.304346+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 6
+   "publicadas": 7
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,19 +69,19 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 30,
+   "no_tema": 20,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 12
+   "publicadas": 11
   }
  },
  "categorias": {
-  "Reforma Tributária": 13,
-  "Contabilidade": 11,
+  "Reforma Tributária": 12,
+  "Contabilidade": 12,
   "Tributário": 11,
   "Simples Nacional": 4,
   "Trabalhista": 7,
-  "Legalização": 4,
   "Economia": 4,
+  "Legalização": 4,
   "MEI": 4
  },
  "itens": [
@@ -140,12 +140,111 @@
    "principal": true
   },
   {
-   "titulo": "Coordenar não é regular: o erro de governança na nova lei de IA",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/coordenar-nao-e-regular-o-erro-de-governanca-na-nova-lei-de-ia",
-   "resumo": "Substitutivo do PL 2.338 coloca conselho de ministros acima de agências, e mantém um regulador para setores inteiros da economia",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-21T04:52:16+00:00",
+   "titulo": "Comunicado: Recesso de fim de ano",
+   "link": "https://cfc.org.br/noticias/comunicado-recesso-de-fim-de-ano-3/",
+   "resumo": "O Conselho Federal de Contabilidade (CFC) informa que não haverá expediente em sua sede entre os dias 21 de dezembro de 2026 e 3 de janeiro de 2027, em razão das celebrações de Natal e Ano-Novo. As…",
+   "fonte": "CFC",
+   "data": "2026-12-21T10:00:00+00:00",
    "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Adiamento da reforma na contabilidade",
+   "link": "https://valor.globo.com/legislacao/fio-da-meada/post/2026/12/adiamento-da-reforma-na-contabilidade.ghtml",
+   "resumo": "O Ministério da Fazenda anunciou o acordo com as entidades que propuseram ação medida judicial perante o Supremo Tribunal Federal – STF para o adiamento da reforma tributária. Caso o acordo seja…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T10:00:00+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Eliseu Alves e a revolução da agricultura brasileira",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/eliseu-alves-e-a-revolucao-da-agricultura-brasileira",
+   "resumo": "Eliseu defendia o Estado que promove a ciência para resolver problemas do cotidiano. A integração com o conhecimento e os mercados de outros países",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-21T09:05:35+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Perspectivas e desafios do filtro da relevância no STJ: os recursos especiais criminais",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/perspectivas-e-desafios-do-filtro-da-relevancia-no-stj-os-recursos-especiais-criminais",
+   "resumo": "Presunção de relevância nas ações penais não afasta seleção de casos pela Corte",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-21T08:30:32+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Quando a gestão de pessoas entra no radar do Cade",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/quando-a-gestao-de-pessoas-entra-no-radar-do-cade",
+   "resumo": "Caso MedTech acende alerta sobre os limites das estratégias empresariais de adaptação à escala 5x2",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-21T08:20:25+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Adiamento de reforma tributária é necessário, mas pode ser insuficiente, dizem especialistas",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/21/adiamento-de-reforma-tributaria-e-necessario-mas-pode-ser-insuficiente-dizem-especialistas.ghtml",
+   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T08:00:01+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Justiça Federal adia por 90 dias pagamento da CBS",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/21/justica-federal-adia-por-90-dias-pagamento-da-cbs.ghtml",
+   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T08:00:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Adiamento da reforma tributária terá efeito fiscal de cerca de R$ 10 bi",
+   "link": "https://valor.globo.com/impresso/noticia/2026/12/21/adiamento-da-reforma-tributaria-tera-efeito-fiscal-de-cerca-de-r-10-bi.ghtml",
+   "resumo": "O adiamento da implementação da reforma tributária deve ter impacto fiscal líquido em torno de R$ 10 bilhões para a União, podendo ser pouco inferior a esse valor, segundo a equipe econômica. Como o…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T08:00:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "‘Produção nacional equivalente’ no Redata: o que falta esclarecer",
+   "link": "https://valor.globo.com/legislacao/coluna/producao-nacional-equivalente-no-redata-o-que-falta-esclarecer.ghtml",
+   "resumo": "A Lei nº 15.504/2026 criou o Regime Especial de Tributação para Serviços de Datacenter (Redata), com benefícios fiscais para equipamentos de tecnologia da informação e comunicação destinados a…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T08:00:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Como manter meu padrão de vida após a aposentadoria?",
+   "link": "https://valor.globo.com/financas/consultorio-financeiro/coluna/como-manter-meu-padrao-de-vida-apos-a-aposentadoria.ghtml",
+   "resumo": "A Previdência Social será suficiente para manter o padrão de vida de profissionais com renda crescente ao longo da carreira? Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T08:00:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Custo do ajuste fiscal põe em risco reeleição de Milei",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/21/custo-do-ajuste-fiscal-poe-em-risco-reeleicao-de-milei.ghtml",
+   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T08:00:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Fim da reeleição divide especialistas, e pleito unificado pode afetar debate local",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/21/fim-da-reeleicao-divide-especialistas-e-pleito-unificado-pode-afetar-debate-local.ghtml",
+   "resumo": "Senador Marcelo Castro, relator da PEC do fim da reeleição, defende incluir no texto a ampliação do mandato dos senadores para dez anos, mas proposta desperta críticas Saulo Cruz/Agência Senado A…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T08:00:00+00:00",
+   "categoria": "Economia",
    "principal": false
   },
   {
@@ -160,46 +259,10 @@
   {
    "titulo": "Relatório do Banco Mundial aponta que concentração da B3 aumenta risco sistêmico",
    "link": "https://valor.globo.com/financas/noticia/2026/12/20/relatorio-do-banco-mundial-aponta-que-concentracao-da-b3-aumenta-risco-sistemico.ghtml",
-   "resumo": "CA concentração de diferentes atividades de infraestrutura do mercado financeiro na B3 aumenta o risco sistêmico e tem implicações para a estabilidade financeira do país, na avaliação do Banco…",
+   "resumo": "A concentração de diferentes atividades de infraestrutura do mercado financeiro na B3 aumenta o risco sistêmico e tem implicações para a estabilidade financeira do país, na avaliação do Banco…",
    "fonte": "Valor Econômico",
    "data": "2026-12-21T00:56:13+00:00",
    "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "Adiar a reforma tributária no ‘apagar das luzes’ mostra baixa convicção nas medidas, avalia Gabriel Leal de Barros",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/20/adiar-a-reforma-tributaria-no-apagar-das-luzes-mostra-baixa-conviccao-nas-medidas-avalia-gabriel-leal-de-barros.ghtml",
-   "resumo": "A decisão de adiar a implementação da reforma tributária, após manifestações de integrantes do governo de que não haveria mudanças no cronograma, evidencia a baixa convicção em torno das medidas…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-20T22:04:17+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Adiamento da reforma tributária é necessário, mas veio tarde e por um caminho frágil, diz tributarista",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/20/adiamento-da-reforma-tributria-necessrio-mas-veio-tarde-e-por-um-caminho-frgil-diz-tributarista.ghtml",
-   "resumo": "Adiar a reforma tributária é uma boa decisão, diante da publicação ainda recente de normas às quais as empresas terão de se adaptar. A medida, porém, veio tarde e por um caminho juridicamente frágil,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-20T22:02:36+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Adiamento da reforma tributária terá impacto em torno de R$ 10 bi para a União, indicam estimativas",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/20/adiamento-da-reforma-tributaria-tera-impacto-de-ate-r-10-bi-para-a-uniao-indicam-estimativas.ghtml",
-   "resumo": "O provável adiamento em dois meses da reforma tributária do consumo poderá ter um impacto fiscal líquido em torno de R$ 10 bilhões para a União, segundo estimativas da equipe econômica apuradas pelo…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-20T19:40:02+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Sindusfarma aguarda decisão do STF sobre adiamento da reforma tributária e aponta dúvidas sobre regras",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/20/sindusfarma-aguarda-deciso-do-stf-sobre-adiamento-da-reforma-tributria-e-aponta-dvidas-sobre-regras.ghtml",
-   "resumo": "O Sindicato da Indústria de Produtos Farmacêuticos (Sindusfarma) diz aguardar a decisão do Supremo Tribunal Federal (STF) acerca do plano do governo de prorrogar a entrada em vigor da reforma…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-20T19:39:51+00:00",
-   "categoria": "Reforma Tributária",
    "principal": false
   },
   {
@@ -209,15 +272,6 @@
    "fonte": "JOTA Tributos",
    "data": "2026-12-20T15:12:11+00:00",
    "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Senado aprova arcabouço jurídico das infraestruturas do mercado financeiro",
-   "link": "https://www.jota.info/legislativo/senado-aprova-arcabouco-juridico-das-infraestruturas-do-mercado-financeiro",
-   "resumo": "Texto eleva a nível legal as regras do Sistema de Pagamentos Brasileiro; supervisão será feita pelo BC e pela CVM",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-20T13:00:53+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -248,30 +302,12 @@
    "principal": false
   },
   {
-   "titulo": "Segurança jurídica também é infraestrutura",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/seguranca-juridica-tambem-e-infraestrutura",
-   "resumo": "Regular IA e novas tecnologias com pragmatismo é o que permite proteger cidadãos sem afastar investimentos",
+   "titulo": "Tributária: acordo do governo muda cenário no STF e aumenta chance de adiamento",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/tributaria-acordo-do-governo-muda-cenario-no-stf-e-aumenta-chance-de-adiamento",
+   "resumo": "Interlocutores próximos ao tema enxergam chances de o acordo ser aceito pelo STF; reforma entraria em vigoar apenas em março",
    "fonte": "JOTA Tributos",
-   "data": "2026-12-20T08:30:05+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Não podemos decidir o futuro do Brasil por décadas em questão de horas",
-   "link": "https://valor.globo.com/expressao-de-opiniao/associacao-pelo-livre-mercado/noticia/2026/12/19/nao-podemos-decidir-o-futuro-do-brasil-por-decadas-em-questao-de-horas.ghtml",
-   "resumo": "O plano é votar um texto ainda desconhecido O PL 2.338/2023 foi aprovado pelo Senado em dezembro de 2024, depois de mais de um ano de debates, audiências públicas e ajustes. Na Câmara, a Comissão…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-20T01:15:29+00:00",
+   "data": "2026-12-20T01:14:17+00:00",
    "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Governo publica MP para viabilizar acordo de socorro ao BRB",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/19/governo-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb.ghtml",
-   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) editou uma medida provisória (MP) para viabilizar o acordo firmado entre a União e o Distrito Federal para o socorro ao Banco de Brasília (BRB). O texto…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-19T22:27:30+00:00",
-   "categoria": "Economia",
    "principal": false
   },
   {
@@ -281,15 +317,6 @@
    "fonte": "CFC",
    "data": "2026-12-19T19:56:10+00:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "CNJ estabelece novas regras para suspender precatórios com suspeita de fraude",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/19/cnj-estabelece-novas-regras-para-suspender-precatorios-com-suspeita-de-fraude.ghtml",
-   "resumo": "O Conselho Nacional de Justiça (CNJ) estabeleceu regras para suspender o pagamento de precatórios com indícios de fraude, erros de cálculo ou cobranças duplicadas. A medida tem como objetivo permitir…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-19T19:42:16+00:00",
-   "categoria": "Economia",
    "principal": false
   },
   {
@@ -338,15 +365,6 @@
    "principal": false
   },
   {
-   "titulo": "Impasse sobre Irã ameaça travar projeto de defesa dos EUA pela 1ª vez em 65 anos",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/19/impasse-sobre-ir-ameaa-travar-projeto-de-defesa-dos-eua-pela-1-vez-em-65-anos.ghtml",
-   "resumo": "As divergências entre republicanos e democratas sobre a guerra contra o Irã ameaçam impedir a aprovação do projeto anual de política de defesa dos Estados Unidos pela primeira vez em 65 anos. Como…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-19T12:32:42+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
    "resumo": "Os gastos de turistas internacionais no Brasil injetaram R$ 55,5 bilhões (US$ 10,1 bilhões) na economia brasileira entre janeiro e novembro de 2026, segundo dados divulgados pelo Ministério do…",
@@ -365,15 +383,6 @@
    "principal": true
   },
   {
-   "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
-   "link": "https://cfc.org.br/noticias/cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a-reforma-tributaria/",
-   "resumo": "O Conselho Federal de Contabilidade (CFC) publicou novas orientações técnicas referentes com a Reforma Tributária, esclarecendo dúvidas acerca dos aspectos contábeis relacionados ao Imposto sobre…",
-   "fonte": "CFC",
-   "data": "2026-12-19T11:58:29+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
    "titulo": "EFD-Reinf: como lançar nota de dezembro paga em janeiro",
    "link": "https://www.contabeis.com.br/noticias/81806/efd-reinf-como-lancar-nota-de-dezembro-paga-em-janeiro/",
    "resumo": "Foto: Kelly Sikkema / Unsplash · Licença Unsplash Nota de prestador PJ emitida em dezembro e paga em janeiro pode gerar registros em duas competências. Veja como separar IRRF, INSS e CSLL . Leia mais…",
@@ -381,15 +390,6 @@
    "data": "2026-12-19T11:00:01-03:00",
    "categoria": "Tributário",
    "principal": true
-  },
-  {
-   "titulo": "‘Armadilha de baixos salários’ alimenta a raiva na França afetada por protestos",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/19/armadilha-de-baixos-salarios-alimenta-a-raiva-na-franca-afetada-por-protestos.ghtml",
-   "resumo": "À medida que a França se recupera de semanas de protestos contra o custo de vida, um sistema pouco conhecido de isenções fiscais sobre a folha de pagamento para empregadores enfrenta crescente…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-19T11:00:00+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
   },
   {
    "titulo": "Jornada 5x2 pode elevar quadro de funcionários em 20%",
@@ -609,7 +609,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-21T07:42:34.255144+00:00",
+  "atualizado": "2026-12-21T10:15:39.036420+00:00",
   "meses": [
    {
     "ano": 2026,
