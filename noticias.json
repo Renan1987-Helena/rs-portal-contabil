@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T16:03:33.066928+00:00",
+ "atualizado": "2026-12-21T19:08:18.020648+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 6
+   "publicadas": 4
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -59,32 +59,68 @@
    "lidas": 40,
    "no_tema": 31,
    "origem": "https://agenciasebrae.com.br/tag/mei/feed/ + simples-nacional (10) + formalizacao (10) + agenciasebrae.com.br (10)",
-   "publicadas": 5
+   "publicadas": 4
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 5,
+   "no_tema": 6,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 4
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 19,
+   "no_tema": 24,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 11
+   "publicadas": 13
   }
  },
  "categorias": {
-  "Reforma Tributária": 10,
+  "Trabalhista": 5,
   "Tributário": 5,
-  "MEI": 5,
+  "Reforma Tributária": 12,
   "Contabilidade": 15,
   "Economia": 4,
-  "Legalização": 5,
-  "Trabalhista": 6,
+  "Legalização": 4,
+  "MEI": 4,
   "Simples Nacional": 4
  },
  "itens": [
+  {
+   "titulo": "13º salário: por que a média de comissões é dividida por 11?",
+   "link": "https://jornalcontabil.com.br/noticia/13o-salario-por-que-a-media-de-comissoes-e-dividida-por-11/",
+   "resumo": "O divisor considera os valores de janeiro a novembro, mas a conta ainda passa por um ajuste em janeiro O post 13º salário: por que a média de comissões é dividida por 11? apareceu primeiro em Jornal…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-21T18:30:30+00:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "Saúde mental: STF adia multas até março de 2027",
+   "link": "https://jornalcontabil.com.br/noticia/saude-mental-stf-adia-multas-ate-marco-de-2027/",
+   "resumo": "Empresas terão mais 90 dias sem penalidades relacionadas a cinco dispositivos sobre riscos psicossociais O post Saúde mental: STF adia multas até março de 2027 apareceu primeiro em Jornal Contábil -…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-21T17:30:23+00:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "Reforma tributária: STF disse não, mas governo ainda pode adiar. Entenda a reviravolta",
+   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-no-stf-reviravolta-adiamento/",
+   "resumo": "O Supremo manteve o início da reforma em janeiro por 7 votos a 3. Um dia depois, porém, governo e empresas propuseram um acordo que pode levar a cobrança para março. O post Reforma tributária: STF…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-21T17:22:06+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Toffoli homologa acordo e adia cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo para 1º de março",
+   "link": "https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/",
+   "resumo": "Decisão de Dias Toffoli fixa 1º de março de 2027 para a nova cobrança e mantém as regras atuais em janeiro e fevereiro. O acordo segue para exame do Plenário. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-21T15:45:01-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
   {
    "titulo": "Contratos de fornecimento precisam prever repasse de IBS e CBS?",
    "link": "https://jornalcontabil.com.br/noticia/contratos-de-fornecimento-precisam-prever-repasse-de-ibs-e-cbs/",
@@ -95,6 +131,168 @@
    "principal": true
   },
   {
+   "titulo": "Balanço de 2026: mudanças que afetam empresas e trabalhadores",
+   "link": "https://www.contabeis.com.br/noticias/80369/balanco-de-2026-mudancas-que-afetam-empresas-e-trabalhadores/",
+   "resumo": "Veja as principais mudanças tributárias e trabalhistas de 2026, do IR zero até R$ 5 mil à adaptação à reforma tributária e às regras para 2027. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-21T15:00:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Congresso da Colômbia aprova reforma fiscal que dará poderes extraordinários a Espriella",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/21/congresso-da-colmbia-aprova-reforma-fiscal-que-dar-poderes-extraordinrios-a-espriella.ghtml",
+   "resumo": "O Congresso da Colômbia concluiu na madrugada desta segunda-feira (21) a aprovação de uma reforma fiscal que prevê o aumento de impostos sobre empresas e pessoas físicas e concede ao presidente…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T19:03:13+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Quem é Isnaldo Bulhões, nomeado por Lula para a Secretaria de Relações Institucionais",
+   "link": "https://www.jota.info/executivo/quem-e-isnaldo-bulhoes-nomeado-por-lula-para-a-secretaria-de-relacoes-institucionais",
+   "resumo": "Deputado federal faz parte da cota de indicação do MDB e ficará a cargo da articulação política do governo",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-21T18:53:10+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "CVM absolve Ano Bom e KL Partners em processo sobre suposta irregularidade em emissão de debêntures",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/21/cvm-absolve-ano-bom-e-kl-partners-em-processo-sobre-suposta-irregularidade-em-emisso-de-debntures.ghtml",
+   "resumo": "O colegiado da Comissão de Valores Mobiliários (CVM) absolveu a Ano Bom Incorporação e Empreendimentos, a KL Partners e outros acusados de operação fraudulenta no mercado de capitais em um processo…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T18:38:47+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Quem é Jader Filho, ex-ministro das Cidades que comandará as Comunicações",
+   "link": "https://www.jota.info/executivo/quem-e-jader-filho-ex-ministro-das-cidades-que-comandara-as-comunicacoes",
+   "resumo": "Empresário do setor de mídia, ex-ministro é filho do senador Jader Barbalho e nome do MDB na Esplanada dos Ministérios",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-21T18:28:28+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Dias Toffoli homologa acordo para que CBS seja cobrada a partir de 1º de março",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-homologa-acordo-para-que-cbs-seja-cobrada-a-partir-de-1o-de-marco",
+   "resumo": "Decisão será analisada pelos demais ministros entre essa segunda-feira (21/12) e terça-feira (22/12)",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-21T18:13:32+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Rafael Fonteles, Daniel Vilela e Otaviano Pivetta lideram ranking de aprovação dos governadores",
+   "link": "https://www.jota.info/executivo/rafael-fonteles-daniel-vilela-e-otaviano-pivetta-lideram-ranking-de-aprovacao-dos-governadores",
+   "resumo": "AtlasIntel: Governadores do Piauí, Goiás e Mato Grosso superam 70%; média nacional de aprovação é de 48,9%",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-21T18:08:12+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Avanço do atendimento robotizado eleva reclamações em 110,8%",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/21/avanco-do-atendimento-robotizado-eleva-reclamacoes-em-1108-1.ghtml",
+   "resumo": "A substituição em larga escala de equipes humanas por sistemas de Inteligência Artificial no atendimento ao consumidor deixou de ser apenas um tema tecnológico para se tornar uma questão econômica,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T18:07:37+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Mina de cobre é fechada por contaminação de rio no Chile e vira alvo de protestos",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/21/mina-de-cobre-fechada-por-contaminao-de-rio-no-chile-e-vira-alvo-de-protestos.ghtml",
+   "resumo": "Ativistas ambientais convocaram protestos para esta segunda-feira (21) em frente ao Ministério do Meio Ambiente do Chile e aos escritórios da mineradora Anglo American, em Santiago, em meio ao…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T18:02:19+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Gestão de escalas reduz risco trabalhista com temporários",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/21/gestao-de-escalas-reduz-risco-trabalhista-com-temporarios-1.ghtml",
+   "resumo": "A contratação de temporários para as festas de fim de ano, comum no comércio, na logística, na hotelaria e nos serviços, multiplica em poucas semanas o volume de escalas, marcações de ponto, horas…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T17:41:23+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Fortmetal mira expansão no saneamento após Megaobra",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/21/fortmetal-mira-expansao-no-saneamento-apos-megaobra-1.ghtml",
+   "resumo": "A ampliação do acesso à água tratada e ao esgotamento sanitário no Brasil abre espaço para fabricantes de equipamentos de infraestrutura hídrica. Nesse cenário, a Fortmetal, indústria sediada em…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T17:39:12+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Produtora do interior paulista amplia atuação no mercado",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/21/produtora-do-interior-paulista-amplia-atuacao-no-mercado-1.ghtml",
+   "resumo": "A internacionalização do audiovisual brasileiro tem aberto novas perspectivas para produtoras independentes que buscam ampliar suas possibilidades de financiamento, produção e distribuição. Em…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T17:38:34+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "STF: Fachin agenda sessão virtual para análise de acordo para adiamento da implementação da reforma tributária",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/21/stf-toffoli-homologa-acordo-para-adiar-implementao-da-reforma-tributria.ghtml",
+   "resumo": "O ministro do Supremo Tribunal Federal (STF) Dias Toffoli homologou hoje o acordo apresentado pela União e confederações empresariais para adiar em dois meses o início do período de testes da reforma…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T17:14:44+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Inadimplência recorde leva síndicos a rever garantias",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/21/inadimplencia-recorde-leva-sindicos-a-rever-garantias-1.ghtml",
+   "resumo": "No primeiro semestre de 2026, 12,5% das taxas de condomínio no Brasil passaram de 30 dias em atraso, segundo levantamento da uCondo. É o maior índice registrado em quatro anos: no mesmo período de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T16:55:38+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Análise: Governo resistiu em adiamento porque cálculo favorece arrecadação na partida da reforma",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/21/analise-governo-resistiu-em-adiamento-porque-calculo-favorece-arrecadacao-na-partida-da-reforma.ghtml",
+   "resumo": "Após resistir aos pedidos de adiamento da reforma tributária sobre consumo, o governo federal concordou em uma composição para implementar as mudanças a partir de março. O acordo entre governo e…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T16:41:31+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Argentina recebe US$ 1,8 bilhão de acordo de swap com a China, diz ministro",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/21/argentina-recebe-us-18-bilho-de-acordo-de-swap-com-a-china-diz-ministro.ghtml",
+   "resumo": "A Argentina recebeu na sexta-feira (18) um desembolso de US$ 1,8 bilhão no âmbito de seu acordo de swap cambial com a China, informou o ministro da Economia, Luis Caputo, na noite de domingo (20).…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T15:24:14+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+   "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança efetiva dos novos…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-21T14:46:00-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "VERT, Angá e Orquess em FIDC de R$ 350 mi do Paraná Banco",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/21/vert-anga-e-orquess-em-fidc-de-r-350-mi-do-parana-banco-1.ghtml",
+   "resumo": "A VERT Capital é responsável pela administração fiduciária e custódia da nova operação de R$ 350 milhões do Paraná Banco, realizada por meio do Paraná Banco Consignado INSS V FIDC Resp Limitada.…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T14:40:49+00:00",
+   "categoria": "Legalização",
+   "principal": false
+  },
+  {
    "titulo": "Nota de dezembro pode gerar dois lançamentos na EFD-Reinf. Confira!",
    "link": "https://jornalcontabil.com.br/noticia/nota-de-dezembro-pode-gerar-dois-lancamentos-na-efd-reinf-confira/",
    "resumo": "Reforma Tributária também altera a retenção de PIS e Cofins a partir de 2027 O post Nota de dezembro pode gerar dois lançamentos na EFD-Reinf. Confira! apareceu primeiro em Jornal Contábil -…",
@@ -102,6 +300,24 @@
    "data": "2026-12-21T14:10:37+00:00",
    "categoria": "Tributário",
    "principal": true
+  },
+  {
+   "titulo": "Confraternização da empresa: 6 atitudes que devem ser evitadas",
+   "link": "https://www.contabeis.com.br/noticias/81321/confraternizacao-da-empresa-6-atitudes-que-devem-ser-evitadas/",
+   "resumo": "Excesso de álcool, investidas inadequadas e exposição de colegas nas redes sociais estão entre os comportamentos que podem gerar problemas no evento corporativo. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-21T14:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Ibovespa sobe em linha com exterior e apoio da Petrobras",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/21/ibovespa-avanca-impulsionado-por-bancos-em-pregao-de-liquidez-reduzida.ghtml",
+   "resumo": "O Ibovespa avança acompanhando o exterior nesta segunda-feira, em uma sessão de liquidez reduzida, o que acentua a volatilidade dos ativos. Se na abertura os bancos impulsionavam o índice, no início…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-21T13:48:31+00:00",
+   "categoria": "Economia",
+   "principal": false
   },
   {
    "titulo": "Reforma tributária: o que acontece com sua nota fiscal se o STF não decidir até 1º de janeiro",
@@ -131,132 +347,6 @@
    "principal": true
   },
   {
-   "titulo": "IR 2026: Liberada consulta a R$ 498 milhões de restituições. Veja quem recebe",
-   "link": "https://jornalcontabil.com.br/noticia/ir-2026-liberada-consulta-a-r-498-milhoes-de-restituicoes-veja-quem-recebe/",
-   "resumo": "Lote residual de dezembro contempla 141,5 mil contribuintes e terá pagamento no dia 30. Consulta começa nesta terça (22) O post IR 2026: Liberada consulta a R$ 498 milhões de restituições. Veja quem…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-21T12:06:58+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "STF pode julgar ainda nesta semana acordo para adiar em dois meses reforma tributária",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/21/stf-pode-julgar-ainda-nesta-semana-acordo-para-adiar-em-dois-meses-reforma-tributria.ghtml",
-   "resumo": "O Supremo Tribunal Federal (STF) pode decidir ainda nesta semana se homologa ou não o acordo apresentado pela União com confederações empresariais para adiar em dois meses o início do período de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-21T15:52:14+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Reforma Tributária: proposta de prorrogação para março de 2027 exige atenção dos pequenos negócios",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-proposta-de-prorrogacao-para-marco-de-2027-exige-atencao-dos-pequenos-negocios/",
-   "resumo": "Uma proposta conjunta apresentada pelo Ministério da Fazenda, pela Advocacia-Geral da União (AGU) e pelo Comitê Gestor do Imposto sobre Bens e Serviços (IBS) ao Supremo Tribunal Federal (STF) prevê a…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-21T15:38:32+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Argentina recebe US$ 1,8 bilhão de acordo de swap com a China, diz ministro",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/21/argentina-recebe-us-18-bilho-de-acordo-de-swap-com-a-china-diz-ministro.ghtml",
-   "resumo": "A Argentina recebeu na sexta-feira (18) um desembolso de US$ 1,8 bilhão no âmbito de seu acordo de swap cambial com a China, informou o ministro da Economia, Luis Caputo, na noite de domingo (20).…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-21T15:24:14+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Quem decidirá o que é alto risco em IA?",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/quem-decidira-o-que-e-alto-risco-em-ia",
-   "resumo": "O descompasso entre a liberdade regulatória do CBIA e das unidades setoriais no PL 2338/2023",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-21T14:43:34+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "VERT, Angá e Orquess em FIDC de R$ 350 mi do Paraná Banco",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/21/vert-anga-e-orquess-em-fidc-de-r-350-mi-do-parana-banco-1.ghtml",
-   "resumo": "A VERT Capital é responsável pela administração fiduciária e custódia da nova operação de R$ 350 milhões do Paraná Banco, realizada por meio do Paraná Banco Consignado INSS V FIDC Resp Limitada.…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-21T14:40:49+00:00",
-   "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "Litigiosidade e Acesso à Justiça (parte 5)",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/direito-dos-grupos-vulneraveis/litigiosidade-e-acesso-a-justica-parte-5",
-   "resumo": "O 'anverso' da litigância abusiva",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-21T14:39:14+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Receitas de Randoncorp e Frasle em novembro ficam em linha com projeções do Santander",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/21/receitas-de-randoncorp-e-frasle-em-novembro-ficam-em-linha-com-projees-do-santander.ghtml",
-   "resumo": "As cifras de receita obtidas por Randoncorp e Frasle em novembro ficaram em linha com as estimativas do Santander, escrevem os analistas Lucas Barbosa, Gabriel Tinem e Victor Tani num relatório desta…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-21T14:31:26+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Quem é Esther Dweck, que será novamente ministra da Gestão no novo mandato de Lula",
-   "link": "https://www.jota.info/executivo/quem-e-esther-dweck-que-sera-novamente-ministra-da-gestao-no-novo-mandato-de-lula",
-   "resumo": "No MGI desde o início do Lula 3, economista conduziu o Concurso Público Nacional Unificado e projetos de transformação digital do Estado",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-21T14:20:25+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Negociações da UE para fortalecer indústria automotiva fracassam em meio a divergências",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/21/negociaes-da-ue-para-fortalecer-indstria-automotiva-fracassam-em-meio-a-divergncias.ghtml",
-   "resumo": "As negociações entre os países da União Europeia (UE) sobre um pacote de medidas para fortalecer a indústria automotiva do bloco diante da concorrência chinesa fracassaram nesta segunda-feira (21),…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-21T14:08:50+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Serasa Experian cria ferramenta para encontrar candidatos que estão fora de sites de emprego",
-   "link": "https://valor.globo.com/conteudo-de-marca/serasa-experian/noticia/2026/12/21/serasa-experian-cria-ferramenta-para-encontrar-candidatos-que-estao-fora-de-sites-de-emprego.ghtml",
-   "resumo": "O desencontro entre oferta e demanda de talentos virou um desafio caro para a área de recursos humanos. Boa parte dos profissionais mais aderentes às vagas não está buscando emprego ativamente nas…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-21T13:34:37+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Fundos de previdência se aproximam de R$ 2 trilhões, seis anos após alcançarem a marca de R$ 1 trilhão",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/21/fundos-de-previdncia-se-aproximam-de-r-2-trilhes-seis-anos-aps-alcanarem-a-marca-de-r-1-trilho.ghtml",
-   "resumo": "Os fundos de previdência se aproximam da marca de R$ 2 trilhões, seis anos após alcançarem a marca de R$ 1 trilhão. Os dados mostram uma aceleração do crescimento, já que o primeiro trilhão levou 22…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-21T13:21:55+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Advogados deixam Pinheiro Neto depois de uma década para criar uma empresa de IA jurídica",
-   "link": "https://www.jota.info/justica/advogados-sairam-do-pinheiro-neto-depois-de-uma-decada-para-criar-uma-empresa-de-ia-juridica",
-   "resumo": "Lucas Oliveira e Guilherme Gregori fundaram a Iter, que usa IA para gestão de contencioso tributário, cível e trabalhista",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-21T13:14:04+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Ex-premiê da Sérvia é preso em investigação sobre corrupção",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/21/ex-premi-da-srvia-preso-em-investigao-sobre-corrupo.ghtml",
-   "resumo": "A polícia da Sérvia prendeu nesta segunda-feira (21) o ex-primeiro-ministro Milos Vucevic e outras oito pessoas no âmbito de uma investigação sobre corrupção envolvendo suspeitas de abuso de poder,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-21T12:26:57+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "Cartão Empreendedor chega ao App Sebrae para impulsionar pequenos negócios da classe C",
    "link": "https://agenciasebrae.com.br/economia-e-politica/cartao-empreendedor-chega-ao-app-sebrae-para-impulsionar-pequenos-negocios-da-classe-c/",
    "resumo": "O Cartão Empreendedor já está disponível no aplicativo do Sebrae. A novidade faz parte do projeto-piloto Potência Empreendedora, iniciativa voltada a fortalecer microempreendedores individuais (MEI)…",
@@ -264,6 +354,15 @@
    "data": "2026-12-21T12:09:07+00:00",
    "categoria": "MEI",
    "principal": false
+  },
+  {
+   "titulo": "IR 2026: Liberada consulta a R$ 498 milhões de restituições. Veja quem recebe",
+   "link": "https://jornalcontabil.com.br/noticia/ir-2026-liberada-consulta-a-r-498-milhoes-de-restituicoes-veja-quem-recebe/",
+   "resumo": "Lote residual de dezembro contempla 141,5 mil contribuintes e terá pagamento no dia 30. Consulta começa nesta terça (22) O post IR 2026: Liberada consulta a R$ 498 milhões de restituições. Veja quem…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-21T12:06:58+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Simples Nacional e MEI em 2027: o que muda com a Reforma Tributária",
@@ -275,33 +374,6 @@
    "principal": true
   },
   {
-   "titulo": "Raízen avança em cisão de negócio de combustíveis; veja agenda",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/21/raizen-avanca-em-cisao-de-negocio-de-combustiveis-veja-agenda.ghtml",
-   "resumo": "A Raízen escolheu os bancos de investimento Moelis & Company e Citi para assessorar a venda de sua operação de distribuição de combustíveis, segundo fontes. A intenção, segundo essas fontes, é…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-21T11:59:58+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "A importância do diferimento para o agronegócio",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/a-importancia-do-diferimento-para-o-agronegocio",
-   "resumo": "Tratar diferimento como se arrecadação fosse é grave erro conceitual cometido por quem deveria zelar pela boa interpretação de questões tributárias",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-21T11:54:27+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Em recuperação judicial, Grupo Casas Bahia tem prejuízo de R$ 4,5 bi no 3º tri",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/21/em-recuperacao-judicial-grupo-casas-bahia-tem-prejuizo-de-r-45-bi-no-3o-tri.ghtml",
-   "resumo": "O Grupo Casas Bahia apurou um prejuízo líquido de aproximadamente R$ 4,5 bilhões no terceiro trimestre deste ano, marcado pela entrada da varejista no processo de recuperação judicial. No mesmo…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-21T11:31:56+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Fechamento contábil: 5 erros que empresas devem evitar em 2026",
    "link": "https://www.contabeis.com.br/noticias/80368/fechamento-contabil-5-erros-que-empresas-devem-evitar-em-2026/",
    "resumo": "Conciliações pendentes, estoques incorretos e provisões esquecidas podem distorcer o balanço. Veja cinco erros para evitar no fechamento anual. Leia mais em…",
@@ -309,15 +381,6 @@
    "data": "2026-12-21T11:00:01-03:00",
    "categoria": "Contabilidade",
    "principal": true
-  },
-  {
-   "titulo": "BNDES lidera avaliação de transparência pública com nota máxima inédita para o banco",
-   "link": "https://valor.globo.com/conteudo-de-marca/bndes/noticia/2026/12/21/bndes-lidera-avaliacao-de-transparencia-publica-com-nota-maxima-inedita-para-o-banco.ghtml",
-   "resumo": "O Banco Nacional de Desenvolvimento Econômico e Social (BNDES) recebeu pelo quarto ano consecutivo o selo Diamante do Radar Nacional de Transparência Pública, concedido pelo Programa Nacional de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-21T10:34:00+00:00",
-   "categoria": "Legalização",
-   "principal": false
   },
   {
    "titulo": "Se a IA faz em dez minutos, quanto eu cobro?",
@@ -365,15 +428,6 @@
    "principal": true
   },
   {
-   "titulo": "Quando a gestão de pessoas entra no radar do Cade",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/quando-a-gestao-de-pessoas-entra-no-radar-do-cade",
-   "resumo": "Caso MedTech acende alerta sobre os limites das estratégias empresariais de adaptação à escala 5x2",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-21T08:20:25+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
    "titulo": "Adiamento da reforma tributária: governo propõe ao STF cobrança a partir de março de 2027",
    "link": "https://jornalcontabil.com.br/noticia/adiamento-da-reforma-tributaria-marco-2027/",
    "resumo": "O governo vai propor ao STF prorrogar os testes da reforma por dois meses. Enquanto isso, porém, o calendário de 1º de janeiro continua valendo. O post Adiamento da reforma tributária: governo propõe…",
@@ -392,39 +446,12 @@
    "principal": true
   },
   {
-   "titulo": "IBS e CBS por fora: como recalcular preço e margem",
-   "link": "https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/",
-   "resumo": "Veja como calcular IBS e CBS por fora, simular o preço final e medir a perda de margem quando a empresa mantém o valor cobrado do cliente. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-20T11:00:01-03:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "IRPF 2026: Receita abre consulta a 141.594 restituições em 22 de dezembro",
-   "link": "https://www.contabeis.com.br/noticias/81960/irpf-2026-receita-abre-consulta-a-141-594-restituicoes-em-22-de-dezembro/",
-   "resumo": "Receita abre a consulta ao lote residual do IRPF em 22 de dezembro. Confira quem pode receber, quando ocorre o pagamento e como corrigir falhas no crédito. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-20T10:30:01-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
    "titulo": "Simples Nacional: recursos culturais ficam fora do faturamento",
    "link": "https://www.contabeis.com.br/noticias/81870/simples-nacional-recursos-culturais-ficam-fora-do-faturamento/",
    "resumo": "Foto: Jonyl Badana / Unsplash · Licença Unsplash Receita Federal esclarece que valores da Lei Rouanet e de Termos de Execução Cultural não integram a receita bruta, desde que cumpram condições…",
    "fonte": "Contábeis",
    "data": "2026-12-20T10:00:01-03:00",
    "categoria": "Simples Nacional",
-   "principal": true
-  },
-  {
-   "titulo": "Prova de vida: INSS alerta para golpes contra beneficiários",
-   "link": "https://www.contabeis.com.br/noticias/81819/prova-de-vida-inss-alerta-para-golpes-contra-beneficiarios/",
-   "resumo": "O INSS alerta para golpes da prova de vida e orienta beneficiários a identificar mensagens falsas e consultar pendências pelos canais oficiais. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-20T09:00:01-03:00",
-   "categoria": "Trabalhista",
    "principal": true
   },
   {
@@ -482,39 +509,12 @@
    "principal": false
   },
   {
-   "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
-   "resumo": "Os gastos de turistas internacionais no Brasil injetaram R$ 55,5 bilhões (US$ 10,1 bilhões) na economia brasileira entre janeiro e novembro de 2026, segundo dados divulgados pelo Ministério do…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-19T12:05:00-03:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Imóvel pronto ou na planta? O que pesa na decisão de quem compra alto padrão em São Paulo",
-   "link": "https://jornalcontabil.com.br/noticia/imovel-pronto-ou-na-planta-o-que-pesa-na-decisao-de-quem-compra-alto-padrao-em-sao-paulo/",
-   "resumo": "Custo da construção acumula alta de 6,77% em 12 meses e corrige parcelas de lançamentos; prazos de entrega, garantias legais e regras de distrato também entram na conta O post Imóvel pronto ou na…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-18T21:03:43+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
    "titulo": "Promessa de Pix de R$ 5 mil para MEI esconde perigo. Veja o alerta",
    "link": "https://jornalcontabil.com.br/noticia/promessa-de-pix-de-r-5-mil-para-mei-esconde-perigo-veja-o-alerta/",
    "resumo": "Microempreendedores não devem clicar em links suspeitos nem pagar taxas para receber o dinheiro O post Promessa de Pix de R$ 5 mil para MEI esconde perigo. Veja o alerta apareceu primeiro em Jornal…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-18T19:00:16+00:00",
    "categoria": "MEI",
-   "principal": true
-  },
-  {
-   "titulo": "Empresa pode reduzir o expediente entre Natal e Ano-Novo? Confira!",
-   "link": "https://jornalcontabil.com.br/noticia/empresa-pode-reduzir-o-expediente-entre-natal-e-ano-novo-confira/",
-   "resumo": "Nova jornada 5x2 exige atenção redobrada na organização das escalas O post Empresa pode reduzir o expediente entre Natal e Ano-Novo? Confira! apareceu primeiro em Jornal Contábil - Independência e…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-18T18:02:24+00:00",
-   "categoria": "Trabalhista",
    "principal": true
   },
   {
@@ -561,19 +561,10 @@
    "data": "2026-12-17T18:30:46+00:00",
    "categoria": "Legalização",
    "principal": true
-  },
-  {
-   "titulo": "MEI precisa conferir faturamento agora para evitar problemas em 2027",
-   "link": "https://jornalcontabil.com.br/noticia/mei-precisa-conferir-faturamento-agora-para-evitar-problemas-em-2027/",
-   "resumo": "Novo teto de R$ 110 mil começa a valer em janeiro de 2027 O post MEI precisa conferir faturamento agora para evitar problemas em 2027 apareceu primeiro em Jornal Contábil - Independência e…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-17T16:21:07+00:00",
-   "categoria": "MEI",
-   "principal": true
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-21T16:08:33.353927+00:00",
+  "atualizado": "2026-12-21T19:13:18.303097+00:00",
   "meses": [
    {
     "ano": 2026,
