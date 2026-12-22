@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T01:23:40.998658+00:00",
+ "atualizado": "2026-12-22T04:03:52.364230+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -69,20 +69,20 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 29,
+   "no_tema": 27,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 12
+   "publicadas": 11
   }
  },
  "categorias": {
-  "Tributário": 10,
+  "Tributário": 9,
   "Contabilidade": 15,
   "Trabalhista": 5,
   "Reforma Tributária": 11,
   "Economia": 4,
-  "Legalização": 4,
   "MEI": 4,
-  "Simples Nacional": 4
+  "Simples Nacional": 4,
+  "Legalização": 4
  },
  "itens": [
   {
@@ -338,24 +338,6 @@
    "principal": false
   },
   {
-   "titulo": "VERT, Angá e Orquess em FIDC de R$ 350 mi do Paraná Banco",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/21/vert-anga-e-orquess-em-fidc-de-r-350-mi-do-parana-banco-1.ghtml",
-   "resumo": "A VERT Capital é responsável pela administração fiduciária e custódia da nova operação de R$ 350 milhões do Paraná Banco, realizada por meio do Paraná Banco Consignado INSS V FIDC Resp Limitada.…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-21T14:40:49+00:00",
-   "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "Nota de dezembro pode gerar dois lançamentos na EFD-Reinf. Confira!",
-   "link": "https://jornalcontabil.com.br/noticia/nota-de-dezembro-pode-gerar-dois-lancamentos-na-efd-reinf-confira/",
-   "resumo": "Reforma Tributária também altera a retenção de PIS e Cofins a partir de 2027 O post Nota de dezembro pode gerar dois lançamentos na EFD-Reinf. Confira! apareceu primeiro em Jornal Contábil .",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-21T14:10:37+00:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
    "titulo": "Confraternização da empresa: 6 atitudes que devem ser evitadas",
    "link": "https://www.contabeis.com.br/noticias/81321/confraternizacao-da-empresa-6-atitudes-que-devem-ser-evitadas/",
    "resumo": "Excesso de álcool, investidas inadequadas e exposição de colegas nas redes sociais estão entre os comportamentos que podem gerar problemas no evento corporativo. Leia mais em…",
@@ -572,6 +554,15 @@
    "principal": true
   },
   {
+   "titulo": "Nanoempreendedor poderá ficar sem CNPJ e nota fiscal. Veja quem tem direito à dispensa",
+   "link": "https://jornalcontabil.com.br/noticia/nanoempreendedor-podera-ficar-sem-cnpj-e-nota-fiscal-veja-quem-tem-direito-a-dispensa/",
+   "resumo": "Decreto nº 13.140/2026 estabelece regras para pequenos trabalhadores por conta própria, enquanto MEIs poderão utilizar a declaração anual como documento fiscal O post Nanoempreendedor poderá ficar…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-10-22T17:40:17+00:00",
+   "categoria": "Legalização",
+   "principal": true
+  },
+  {
    "titulo": "Notícias da Receita Federal",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
    "resumo": "Últimas notícias da Receita Federal.",
@@ -600,7 +591,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-22T01:24:08.280917+00:00",
+  "atualizado": "2026-12-22T04:04:11.025172+00:00",
   "meses": [
    {
     "ano": 2026,
