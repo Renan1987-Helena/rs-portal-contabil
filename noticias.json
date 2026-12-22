@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T13:19:06.315902+00:00",
+ "atualizado": "2026-12-22T16:00:53.839694+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -57,9 +57,9 @@
   },
   "Agência Sebrae": {
    "lidas": 40,
-   "no_tema": 32,
+   "no_tema": 33,
    "origem": "https://agenciasebrae.com.br/tag/mei/feed/ + simples-nacional (10) + formalizacao (10) + agenciasebrae.com.br (10)",
-   "publicadas": 5
+   "publicadas": 4
   },
   "Agência Brasil": {
    "lidas": 10,
@@ -69,22 +69,58 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 18,
+   "no_tema": 20,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 11
+   "publicadas": 9
   }
  },
  "categorias": {
-  "Tributário": 10,
-  "Contabilidade": 16,
-  "Legalização": 4,
-  "Trabalhista": 5,
-  "Economia": 4,
   "Reforma Tributária": 9,
+  "Tributário": 9,
+  "Contabilidade": 15,
+  "Economia": 4,
+  "Legalização": 4,
+  "Trabalhista": 4,
   "MEI": 4,
   "Simples Nacional": 4
  },
  "itens": [
+  {
+   "titulo": "Reforma Tributária: a nota fiscal não termina quando é autorizada",
+   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-a-nota-fiscal-nao-termina-quando-e-autorizada/",
+   "resumo": "Durante muito tempo, a emissão de uma nota fiscal representou, na prática, uma das últimas etapas de uma operação comercial. A venda acontecia, o documento era emitido, os tributos eram registrados e…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-22T15:57:43+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Competência fechada tem que ficar fechada (agora o fisco vê a reabertura)",
+   "link": "https://jornalcontabil.com.br/noticia/competencia-fechada-tem-que-ficar-fechada-agora-o-fisco-ve-a-reabertura/",
+   "resumo": "Com a DeRE, reabrir um mês deixa de ser um ajuste interno. A declaração tem evento próprio para reabertura, e cada correção feita depois do fechamento passa a ter efeito em três obrigações ao mesmo…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-22T15:23:43+00:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "Reforma Tributária: quem se preparou agora paga a conta do adiamento?",
+   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-quem-se-preparou-agora-paga-a-conta-do-adiamento/",
+   "resumo": "Trabalho feito não se perde, mas a transição pode gerar custos extras O post Reforma Tributária: quem se preparou agora paga a conta do adiamento? apareceu primeiro em Jornal Contábil .",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-22T15:02:55+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Imposto Seletivo: nova tabela exige atenção de contadores em 2027",
+   "link": "https://jornalcontabil.com.br/noticia/imposto-seletivo-nova-tabela-exige-atencao-de-contadores-em-2027/",
+   "resumo": "Informe Técnico 2026.004 apresenta classificações tributárias, códigos de situação e relação de produtos sujeitos ao novo imposto O post Imposto Seletivo: nova tabela exige atenção de contadores em…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-22T14:15:25+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
   {
    "titulo": "Empresas podem errar nos impostos retidos se ignorarem novas regras",
    "link": "https://jornalcontabil.com.br/noticia/empresas-podem-errar-nos-impostos-retidos-se-ignorarem-novas-regras/",
@@ -104,48 +140,75 @@
    "principal": true
   },
   {
-   "titulo": "WhatsApp no escritório de contabilidade: como organizar pedidos, documentos e prazos",
-   "link": "https://jornalcontabil.com.br/noticia/whatsapp-no-escritorio-de-contabilidade-como-organizar-pedidos-documentos-e-prazos/",
-   "resumo": "WhatsApp para escritório de contabilidade: veja como dividir o atendimento por setor, controlar documentos e cobrar pendências com mensagens prontas. O post WhatsApp no escritório de contabilidade:…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-22T12:47:08+00:00",
+   "titulo": "Grupo Farina une duas fábricas e cinco marcas em holding",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/22/grupo-farina-une-duas-fabricas-e-cinco-marcas-em-holding-1.ghtml",
+   "resumo": "O Grupo Farina, holding de panificação industrial com operação nas cidades paulistas de Atibaia e Jarinu, reúne hoje cinco marcas e duas plantas fabris que somam mais de 18 mil metros quadrados.…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-22T15:50:53+00:00",
    "categoria": "Contabilidade",
-   "principal": true
+   "principal": false
   },
   {
-   "titulo": "e-BEF: empresas têm até dia 31 para evitar suspensão do CNPJ",
-   "link": "https://jornalcontabil.com.br/noticia/e-bef-empresas-tem-ate-dia-31-para-evitar-suspensao-do-cnpj/",
-   "resumo": "Formulário identifica os verdadeiros beneficiários de empresas e entidades. É importante conferir as regras. O post e-BEF: empresas têm até dia 31 para evitar suspensão do CNPJ apareceu primeiro em…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-22T12:36:36+00:00",
-   "categoria": "Legalização",
-   "principal": true
+   "titulo": "Itália amplia ofensiva de imposto sobre big techs e inclui Spotify, TikTok e Google",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/22/italia-amplia-ofensiva-de-imposto-sobre-big-techs-e-inclui-spotify-tiktok-e-google.ghtml",
+   "resumo": "A Itália está cobrando o Imposto sobre Valor Agregado (IVA) não pago do Spotify, do TikTok e do Google, em uma ampliação de uma disputa tributária que poderia forçar as empresas multinacionais de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-22T15:40:24+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
-   "titulo": "Cesta de Natal 2026: o que a empresa pode oferecer aos funcionários?",
-   "link": "https://www.contabeis.com.br/noticias/81322/cesta-de-natal-2026-o-que-a-empresa-pode-oferecer-aos-funcionarios/",
-   "resumo": "Veja quais produtos podem compor a cesta de Natal, quando o benefício é obrigatório e quais cuidados trabalhistas devem ser observados. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-22T10:00:02-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
+   "titulo": "De drones barulhentos a clones humanos: seis inovações que decepcionaram em 2026",
+   "link": "https://valor.globo.com/inovacao/noticia/2026/12/22/de-drones-barulhentos-a-clones-humanos-seis-inovacoes-que-decepcionaram-em-2026.ghtml",
+   "resumo": "Nem toda inovação tecnológica representa necessariamente um avanço para a sociedade. Em sua tradicional lista de piores tecnologias do ano, a MIT Technology Review reuniu seis iniciativas que, na…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-22T15:30:31+00:00",
+   "categoria": "Economia",
+   "principal": false
   },
   {
-   "titulo": "Feriados de fim de ano: veja quais datas garantem folga",
-   "link": "https://www.contabeis.com.br/noticias/81286/feriados-de-fim-de-ano-veja-quais-datas-garantem-folga/",
-   "resumo": "Natal e Ano-Novo cairão em sextas-feiras, mas as vésperas não são feriados. Veja as regras para folgas e trabalho no fim de 2026. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-22T09:00:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Parecer parcial do Código Civil mantém herança a cônjuge sobrevivente e traz compensação por cuidado",
-   "link": "https://www.jota.info/legislativo/parecer-parcial-do-codigo-civil-mantem-heranca-a-conjuge-sobrevivente-e-traz-compensacao-por-cuidado",
-   "resumo": "Texto de Soraya Thronicke é uma sugestão ao parecer geral e poderá ser acolhido ou não pelo senador Veneziano Vital do Rêgo",
+   "titulo": "Acordo para adiar a Reforma Tributária: uma virtude e muitas inconstitucionalidades",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/acordo-para-adiar-a-reforma-tributaria-uma-virtude-e-muitas-inconstitucionalidades",
+   "resumo": "A Constituição não confere à vontade das partes competência para negociar a sua própria observância",
    "fonte": "JOTA Tributos",
-   "data": "2026-12-22T13:12:30+00:00",
+   "data": "2026-12-22T15:29:24+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "A fronteira necessária entre tecnologia e advocacia",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/a-fronteira-necessaria-entre-tecnologia-e-advocacia",
+   "resumo": "Resolução nº 616/2026 pela OAB-RJ nasceu para impedir que novas arquiteturas empresariais esvaziem garantias previstas no Estatuto da Advocacia",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-22T15:21:34+00:00",
    "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "ANPD divulga nova agenda regulatória com foco no ECA Digital e em IA",
+   "link": "https://www.jota.info/executivo/anpd-divulga-nova-agenda-regulatoria-com-foco-no-eca-digital-e-em-ia",
+   "resumo": "Agência também pretende regulamentar os canais de denúncia e os procedimentos de notificação de conteúdo ilícito",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-22T14:08:13+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Moraes autoriza operação da PF em que Flávio Bolsonaro e Willer Tomaz são alvos",
+   "link": "https://www.jota.info/stf/do-supremo/moraes-autoriza-operacao-da-pf-em-que-flavio-bolsonaro-e-willer-tomaz-sao-alvos",
+   "resumo": "A investigação apura lavagem de dinheiro por meio de plataformas de apostas esportivas",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-22T13:50:32+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Susep coloca riscos climáticos, LRS e inclusão previdenciária em agenda regulatória de 2027",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/22/susep-coloca-riscos-climticos-lrs-e-incluso-previdenciria-em-agenda-regulatria-de-2027.ghtml",
+   "resumo": "A obrigatoriedade da cobertura de alagamento e inundação em seguros residenciais, o aprimoramento das regras para emissões de letras de risco de seguro (LRS) e a inclusão previdenciária e securitária…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-22T13:27:52+00:00",
+   "categoria": "Economia",
    "principal": false
   },
   {
@@ -167,13 +230,22 @@
    "principal": false
   },
   {
-   "titulo": "CGU e Sebrae lançam guia para descomplicar a integridade nos pequenos negócios",
-   "link": "https://agenciasebrae.com.br/cultura-empreendedora/cgu-e-sebrae-lancam-guia-para-descomplicar-a-integridade-nos-pequenos-negocios/",
-   "resumo": "Fazer parte da cadeia de fornecedores de grandes empresas ou conquistar contratos com o poder público passa, cada vez mais, pela adoção de práticas de integridade. Para aproximar os donos de micro e…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-22T12:23:19+00:00",
-   "categoria": "Economia",
-   "principal": false
+   "titulo": "WhatsApp no escritório de contabilidade: como organizar pedidos, documentos e prazos",
+   "link": "https://jornalcontabil.com.br/noticia/whatsapp-no-escritorio-de-contabilidade-como-organizar-pedidos-documentos-e-prazos/",
+   "resumo": "WhatsApp para escritório de contabilidade: veja como dividir o atendimento por setor, controlar documentos e cobrar pendências com mensagens prontas. O post WhatsApp no escritório de contabilidade:…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-22T12:47:08+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "e-BEF: empresas têm até dia 31 para evitar suspensão do CNPJ",
+   "link": "https://jornalcontabil.com.br/noticia/e-bef-empresas-tem-ate-dia-31-para-evitar-suspensao-do-cnpj/",
+   "resumo": "Formulário identifica os verdadeiros beneficiários de empresas e entidades. É importante conferir as regras. O post e-BEF: empresas têm até dia 31 para evitar suspensão do CNPJ apareceu primeiro em…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-22T12:36:36+00:00",
+   "categoria": "Legalização",
+   "principal": true
   },
   {
    "titulo": "Arbitragem tributária e o hiato entre a solicitação e a suspensão da exigibilidade",
@@ -185,76 +257,49 @@
    "principal": false
   },
   {
-   "titulo": "Quem gera a própria energia pode estar pagando a mais",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/22/quem-gera-a-propria-energia-pode-estar-pagando-a-mais-1.ghtml",
-   "resumo": "A geração distribuída de energia, em que consumidores produzem a própria eletricidade, em geral com painéis solares, já beneficia mais de 7,1 milhões de unidades consumidoras no Brasil. Segundo dados…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T12:00:47+00:00",
-   "categoria": "Economia",
-   "principal": false
+   "titulo": "Férias coletivas: regras, prazos e pagamento previstos na CLT",
+   "link": "https://www.contabeis.com.br/noticias/81301/ferias-coletivas-regras-prazos-e-pagamento-previstos-na-clt/",
+   "resumo": "Entenda quem pode entrar em férias coletivas, os prazos de comunicação, como funciona o pagamento e quais regras a empresa deve cumprir. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-22T12:00:02-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
   },
   {
-   "titulo": "PF mira Flávio Bolsonaro e o advogado Willer Tomaz em operação contra lavagem de dinheiro",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/22/pf-mira-flvio-bolsonaro-e-o-advogado-willer-tomaz-em-operao-contra-lavagem-de-dinheiro.ghtml",
-   "resumo": "A Polícia Federal (PF) cumpre 21 mandados judiciais sendo 16 de busca e apreensão e cinco de busca pessoal no âmbito da Operação Aposta Fugaz. Segundo informações obtidas pela TV Globo e divulgadas…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T11:37:51+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Segurança jurídica é um compromisso de todos",
-   "link": "https://www.jota.info/coberturas-especiais/jurisprudente/seguranca-juridica-e-um-compromisso-de-todos",
-   "resumo": "Diálogo institucional e sistema multiportas são caminhos para reduzir a judicialização e dar previsibilidade",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-22T10:00:08+00:00",
+   "titulo": "Fechamento contábil de 2026: checklist para contadores",
+   "link": "https://www.contabeis.com.br/noticias/80405/fechamento-contabil-de-2026-checklist-para-contadores/",
+   "resumo": "Conciliações, estoques, provisões e obrigações fiscais estão entre os pontos que contadores devem revisar antes de fechar o balanço de 2026. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-22T11:00:01-03:00",
    "categoria": "Contabilidade",
-   "principal": false
+   "principal": true
   },
   {
-   "titulo": "Adiamento da reforma tributária pode beneficiar microempresas e prejudicar as grandes",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/22/adiamento-da-reforma-tributaria-pode-beneficiar-microempresas-e-prejudicar-as-grandes.ghtml",
-   "resumo": "Apesar de o ministro Flávio Dino ter pedido destaque no julgamento do Supremo Tribunal Federal (STF) sobre o acordo firmado entre entidades empresariais e o governo para que regras da reforma…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T10:00:00+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Fazenda vê noventena na CBS contrariar STF e deve recorrer de decisão",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/fazenda-ve-noventena-na-cbs-contrariar-stf-e-deve-recorrer-de-decisao",
-   "resumo": "Pasta afirma que julgamento em 1ª instância não deve prevalecer",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-22T09:48:40+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Confisco sem condenação: a constitucionalidade da ação civil de perdimento de bens",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/confisco-sem-condenacao-a-constitucionalidade-da-acao-civil-de-perdimento-de-bens",
-   "resumo": "Origem ilícita do bem fundamenta o perdimento",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-22T08:33:28+00:00",
+   "titulo": "IA na sombra: riscos e oportunidades para empresas",
+   "link": "https://www.contabeis.com.br/noticias/81407/ia-na-sombra-riscos-e-oportunidades-para-empresas/",
+   "resumo": "Entenda os riscos da IA na sombra, os desafios para a segurança da informação e como empresas podem orientar o uso responsável da tecnologia. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-22T10:30:14-03:00",
    "categoria": "Contabilidade",
-   "principal": false
+   "principal": true
   },
   {
-   "titulo": "Adiamento da CBS vai a sessão presencial no plenário do STF",
-   "link": "https://valor.globo.com/impresso/noticia/2026/12/22/adiamento-da-cbs-vai-a-sessao-presencial-no-plenario-do-stf.ghtml",
-   "resumo": "O ministro Flávio Dino, do STF, pediu destaque no julgamento virtual que decidiria sobre o acordo entre União e entidades empresariais para adiar a cobrança da Contribuição sobre Bens e Serviços…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T08:00:01+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
+   "titulo": "Cesta de Natal 2026: o que a empresa pode oferecer aos funcionários?",
+   "link": "https://www.contabeis.com.br/noticias/81322/cesta-de-natal-2026-o-que-a-empresa-pode-oferecer-aos-funcionarios/",
+   "resumo": "Veja quais produtos podem compor a cesta de Natal, quando o benefício é obrigatório e quais cuidados trabalhistas devem ser observados. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-22T10:00:02-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
   },
   {
-   "titulo": "Sob ameaça de série de choques, 2027 deve ter inflação maior",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/22/sob-ameaca-de-serie-de-choques-2027-deve-ter-inflacao-maior.ghtml",
-   "resumo": "Nelson Rocha, economista-chefe do BRP: “Não dá para imaginar que vamos ter expansão do crédito” em 2027 Rogerio Vieira/Valor A forte queda do ritmo de atividade esperado para o ano que vem não deve…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T08:00:01+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
+   "titulo": "Feriados de fim de ano: veja quais datas garantem folga",
+   "link": "https://www.contabeis.com.br/noticias/81286/feriados-de-fim-de-ano-veja-quais-datas-garantem-folga/",
+   "resumo": "Natal e Ano-Novo cairão em sextas-feiras, mas as vésperas não são feriados. Veja as regras para folgas e trabalho no fim de 2026. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-22T09:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "As novas fronteiras corporativas depois da IA",
@@ -275,15 +320,6 @@
    "principal": false
   },
   {
-   "titulo": "Ajuste fiscal depende da liderança do Executivo, mas também dos outros Poderes",
-   "link": "https://valor.globo.com/opiniao/coluna/ajuste-fiscal-depende-da-lideranca-do-executivo-mas-tambem-dos-outros-poderes.ghtml",
-   "resumo": "O ajuste estrutural das contas públicas depende especialmente da liderança do Executivo na formulação e na implementação da agenda fiscal, mas será preciso contar com a participação decisiva dos…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T08:00:00+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
    "titulo": "Receita abre consulta a lote da malha fina do Imposto de renda",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
    "resumo": "Cerca de 141 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco podem saber se receberão restituição. A Receita Federal libera, às 10h desta terça-feira (22), a…",
@@ -293,33 +329,6 @@
    "principal": false
   },
   {
-   "titulo": "Concurso da Receita Federal paga até R$ 22,9 mil e aceita qualquer diploma: vale a pena para contadores?",
-   "link": "https://jornalcontabil.com.br/noticia/concurso-da-receita-federal-contadores-2027/",
-   "resumo": "As inscrições abriram nesta segunda-feira (21) e vão até 4 de fevereiro. Quem trabalha com contabilidade tem uma vantagem clara em boa parte da prova, mas a disputa promete ser dura. O post Concurso…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-21T21:18:25+00:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Novas regras do Pix e sistema tributário chegam em 2027",
-   "link": "https://jornalcontabil.com.br/noticia/novas-regras-do-pix-e-sistema-tributario-chegam-em-2027/",
-   "resumo": "Banco Central altera regras de segurança, comprovantes, pagamentos e crédito. Novidades entram em vigor em três etapas O post Novas regras do Pix e sistema tributário chegam em 2027 apareceu primeiro…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-21T20:15:29+00:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Mercado financeiro global desperta interesse de uma nova geração de investidores brasileiros",
-   "link": "https://jornalcontabil.com.br/noticia/mercado-financeiro-global-desperta-interesse-de-uma-nova-geracao-de-investidores-brasileiros/",
-   "resumo": "Durante boa parte do século XX, acompanhar o desempenho das bolsas internacionais era uma atividade restrita a grandes instituições financeiras, economistas e investidores com acesso a informações…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-21T19:36:15+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
    "titulo": "Súmula do STF vai barrar pautas-bomba em todas as esferas",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
    "resumo": "Por unanimidade, o Supremo Tribunal Federal (STF) aprovou uma súmula vinculante para conter as “pautas-bomba”, propostas que aumentam gastos ou benefícios fiscais sem apresentar o impacto nas contas…",
@@ -327,15 +336,6 @@
    "data": "2026-12-21T19:34:00-03:00",
    "categoria": "Reforma Tributária",
    "principal": false
-  },
-  {
-   "titulo": "NFS-e Digi: novo modelo muda emissão de notas em plataformas digitais",
-   "link": "https://jornalcontabil.com.br/noticia/nfs-e-digi-novo-modelo-muda-emissao-de-notas-em-plataformas-digitais/",
-   "resumo": "Nota Técnica nº 011/2026 apresenta o primeiro layout da NFS-e voltada a serviços digitais, com transmissão de grandes volumes O post NFS-e Digi: novo modelo muda emissão de notas em plataformas…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-21T19:22:24+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
   },
   {
    "titulo": "Toffoli homologa acordo e adia cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo para 1º de março",
@@ -410,15 +410,6 @@
    "principal": true
   },
   {
-   "titulo": "Se a IA faz em dez minutos, quanto eu cobro?",
-   "link": "https://www.contabeis.com.br/noticias/81352/se-a-ia-faz-em-dez-minutos-quanto-eu-cobro/",
-   "resumo": "Entenda como a IA muda a percepção de valor dos serviços contábeis e o que considerar na precificação além do tempo gasto. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-21T10:30:13-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
    "titulo": "Dezembro: prazos de PGDAS-D, DCTFWeb, DeCripto, DME e DOI",
    "link": "https://www.contabeis.com.br/noticias/81447/dezembro-prazos-de-pgdas-d-dctfweb-decripto-dme-e-doi/",
    "resumo": "Dezembro termina com prazos para entrega de declarações do Simples Nacional , informações fiscais e operações com criptoativos, dinheiro em espécie e imóveis. Leia mais em…",
@@ -435,24 +426,6 @@
    "data": "2026-12-21T10:00:00+00:00",
    "categoria": "Contabilidade",
    "principal": false
-  },
-  {
-   "titulo": "Não recebi o 13º salário em 2026: o que fazer após o prazo?",
-   "link": "https://www.contabeis.com.br/noticias/81347/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/",
-   "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash O prazo da segunda parcela do 13º salário terminou em 20 de dezembro. Veja como conferir o pagamento, cobrar a empresa e registrar uma denúncia. Leia…",
-   "fonte": "Contábeis",
-   "data": "2026-12-21T09:00:02-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Agentes de IA nativos no ERP automatizam rotinas operacionais de PMEs",
-   "link": "https://www.contabeis.com.br/noticias/81949/agentes-de-ia-nativos-no-erp-automatizam-rotinas-operacionais-de-pmes/",
-   "resumo": "Nova camada de inteligência gera análises visuais, executa fluxos em segundo plano, traz especialistas pré-treinados em áreas críticas como inadimplência e consolida a transição da empresa para o…",
-   "fonte": "Contábeis",
-   "data": "2026-12-21T08:30:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
   },
   {
    "titulo": "Simples Nacional: recursos culturais ficam fora do faturamento",
@@ -591,7 +564,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-22T13:19:31.158671+00:00",
+  "atualizado": "2026-12-22T16:01:12.304909+00:00",
   "meses": [
    {
     "ano": 2026,
