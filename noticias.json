@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T01:25:04.759962+00:00",
+ "atualizado": "2026-12-23T04:05:39.964274+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -69,13 +69,13 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 22,
+   "no_tema": 25,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 15
+   "publicadas": 16
   }
  },
  "categorias": {
-  "Reforma Tributária": 10,
+  "Reforma Tributária": 11,
   "Trabalhista": 6,
   "Contabilidade": 12,
   "Tributário": 14,
@@ -140,6 +140,33 @@
    "principal": true
   },
   {
+   "titulo": "Presidente do BC de Israel pede a novo governo que restabeleça laços com parceiros comerciais",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/23/presidente-do-bc-de-israel-pede-a-novo-governo-que-restabelea-laos-com-parceiros-comerciais.ghtml",
+   "resumo": "O Banco de Israel planeja apresentar ao novo governo do país recomendações econômicas voltadas a restaurar a confiança dos investidores e enfrentar a desigualdade, afirmou o presidente Amir Yaron ao…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T03:18:27+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Reforma em curso é uma ‘arrumação do tributo’, analisa Heleno Torres",
+   "link": "https://valor.globo.com/conteudo-de-marca/galdino/noticia/2026/12/23/reforma-em-curso-e-uma-arrumacao-do-tributo-analisa-heleno-torres.ghtml",
+   "resumo": "Professor de direito econômico e financeiro da Universidade de São Paulo (USP), Heleno Torres é advogado tributarista e uma referência como parecerista — profissional especializado a quem outros…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T03:05:01+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Morre Clint Eastwood, ator, diretor e produtor vencedor de 4 Oscars, aos 96",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/22/morre-clint-eastwood-ator-diretor-e-produtor-vencedor-de-4-oscar-aos-96.ghtml",
+   "resumo": "Clint Eastwood, que interpretou tipos durões memoráveis em filmes como a série “Dirty Harry” e, mais tarde, conquistou Oscars como diretor de “Os Imperdoáveis” e “Menina de Ouro”, faleceu aos 96…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T02:14:13+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
    "titulo": "Em meio à expectativa de anúncio de equipe, Trabuco viaja para Brasília nesta quarta, diz fonte",
    "link": "https://valor.globo.com/brasil/noticia/2026/12/22/em-meio-a-expectativa-de-anuncio-de-equipe-trabuco-viaja-para-brasilia-nesta-quarta-diz-fonte.ghtml",
    "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, viaja para Brasília amanhã (23), em meio à expectativa do anúncio dos nomes que vão compor sua equipe a partir de 2027. Ainda não há confirmação de…",
@@ -176,15 +203,6 @@
    "principal": false
   },
   {
-   "titulo": "Com mais de R$ 400 milhões transacionados, Pedágio Eletrônico amplia atuação e passa a oferecer pagamento de IPVA, licenciamento e multas",
-   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/22/com-mais-de-r-400-milhoes-transacionados-pedagio-eletronico-amplia-atuacao-e-passa-a-oferecer-pagamento-de-ipva-licenciamento-e-multas-1.ghtml",
-   "resumo": "Às vésperas de um novo calendário de pagamento do IPVA, o Pedágio Eletrônico, startup brasileira de tecnologia e meios de pagamento voltada à mobilidade, anuncia a expansão de seu portfólio de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T21:35:06+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Além do Pix: cinco movimentos devem transformar a arrecadação das empresas em 2027",
    "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/22/alem-do-pix-cinco-movimentos-devem-transformar-a-arrecadacao-das-empresas-em-2027-1.ghtml",
    "resumo": "O mercado brasileiro de pagamentos encerra 2026 diante de uma transformação que vai além da expansão do Pix. A evolução simultânea de diferentes instrumentos financeiros, a digitalização das jornadas…",
@@ -209,15 +227,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-22T21:15:49+00:00",
    "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "Mercado imobiliário em 2027: cinco tendências que podem movimentar os leilões de imóveis",
-   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/22/mercado-imobiliario-em-2027-cinco-tendencias-que-podem-movimentar-os-leiloes-de-imoveis-1.ghtml",
-   "resumo": "O mercado imobiliário brasileiro chega ao fim de 2026 com preços em alta, mas sinais de desaceleração no ritmo de valorização. Segundo o Índice FipeZAP, os preços anunciados de imóveis residenciais…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T21:14:23+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -618,7 +627,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-23T01:25:27.453112+00:00",
+  "atualizado": "2026-12-23T04:06:03.421119+00:00",
   "meses": [
    {
     "ano": 2026,
