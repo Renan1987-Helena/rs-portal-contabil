@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T07:27:04.763811+00:00",
+ "atualizado": "2026-12-23T10:03:25.612834+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 24,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 4
+   "publicadas": 6
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -53,7 +53,7 @@
    "lidas": 10,
    "no_tema": 4,
    "origem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/atom.xml",
-   "publicadas": 4
+   "publicadas": 3
   },
   "Agência Sebrae": {
    "lidas": 40,
@@ -69,17 +69,17 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 27,
+   "no_tema": 21,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 16
+   "publicadas": 15
   }
  },
  "categorias": {
   "Reforma Tributária": 11,
-  "Trabalhista": 5,
-  "Contabilidade": 12,
-  "Tributário": 14,
-  "Economia": 6,
+  "Trabalhista": 6,
+  "Contabilidade": 13,
+  "Tributário": 13,
+  "Economia": 5,
   "MEI": 4,
   "Legalização": 4,
   "Simples Nacional": 4
@@ -140,6 +140,105 @@
    "principal": true
   },
   {
+   "titulo": "Lucro presumido, crédito de CBS na transição tributária e a omissão da LC 214/25",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/lucro-presumido-credito-de-cbs-na-transicao-tributaria-e-a-omissao-da-lc-214-25",
+   "resumo": "Regra de transição da CBS nega crédito de depreciação ao lucro presumido e repete distorção julgada pelo STF",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-23T08:40:24+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Abastecido por quem não deveria: PL 6.120 e o crime nas contratações públicas",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/abastecido-por-quem-nao-deveria-pl-6-120-e-o-crime-nas-contratacoes-publicas",
+   "resumo": "Projeto que afasta empresas ligadas ao crime organizado das licitações concentra poder na União e exige ajustes",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-23T08:30:26+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Infraestruturas de mercado: os pilares invisíveis da estabilidade financeira",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/infraestruturas-de-mercado-os-pilares-invisiveis-da-estabilidade-financeira",
+   "resumo": "PL 2.926/23 moderniza um dos pilares da estabilidade financeira brasileira",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-23T08:20:53+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Quanto vale um crédito tributário?",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/quanto-vale-um-credito-tributario",
+   "resumo": "Securitização da dívida ativa e a dimensão jurídica da precificação dos créditos públicos",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-23T08:05:26+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "O combate à corrupção como resposta à crise climática",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-combate-a-corrupcao-como-resposta-a-crise-climatica",
+   "resumo": "Recursos perdidos em escândalos como o do Banco Master poderiam financiar a restauração de milhões de hectares",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-23T08:00:53+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Investimento direto sobe com força, mas com fatia menor de aportes para novos projetos",
+   "link": "https://valor.globo.com/opiniao/coluna/investimento-direto-sobe-com-forca-mas-com-fatia-menor-de-aportes-para-novos-projetos.ghtml",
+   "resumo": "O desempenho do investimento estrangeiro direto no país (IDP) surpreendeu positivamente em novembro, superando as expectativas do mercado e levando à revisão para cima das projeções para o fechamento…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T08:00:01+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "STF só retoma em fevereiro debate sobre reforma tributária",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/23/stf-so-retoma-em-fevereiro-debate-sobre-reforma-tributaria.ghtml",
+   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T08:00:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Quando o Fisco assume o volante",
+   "link": "https://valor.globo.com/legislacao/coluna/quando-o-fisco-assume-o-volante.ghtml",
+   "resumo": "A reforma tributária prometeu simplificar e, em muitos aspectos, pode até cumprir essa promessa. Mas há um ponto pouco debatido que merece atenção: a mudança na forma de apuração dos tributos sobre…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T08:00:00+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Palmeiras vence no TJSP disputa milionária por ISS com prefeitura",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/23/palmeiras-vence-no-tjsp-disputa-milionaria-por-iss-com-prefeitura.ghtml",
+   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T08:00:00+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Mesmo com economia fraca, Selic deve cair pouco em 2027",
+   "link": "https://valor.globo.com/impresso/noticia/2026/12/23/mesmo-com-economia-fraca-selic-deve-cair-pouco-em-2027.ghtml",
+   "resumo": "O espaço para a queda dos juros em 2027 deverá ser pequeno, mesmo com a perspectiva de desaceleração mais forte da economia brasileira nos próximos trimestres. Com a inflação corrente pressionada,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T08:00:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Inflação e fragilidade fiscal limitam espaço para queda da Selic em 2027",
+   "link": "https://valor.globo.com/financas/intraday/post/2026/12/inflacao-e-fragilidade-fiscal-limitam-espaco-para-queda-da-selic-em-2027.ghtml",
+   "resumo": "Nem mesmo a perda de fôlego da economia, que deve se intensificar nos próximos trimestres, deve abrir caminho para uma queda expressiva da taxa de juros em 2027. Com a inflação corrente pressionada,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T08:00:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
    "titulo": "Japão avalia flexibilizar regras de separação operacional entre bancos e corretoras",
    "link": "https://valor.globo.com/financas/noticia/2026/12/23/japo-avalia-flexibilizar-regras-de-separao-operacional-entre-bancos-e-corretoras.ghtml",
    "resumo": "O órgão regulador do mercado de capitais do Japão avaliará a flexibilização das restrições que separam as operações bancárias das atividades de corretagem dentro de um mesmo grupo financeiro. O…",
@@ -167,39 +266,12 @@
    "principal": false
   },
   {
-   "titulo": "Presidente do BC de Israel pede a novo governo que restabeleça laços com parceiros comerciais",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/23/presidente-do-bc-de-israel-pede-a-novo-governo-que-restabelea-laos-com-parceiros-comerciais.ghtml",
-   "resumo": "O Banco de Israel planeja apresentar ao novo governo do país recomendações econômicas voltadas a restaurar a confiança dos investidores e enfrentar a desigualdade, afirmou o presidente Amir Yaron ao…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T03:18:27+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Reforma em curso é uma ‘arrumação do tributo’, analisa Heleno Torres",
-   "link": "https://valor.globo.com/conteudo-de-marca/galdino/noticia/2026/12/23/reforma-em-curso-e-uma-arrumacao-do-tributo-analisa-heleno-torres.ghtml",
-   "resumo": "Professor de direito econômico e financeiro da Universidade de São Paulo (USP), Heleno Torres é advogado tributarista e uma referência como parecerista — profissional especializado a quem outros…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T03:05:01+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Morre Clint Eastwood, ator, diretor e produtor vencedor de 4 Oscars, aos 96",
    "link": "https://valor.globo.com/mundo/noticia/2026/12/22/morre-clint-eastwood-ator-diretor-e-produtor-vencedor-de-4-oscar-aos-96.ghtml",
    "resumo": "Clint Eastwood, que interpretou tipos durões memoráveis em filmes como a série “Dirty Harry” e, mais tarde, conquistou Oscars como diretor de “Os Imperdoáveis” e “Menina de Ouro”, faleceu aos 96…",
    "fonte": "Valor Econômico",
    "data": "2026-12-23T02:14:13+00:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Em meio à expectativa de anúncio de equipe, Trabuco viaja para Brasília nesta quarta, diz fonte",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/22/em-meio-a-expectativa-de-anuncio-de-equipe-trabuco-viaja-para-brasilia-nesta-quarta-diz-fonte.ghtml",
-   "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, viaja para Brasília amanhã (23), em meio à expectativa do anúncio dos nomes que vão compor sua equipe a partir de 2027. Ainda não há confirmação de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T22:46:52+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -266,39 +338,12 @@
    "principal": false
   },
   {
-   "titulo": "Champs Open Solidário entrega título e arrecada 500 cestas",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/22/champs-open-solidario-entrega-titulo-e-arrecada-500-cestas-1.ghtml",
-   "resumo": "Botucatu recebeu, no sábado, 19 de dezembro, o Champs Open Solidário de beach tennis, evento que combinou alto nível esportivo e ação social. A dupla brasileira formada por André Baran e João…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T21:00:08+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Dólar à vista ronda estabilidade em dia de baixa liquidez",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/22/dolar-a-vista-ronda-estabilidade-em-dia-de-baixa-liquidez.ghtml",
-   "resumo": "O dólar à vista seguiu com pouca expressão no pregão desta terça-feira, apesar de a notícia dos nomes da equipe do Ministério da Fazenda ter melhorado o câmbio. A sessão foi marcada pelo volume de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T20:28:22+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "Anac amplia presença de fiscais em 19 aeroportos do país",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais",
    "resumo": "Com os aeroportos brasileiros mais movimentados no final de ano, a Agência Nacional de Aviação Civil (Anac) vai ampliar a presença de fiscais em 19 terminais aéreos até o dia 6 de janeiro. O objetivo…",
    "fonte": "Agência Brasil",
    "data": "2026-12-22T20:12:00-03:00",
    "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Samuel Pessôa e George Santoro devem fazer parte da equipe de Trabuco, dizem fontes",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/22/samuel-pessa-deve-fazer-parte-da-equipe-do-ministrio-da-fazenda-diz-fonte.ghtml",
-   "resumo": "Samuel Pessôa deverá integrar a equipe econômica do futuro ministro da Fazenda, Luiz Carlos Trabuco, e poderá assumir a Secretaria de Política Econômica (SPE), segundo fontes a par do assunto. A…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T20:11:17+00:00",
-   "categoria": "Simples Nacional",
    "principal": false
   },
   {
@@ -320,15 +365,6 @@
    "principal": false
   },
   {
-   "titulo": "Quaest: 19 dos 27 governadores têm aprovação acima de 50%",
-   "link": "https://www.jota.info/executivo/quaest-19-dos-27-governadores-tem-aprovacao-acima-de-50",
-   "resumo": "Aprovação dos reeleitos supera 56%; nenhum dos seis governadores derrotados alcança 50%",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-22T18:56:04+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
    "resumo": "A cidade do Rio de Janeiro deve receber 1,1 milhão de turistas nas próximas duas semanas, quando ocorrem as festividades de Natal e Ano Novo. A estimativa foi divulgada nesta terça-feira (22) pela…",
@@ -347,30 +383,12 @@
    "principal": false
   },
   {
-   "titulo": "Batalha de liminares: Gilmar vê autofagia, Fux reage, Mendonça pede vista e Fachin prega consenso",
-   "link": "https://www.jota.info/stf/do-supremo/batalha-de-liminares-gilmar-ve-autofagia-fux-reage-mendonca-pede-vista-e-fachin-prega-consenso",
-   "resumo": "Fachin diz que mesmo com vista, julgamento continua até 8 de janeiro; Zanin adiantou o voto",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-22T17:15:53+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Contabilidade ganha voz no STF: CFC e Fenacon integram debate sobre a Reforma Tributária",
    "link": "https://cfc.org.br/noticias/stf-admite-cfc-e-fenacon-em-acao-sobre-a-reforma-tributaria/",
    "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), admitiu o CFC e a Fenacon como amici curiae na Ação Direta de Inconstitucionalidade (ADI) 8.053, que trata da implementação da Reforma…",
    "fonte": "CFC",
    "data": "2026-12-22T17:10:03+00:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Empresas de média tensão pagam por energia que não usam",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/22/empresas-de-media-tensao-pagam-por-energia-que-nao-usam-1.ghtml",
-   "resumo": "A conta de energia de uma empresa atendida em média ou alta tensão segue uma lógica diferente da conta residencial. Além da energia consumida, essas unidades, classificadas pela Agência Nacional de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T17:00:48+00:00",
-   "categoria": "Simples Nacional",
    "principal": false
   },
   {
@@ -381,15 +399,6 @@
    "data": "2026-12-22T15:57:43+00:00",
    "categoria": "Reforma Tributária",
    "principal": true
-  },
-  {
-   "titulo": "Acordo para adiar a Reforma Tributária: uma virtude e muitas inconstitucionalidades",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/acordo-para-adiar-a-reforma-tributaria-uma-virtude-e-muitas-inconstitucionalidades",
-   "resumo": "A Constituição não confere à vontade das partes competência para negociar a sua própria observância",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-22T15:29:24+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
   },
   {
    "titulo": "Competência fechada tem que ficar fechada (agora o fisco vê a reabertura)",
@@ -428,15 +437,6 @@
    "principal": true
   },
   {
-   "titulo": "Imposto Seletivo: nova tabela exige atenção de contadores em 2027",
-   "link": "https://jornalcontabil.com.br/noticia/imposto-seletivo-nova-tabela-exige-atencao-de-contadores-em-2027/",
-   "resumo": "Informe Técnico 2026.004 apresenta classificações tributárias, códigos de situação e relação de produtos sujeitos ao novo imposto O post Imposto Seletivo: nova tabela exige atenção de contadores em…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-22T14:15:25+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
    "titulo": "Planejamento 2027: 5 análises essenciais para as empresas",
    "link": "https://www.contabeis.com.br/noticias/81450/planejamento-2027-5-analises-essenciais-para-as-empresas/",
    "resumo": "Veja como avaliar finanças, custos, tributos, mercado e riscos para definir metas e preparar a empresa para 2027. Leia mais em…",
@@ -462,15 +462,6 @@
    "data": "2026-12-22T12:36:36+00:00",
    "categoria": "Legalização",
    "principal": true
-  },
-  {
-   "titulo": "CGU e Sebrae lançam guia para descomplicar a integridade nos pequenos negócios",
-   "link": "https://agenciasebrae.com.br/cultura-empreendedora/cgu-e-sebrae-lancam-guia-para-descomplicar-a-integridade-nos-pequenos-negocios/",
-   "resumo": "Fazer parte da cadeia de fornecedores de grandes empresas ou conquistar contratos com o poder público passa, cada vez mais, pela adoção de práticas de integridade. Para aproximar os donos de micro e…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-22T12:23:19+00:00",
-   "categoria": "Economia",
-   "principal": false
   },
   {
    "titulo": "Férias coletivas: regras, prazos e pagamento previstos na CLT",
@@ -590,6 +581,24 @@
    "principal": true
   },
   {
+   "titulo": "Prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular termina no domingo (20)",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/prazo-para-cancelar-a-opcao-pelo-simples-nacional-ou-pelo-regime-regular-termina-no-domingo-20/",
+   "resumo": "Atenção, microempresas (ME) e empresas de pequeno porte (EPP)! Termina no próximo domingo (20) o prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular de recolhimento do Imposto…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-17T19:50:17+00:00",
+   "categoria": "Simples Nacional",
+   "principal": false
+  },
+  {
+   "titulo": "PGDAS-D muda em 2027: Receita libera documentação para adaptação",
+   "link": "https://jornalcontabil.com.br/noticia/pgdas-d-muda-em-2027-receita-libera-documentacao-para-adaptacao/",
+   "resumo": "Contadores e desenvolvedores já podem consultar as especificações técnicas e preparar as adaptações para a Reforma O post PGDAS-D muda em 2027: Receita libera documentação para adaptação apareceu…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-16T17:51:36+00:00",
+   "categoria": "Simples Nacional",
+   "principal": true
+  },
+  {
    "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-viabiliza-destinacao-de-mais-de-7-mil-itens-para-acoes-sociais-da-ufpe-em-parceria-com-a-seap",
    "resumo": "A Receita Federal e a Secretaria de Administração Penitenciária e Ressocialização de Pernambuco (Seap/PE) realizaram ontem (9) a destinação de mais de 7 mil itens à Universidade Federal de Pernambuco…",
@@ -615,19 +624,10 @@
    "data": "2026-07-22T13:51:56-03:00",
    "categoria": "Tributário",
    "principal": true
-  },
-  {
-   "titulo": "Receita Federal informa parada programada do Sistema de Leilão Eletrônico",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-informa-parada-programada-do-sistema-de-leilao-eletronico",
-   "resumo": "Serviço ficará indisponível no dia 23 de julho de 2026, das 6h às 16h, para implantação do CNPJ Alfanumérico",
-   "fonte": "Receita Federal",
-   "data": "2026-07-20T16:54:16-03:00",
-   "categoria": "Tributário",
-   "principal": true
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-23T07:27:23.319578+00:00",
+  "atualizado": "2026-12-23T10:03:48.338039+00:00",
   "meses": [
    {
     "ano": 2026,
