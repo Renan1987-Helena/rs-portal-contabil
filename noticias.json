@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T04:05:39.964274+00:00",
+ "atualizado": "2026-12-23T07:27:04.763811+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -69,19 +69,19 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 25,
+   "no_tema": 27,
    "origem": "https://pox.globo.com/rss/valor/",
    "publicadas": 16
   }
  },
  "categorias": {
   "Reforma Tributária": 11,
-  "Trabalhista": 6,
+  "Trabalhista": 5,
   "Contabilidade": 12,
   "Tributário": 14,
+  "Economia": 6,
   "MEI": 4,
   "Legalização": 4,
-  "Economia": 5,
   "Simples Nacional": 4
  },
  "itens": [
@@ -140,6 +140,33 @@
    "principal": true
   },
   {
+   "titulo": "Japão avalia flexibilizar regras de separação operacional entre bancos e corretoras",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/23/japo-avalia-flexibilizar-regras-de-separao-operacional-entre-bancos-e-corretoras.ghtml",
+   "resumo": "O órgão regulador do mercado de capitais do Japão avaliará a flexibilização das restrições que separam as operações bancárias das atividades de corretagem dentro de um mesmo grupo financeiro. O…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T05:50:19+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Restrições dos EUA a chips colocam à prova trégua comercial com China",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/23/restries-dos-eua-a-chips-colocam-prova-trgua-comercial-com-china.ghtml",
+   "resumo": "Uma ampla legislação dos Estados Unidos destinada a endurecer as restrições à exportação de chips avançados para inteligência artificial à China ameaça complicar os esforços para estender uma frágil…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T04:41:09+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Parceria entre Honda e GM para projetos chega ao fim, mas marcas precisam de novas alianças",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/23/parceria-entre-honda-e-gm-para-projetos-chega-ao-fim-mas-marcas-precisam-de-novas-alianas.ghtml",
+   "resumo": "A Honda e a General Motors estão encerrando todos os seus projetos conjuntos após um quarto de século de resultados variados. A montadora japonesa busca reformular rapidamente sua estratégia para…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T04:40:01+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
    "titulo": "Presidente do BC de Israel pede a novo governo que restabeleça laços com parceiros comerciais",
    "link": "https://valor.globo.com/financas/noticia/2026/12/23/presidente-do-bc-de-israel-pede-a-novo-governo-que-restabelea-laos-com-parceiros-comerciais.ghtml",
    "resumo": "O Banco de Israel planeja apresentar ao novo governo do país recomendações econômicas voltadas a restaurar a confiança dos investidores e enfrentar a desigualdade, afirmou o presidente Amir Yaron ao…",
@@ -182,15 +209,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-22T22:16:49+00:00",
    "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "Arrecadação de ICMS do Rio cresce 16% até novembro, mais que o dobro da média nacional",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/22/arrecadao-de-icms-do-rio-cresce-16-pontos-percentuais-at-novembro-mais-que-o-dobro-da-mdia-nacional.ghtml",
-   "resumo": "A arrecadação de ICMS do Estado do Rio de Janeiro cresceu 16% de janeiro a novembro de 2026, ante alta de 7,4% na média nacional. O avanço foi puxado principalmente pelo setor de combustíveis, cuja…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T22:11:41+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -262,15 +280,6 @@
    "resumo": "O dólar à vista seguiu com pouca expressão no pregão desta terça-feira, apesar de a notícia dos nomes da equipe do Ministério da Fazenda ter melhorado o câmbio. A sessão foi marcada pelo volume de…",
    "fonte": "Valor Econômico",
    "data": "2026-12-22T20:28:22+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Juros futuros têm queda firme com rumores de que Samuel Pessôa poderia integrar equipe de Trabuco",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/22/juros-futuros-tem-queda-firme-com-chance-de-samuel-pessoa-integrar-equipe-de-trabuco.ghtml",
-   "resumo": "A possível indicação de Samuel Pessôa para a equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco, animou o mercado de juros na sessão desta terça-feira. Ainda que seja um momento de baixa…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T20:25:57+00:00",
    "categoria": "Economia",
    "principal": false
   },
@@ -362,15 +371,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-22T17:00:48+00:00",
    "categoria": "Simples Nacional",
-   "principal": false
-  },
-  {
-   "titulo": "Presidente do Republicanos recusa convite de Lula e diz que não se move por pressões, mas por respeito ao eleitor",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/22/presidente-do-republicanos-confirma-recusa-a-lula-e-diz-que-no-se-move-por-presses.ghtml",
-   "resumo": "O presidente nacional do Republicanos, Marcos Pereira, que foi sondado pelo presidente Luiz Inácio Lula da Silva (PT) para assumir o Ministério de Portos e Aeroportos, confirmou que recusou o…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T16:15:56+00:00",
-   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -627,7 +627,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-23T04:06:03.421119+00:00",
+  "atualizado": "2026-12-23T07:27:23.319578+00:00",
   "meses": [
    {
     "ano": 2026,
