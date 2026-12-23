@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T10:03:25.612834+00:00",
+ "atualizado": "2026-12-23T13:20:02.364190+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -32,16 +32,16 @@
    "publicadas": 12
   },
   "CFC": {
-   "lidas": 10,
-   "no_tema": 10,
-   "origem": "https://cfc.org.br/feed/",
-   "publicadas": 4
+   "lidas": 0,
+   "no_tema": 0,
+   "origem": "falhou (TimeoutError)",
+   "publicadas": 0
   },
   "JOTA Tributos": {
    "lidas": 25,
    "no_tema": 24,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 6
+   "publicadas": 5
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -53,38 +53,83 @@
    "lidas": 10,
    "no_tema": 4,
    "origem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/atom.xml",
-   "publicadas": 3
+   "publicadas": 4
   },
   "Agência Sebrae": {
    "lidas": 40,
-   "no_tema": 33,
+   "no_tema": 32,
    "origem": "https://agenciasebrae.com.br/tag/mei/feed/ + simples-nacional (10) + formalizacao (10) + agenciasebrae.com.br (10)",
    "publicadas": 4
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 7,
+   "no_tema": 8,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 4
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 21,
+   "no_tema": 18,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 15
+   "publicadas": 9
   }
  },
  "categorias": {
-  "Reforma Tributária": 11,
-  "Trabalhista": 6,
-  "Contabilidade": 13,
-  "Tributário": 13,
-  "Economia": 5,
+  "Contabilidade": 9,
+  "Reforma Tributária": 6,
   "MEI": 4,
+  "Tributário": 11,
+  "Economia": 5,
+  "Trabalhista": 7,
   "Legalização": 4,
   "Simples Nacional": 4
  },
  "itens": [
+  {
+   "titulo": "Como uma pequena empresa oferece troca de cripto sem equipe de TI",
+   "link": "https://jornalcontabil.com.br/noticia/trocas-criptomoedas-sem-equipe-ti/",
+   "resumo": "Muitas startups e pequenas empresas online já têm clientes que guardam cripto, e o próximo passo lógico é adicionar uma função de troca. Para uma empresa sem desenvolvedores, a resposta costumava ser…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-23T13:02:54+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Reforma Tributária: dois meses extras podem evitar erros fiscais nas empresas?",
+   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-dois-meses-extras-podem-evitar-erros-fiscais-nas-empresas/",
+   "resumo": "Adiamento da cobrança efetiva para março de 2027 abre uma nova janela de preparação, mas empresas não devem abandonar os ajustes em sistemas, notas fiscais e cadastros tributários O post Reforma…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-23T11:40:59+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "MEI terá dívidas perdoadas a partir de janeiro, mas com condições",
+   "link": "https://jornalcontabil.com.br/noticia/mei-tera-dividas-perdoadas-a-partir-de-janeiro-mas-com-condicoes/",
+   "resumo": "PGFN fará o cancelamento automático de débitos previdenciários vencidos até 13 de outubro de 2026 O post MEI terá dívidas perdoadas a partir de janeiro, mas com condições apareceu primeiro em Jornal…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-23T11:34:51+00:00",
+   "categoria": "MEI",
+   "principal": true
+  },
+  {
+   "titulo": "Fim de ano: como preparar a empresa para 2027",
+   "link": "https://www.contabeis.com.br/noticias/81451/fim-de-ano-como-preparar-a-empresa-para-2027/",
+   "resumo": "Confira 6 pontos para organizar as finanças, revisar tributos e planejar as metas da empresa para 2027. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-23T10:00:02-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "Ceia de Natal fica mais cara em 2026; veja itens com maior alta",
+   "link": "https://www.contabeis.com.br/noticias/81524/ceia-de-natal-fica-mais-cara-em-2026-veja-itens-com-maior-alta/",
+   "resumo": "Ceia de Natal para seis pessoas custa a partir de R$ 353,28 em 2026. Apesar da queda anual de 2,2%, os preços acumulam alta de 12,7% desde 2024. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-23T09:00:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
   {
    "titulo": "Reforma Tributária: 6 controles que sua empresa precisa revisar agora",
    "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-6-controles-que-sua-empresa-precisa-revisar-agora/",
@@ -95,49 +140,67 @@
    "principal": true
   },
   {
-   "titulo": "Licença paternidade dobra em janeiro. O que muda na sua rotina?",
-   "link": "https://jornalcontabil.com.br/noticia/licenca-paternidade-dobra-em-janeiro-o-que-muda-na-sua-rotina/",
-   "resumo": "Nova lei amplia o afastamento de cinco para dez dias a partir de 2027, cria o salário-paternidade e estabelece novas regras O post Licença paternidade dobra em janeiro. O que muda na sua rotina?…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-22T19:37:41+00:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "O “efeito Black Friday” estendido: quando o desconto de fim de ano vira prejuízo silencioso",
-   "link": "https://jornalcontabil.com.br/noticia/o-efeito-black-friday-estendido-quando-o-desconto-de-fim-de-ano-vira-prejuizo-silencioso/",
-   "resumo": "Como a maratona de promoções entre novembro e dezembro infla o volume de vendas, mas corrói o caixa das empresas que entram na guerra de preços sem olhar para a margem real. O post O “efeito Black…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-22T19:21:29+00:00",
+   "titulo": "Investigações sobre Motta e Flávio Bolsonaro demonstram poder de Moraes e Mendonça",
+   "link": "https://www.jota.info/stf/do-supremo/investigacoes-sobre-motta-e-flavio-bolsonaro-demonstram-poder-de-moraes-e-mendonca",
+   "resumo": "Ministros do STF podem ter influência nas eleições do Senado e da Câmara, marcadas para fevereiro de 2027",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-23T13:00:22+00:00",
    "categoria": "Contabilidade",
-   "principal": true
+   "principal": false
   },
   {
-   "titulo": "Split Payment: Fisco publica novas regras técnicas para o sistema",
-   "link": "https://jornalcontabil.com.br/noticia/split-payment-fisco-publica-novas-regras-tecnicas-para-o-sistema/",
-   "resumo": "Documentos detalham a integração, a segurança e o funcionamento do mecanismo que fará o recolhimento automático de IBS e CBS nas operações comerciais O post Split Payment: Fisco publica novas regras…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-22T18:45:56+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "CFC publica três novas normas contábeis. Veja o que muda",
-   "link": "https://jornalcontabil.com.br/noticia/cfc-publica-tres-novas-normas-contabeis-veja-o-que-muda/",
-   "resumo": "NBC TG 52 permite divulgações simplificadas para determinadas empresas controladas, enquanto NBC TSP 39 e 40 estabelecem novos critérios para receitas e despesas O post CFC publica três novas normas…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-22T18:21:10+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Pagamento em janeiro exige atenção às regras tributárias da virada do ano",
-   "link": "https://jornalcontabil.com.br/noticia/pagamento-em-janeiro-exige-atencao-as-regras-tributarias-da-virada-do-ano/",
-   "resumo": "Empresas precisam distinguir operações realizadas em dezembro, pagamentos em janeiro e receitas recebidas nos meses seguintes O post Pagamento em janeiro exige atenção às regras tributárias da virada…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-22T17:08:04+00:00",
+   "titulo": "Centros de entrega improvisados da Amazon provocam ‘caos’ nas calçadas de Nova York",
+   "link": "https://valor.globo.com/inovacao/noticia/2026/12/23/centros-de-entrega-improvisados-da-amazon-provocam-caos-nas-calcadas-de-nova-york.ghtml",
+   "resumo": "É uma cena comum em Nova York, tanto em grandes avenidas, como a Park Avenue, quanto em ruas estreitas do Brooklyn e do Queens. Um caminhão-baú estaciona, ocupando um disputado espaço junto ao…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T12:52:43+00:00",
    "categoria": "Tributário",
-   "principal": true
+   "principal": false
+  },
+  {
+   "titulo": "Análise: Confirmação de Samuel Pessôa será teste da autonomia de Trabuco",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/23/analise-confirmacao-de-samuel-pessoa-sera-teste-da-autonomia-de-trabuco.ghtml",
+   "resumo": "A confirmação oficial de Samuel Pessôa na equipe econômica será um teste da autonomia do futuro ministro da Fazenda, Luiz Carlos Trabuco, para conduzir o ajuste fiscal e as reformas econômicas no…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T12:44:24+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Cinco tendências de educação que mudam o trabalho em 2027",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/23/cinco-tendencias-de-educacao-que-mudam-o-trabalho-em-2027-1.ghtml",
+   "resumo": "Sete em cada dez trabalhadores brasileiros precisarão de algum tipo de treinamento até 2032, e 15% do total dificilmente terão acesso à requalificação. Os números são do relatório Future of Jobs…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T12:34:13+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Justiça condena Skeelo a pagar R$ 45 mil por assédio sexual a funcionária em festa da firma",
+   "link": "https://www.jota.info/trabalho/justica-condena-skeelo-a-pagar-r-45-mil-por-assedio-sexual-a-funcionaria-em-festa-da-firma",
+   "resumo": "Sentença considerou que a confraternização era extensão do ambiente de trabalho e responsabilizou a empresa",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-23T12:12:43+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Dólar alto ajudou mercado de reciclagem de papel no fim do ano",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/23/dolar-alto-ajudou-mercado-de-reciclagem-de-papel-no-fim-do-ano.ghtml",
+   "resumo": "A alta do dólar ajudou a evitar a queda de preços que costuma atingir o mercado de reciclagem de papel no fim deste ano. Segundo a Associação Nacional dos Aparistas de Papel (Anap), as cotações das…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T11:00:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Juiz mantém IBS e CBS na base de cálculo do ICMS em Goiás",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/juiz-mantem-ibs-e-cbs-na-base-de-calculo-do-icms-em-goias",
+   "resumo": "Decisão liminar nega pedido da Acieg para excluir novos tributos da base do ICMS durante transição",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-23T10:18:57+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
   },
   {
    "titulo": "Lucro presumido, crédito de CBS na transição tributária e a omissão da LC 214/25",
@@ -146,24 +209,6 @@
    "fonte": "JOTA Tributos",
    "data": "2026-12-23T08:40:24+00:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Abastecido por quem não deveria: PL 6.120 e o crime nas contratações públicas",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/abastecido-por-quem-nao-deveria-pl-6-120-e-o-crime-nas-contratacoes-publicas",
-   "resumo": "Projeto que afasta empresas ligadas ao crime organizado das licitações concentra poder na União e exige ajustes",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-23T08:30:26+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Infraestruturas de mercado: os pilares invisíveis da estabilidade financeira",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/infraestruturas-de-mercado-os-pilares-invisiveis-da-estabilidade-financeira",
-   "resumo": "PL 2.926/23 moderniza um dos pilares da estabilidade financeira brasileira",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-23T08:20:53+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -176,15 +221,6 @@
    "principal": false
   },
   {
-   "titulo": "O combate à corrupção como resposta à crise climática",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-combate-a-corrupcao-como-resposta-a-crise-climatica",
-   "resumo": "Recursos perdidos em escândalos como o do Banco Master poderiam financiar a restauração de milhões de hectares",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-23T08:00:53+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Investimento direto sobe com força, mas com fatia menor de aportes para novos projetos",
    "link": "https://valor.globo.com/opiniao/coluna/investimento-direto-sobe-com-forca-mas-com-fatia-menor-de-aportes-para-novos-projetos.ghtml",
    "resumo": "O desempenho do investimento estrangeiro direto no país (IDP) surpreendeu positivamente em novembro, superando as expectativas do mercado e levando à revisão para cima das projeções para o fechamento…",
@@ -194,27 +230,18 @@
    "principal": false
   },
   {
-   "titulo": "STF só retoma em fevereiro debate sobre reforma tributária",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/23/stf-so-retoma-em-fevereiro-debate-sobre-reforma-tributaria.ghtml",
-   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "titulo": "Fernando Abrucio: Brasil, o país que só pensa no presente",
+   "link": "https://valor.globo.com/eu-e/coluna/fernando-abrucio-brasil-o-pais-que-so-pensa-no-presente.ghtml",
+   "resumo": "Daniel Caballero Desde que o escritor austríaco Stefan Zweig escreveu, em 1941, “Brasil, o país do futuro”, acreditamos demasiadamente que a sorte e o sucesso seriam encontrados naturalmente com o…",
    "fonte": "Valor Econômico",
    "data": "2026-12-23T08:00:00+00:00",
-   "categoria": "Reforma Tributária",
+   "categoria": "Trabalhista",
    "principal": false
   },
   {
    "titulo": "Quando o Fisco assume o volante",
    "link": "https://valor.globo.com/legislacao/coluna/quando-o-fisco-assume-o-volante.ghtml",
    "resumo": "A reforma tributária prometeu simplificar e, em muitos aspectos, pode até cumprir essa promessa. Mas há um ponto pouco debatido que merece atenção: a mudança na forma de apuração dos tributos sobre…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T08:00:00+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Palmeiras vence no TJSP disputa milionária por ISS com prefeitura",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/23/palmeiras-vence-no-tjsp-disputa-milionaria-por-iss-com-prefeitura.ghtml",
-   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
    "fonte": "Valor Econômico",
    "data": "2026-12-23T08:00:00+00:00",
    "categoria": "Tributário",
@@ -239,102 +266,12 @@
    "principal": false
   },
   {
-   "titulo": "Japão avalia flexibilizar regras de separação operacional entre bancos e corretoras",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/23/japo-avalia-flexibilizar-regras-de-separao-operacional-entre-bancos-e-corretoras.ghtml",
-   "resumo": "O órgão regulador do mercado de capitais do Japão avaliará a flexibilização das restrições que separam as operações bancárias das atividades de corretagem dentro de um mesmo grupo financeiro. O…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T05:50:19+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Restrições dos EUA a chips colocam à prova trégua comercial com China",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/23/restries-dos-eua-a-chips-colocam-prova-trgua-comercial-com-china.ghtml",
-   "resumo": "Uma ampla legislação dos Estados Unidos destinada a endurecer as restrições à exportação de chips avançados para inteligência artificial à China ameaça complicar os esforços para estender uma frágil…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T04:41:09+00:00",
+   "titulo": "Rodoviária do Rio prevê mais de 860 mil passageiros neste fim de ano",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano",
+   "resumo": "Considerado o segundo terminal da América Latina em movimentação de passageiros, a Rodoviária do Rio prevê receber mais de 865 mil viajantes até o dia 4 de janeiro de 2027. Estão previstos 433.580…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-23T07:27:00-03:00",
    "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Parceria entre Honda e GM para projetos chega ao fim, mas marcas precisam de novas alianças",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/23/parceria-entre-honda-e-gm-para-projetos-chega-ao-fim-mas-marcas-precisam-de-novas-alianas.ghtml",
-   "resumo": "A Honda e a General Motors estão encerrando todos os seus projetos conjuntos após um quarto de século de resultados variados. A montadora japonesa busca reformular rapidamente sua estratégia para…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T04:40:01+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Morre Clint Eastwood, ator, diretor e produtor vencedor de 4 Oscars, aos 96",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/22/morre-clint-eastwood-ator-diretor-e-produtor-vencedor-de-4-oscar-aos-96.ghtml",
-   "resumo": "Clint Eastwood, que interpretou tipos durões memoráveis em filmes como a série “Dirty Harry” e, mais tarde, conquistou Oscars como diretor de “Os Imperdoáveis” e “Menina de Ouro”, faleceu aos 96…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T02:14:13+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "TSE admite ação contra chapa de Lula por suposta exploração de programas sociais na campanha",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/22/tse-admite-acao-contra-chapa-de-lula-por-suposta-exploracao-de-programas-sociais-na-campanha.ghtml",
-   "resumo": "O corregedor-geral eleitoral, ministro Ricardo Villas Bôas Cueva, recebeu uma Ação de Investigação Judicial Eleitoral (Aije) contra o presidente reeleito Luiz Inácio Lula da Silva (PT), e o…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T22:16:49+00:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "Reforma tributária: as razões de Flávio Dino para interromper o referendo do acordo de adiamento",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/reforma-tributaria-as-razoes-de-flavio-dino-para-interromper-o-referendo-do-acordo-de-adiamento",
-   "resumo": "Ministro pondera que, há apenas três dias, o colegiado do STF referendou uma liminar no sentido de não adiar o início da reforma",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-22T21:39:54+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Além do Pix: cinco movimentos devem transformar a arrecadação das empresas em 2027",
-   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/22/alem-do-pix-cinco-movimentos-devem-transformar-a-arrecadacao-das-empresas-em-2027-1.ghtml",
-   "resumo": "O mercado brasileiro de pagamentos encerra 2026 diante de uma transformação que vai além da expansão do Pix. A evolução simultânea de diferentes instrumentos financeiros, a digitalização das jornadas…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T21:31:23+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Avanço do registro digital de imóveis pode reduzir barreiras para a compra da primeira casa própria",
-   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/22/avanco-do-registro-digital-de-imoveis-pode-reduzir-barreiras-para-a-compra-da-primeira-casa-propria-1.ghtml",
-   "resumo": "A compra do primeiro imóvel envolve uma série de etapas que vão além da escolha da propriedade e da aprovação do financiamento. Análise de crédito, apresentação de documentos, emissão de certidões,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T21:29:05+00:00",
-   "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "Para além do consultório: Elaine Taboada cria ecossistema que conecta saúde emocional, relacionamentos e negócios",
-   "link": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/22/para-alem-do-consultorio-elaine-taboada-cria-ecossistema-que-conecta-saude-emocional-relacionamentos-e-negocios-1.ghtml",
-   "resumo": "Quanto tempo uma mulher dedica ao planejamento estratégico da sua empresa, da sua carreira e dos seus investimentos? E quanto desse tempo ela dedica ao planejamento da vida que realmente deseja…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T21:15:49+00:00",
-   "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "“2027 será um grande ano para fortalecer ainda mais o empreendedorismo”, diz presidente do Sebrae",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/2027-sera-um-grande-ano-para-fortalecer-ainda-mais-o-empreendedorismo-diz-presidente-do-sebrae/",
-   "resumo": "Mudanças na legislação, ampliação do acesso ao crédito, inovação tecnológica e abertura de novos mercados deverão criar condições favoráveis ao crescimento dos pequenos negócios brasileiros em 2027.…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-22T21:05:59+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Crédito caro e inadimplência afetam empresas em Minas Gerais",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/22/credito-caro-e-inadimplencia-afetam-empresas-em-minas-gerais-1.ghtml",
-   "resumo": "O custo do crédito para as empresas brasileiras voltou a subir em outubro. Segundo as estatísticas monetárias e de crédito do Banco Central, a taxa média de juros do crédito livre para pessoas…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-22T21:04:41+00:00",
-   "categoria": "Legalização",
    "principal": false
   },
   {
@@ -347,15 +284,6 @@
    "principal": false
   },
   {
-   "titulo": "Aprovados no EQT em 2026 devem cumprir o PEPC a partir do exercício 2027",
-   "link": "https://cfc.org.br/noticias/aprovados-no-eqt-em-2026-devem-cumprir-o-pepc-a-partir-do-exercicio-2027/",
-   "resumo": "Os profissionais aprovados nas edições de 2026 do Exame de Qualificação Técnica (EQT) devem cumprir o Programa de Educação Profissional Continuada (PEPC) apenas no ano seguinte ao da aprovação. A…",
-   "fonte": "CFC",
-   "data": "2026-12-22T20:00:00+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
    "resumo": "Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC). Esse foi o sétimo incidente com o Pix em 2026 e o 27º…",
@@ -363,6 +291,24 @@
    "data": "2026-12-22T19:49:00-03:00",
    "categoria": "Tributário",
    "principal": false
+  },
+  {
+   "titulo": "Licença paternidade dobra em janeiro. O que muda na sua rotina?",
+   "link": "https://jornalcontabil.com.br/noticia/licenca-paternidade-dobra-em-janeiro-o-que-muda-na-sua-rotina/",
+   "resumo": "Nova lei amplia o afastamento de cinco para dez dias a partir de 2027, cria o salário-paternidade e estabelece novas regras O post Licença paternidade dobra em janeiro. O que muda na sua rotina?…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-22T19:37:41+00:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "O “efeito Black Friday” estendido: quando o desconto de fim de ano vira prejuízo silencioso",
+   "link": "https://jornalcontabil.com.br/noticia/o-efeito-black-friday-estendido-quando-o-desconto-de-fim-de-ano-vira-prejuizo-silencioso/",
+   "resumo": "Como a maratona de promoções entre novembro e dezembro infla o volume de vendas, mas corrói o caixa das empresas que entram na guerra de preços sem olhar para a margem real. O post O “efeito Black…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-22T19:21:29+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
@@ -374,57 +320,21 @@
    "principal": false
   },
   {
-   "titulo": "Celina envia à Câmara projeto para executar reestruturação do BRB",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
-   "resumo": "A governadora do Distrito Federal, Celina Leão, encaminhou à Câmara Legislativa do Distrito Federal (CLDF) um projeto de lei que estabelece mecanismos para executar o acordo firmado entre o Governo…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-22T18:01:00-03:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Contabilidade ganha voz no STF: CFC e Fenacon integram debate sobre a Reforma Tributária",
-   "link": "https://cfc.org.br/noticias/stf-admite-cfc-e-fenacon-em-acao-sobre-a-reforma-tributaria/",
-   "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), admitiu o CFC e a Fenacon como amici curiae na Ação Direta de Inconstitucionalidade (ADI) 8.053, que trata da implementação da Reforma…",
-   "fonte": "CFC",
-   "data": "2026-12-22T17:10:03+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Reforma Tributária: a nota fiscal não termina quando é autorizada",
-   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-a-nota-fiscal-nao-termina-quando-e-autorizada/",
-   "resumo": "Durante muito tempo, a emissão de uma nota fiscal representou, na prática, uma das últimas etapas de uma operação comercial. A venda acontecia, o documento era emitido, os tributos eram registrados e…",
+   "titulo": "Split Payment: Fisco publica novas regras técnicas para o sistema",
+   "link": "https://jornalcontabil.com.br/noticia/split-payment-fisco-publica-novas-regras-tecnicas-para-o-sistema/",
+   "resumo": "Documentos detalham a integração, a segurança e o funcionamento do mecanismo que fará o recolhimento automático de IBS e CBS nas operações comerciais O post Split Payment: Fisco publica novas regras…",
    "fonte": "Jornal Contábil",
-   "data": "2026-12-22T15:57:43+00:00",
+   "data": "2026-12-22T18:45:56+00:00",
    "categoria": "Reforma Tributária",
    "principal": true
   },
   {
-   "titulo": "Competência fechada tem que ficar fechada (agora o fisco vê a reabertura)",
-   "link": "https://jornalcontabil.com.br/noticia/competencia-fechada-tem-que-ficar-fechada-agora-o-fisco-ve-a-reabertura/",
-   "resumo": "Com a DeRE, reabrir um mês deixa de ser um ajuste interno. A declaração tem evento próprio para reabertura, e cada correção feita depois do fechamento passa a ter efeito em três obrigações ao mesmo…",
+   "titulo": "CFC publica três novas normas contábeis. Veja o que muda",
+   "link": "https://jornalcontabil.com.br/noticia/cfc-publica-tres-novas-normas-contabeis-veja-o-que-muda/",
+   "resumo": "NBC TG 52 permite divulgações simplificadas para determinadas empresas controladas, enquanto NBC TSP 39 e 40 estabelecem novos critérios para receitas e despesas O post CFC publica três novas normas…",
    "fonte": "Jornal Contábil",
-   "data": "2026-12-22T15:23:43+00:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "CFC divulga resultado final da 2ª edição do Exame de Qualificação Técnica de 2026",
-   "link": "https://cfc.org.br/noticias/cfc-divulga-resultado-final-da-2a-edicao-do-exame-de-qualificacao-tecnica-de-2026/",
-   "resumo": "Lista de aprovados nas provas de auditoria independente e perícia contábil está disponível para consulta Os profissionais da contabilidade que participaram da 2ª edição do Exame de Qualificação…",
-   "fonte": "CFC",
-   "data": "2026-12-22T15:10:00+00:00",
+   "data": "2026-12-22T18:21:10+00:00",
    "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Reforma Tributária: quem se preparou agora paga a conta do adiamento?",
-   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-quem-se-preparou-agora-paga-a-conta-do-adiamento/",
-   "resumo": "Trabalho feito não se perde, mas a transição pode gerar custos extras O post Reforma Tributária: quem se preparou agora paga a conta do adiamento? apareceu primeiro em Jornal Contábil .",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-22T15:02:55+00:00",
-   "categoria": "Reforma Tributária",
    "principal": true
   },
   {
@@ -444,15 +354,6 @@
    "data": "2026-12-22T14:00:01-03:00",
    "categoria": "Tributário",
    "principal": true
-  },
-  {
-   "titulo": "Pequenos negócios ganham mais tempo para se preparar para a Reforma Tributária",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/pequenos-negocios-ganham-mais-tempo-para-se-preparar-para-a-reforma-tributaria/",
-   "resumo": "Pequenos negócios ganharam mais tempo para se adaptar às novas regras da Reforma Tributária. O ministro do Supremo Tribunal Federal (STF) Dias Toffoli homologou, nesta segunda-feira (21), acordo…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-22T13:42:26+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
   },
   {
    "titulo": "e-BEF: empresas têm até dia 31 para evitar suspensão do CNPJ",
@@ -509,24 +410,6 @@
    "principal": true
   },
   {
-   "titulo": "Toffoli homologa acordo e adia cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo para 1º de março",
-   "link": "https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/",
-   "resumo": "Decisão de Dias Toffoli fixa 1º de março de 2027 para a nova cobrança e mantém as regras atuais em janeiro e fevereiro. O acordo segue para exame do Plenário. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-21T15:45:01-03:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "Balanço de 2026: mudanças que afetam empresas e trabalhadores",
-   "link": "https://www.contabeis.com.br/noticias/80369/balanco-de-2026-mudancas-que-afetam-empresas-e-trabalhadores/",
-   "resumo": "Veja as principais mudanças tributárias e trabalhistas de 2026, do IR zero até R$ 5 mil à adaptação à reforma tributária e às regras para 2027. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-21T15:00:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
    "titulo": "MEI: veja quem pode voltar à categoria em 2027 e como agir",
    "link": "https://jornalcontabil.com.br/noticia/mei-veja-quem-pode-voltar-a-categoria-em-2027-e-como-agir/",
    "resumo": "Alguns precisarão solicitar o reenquadramento em janeiro, enquanto outros voltarão automaticamente à categoria O post MEI: veja quem pode voltar à categoria em 2027 e como agir apareceu primeiro em…",
@@ -563,15 +446,6 @@
    "principal": true
   },
   {
-   "titulo": "Comunicado: Recesso de fim de ano",
-   "link": "https://cfc.org.br/noticias/comunicado-recesso-de-fim-de-ano-3/",
-   "resumo": "O Conselho Federal de Contabilidade (CFC) informa que não haverá expediente em sua sede entre os dias 21 de dezembro de 2026 e 3 de janeiro de 2027, em razão das celebrações de Natal e Ano-Novo. As…",
-   "fonte": "CFC",
-   "data": "2026-12-21T10:00:00+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Simples Nacional: recursos culturais ficam fora do faturamento",
    "link": "https://www.contabeis.com.br/noticias/81870/simples-nacional-recursos-culturais-ficam-fora-do-faturamento/",
    "resumo": "Foto: Jonyl Badana / Unsplash · Licença Unsplash Receita Federal esclarece que valores da Lei Rouanet e de Termos de Execução Cultural não integram a receita bruta, desde que cumpram condições…",
@@ -581,6 +455,15 @@
    "principal": true
   },
   {
+   "titulo": "Número de pequenos negócios em atividade no Brasil cresce e alcança 24,6 milhões",
+   "link": "https://agenciasebrae.com.br/dados/numero-de-pequenos-negocios-em-atividade-no-brasil-cresce-e-alcanca-246-milhoes/",
+   "resumo": "O Brasil alcançou, no terceiro trimestre de 2026, a marca de 24,6 milhões de pequenos negócios com CNPJ ativo. Isso representa um crescimento de 2,3% (+553,6 mil empreendimentos), na comparação com o…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-18T12:23:19+00:00",
+   "categoria": "Legalização",
+   "principal": false
+  },
+  {
    "titulo": "Prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular termina no domingo (20)",
    "link": "https://agenciasebrae.com.br/economia-e-politica/prazo-para-cancelar-a-opcao-pelo-simples-nacional-ou-pelo-regime-regular-termina-no-domingo-20/",
    "resumo": "Atenção, microempresas (ME) e empresas de pequeno porte (EPP)! Termina no próximo domingo (20) o prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular de recolhimento do Imposto…",
@@ -588,6 +471,15 @@
    "data": "2026-12-17T19:50:17+00:00",
    "categoria": "Simples Nacional",
    "principal": false
+  },
+  {
+   "titulo": "Nanoempreendedor pode trabalhar sem CNPJ e nota fiscal. Veja as regras",
+   "link": "https://jornalcontabil.com.br/noticia/nanoempreendedor-pode-trabalhar-sem-cnpj-e-nota-fiscal-veja-as-regras/",
+   "resumo": "Decreto dispensa pequenos trabalhadores por conta própria de algumas obrigações fiscais O post Nanoempreendedor pode trabalhar sem CNPJ e nota fiscal. Veja as regras apareceu primeiro em Jornal…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-17T18:30:46+00:00",
+   "categoria": "Legalização",
+   "principal": true
   },
   {
    "titulo": "PGDAS-D muda em 2027: Receita libera documentação para adaptação",
@@ -608,6 +500,15 @@
    "principal": true
   },
   {
+   "titulo": "Brasil ganha 3 milhões de novos empreendedores com CNPJ em uma década e formalização cresce sete vezes",
+   "link": "https://agenciasebrae.com.br/dados/brasil-ganha-3-milhoes-de-novos-empreendedores-com-cnpj-em-uma-decada-e-formalizacao-cresce-sete-vezes/",
+   "resumo": "O empreendedorismo formal no Brasil cresceu cerca de sete vezes mais rápido que o informal nos últimos 10 anos (entre 2015 e 2025). Nesse período, o número de empresas com CNPJ aumentou 41% com o…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-09-09T12:25:27+00:00",
+   "categoria": "Legalização",
+   "principal": false
+  },
+  {
    "titulo": "Notícias da Receita Federal",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
    "resumo": "Últimas notícias da Receita Federal.",
@@ -624,10 +525,19 @@
    "data": "2026-07-22T13:51:56-03:00",
    "categoria": "Tributário",
    "principal": true
+  },
+  {
+   "titulo": "Receita Federal informa parada programada do Sistema de Leilão Eletrônico",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-informa-parada-programada-do-sistema-de-leilao-eletronico",
+   "resumo": "Serviço ficará indisponível no dia 23 de julho de 2026, das 6h às 16h, para implantação do CNPJ Alfanumérico",
+   "fonte": "Receita Federal",
+   "data": "2026-07-20T16:54:16-03:00",
+   "categoria": "Tributário",
+   "principal": true
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-23T10:03:48.338039+00:00",
+  "atualizado": "2026-12-23T13:20:27.566678+00:00",
   "meses": [
    {
     "ano": 2026,
