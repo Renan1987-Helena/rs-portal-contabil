@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T13:20:02.364190+00:00",
+ "atualizado": "2026-12-23T16:00:55.487395+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -32,16 +32,16 @@
    "publicadas": 12
   },
   "CFC": {
-   "lidas": 0,
-   "no_tema": 0,
-   "origem": "falhou (TimeoutError)",
-   "publicadas": 0
+   "lidas": 10,
+   "no_tema": 10,
+   "origem": "https://cfc.org.br/feed/",
+   "publicadas": 4
   },
   "JOTA Tributos": {
    "lidas": 25,
    "no_tema": 24,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 5
+   "publicadas": 4
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -63,34 +63,70 @@
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 8,
+   "no_tema": 9,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 4
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 18,
+   "no_tema": 16,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 9
+   "publicadas": 11
   }
  },
  "categorias": {
-  "Contabilidade": 9,
-  "Reforma Tributária": 6,
-  "MEI": 4,
-  "Tributário": 11,
+  "Contabilidade": 11,
+  "Tributário": 10,
+  "Reforma Tributária": 7,
   "Economia": 5,
-  "Trabalhista": 7,
-  "Legalização": 4,
-  "Simples Nacional": 4
+  "Trabalhista": 10,
+  "MEI": 4,
+  "Simples Nacional": 4,
+  "Legalização": 4
  },
  "itens": [
+  {
+   "titulo": "Abono salarial: ainda há milhões esquecidos e prazo termina dia 30",
+   "link": "https://jornalcontabil.com.br/noticia/abono-salarial-ainda-ha-milhoes-esquecidos-e-prazo-termina-dia-30/",
+   "resumo": "Quase 240 mil trabalhadores ainda não retiraram o benefício de 2026. Veja quem tem direito, como consultar e onde receber O post Abono salarial: ainda há milhões esquecidos e prazo termina dia 30…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-23T15:33:09+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Vale-alimentação e refeição: governo testa novo portal",
+   "link": "https://jornalcontabil.com.br/noticia/vale-alimentacao-e-refeicao-governo-testa-novo-portal/",
+   "resumo": "Ministério do Trabalho abre inscrições para selecionar seis empresas que participarão do projeto-piloto do Portal do PAT O post Vale-alimentação e refeição: governo testa novo portal apareceu…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-23T14:49:50+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Pix em 2027: o que muda de verdade?",
+   "link": "https://jornalcontabil.com.br/noticia/pix-em-2027-o-que-muda-de-verdade/",
+   "resumo": "Boatos sobre cobrança de impostos nas transferências voltaram a circular nas redes sociais O post Pix em 2027: o que muda de verdade? apareceu primeiro em Jornal Contábil .",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-23T13:21:23+00:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
   {
    "titulo": "Como uma pequena empresa oferece troca de cripto sem equipe de TI",
    "link": "https://jornalcontabil.com.br/noticia/trocas-criptomoedas-sem-equipe-ti/",
    "resumo": "Muitas startups e pequenas empresas online já têm clientes que guardam cripto, e o próximo passo lógico é adicionar uma função de troca. Para uma empresa sem desenvolvedores, a resposta costumava ser…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-23T13:02:54+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "IA muda carreira dos jovens: veja profissões em alta",
+   "link": "https://www.contabeis.com.br/noticias/81303/ia-muda-carreira-dos-jovens-veja-profissoes-em-alta/",
+   "resumo": "Inteligência artificial muda a preparação dos jovens para o mercado; tecnologia, dados, segurança, saúde e sustentabilidade ganham espaço. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-23T12:00:01-03:00",
    "categoria": "Contabilidade",
    "principal": true
   },
@@ -104,48 +140,111 @@
    "principal": true
   },
   {
-   "titulo": "MEI terá dívidas perdoadas a partir de janeiro, mas com condições",
-   "link": "https://jornalcontabil.com.br/noticia/mei-tera-dividas-perdoadas-a-partir-de-janeiro-mas-com-condicoes/",
-   "resumo": "PGFN fará o cancelamento automático de débitos previdenciários vencidos até 13 de outubro de 2026 O post MEI terá dívidas perdoadas a partir de janeiro, mas com condições apareceu primeiro em Jornal…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-23T11:34:51+00:00",
-   "categoria": "MEI",
-   "principal": true
+   "titulo": "Real deve seguir com algum prêmio de risco, mesmo com esforço fiscal do governo, diz Commerzbank",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/23/real-deve-seguir-com-algum-prmio-de-risco-mesmo-com-esforo-fiscal-do-governo-diz-commerzbank.ghtml",
+   "resumo": "Os níveis atuais do câmbio brasileiro embutem um prêmio relevante derivado das incertezas em torno da sustentabilidade das contas públicas. Caso o governo faça sinalizações acertadas do ponto de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T15:41:16+00:00",
+   "categoria": "Economia",
+   "principal": false
   },
   {
-   "titulo": "Fim de ano: como preparar a empresa para 2027",
-   "link": "https://www.contabeis.com.br/noticias/81451/fim-de-ano-como-preparar-a-empresa-para-2027/",
-   "resumo": "Confira 6 pontos para organizar as finanças, revisar tributos e planejar as metas da empresa para 2027. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-23T10:00:02-03:00",
-   "categoria": "Tributário",
-   "principal": true
+   "titulo": "Lula convida Pomini, diretor-presidente do Porto de Santos, para assumir Portos e Aeroportos, dizem fontes",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/23/lula-convida-pomini-diretor-presidente-do-porto-de-santos-para-assumir-portos-e-aeroportos-dizem-fontes.ghtml",
+   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) convidou o presidente da Autoridade Portuária de Santos, Anderson Pomini, para comandar o Ministério de Portos e Aeroportos durante seu quarto mandato,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T15:34:44+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
   },
   {
-   "titulo": "Ceia de Natal fica mais cara em 2026; veja itens com maior alta",
-   "link": "https://www.contabeis.com.br/noticias/81524/ceia-de-natal-fica-mais-cara-em-2026-veja-itens-com-maior-alta/",
-   "resumo": "Ceia de Natal para seis pessoas custa a partir de R$ 353,28 em 2026. Apesar da queda anual de 2,2%, os preços acumulam alta de 12,7% desde 2024. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-23T09:00:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Reforma Tributária: 6 controles que sua empresa precisa revisar agora",
-   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-6-controles-que-sua-empresa-precisa-revisar-agora/",
-   "resumo": "Entrada da CBS e do IBS exige revisão de cadastros, documentos fiscais, créditos e conciliações O post Reforma Tributária: 6 controles que sua empresa precisa revisar agora apareceu primeiro em…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-22T20:15:59+00:00",
+   "titulo": "Prévia indica maior inflação desde 2022 e sugere efeitos do fim da 6x1, apontam economistas",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/23/prvia-indica-maior-inflao-desde-2022-e-sugere-efeitos-do-fim-da-6x1-apontam-economistas.ghtml",
+   "resumo": "A prévia da inflação encerrou 2026 com o maior resultado anual desde 2022 e acima do teto da meta de inflação. Em dezembro, os preços se aceleraram ante o mês anterior, mas dentro da alta esperada.…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T15:26:12+00:00",
    "categoria": "Reforma Tributária",
-   "principal": true
+   "principal": false
   },
   {
-   "titulo": "Investigações sobre Motta e Flávio Bolsonaro demonstram poder de Moraes e Mendonça",
-   "link": "https://www.jota.info/stf/do-supremo/investigacoes-sobre-motta-e-flavio-bolsonaro-demonstram-poder-de-moraes-e-mendonca",
-   "resumo": "Ministros do STF podem ter influência nas eleições do Senado e da Câmara, marcadas para fevereiro de 2027",
+   "titulo": "Precatórios: OAB diz que nova regra favorece União e questiona deságio mínimo no STF",
+   "link": "https://www.jota.info/stf/do-supremo/precatorios-oab-diz-que-nova-regra-favorece-uniao-e-questiona-desagio-minimo-no-stf",
+   "resumo": "Ação contesta pontos da emenda do ajuste fiscal do governo",
    "fonte": "JOTA Tributos",
-   "data": "2026-12-23T13:00:22+00:00",
+   "data": "2026-12-23T15:12:50+00:00",
    "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Japão eleva previsão de crescimento para ano fiscal de 2027",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/23/japo-eleva-previso-de-crescimento-para-ano-fiscal-de-2027.ghtml",
+   "resumo": "O governo do Japão elevou nesta quarta-feira sua previsão de crescimento econômico para o ano fiscal de 2027, contando com um corte no imposto sobre vendas de alimentos para impulsionar os salários…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T15:04:56+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "O acordo da CBS evitou o caos, mas a insegurança jurídica tem dono: a União",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/o-acordo-da-cbs-evitou-o-caos-mas-a-inseguranca-juridica-tem-dono-a-uniao",
+   "resumo": "A homologação de Toffoli vale por decisão monocrática precária; só uma emenda constitucional dá segurança à transição",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-23T14:23:48+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Em primeiro dia de vigência da escala 5×2, Brasil registrou mais de 1,5 mil denúncias trabalhistas",
+   "link": "https://www.jota.info/trabalho/em-primeiro-dia-de-vigencia-da-escala-5x2-brasil-registrou-mais-de-15-mil-denuncias-trabalhistas",
+   "resumo": "Informações preliminares indicam ainda uma maior concentração de denúncias nos setores de comércio e serviços",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-23T14:13:53+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "AUDIMEC completa 50 anos e consolida trajetória de confiança",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/23/audimec-completa-50-anos-e-consolida-trajetoria-de-confianca-1.ghtml",
+   "resumo": "Em um mercado marcado por mudanças econômicas, avanços tecnológicos e novas exigências de gestão, manter a credibilidade ao longo do tempo é um desafio. A AUDIMEC Auditores Independentes chega aos 50…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T14:13:33+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Prévia da inflação reforça expectativa de preços pressionados no início de 2027, diz ASA",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/23/prvia-da-inflao-refora-expectativa-de-preos-pressionados-no-incio-de-2027-diz-asa.ghtml",
+   "resumo": "A prévia da inflação em dezembro reforça nossa expectativa de um primeiro trimestre em 2027 bastante pressionado em preços, diante dos riscos associados à implementação da reforma tributária, mesmo…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T14:02:26+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Quaest: aprovação de Lula é de 47% no país, chega a 73% no PI e cai a 27% em SC",
+   "link": "https://www.jota.info/executivo/quaest-aprovacao-de-lula-e-de-47-no-pais-chega-a-73-no-pi-e-cai-a-27-em-sc",
+   "resumo": "Aprovação recua um ponto, enquanto desaprovação avança na mesma proporção; no país, cenário permanece estável em relação ao pós-eleição",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-23T13:50:38+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Managefy paga PJ com o dinheiro da folha em conta separada",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/23/managefy-paga-pj-com-o-dinheiro-da-folha-em-conta-separada-1.ghtml",
+   "resumo": "Quando uma plataforma paga os prestadores pessoa jurídica (PJ) de uma empresa, o financeiro quer saber onde o dinheiro fica até cada um receber. Na gestão de PJ da Managefy, a partir do plano…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T13:45:46+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Confiança no setor de construção cai para 85,4 pontos em dezembro, aponta FGV",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/23/confianca-no-setor-de-construcao-cai-para-854-pontos-em-dezembro-aponta-fgv.ghtml",
+   "resumo": "O Índice de Confiança da Construção (ICST) do Instituto Brasileiro de Economia da Fundação Getulio Vargas (FGV Ibre) caiu 0,4 ponto em dezembro, para 85,4 pontos. Em médias móveis trimestrais, o…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T13:32:44+00:00",
+   "categoria": "Reforma Tributária",
    "principal": false
   },
   {
@@ -167,99 +266,90 @@
    "principal": false
   },
   {
-   "titulo": "Cinco tendências de educação que mudam o trabalho em 2027",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/23/cinco-tendencias-de-educacao-que-mudam-o-trabalho-em-2027-1.ghtml",
-   "resumo": "Sete em cada dez trabalhadores brasileiros precisarão de algum tipo de treinamento até 2032, e 15% do total dificilmente terão acesso à requalificação. Os números são do relatório Future of Jobs…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T12:34:13+00:00",
+   "titulo": "MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
+   "resumo": "Cerca de 240 mil pessoas deixaram de sacar o abono salarial de 2026, informou o Ministério do Trabalho e Emprego (MTE). Segundo a pasta, 239.683 pagamentos ainda estão pendentes de saque, totalizando…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-23T11:40:00-03:00",
    "categoria": "Trabalhista",
    "principal": false
   },
   {
-   "titulo": "Justiça condena Skeelo a pagar R$ 45 mil por assédio sexual a funcionária em festa da firma",
-   "link": "https://www.jota.info/trabalho/justica-condena-skeelo-a-pagar-r-45-mil-por-assedio-sexual-a-funcionaria-em-festa-da-firma",
-   "resumo": "Sentença considerou que a confraternização era extensão do ambiente de trabalho e responsabilizou a empresa",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-23T12:12:43+00:00",
+   "titulo": "MEI terá dívidas perdoadas a partir de janeiro, mas com condições",
+   "link": "https://jornalcontabil.com.br/noticia/mei-tera-dividas-perdoadas-a-partir-de-janeiro-mas-com-condicoes/",
+   "resumo": "PGFN fará o cancelamento automático de débitos previdenciários vencidos até 13 de outubro de 2026 O post MEI terá dívidas perdoadas a partir de janeiro, mas com condições apareceu primeiro em Jornal…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-23T11:34:51+00:00",
+   "categoria": "MEI",
+   "principal": true
+  },
+  {
+   "titulo": "Prefeito do Rio sanciona taxa do turismo na cidade",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
+   "resumo": "Os visitantes que forem ao Rio de Janeiro na Semana Santa deverão pagar a cobrança diária de turismo da cidade, de até R$ 20. O prefeito do Rio, Eduardo Cavaliere, sancionou, sem vetos, a lei que…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-23T11:34:00-03:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Simples Nacional: Resolução CGSN nº 199 define quando ajustar a apuração de IBS e CBS",
+   "link": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/",
+   "resumo": "Resolução CGSN nº 199 define quando empresas do Simples devem ajustar IBS e CBS e como apurar os tributos enquanto faltarem dados de receita e folha em 2027. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-23T11:30:01-03:00",
+   "categoria": "Simples Nacional",
+   "principal": true
+  },
+  {
+   "titulo": "Demissão no fim do ano: veja os direitos do trabalhador",
+   "link": "https://www.contabeis.com.br/noticias/80608/demissao-no-fim-do-ano-veja-os-direitos-do-trabalhador/",
+   "resumo": "Saiba quais verbas rescisórias são devidas no fim do ano, como ficam o 13º salário, as férias , o FGTS e o aviso prévio . Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-23T11:00:01-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "Lavagem de dinheiro: saiba reconhecer os sinais de alerta na atividade contábil",
+   "link": "https://cfc.org.br/noticias/lavagem-de-dinheiro-saiba-reconhecer-os-sinais-de-alerta/",
+   "resumo": "Conhecimento técnico e atenção às operações dos clientes ajudam a prevenir a utilização de empresas e serviços contábeis na ocultação de recursos ilícitos. Uma empresa recém-constituída que apresenta…",
+   "fonte": "CFC",
+   "data": "2026-12-23T11:00:00+00:00",
    "categoria": "Contabilidade",
    "principal": false
   },
   {
-   "titulo": "Dólar alto ajudou mercado de reciclagem de papel no fim do ano",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/23/dolar-alto-ajudou-mercado-de-reciclagem-de-papel-no-fim-do-ano.ghtml",
-   "resumo": "A alta do dólar ajudou a evitar a queda de preços que costuma atingir o mercado de reciclagem de papel no fim deste ano. Segundo a Associação Nacional dos Aparistas de Papel (Anap), as cotações das…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T11:00:00+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Juiz mantém IBS e CBS na base de cálculo do ICMS em Goiás",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/juiz-mantem-ibs-e-cbs-na-base-de-calculo-do-icms-em-goias",
-   "resumo": "Decisão liminar nega pedido da Acieg para excluir novos tributos da base do ICMS durante transição",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-23T10:18:57+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Lucro presumido, crédito de CBS na transição tributária e a omissão da LC 214/25",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/lucro-presumido-credito-de-cbs-na-transicao-tributaria-e-a-omissao-da-lc-214-25",
-   "resumo": "Regra de transição da CBS nega crédito de depreciação ao lucro presumido e repete distorção julgada pelo STF",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-23T08:40:24+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Quanto vale um crédito tributário?",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/quanto-vale-um-credito-tributario",
-   "resumo": "Securitização da dívida ativa e a dimensão jurídica da precificação dos créditos públicos",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-23T08:05:26+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Investimento direto sobe com força, mas com fatia menor de aportes para novos projetos",
-   "link": "https://valor.globo.com/opiniao/coluna/investimento-direto-sobe-com-forca-mas-com-fatia-menor-de-aportes-para-novos-projetos.ghtml",
-   "resumo": "O desempenho do investimento estrangeiro direto no país (IDP) surpreendeu positivamente em novembro, superando as expectativas do mercado e levando à revisão para cima das projeções para o fechamento…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T08:00:01+00:00",
+   "titulo": "INSS negou o benefício? Agora existe uma nova chance de reanálise",
+   "link": "https://www.contabeis.com.br/noticias/81295/inss-negou-o-beneficio-agora-existe-uma-nova-chance-de-reanalise/",
+   "resumo": "Entenda como funciona a reanálise de benefício do INSS negado, em quais situações pode ser solicitada e o que observar para buscar nova avaliação. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-23T10:30:13-03:00",
    "categoria": "Trabalhista",
-   "principal": false
+   "principal": true
   },
   {
-   "titulo": "Fernando Abrucio: Brasil, o país que só pensa no presente",
-   "link": "https://valor.globo.com/eu-e/coluna/fernando-abrucio-brasil-o-pais-que-so-pensa-no-presente.ghtml",
-   "resumo": "Daniel Caballero Desde que o escritor austríaco Stefan Zweig escreveu, em 1941, “Brasil, o país do futuro”, acreditamos demasiadamente que a sorte e o sucesso seriam encontrados naturalmente com o…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T08:00:00+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Quando o Fisco assume o volante",
-   "link": "https://valor.globo.com/legislacao/coluna/quando-o-fisco-assume-o-volante.ghtml",
-   "resumo": "A reforma tributária prometeu simplificar e, em muitos aspectos, pode até cumprir essa promessa. Mas há um ponto pouco debatido que merece atenção: a mudança na forma de apuração dos tributos sobre…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T08:00:00+00:00",
+   "titulo": "Fim de ano: como preparar a empresa para 2027",
+   "link": "https://www.contabeis.com.br/noticias/81451/fim-de-ano-como-preparar-a-empresa-para-2027/",
+   "resumo": "Confira 6 pontos para organizar as finanças, revisar tributos e planejar as metas da empresa para 2027. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-23T10:00:02-03:00",
    "categoria": "Tributário",
-   "principal": false
+   "principal": true
+  },
+  {
+   "titulo": "Ceia de Natal fica mais cara em 2026; veja itens com maior alta",
+   "link": "https://www.contabeis.com.br/noticias/81524/ceia-de-natal-fica-mais-cara-em-2026-veja-itens-com-maior-alta/",
+   "resumo": "Ceia de Natal para seis pessoas custa a partir de R$ 353,28 em 2026. Apesar da queda anual de 2,2%, os preços acumulam alta de 12,7% desde 2024. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-23T09:00:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Mesmo com economia fraca, Selic deve cair pouco em 2027",
    "link": "https://valor.globo.com/impresso/noticia/2026/12/23/mesmo-com-economia-fraca-selic-deve-cair-pouco-em-2027.ghtml",
    "resumo": "O espaço para a queda dos juros em 2027 deverá ser pequeno, mesmo com a perspectiva de desaceleração mais forte da economia brasileira nos próximos trimestres. Com a inflação corrente pressionada,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T08:00:00+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Inflação e fragilidade fiscal limitam espaço para queda da Selic em 2027",
-   "link": "https://valor.globo.com/financas/intraday/post/2026/12/inflacao-e-fragilidade-fiscal-limitam-espaco-para-queda-da-selic-em-2027.ghtml",
-   "resumo": "Nem mesmo a perda de fôlego da economia, que deve se intensificar nos próximos trimestres, deve abrir caminho para uma queda expressiva da taxa de juros em 2027. Com a inflação corrente pressionada,…",
    "fonte": "Valor Econômico",
    "data": "2026-12-23T08:00:00+00:00",
    "categoria": "Economia",
@@ -275,6 +365,15 @@
    "principal": false
   },
   {
+   "titulo": "Reforma Tributária: 6 controles que sua empresa precisa revisar agora",
+   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-6-controles-que-sua-empresa-precisa-revisar-agora/",
+   "resumo": "Entrada da CBS e do IBS exige revisão de cadastros, documentos fiscais, créditos e conciliações O post Reforma Tributária: 6 controles que sua empresa precisa revisar agora apareceu primeiro em…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-22T20:15:59+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
    "titulo": "Anac amplia presença de fiscais em 19 aeroportos do país",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais",
    "resumo": "Com os aeroportos brasileiros mais movimentados no final de ano, a Agência Nacional de Aviação Civil (Anac) vai ampliar a presença de fiscais em 19 terminais aéreos até o dia 6 de janeiro. O objetivo…",
@@ -284,12 +383,12 @@
    "principal": false
   },
   {
-   "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
-   "resumo": "Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC). Esse foi o sétimo incidente com o Pix em 2026 e o 27º…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-22T19:49:00-03:00",
-   "categoria": "Tributário",
+   "titulo": "Aprovados no EQT em 2026 devem cumprir o PEPC a partir do exercício 2027",
+   "link": "https://cfc.org.br/noticias/aprovados-no-eqt-em-2026-devem-cumprir-o-pepc-a-partir-do-exercicio-2027/",
+   "resumo": "Os profissionais aprovados nas edições de 2026 do Exame de Qualificação Técnica (EQT) devem cumprir o Programa de Educação Profissional Continuada (PEPC) apenas no ano seguinte ao da aprovação. A…",
+   "fonte": "CFC",
+   "data": "2026-12-22T20:00:00+00:00",
+   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -311,31 +410,22 @@
    "principal": true
   },
   {
-   "titulo": "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
-   "resumo": "A cidade do Rio de Janeiro deve receber 1,1 milhão de turistas nas próximas duas semanas, quando ocorrem as festividades de Natal e Ano Novo. A estimativa foi divulgada nesta terça-feira (22) pela…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-22T18:47:00-03:00",
-   "categoria": "Economia",
+   "titulo": "Contabilidade ganha voz no STF: CFC e Fenacon integram debate sobre a Reforma Tributária",
+   "link": "https://cfc.org.br/noticias/stf-admite-cfc-e-fenacon-em-acao-sobre-a-reforma-tributaria/",
+   "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), admitiu o CFC e a Fenacon como amici curiae na Ação Direta de Inconstitucionalidade (ADI) 8.053, que trata da implementação da Reforma…",
+   "fonte": "CFC",
+   "data": "2026-12-22T17:10:03+00:00",
+   "categoria": "Reforma Tributária",
    "principal": false
   },
   {
-   "titulo": "Split Payment: Fisco publica novas regras técnicas para o sistema",
-   "link": "https://jornalcontabil.com.br/noticia/split-payment-fisco-publica-novas-regras-tecnicas-para-o-sistema/",
-   "resumo": "Documentos detalham a integração, a segurança e o funcionamento do mecanismo que fará o recolhimento automático de IBS e CBS nas operações comerciais O post Split Payment: Fisco publica novas regras…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-22T18:45:56+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "CFC publica três novas normas contábeis. Veja o que muda",
-   "link": "https://jornalcontabil.com.br/noticia/cfc-publica-tres-novas-normas-contabeis-veja-o-que-muda/",
-   "resumo": "NBC TG 52 permite divulgações simplificadas para determinadas empresas controladas, enquanto NBC TSP 39 e 40 estabelecem novos critérios para receitas e despesas O post CFC publica três novas normas…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-22T18:21:10+00:00",
+   "titulo": "CFC divulga resultado final da 2ª edição do Exame de Qualificação Técnica de 2026",
+   "link": "https://cfc.org.br/noticias/cfc-divulga-resultado-final-da-2a-edicao-do-exame-de-qualificacao-tecnica-de-2026/",
+   "resumo": "Lista de aprovados nas provas de auditoria independente e perícia contábil está disponível para consulta Os profissionais da contabilidade que participaram da 2ª edição do Exame de Qualificação…",
+   "fonte": "CFC",
+   "data": "2026-12-22T15:10:00+00:00",
    "categoria": "Contabilidade",
-   "principal": true
+   "principal": false
   },
   {
    "titulo": "13º salário: empresas podem pagar depois do dia 20 de dezembro?",
@@ -371,42 +461,6 @@
    "fonte": "Contábeis",
    "data": "2026-12-22T12:00:02-03:00",
    "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Fechamento contábil de 2026: checklist para contadores",
-   "link": "https://www.contabeis.com.br/noticias/80405/fechamento-contabil-de-2026-checklist-para-contadores/",
-   "resumo": "Conciliações, estoques, provisões e obrigações fiscais estão entre os pontos que contadores devem revisar antes de fechar o balanço de 2026. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-22T11:00:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "IA na sombra: riscos e oportunidades para empresas",
-   "link": "https://www.contabeis.com.br/noticias/81407/ia-na-sombra-riscos-e-oportunidades-para-empresas/",
-   "resumo": "Entenda os riscos da IA na sombra, os desafios para a segurança da informação e como empresas podem orientar o uso responsável da tecnologia. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-22T10:30:14-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Cesta de Natal 2026: o que a empresa pode oferecer aos funcionários?",
-   "link": "https://www.contabeis.com.br/noticias/81322/cesta-de-natal-2026-o-que-a-empresa-pode-oferecer-aos-funcionarios/",
-   "resumo": "Veja quais produtos podem compor a cesta de Natal, quando o benefício é obrigatório e quais cuidados trabalhistas devem ser observados. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-22T10:00:02-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Feriados de fim de ano: veja quais datas garantem folga",
-   "link": "https://www.contabeis.com.br/noticias/81286/feriados-de-fim-de-ano-veja-quais-datas-garantem-folga/",
-   "resumo": "Natal e Ano-Novo cairão em sextas-feiras, mas as vésperas não são feriados. Veja as regras para folgas e trabalho no fim de 2026. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-22T09:00:01-03:00",
-   "categoria": "Contabilidade",
    "principal": true
   },
   {
@@ -482,15 +536,6 @@
    "principal": true
   },
   {
-   "titulo": "PGDAS-D muda em 2027: Receita libera documentação para adaptação",
-   "link": "https://jornalcontabil.com.br/noticia/pgdas-d-muda-em-2027-receita-libera-documentacao-para-adaptacao/",
-   "resumo": "Contadores e desenvolvedores já podem consultar as especificações técnicas e preparar as adaptações para a Reforma O post PGDAS-D muda em 2027: Receita libera documentação para adaptação apareceu…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-16T17:51:36+00:00",
-   "categoria": "Simples Nacional",
-   "principal": true
-  },
-  {
    "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-viabiliza-destinacao-de-mais-de-7-mil-itens-para-acoes-sociais-da-ufpe-em-parceria-com-a-seap",
    "resumo": "A Receita Federal e a Secretaria de Administração Penitenciária e Ressocialização de Pernambuco (Seap/PE) realizaram ontem (9) a destinação de mais de 7 mil itens à Universidade Federal de Pernambuco…",
@@ -537,7 +582,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-23T13:20:27.566678+00:00",
+  "atualizado": "2026-12-23T16:01:24.280808+00:00",
   "meses": [
    {
     "ano": 2026,
