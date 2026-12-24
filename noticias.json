@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T21:54:00.436408+00:00",
+ "atualizado": "2026-12-24T01:22:56.297655+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -63,28 +63,37 @@
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 8,
+   "no_tema": 6,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 4
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 23,
+   "no_tema": 22,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 12
+   "publicadas": 13
   }
  },
  "categorias": {
+  "Contabilidade": 14,
   "Trabalhista": 10,
-  "Contabilidade": 13,
-  "Reforma Tributária": 5,
-  "Tributário": 11,
   "Economia": 5,
+  "Reforma Tributária": 6,
+  "Tributário": 10,
   "Simples Nacional": 4,
   "MEI": 4,
   "Legalização": 4
  },
  "itens": [
+  {
+   "titulo": "Como o Bitcoin passou dos fóruns de tecnologia aos pregões de Wall Street",
+   "link": "https://jornalcontabil.com.br/noticia/como-o-bitcoin-passou-dos-foruns-de-tecnologia-aos-pregoes-de-wall-street/",
+   "resumo": "Em outubro de 2008, poucas semanas depois da quebra do banco americano Lehman Brothers, um documento de nove páginas começou a circular entre participantes de uma lista de discussão sobre…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-23T23:25:07+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
   {
    "titulo": "Empresa pode mudar a escala dos funcionários nas festas de fim de ano?",
    "link": "https://jornalcontabil.com.br/noticia/empresa-pode-mudar-a-escala-dos-funcionarios-nas-festas-de-fim-de-ano/",
@@ -131,13 +140,31 @@
    "principal": true
   },
   {
-   "titulo": "Abono salarial: ainda há milhões esquecidos e prazo termina dia 30",
-   "link": "https://jornalcontabil.com.br/noticia/abono-salarial-ainda-ha-milhoes-esquecidos-e-prazo-termina-dia-30/",
-   "resumo": "Quase 240 mil trabalhadores ainda não retiraram o benefício de 2026. Veja quem tem direito, como consultar e onde receber O post Abono salarial: ainda há milhões esquecidos e prazo termina dia 30…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-23T15:33:09+00:00",
+   "titulo": "Casas Bahia aprova ampliação de operação com fornecedores em até R$ 200 milhões",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/23/casas-bahia-aprova-ampliao-de-operao-com-fornecedores-em-at-r-200-milhes.ghtml",
+   "resumo": "O conselho de administração do Grupo Casas Bahia aprovou nesta quarta-feira (23) a abertura de uma segunda etapa (tranche) de sua operação de financiamento comercial com fornecedores, de até R$ 200…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T23:32:02+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Saúde fecha primeiro acordo com preço em sigilo para imunoterapia contra câncer",
+   "link": "https://www.jota.info/saude/saude-fecha-primeiro-acordo-com-preco-em-sigilo-para-imunoterapia-contra-cancer",
+   "resumo": "Contrato para compra do pembrolizumabe será de três anos; próxima pauta do comitê é o trikafta",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-23T22:50:17+00:00",
    "categoria": "Contabilidade",
-   "principal": true
+   "principal": false
+  },
+  {
+   "titulo": "Receita e Comitê Gestor ampliam prazo para empresas se adaptarem à reforma tributária",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/23/receita-e-comit-gestor-ampliam-prazo-para-empresas-se-adaptarem-reforma-tributria.ghtml",
+   "resumo": "A Receita Federal e o Comitê Gestor do IBS (CGIBS) prorrogaram até 28 de fevereiro de 2027 o programa de conformidade de 2026, que prevê a não responsabilização dos contribuintes por eventuais erros…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T22:03:01+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
   },
   {
    "titulo": "Diálogos da reforma tributária: mais prazo, mais pontas soltas",
@@ -146,6 +173,15 @@
    "fonte": "JOTA Tributos",
    "data": "2026-12-23T21:39:00+00:00",
    "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Às vésperas do Natal, Ibovespa avança de olho em equipe econômica",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/23/ibovespa-encerra-em-alta-apos-confirmacao-da-equipe-de-trabuco.ghtml",
+   "resumo": "A confirmação da equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco, animou os investidores de ações nesta quarta-feira. Após rondar a estabilidade ao longo da manhã, o Ibovespa encerrou em…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T21:28:29+00:00",
+   "categoria": "Economia",
    "principal": false
   },
   {
@@ -172,15 +208,6 @@
    "resumo": "O dólar à vista encerrou o pregão em leve queda nesta quarta-feira, em um movimento descolado do observado no exterior. Lá fora, a moeda americana exibiu valorização na maioria dos mercados mais…",
    "fonte": "Valor Econômico",
    "data": "2026-12-23T20:32:11+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Lula escolhe Camilo Santana para Casa Civil e fortalece nome para sucessão em 2030",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/23/lula-escolhe-camilo-santana-para-casa-civil-e-fortalece-nome-para-sucessao-em-2030.ghtml",
-   "resumo": "O presidente Luiz Inácio Lula da Silva anunciou hoje Camilo Santana como futuro ministro da Casa Civil. À frente de uma das pastas mais estratégicas do governo, o ex-governador do Ceará ganha…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T20:14:47+00:00",
    "categoria": "Economia",
    "principal": false
   },
@@ -221,15 +248,6 @@
    "principal": false
   },
   {
-   "titulo": "Quem é Anderson Pomini, indicado para o Ministério de Portos e Aeroportos",
-   "link": "https://www.jota.info/executivo/quem-e-anderson-pomini-indicado-para-o-ministerio-de-portos-e-aeroportos",
-   "resumo": "Advogado comanda a Autoridade Portuária de Santos desde 2023 e teve nome defendido pelo presidente do Republicanos, Marcos Pereira",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-23T17:39:52+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Resolução traz regras de adaptação das empresas no Simples à reforma tributária",
    "link": "https://valor.globo.com/legislacao/noticia/2026/12/23/resoluo-traz-regras-de-adaptao-das-empresas-no-simples-reforma-tributria.ghtml",
    "resumo": "As micro e pequenas empresas que são tributadas pelo Simples nacional — regime tributário simplificado — passam a ter alguns esclarecimentos importantes para sua adaptação à reforma tributária. As…",
@@ -266,13 +284,13 @@
    "principal": false
   },
   {
-   "titulo": "Real deve seguir com algum prêmio de risco, mesmo com esforço fiscal do governo, diz Commerzbank",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/23/real-deve-seguir-com-algum-prmio-de-risco-mesmo-com-esforo-fiscal-do-governo-diz-commerzbank.ghtml",
-   "resumo": "Os níveis atuais do câmbio brasileiro embutem um prêmio relevante derivado das incertezas em torno da sustentabilidade das contas públicas. Caso o governo faça sinalizações acertadas do ponto de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T15:41:16+00:00",
-   "categoria": "Economia",
-   "principal": false
+   "titulo": "Abono salarial: ainda há milhões esquecidos e prazo termina dia 30",
+   "link": "https://jornalcontabil.com.br/noticia/abono-salarial-ainda-ha-milhoes-esquecidos-e-prazo-termina-dia-30/",
+   "resumo": "Quase 240 mil trabalhadores ainda não retiraram o benefício de 2026. Veja quem tem direito, como consultar e onde receber O post Abono salarial: ainda há milhões esquecidos e prazo termina dia 30…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-23T15:33:09+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Prévia indica maior inflação desde 2022 e sugere efeitos do fim da 6x1, apontam economistas",
@@ -317,15 +335,6 @@
    "fonte": "Contábeis",
    "data": "2026-12-23T14:00:02-03:00",
    "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Pix em 2027: o que muda de verdade?",
-   "link": "https://jornalcontabil.com.br/noticia/pix-em-2027-o-que-muda-de-verdade/",
-   "resumo": "Boatos sobre cobrança de impostos nas transferências voltaram a circular nas redes sociais O post Pix em 2027: o que muda de verdade? apareceu primeiro em Jornal Contábil .",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-23T13:21:23+00:00",
-   "categoria": "Tributário",
    "principal": true
   },
   {
@@ -591,7 +600,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-23T21:54:21.892624+00:00",
+  "atualizado": "2026-12-24T01:23:21.836083+00:00",
   "meses": [
    {
     "ano": 2026,
