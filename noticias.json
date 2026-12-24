@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T07:27:32.119862+00:00",
+ "atualizado": "2026-12-24T10:03:26.040322+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -39,9 +39,9 @@
   },
   "JOTA Tributos": {
    "lidas": 25,
-   "no_tema": 24,
+   "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 4
+   "publicadas": 7
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,14 +69,14 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 24,
+   "no_tema": 25,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 15
+   "publicadas": 13
   }
  },
  "categorias": {
   "Contabilidade": 15,
-  "Trabalhista": 11,
+  "Trabalhista": 12,
   "Tributário": 10,
   "Economia": 5,
   "Reforma Tributária": 6,
@@ -140,6 +140,69 @@
    "principal": true
   },
   {
+   "titulo": "O que da Justiça do Trabalho chega ao STF por reclamação",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/trabalho-previdencia-empresas/o-que-da-justica-do-trabalho-chega-ao-stf-por-reclamacao",
+   "resumo": "Da greve à pejotização, um guia das matérias que levam causas trabalhistas diretamente ao Supremo",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-24T10:00:01+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Carf aplica lei editada neste ano e reduz multa da Starbucks de 150% para 100%",
+   "link": "https://www.jota.info/tributos/carf-aplica-lei-editada-neste-ano-e-reduz-multa-da-starbucks-de-150-para-100",
+   "resumo": "Conselho diminuiu o percentual da multa qualificada de ofício por falta de pagamento de PIS e Cofins",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-24T09:46:42+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Desajuste fiscal e um Natal indigesto para o Direito Financeiro",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/coluna-fiscal/desajuste-fiscal-e-um-natal-indigesto-para-o-direito-financeiro",
+   "resumo": "Não parece haver interesse em alterações mais estruturantes, deixando todos nós à espera de um milagre ou, como é mais provável, do próximo 'pacote”'",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-24T09:34:20+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Da soma dos votos à voz do Tribunal",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/da-soma-dos-votos-a-voz-do-tribunal",
+   "resumo": "Independência judicial, colegialidade e ética republicana como fundamentos da autoridade institucional",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-24T09:30:20+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Empresas gastam mais para evitar erros na folha de pagamento, diz pesquisa",
+   "link": "https://valor.globo.com/carreira/noticia/2026/12/24/empresas-gastam-mais-para-evitar-erros-na-folha-de-pagamento-diz-pesquisa.ghtml",
+   "resumo": "A maioria ou 69% das empresas preferem pagar valores acima do necessário a correr o risco de violar regulamentações trabalhistas. Essa fatura pode incluir investimentos em controles, governança,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-24T09:00:00+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Relevância para quem? O novo filtro do STJ",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/relevancia-para-quem-o-novo-filtro-do-stj",
+   "resumo": "Precedentes do tribunal passarão a refletir os interesses daqueles que conseguem chegar até ele",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-24T08:45:47+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Quando a autoridade do precedente antecede suas razões",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/quando-a-autoridade-do-precedente-antecede-suas-razoes",
+   "resumo": "O que um juiz podia decidir entre a ata da Moratória da Soja e a publicação dos acórdãos do STF?",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-24T07:31:13+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
    "titulo": "Orçamento do Japão para ano fiscal 2027 deve saltar 25%, ao recorde de US$ 938 bilhões",
    "link": "https://valor.globo.com/mundo/noticia/2026/12/24/oramento-do-japo-para-ano-fiscal-2027-deve-saltar-25-pontos-percentuais-ao-recorde-de-us-938-bilhes.ghtml",
    "resumo": "O Japão planeja elevar seu orçamento inicial em 25%, alcançando o patamar recorde de 151,7 trilhões de ienes (US$ 938 bilhões) para o ano fiscal com início em abril de 2027. A medida faz parte da…",
@@ -167,30 +230,12 @@
    "principal": false
   },
   {
-   "titulo": "Câmara do DF aprova em 2º turno criação de estatal para assumir obrigações do BRB",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/23/cmara-do-df-aprova-em-2-turno-criao-de-estatal-para-assumir-obrigaes-do-brb.ghtml",
-   "resumo": "A Câmara Legislativa do Distrito Federal (CLDF) aprovou, nesta quarta-feira (23), o projeto de lei que autoriza a criação de uma empresa pública não financeira para assumir parte das obrigações do…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-24T02:30:43+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Casas Bahia aprova ampliação de operação com fornecedores em até R$ 200 milhões",
    "link": "https://valor.globo.com/empresas/noticia/2026/12/23/casas-bahia-aprova-ampliao-de-operao-com-fornecedores-em-at-r-200-milhes.ghtml",
    "resumo": "O conselho de administração do Grupo Casas Bahia aprovou nesta quarta-feira (23) a abertura de uma segunda etapa (tranche) de sua operação de financiamento comercial com fornecedores, de até R$ 200…",
    "fonte": "Valor Econômico",
    "data": "2026-12-23T23:32:02+00:00",
    "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Saúde fecha primeiro acordo com preço em sigilo para imunoterapia contra câncer",
-   "link": "https://www.jota.info/saude/saude-fecha-primeiro-acordo-com-preco-em-sigilo-para-imunoterapia-contra-cancer",
-   "resumo": "Contrato para compra do pembrolizumabe será de três anos; próxima pauta do comitê é o trikafta",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-23T22:50:17+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -239,24 +284,6 @@
    "principal": false
   },
   {
-   "titulo": "Lula anuncia Reginaldo Lopes, aliado de Janones, para Secom em 2027",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/23/lula-anuncia-reginaldo-lopes-aliado-de-janones-para-secom-em-2027.ghtml",
-   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) anunciou, nesta quarta-feira (23), o deputado federal Reginaldo Lopes (PT-MG) como novo ministro da Secretaria de Comunicação Social (Secom). Considerada…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T20:11:03+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Ciência, tecnologia e soberania em saúde",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/ciencia-tecnologia-e-soberania-em-saude",
-   "resumo": "Soberania é ter capacidade de fazer escolhas, de responder às emergências sanitárias e de definir prioridades",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-23T19:18:22+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Datafolha: Governo Lula é ruim ou péssimo para 38%, e 36% acham que é ótimo ou bom",
    "link": "https://valor.globo.com/politica/noticia/2026/12/23/datafolha-governo-lula-ruim-ou-pssimo-para-38-pontos-percentuais-e-36-acham-que-timo-ou-bom.ghtml",
    "resumo": "O governo do presidente Luiz Inácio Lula da Silva (PT) é considerado ruim ou péssimo por 38% dos entrevistados e ótimo ou bom por 36%, de acordo com uma pesquisa divulgada pelo instituto Datafolha…",
@@ -266,30 +293,12 @@
    "principal": false
   },
   {
-   "titulo": "Quem é Rui Costa, ministro de Minas e Energia no novo mandato de Lula",
-   "link": "https://www.jota.info/executivo/quem-e-rui-costa-ministro-de-minas-e-energia-no-novo-mandato-de-lula",
-   "resumo": "A escolha coloca o ex-ministro da Casa Civil à frente de uma das áreas estratégicas da agenda econômica e de desenvolvimento do governo",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-23T18:32:29+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Resolução traz regras de adaptação das empresas no Simples à reforma tributária",
    "link": "https://valor.globo.com/legislacao/noticia/2026/12/23/resoluo-traz-regras-de-adaptao-das-empresas-no-simples-reforma-tributria.ghtml",
    "resumo": "As micro e pequenas empresas que são tributadas pelo Simples nacional — regime tributário simplificado — passam a ter alguns esclarecimentos importantes para sua adaptação à reforma tributária. As…",
    "fonte": "Valor Econômico",
    "data": "2026-12-23T17:06:41+00:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Prefeito sanciona taxa de turismo de até R$ 20 no Rio",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/23/prefeito-sanciona-taxa-de-turismo-de-ate-r-20-no-rio.ghtml",
-   "resumo": "Os visitantes que forem ao Rio de Janeiro na Semana Santa deverão pagar a cobrança diária de turismo da cidade, de até R$ 20. O prefeito do Rio, Eduardo Cavaliere, sancionou, sem vetos, a lei que…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T17:01:09+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -618,7 +627,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-24T07:27:53.973152+00:00",
+  "atualizado": "2026-12-24T10:03:45.497768+00:00",
   "meses": [
    {
     "ano": 2026,
