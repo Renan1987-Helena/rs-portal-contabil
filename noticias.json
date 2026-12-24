@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T10:03:26.040322+00:00",
+ "atualizado": "2026-12-24T13:17:53.368843+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 7
+   "publicadas": 5
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -71,20 +71,65 @@
    "lidas": 100,
    "no_tema": 25,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 13
+   "publicadas": 12
   }
  },
  "categorias": {
-  "Contabilidade": 15,
-  "Trabalhista": 12,
-  "Tributário": 10,
-  "Economia": 5,
-  "Reforma Tributária": 6,
   "Simples Nacional": 4,
+  "Reforma Tributária": 6,
+  "Trabalhista": 13,
+  "Contabilidade": 11,
   "MEI": 4,
+  "Economia": 5,
+  "Tributário": 10,
   "Legalização": 4
  },
  "itens": [
+  {
+   "titulo": "Prazo para emissão de notas fiscais é prorrogado para março de 2027",
+   "link": "https://jornalcontabil.com.br/noticia/prazo-para-emissao-de-notas-fiscais-e-prorrogado-para-marco-de-2027/",
+   "resumo": "Ato Conjunto RFB/CGIBS nº 27 altera o cronograma de obrigatoriedade dos documentos fiscais eletrônicos; mudança também alcança empresas do Simples Nacional. O post Prazo para emissão de notas fiscais…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-24T13:02:29+00:00",
+   "categoria": "Simples Nacional",
+   "principal": true
+  },
+  {
+   "titulo": "Cashback da reforma tributária: quem recebe e a partir de quando",
+   "link": "https://jornalcontabil.com.br/noticia/cashback-da-reforma-tributaria-quem-recebe-2027/",
+   "resumo": "Famílias de baixa renda terão parte do imposto de volta nas compras feitas a partir de março de 2027. Em contas como luz e água, a devolução da CBS pode chegar a 100%. O post Cashback da reforma…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-24T12:24:53+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Salário mínimo de 2027 será de R$ 1.743. Aumento foi de 7,51%",
+   "link": "https://jornalcontabil.com.br/noticia/salario-minimo-de-2027-sera-de-r-1-743-aumento-foi-de-751/",
+   "resumo": "Novo valor começa a valer em 1º de janeiro e altera o cálculo de benefícios do INSS, pagamentos trabalhistas e contribuições O post Salário mínimo de 2027 será de R$ 1.743. Aumento foi de 7,51%…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-24T12:13:34+00:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "Fim de ano exige atenção das empresas a direitos trabalhistas e prazos",
+   "link": "https://www.contabeis.com.br/noticias/81323/fim-de-ano-exige-atencao-das-empresas-a-direitos-trabalhistas-e-prazos/",
+   "resumo": "13º salário, férias , FGTS e reajustes coletivos estão entre as obrigações que contadores e profissionais de Departamento Pessoal devem acompanhar no encerramento do ano. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-24T10:00:02-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "Véspera de Natal: bancos, Correios e comércio abrem dia 24?",
+   "link": "https://www.contabeis.com.br/noticias/81306/vespera-de-natal-bancos-correios-e-comercio-abrem-dia-24/",
+   "resumo": "Véspera de Natal não é feriado; bancos podem adotar horário especial, enquanto Correios e comércio têm funcionamento variável em 24 de dezembro. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-24T09:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
   {
    "titulo": "Como o Bitcoin passou dos fóruns de tecnologia aos pregões de Wall Street",
    "link": "https://jornalcontabil.com.br/noticia/como-o-bitcoin-passou-dos-foruns-de-tecnologia-aos-pregoes-de-wall-street/",
@@ -93,6 +138,159 @@
    "data": "2026-12-23T23:25:07+00:00",
    "categoria": "Contabilidade",
    "principal": true
+  },
+  {
+   "titulo": "Reforma Tributária fica para março de 2027; saiba o que muda para sua empresa",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-fica-para-marco-de-2027-saiba-o-que-muda-para-sua-empresa/",
+   "resumo": "O prazo para adaptação à Reforma Tributária segue até o dia 28 de fevereiro de 2027. A confirmação do início das novas regras para o dia 1º de março de 2027 foi feita nesta quarta-feira (23), em nota…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-24T13:10:31+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Lula assina decreto que fixa novo salário mínimo; veja valor",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/24/lula-assina-decreto-que-fixa-novo-salario-minimo-veja-valor.ghtml",
+   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) assinou um decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro de 2027. O valor representa um aumento de R$ 122 em relação ao piso…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-24T13:07:53+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Reforma tributária tem 96 tópicos pendentes de regulamentação, diz levantamento",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/24/reforma-tributaria-tem-96-topicos-pendentes-de-regulamentacao-diz-levantamento.ghtml",
+   "resumo": "Apesar da edição de novos atos conjuntos entre a Receita Federal e o Comitê Gestor do IBS (CGIBS) nesta semana, ainda existem 96 tópicos totalmente pendentes de regulamentação, e outros 21…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-24T13:04:13+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Startup brasileira usa IA contra churn em grupos de WhatsApp",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/24/startup-brasileira-usa-ia-contra-churn-em-grupos-de-whatsapp-1.ghtml",
+   "resumo": "O AdzGrup, startup brasileira lançada no segundo semestre de 2026, usa inteligência artificial para acompanhar grupos de WhatsApp em que empresas atendem clientes. A plataforma identifica quem está…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-24T12:57:18+00:00",
+   "categoria": "MEI",
+   "principal": false
+  },
+  {
+   "titulo": "TJSP condena fornecedora por falta de insumos em loja do Subway próximo do Natal",
+   "link": "https://www.jota.info/justica/tjsp-condena-fornecedora-por-falta-de-insumos-em-loja-do-subway-proximo-do-natal",
+   "resumo": "Corte manteve R$ 10,6 mil de indenização por lucros cessantes e danos materiais, mas excluiu a reparação por dano moral",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-24T12:53:55+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Braskem obtém antidumping integral sobre polietileno dos EUA e Canadá até 2031",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/24/braskem-obtm-antidumping-integral-sobre-polietileno-dos-eua-e-canad-at-2031.ghtml",
+   "resumo": "A Braskem informou, na noite de ontem, que o Comitê-Executivo de Gestão (Gecex), da Câmara de Comércio Exterior, a aplicação integral dos direitos antidumping sobre as importações de resinas de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-24T12:17:50+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Enel Ceará obtém direito a benefício fiscal da Sudene",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/24/enel-cear-obtm-direito-a-benefcio-fiscal-da-sudene.ghtml",
+   "resumo": "A Enel Ceará, antiga Companhia Energética do Ceará (Coelce), teve reconhecido, pela Receita Federal, o direito ao benefício fiscal de redução do imposto sobre a renda e adicionais, no âmbito dos…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-24T11:43:04+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "OAB pede ao STF que a reforma tributária tenha início em 2028",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/oab-pede-ao-stf-que-a-reforma-tributaria-tenha-inicio-em-2028",
+   "resumo": "De acordo com a OAB, o prazo se justifica pelas providências ainda necessárias para o início da reforma, como edição de atos regulamentares e realização de testes",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-24T11:15:38+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "IPCA-15 reacende temor do mercado sobre efeito inflacionário do fim da 6x1",
+   "link": "https://valor.globo.com/financas/intraday/post/2026/12/ipca-15-reacende-temor-do-mercado-sobre-efeito-inflacionario-do-fim-da-6x1.ghtml",
+   "resumo": "O fim da escala 6x1 voltou a assombrar o mercado financeiro já com o Natal batendo à porta. Embora o IPCA-15 de dezembro tenha vindo praticamente em linha com as expectativas, a deterioração de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-24T11:01:00+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Otimista com o real, Standard Chartered enfatiza necessidade de ajuste fiscal",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/24/otimista-com-o-real-standard-chartered-enfatiza-necessidade-de-ajuste-fiscal.ghtml",
+   "resumo": "Os primeiros sinais da nova gestão do presidente Luiz Inácio Lula da Silva (PT) indicaram um aceno para algum esforço fiscal à frente. O apontamento é feito pelo diretor de estratégia soberana de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-24T10:01:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Carf aplica lei editada neste ano e reduz multa da Starbucks de 150% para 100%",
+   "link": "https://www.jota.info/tributos/carf-aplica-lei-editada-neste-ano-e-reduz-multa-da-starbucks-de-150-para-100",
+   "resumo": "Conselho diminuiu o percentual da multa qualificada de ofício por falta de pagamento de PIS e Cofins",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-24T09:46:42+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Desajuste fiscal e um Natal indigesto para o Direito Financeiro",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/coluna-fiscal/desajuste-fiscal-e-um-natal-indigesto-para-o-direito-financeiro",
+   "resumo": "Não parece haver interesse em alterações mais estruturantes, deixando todos nós à espera de um milagre ou, como é mais provável, do próximo 'pacote”'",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-24T09:34:20+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Da soma dos votos à voz do Tribunal",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/da-soma-dos-votos-a-voz-do-tribunal",
+   "resumo": "Independência judicial, colegialidade e ética republicana como fundamentos da autoridade institucional",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-24T09:30:20+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Orçamento do Japão para ano fiscal 2027 deve saltar 25%, ao recorde de US$ 938 bilhões",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/24/oramento-do-japo-para-ano-fiscal-2027-deve-saltar-25-pontos-percentuais-ao-recorde-de-us-938-bilhes.ghtml",
+   "resumo": "O Japão planeja elevar seu orçamento inicial em 25%, alcançando o patamar recorde de 151,7 trilhões de ienes (US$ 938 bilhões) para o ano fiscal com início em abril de 2027. A medida faz parte da…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-24T05:31:24+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Empresas estatais locais da China cancelam emissões de títulos no valor de US$ 18 bilhões",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/24/empresas-estatais-locais-da-china-cancelam-emisses-de-ttulos-no-valor-de-us-18-bilhes.ghtml",
+   "resumo": "Empresas estatais locais da China cancelaram um total de 120 bilhões de yuans (US$ 17,8 bilhões) em ofertas de títulos planejadas desde novembro, levantando preocupações sobre seus elevados níveis de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-24T03:53:43+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Casas Bahia aprova ampliação de operação com fornecedores em até R$ 200 milhões",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/23/casas-bahia-aprova-ampliao-de-operao-com-fornecedores-em-at-r-200-milhes.ghtml",
+   "resumo": "O conselho de administração do Grupo Casas Bahia aprovou nesta quarta-feira (23) a abertura de uma segunda etapa (tranche) de sua operação de financiamento comercial com fornecedores, de até R$ 200…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T23:32:02+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Fazenda confirma permanência de Mathias Alencastro, Cristina Reis e Daniele Cardoso na gestão Trabuco",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/23/fazenda-confirma-permanencia-de-mathias-alencastro-cristina-reis-e-daniele-cardoso-na-gestao-trabuco.ghtml",
+   "resumo": "O Ministério da Fazenda informou que o futuro ministro, Luiz Carlos Trabuco, confirmou a permanência de Mathias Alencastro, atual secretário de Assuntos Internacionais, na equipe econômica. Também…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-23T20:46:53+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
    "titulo": "Empresa pode mudar a escala dos funcionários nas festas de fim de ano?",
@@ -131,201 +329,12 @@
    "principal": true
   },
   {
-   "titulo": "Como escolher plano de saúde para empresa com bom custo-benefício?",
-   "link": "https://jornalcontabil.com.br/noticia/como-escolher-plano-de-saude-para-empresa-com-bom-custo-beneficio/",
-   "resumo": "Contratar um plano de saúde para empresa é uma estratégia que pode contribuir para a valorização dos funcionários, a retenção de talentos e a melhoria da política de benefícios corporativos.…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-23T17:08:29+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "O que da Justiça do Trabalho chega ao STF por reclamação",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/trabalho-previdencia-empresas/o-que-da-justica-do-trabalho-chega-ao-stf-por-reclamacao",
-   "resumo": "Da greve à pejotização, um guia das matérias que levam causas trabalhistas diretamente ao Supremo",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-24T10:00:01+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Carf aplica lei editada neste ano e reduz multa da Starbucks de 150% para 100%",
-   "link": "https://www.jota.info/tributos/carf-aplica-lei-editada-neste-ano-e-reduz-multa-da-starbucks-de-150-para-100",
-   "resumo": "Conselho diminuiu o percentual da multa qualificada de ofício por falta de pagamento de PIS e Cofins",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-24T09:46:42+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Desajuste fiscal e um Natal indigesto para o Direito Financeiro",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/coluna-fiscal/desajuste-fiscal-e-um-natal-indigesto-para-o-direito-financeiro",
-   "resumo": "Não parece haver interesse em alterações mais estruturantes, deixando todos nós à espera de um milagre ou, como é mais provável, do próximo 'pacote”'",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-24T09:34:20+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Da soma dos votos à voz do Tribunal",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/da-soma-dos-votos-a-voz-do-tribunal",
-   "resumo": "Independência judicial, colegialidade e ética republicana como fundamentos da autoridade institucional",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-24T09:30:20+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Empresas gastam mais para evitar erros na folha de pagamento, diz pesquisa",
-   "link": "https://valor.globo.com/carreira/noticia/2026/12/24/empresas-gastam-mais-para-evitar-erros-na-folha-de-pagamento-diz-pesquisa.ghtml",
-   "resumo": "A maioria ou 69% das empresas preferem pagar valores acima do necessário a correr o risco de violar regulamentações trabalhistas. Essa fatura pode incluir investimentos em controles, governança,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-24T09:00:00+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Relevância para quem? O novo filtro do STJ",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/relevancia-para-quem-o-novo-filtro-do-stj",
-   "resumo": "Precedentes do tribunal passarão a refletir os interesses daqueles que conseguem chegar até ele",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-24T08:45:47+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Quando a autoridade do precedente antecede suas razões",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/quando-a-autoridade-do-precedente-antecede-suas-razoes",
-   "resumo": "O que um juiz podia decidir entre a ata da Moratória da Soja e a publicação dos acórdãos do STF?",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-24T07:31:13+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Orçamento do Japão para ano fiscal 2027 deve saltar 25%, ao recorde de US$ 938 bilhões",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/24/oramento-do-japo-para-ano-fiscal-2027-deve-saltar-25-pontos-percentuais-ao-recorde-de-us-938-bilhes.ghtml",
-   "resumo": "O Japão planeja elevar seu orçamento inicial em 25%, alcançando o patamar recorde de 151,7 trilhões de ienes (US$ 938 bilhões) para o ano fiscal com início em abril de 2027. A medida faz parte da…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-24T05:31:24+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Asiáticos são atraídos para guerra da Rússia na Ucrânia por meio de falsas ofertas de emprego",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/24/asiticos-so-atrados-para-guerra-da-rssia-na-ucrnia-por-meio-de-falsas-ofertas-de-emprego.ghtml",
-   "resumo": "Cidadãos do Sudeste Asiático que buscam trabalho no exterior estariam sendo enganados e levados a servir no exército russo, que busca recompor suas fileiras à medida que a guerra na Ucrânia se…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-24T05:28:15+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Empresas estatais locais da China cancelam emissões de títulos no valor de US$ 18 bilhões",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/24/empresas-estatais-locais-da-china-cancelam-emisses-de-ttulos-no-valor-de-us-18-bilhes.ghtml",
-   "resumo": "Empresas estatais locais da China cancelaram um total de 120 bilhões de yuans (US$ 17,8 bilhões) em ofertas de títulos planejadas desde novembro, levantando preocupações sobre seus elevados níveis de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-24T03:53:43+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Casas Bahia aprova ampliação de operação com fornecedores em até R$ 200 milhões",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/23/casas-bahia-aprova-ampliao-de-operao-com-fornecedores-em-at-r-200-milhes.ghtml",
-   "resumo": "O conselho de administração do Grupo Casas Bahia aprovou nesta quarta-feira (23) a abertura de uma segunda etapa (tranche) de sua operação de financiamento comercial com fornecedores, de até R$ 200…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T23:32:02+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Receita e Comitê Gestor ampliam prazo para empresas se adaptarem à reforma tributária",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/23/receita-e-comit-gestor-ampliam-prazo-para-empresas-se-adaptarem-reforma-tributria.ghtml",
-   "resumo": "A Receita Federal e o Comitê Gestor do IBS (CGIBS) prorrogaram até 28 de fevereiro de 2027 o programa de conformidade de 2026, que prevê a não responsabilização dos contribuintes por eventuais erros…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T22:03:01+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Diálogos da reforma tributária: mais prazo, mais pontas soltas",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/coluna-da-abdf/dialogos-da-reforma-tributaria-mais-prazo-mais-pontas-soltas",
-   "resumo": "Adiamento da reforma tributária do consumo acrescentou novas dúvidas a uma lista que já era longa",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-23T21:39:00+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Às vésperas do Natal, Ibovespa avança de olho em equipe econômica",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/23/ibovespa-encerra-em-alta-apos-confirmacao-da-equipe-de-trabuco.ghtml",
-   "resumo": "A confirmação da equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco, animou os investidores de ações nesta quarta-feira. Após rondar a estabilidade ao longo da manhã, o Ibovespa encerrou em…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T21:28:29+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Fazenda confirma permanência de Mathias Alencastro, Cristina Reis e Daniele Cardoso na gestão Trabuco",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/23/fazenda-confirma-permanencia-de-mathias-alencastro-cristina-reis-e-daniele-cardoso-na-gestao-trabuco.ghtml",
-   "resumo": "O Ministério da Fazenda informou que o futuro ministro, Luiz Carlos Trabuco, confirmou a permanência de Mathias Alencastro, atual secretário de Assuntos Internacionais, na equipe econômica. Também…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T20:46:53+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Músicas e anúncios gerados por IA irritam visitantes em feiras de Natal na Europa e nos EUA",
-   "link": "https://valor.globo.com/inovacao/noticia/2026/12/23/musica-e-anuncios-gerados-por-ia-irritam-visitantes-em-feiras-de-natal-na-europa-e-nos-eua.ghtml",
-   "resumo": "O uso de inteligência artificial em tradicionais feiras de Natal na Europa e nos Estados Unidos provocou uma onda de insatisfação e boicotes entre os visitantes neste fim de ano. Segundo relatório da…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T20:42:15+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Datafolha: Governo Lula é ruim ou péssimo para 38%, e 36% acham que é ótimo ou bom",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/23/datafolha-governo-lula-ruim-ou-pssimo-para-38-pontos-percentuais-e-36-acham-que-timo-ou-bom.ghtml",
-   "resumo": "O governo do presidente Luiz Inácio Lula da Silva (PT) é considerado ruim ou péssimo por 38% dos entrevistados e ótimo ou bom por 36%, de acordo com uma pesquisa divulgada pelo instituto Datafolha…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T18:51:05+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Resolução traz regras de adaptação das empresas no Simples à reforma tributária",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/23/resoluo-traz-regras-de-adaptao-das-empresas-no-simples-reforma-tributria.ghtml",
-   "resumo": "As micro e pequenas empresas que são tributadas pelo Simples nacional — regime tributário simplificado — passam a ter alguns esclarecimentos importantes para sua adaptação à reforma tributária. As…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T17:06:41+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
    "titulo": "Conheça quem são os principais nomes anunciados por Trabuco para o Ministério da Fazenda",
    "link": "https://valor.globo.com/brasil/noticia/2026/12/23/conhea-quem-so-os-principais-nomes-anunciados-por-trabuco-para-o-ministrio-da-fazenda.ghtml",
    "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou, nesta quarta-feira (23), os nomes que vão compor sua equipe econômica a partir de 2027. O grupo assume a pasta em meio à pressão do…",
    "fonte": "Valor Econômico",
    "data": "2026-12-23T16:23:02+00:00",
    "categoria": "Simples Nacional",
-   "principal": false
-  },
-  {
-   "titulo": "Abono salarial: ainda há milhões esquecidos e prazo termina dia 30",
-   "link": "https://jornalcontabil.com.br/noticia/abono-salarial-ainda-ha-milhoes-esquecidos-e-prazo-termina-dia-30/",
-   "resumo": "Quase 240 mil trabalhadores ainda não retiraram o benefício de 2026. Veja quem tem direito, como consultar e onde receber O post Abono salarial: ainda há milhões esquecidos e prazo termina dia 30…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-23T15:33:09+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Prévia indica maior inflação desde 2022 e sugere efeitos do fim da 6x1, apontam economistas",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/23/prvia-indica-maior-inflao-desde-2022-e-sugere-efeitos-do-fim-da-6x1-apontam-economistas.ghtml",
-   "resumo": "A prévia da inflação encerrou 2026 com o maior resultado anual desde 2022 e acima do teto da meta de inflação. Em dezembro, os preços se aceleraram ante o mês anterior, mas dentro da alta esperada.…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T15:26:12+00:00",
-   "categoria": "Reforma Tributária",
    "principal": false
   },
   {
@@ -344,15 +353,6 @@
    "fonte": "Contábeis",
    "data": "2026-12-23T15:00:01-03:00",
    "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Vale-alimentação e refeição: governo testa novo portal",
-   "link": "https://jornalcontabil.com.br/noticia/vale-alimentacao-e-refeicao-governo-testa-novo-portal/",
-   "resumo": "Ministério do Trabalho abre inscrições para selecionar seis empresas que participarão do projeto-piloto do Portal do PAT O post Vale-alimentação e refeição: governo testa novo portal apareceu…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-23T14:49:50+00:00",
-   "categoria": "Contabilidade",
    "principal": true
   },
   {
@@ -464,15 +464,6 @@
    "principal": false
   },
   {
-   "titulo": "“2027 será um grande ano para fortalecer ainda mais o empreendedorismo”, diz presidente do Sebrae",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/2027-sera-um-grande-ano-para-fortalecer-ainda-mais-o-empreendedorismo-diz-presidente-do-sebrae/",
-   "resumo": "Mudanças na legislação, ampliação do acesso ao crédito, inovação tecnológica e abertura de novos mercados deverão criar condições favoráveis ao crescimento dos pequenos negócios brasileiros em 2027.…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-22T21:05:59+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Aprovados no EQT em 2026 devem cumprir o PEPC a partir do exercício 2027",
    "link": "https://cfc.org.br/noticias/aprovados-no-eqt-em-2026-devem-cumprir-o-pepc-a-partir-do-exercicio-2027/",
    "resumo": "Os profissionais aprovados nas edições de 2026 do Exame de Qualificação Técnica (EQT) devem cumprir o Programa de Educação Profissional Continuada (PEPC) apenas no ano seguinte ao da aprovação. A…",
@@ -536,29 +527,11 @@
    "principal": false
   },
   {
-   "titulo": "Simples Nacional e MEI em 2027: o que muda com a Reforma Tributária",
-   "link": "https://www.contabeis.com.br/noticias/81660/simples-nacional-e-mei-em-2027-o-que-muda-com-a-reforma-tributaria/",
-   "resumo": "Foto: Microsoft 365 / Unsplash · Licença Unsplash Entenda como IBS e CBS entram no Simples Nacional em 2027, quando podem ser recolhidos fora do DAS e quais são as novas regras para o MEI . Leia mais…",
-   "fonte": "Contábeis",
-   "data": "2026-12-21T12:00:02-03:00",
-   "categoria": "MEI",
-   "principal": true
-  },
-  {
    "titulo": "Dezembro: prazos de PGDAS-D, DCTFWeb, DeCripto, DME e DOI",
    "link": "https://www.contabeis.com.br/noticias/81447/dezembro-prazos-de-pgdas-d-dctfweb-decripto-dme-e-doi/",
    "resumo": "Dezembro termina com prazos para entrega de declarações do Simples Nacional , informações fiscais e operações com criptoativos, dinheiro em espécie e imóveis. Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-21T10:00:02-03:00",
-   "categoria": "Simples Nacional",
-   "principal": true
-  },
-  {
-   "titulo": "Simples Nacional: recursos culturais ficam fora do faturamento",
-   "link": "https://www.contabeis.com.br/noticias/81870/simples-nacional-recursos-culturais-ficam-fora-do-faturamento/",
-   "resumo": "Foto: Jonyl Badana / Unsplash · Licença Unsplash Receita Federal esclarece que valores da Lei Rouanet e de Termos de Execução Cultural não integram a receita bruta, desde que cumpram condições…",
-   "fonte": "Contábeis",
-   "data": "2026-12-20T10:00:01-03:00",
    "categoria": "Simples Nacional",
    "principal": true
   },
@@ -627,7 +600,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-24T10:03:45.497768+00:00",
+  "atualizado": "2026-12-24T13:18:22.119194+00:00",
   "meses": [
    {
     "ano": 2026,
