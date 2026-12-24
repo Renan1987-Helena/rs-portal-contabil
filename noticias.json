@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T13:17:53.368843+00:00",
+ "atualizado": "2026-12-24T16:00:27.314855+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 5
+   "publicadas": 4
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,28 +69,64 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 25,
+   "no_tema": 27,
    "origem": "https://pox.globo.com/rss/valor/",
    "publicadas": 12
   }
  },
  "categorias": {
+  "Contabilidade": 12,
   "Simples Nacional": 4,
   "Reforma Tributária": 6,
+  "Tributário": 9,
+  "Economia": 4,
   "Trabalhista": 13,
-  "Contabilidade": 11,
   "MEI": 4,
-  "Economia": 5,
-  "Tributário": 10,
   "Legalização": 4
  },
  "itens": [
+  {
+   "titulo": "Compras pela internet disparam no Natal e crescem oito vezes mais que nas lojas físicas",
+   "link": "https://jornalcontabil.com.br/noticia/compras-pela-internet-disparam-no-natal-e-crescem-oito-vezes-mais-que-nas-lojas-fisicas/",
+   "resumo": "Levantamento da Visa aponta alta de 21,2% nos gastos do comércio eletrônico brasileiro durante a temporada de festas O post Compras pela internet disparam no Natal e crescem oito vezes mais que nas…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-24T15:05:35+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Inflação deve continuar pesando no bolso em 2027. O que pode ficar mais caro?",
+   "link": "https://jornalcontabil.com.br/noticia/inflacao-deve-continuar-pesando-no-bolso-em-2027-o-que-pode-ficar-mais-caro/",
+   "resumo": "Prévia da inflação encerrou dezembro com alta acumulada de 5,1% em 12 meses O post Inflação deve continuar pesando no bolso em 2027. O que pode ficar mais caro? apareceu primeiro em Jornal Contábil .",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-24T14:34:06+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Suas notas de R$ 50, R$ 100 e R$ 200 podem sair de circulação? Confira!",
+   "link": "https://jornalcontabil.com.br/noticia/suas-notas-de-r-50-r-100-e-r-200-podem-sair-de-circulacao-confira/",
+   "resumo": "Projeto de lei nº 6.814/2026 propõe retirar gradualmente as cédulas de circulação. O post Suas notas de R$ 50, R$ 100 e R$ 200 podem sair de circulação? Confira! apareceu primeiro em Jornal Contábil .",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-24T14:11:15+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
   {
    "titulo": "Prazo para emissão de notas fiscais é prorrogado para março de 2027",
    "link": "https://jornalcontabil.com.br/noticia/prazo-para-emissao-de-notas-fiscais-e-prorrogado-para-marco-de-2027/",
    "resumo": "Ato Conjunto RFB/CGIBS nº 27 altera o cronograma de obrigatoriedade dos documentos fiscais eletrônicos; mudança também alcança empresas do Simples Nacional. O post Prazo para emissão de notas fiscais…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-24T13:02:29+00:00",
+   "categoria": "Simples Nacional",
+   "principal": true
+  },
+  {
+   "titulo": "Simples Nacional: discussão do PLP 108/21 sobre os tetos fica para 2027, diz Motta",
+   "link": "https://www.contabeis.com.br/noticias/81997/simples-nacional-discussao-do-plp-108-21-sobre-os-tetos-fica-para-2027-diz-motta/",
+   "resumo": "Motta indica que a Câmara retomará em 2027 a discussão dos limites do Simples. Veja o que prevê o parecer e quais valores considerar no planejamento de janeiro. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-24T12:30:02-03:00",
    "categoria": "Simples Nacional",
    "principal": true
   },
@@ -104,40 +140,40 @@
    "principal": true
   },
   {
-   "titulo": "Salário mínimo de 2027 será de R$ 1.743. Aumento foi de 7,51%",
-   "link": "https://jornalcontabil.com.br/noticia/salario-minimo-de-2027-sera-de-r-1-743-aumento-foi-de-751/",
-   "resumo": "Novo valor começa a valer em 1º de janeiro e altera o cálculo de benefícios do INSS, pagamentos trabalhistas e contribuições O post Salário mínimo de 2027 será de R$ 1.743. Aumento foi de 7,51%…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-24T12:13:34+00:00",
-   "categoria": "Trabalhista",
-   "principal": true
+   "titulo": "Fiscalização eletrônica muda a gestão do seguro de carga",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/24/fiscalizacao-eletronica-muda-a-gestao-do-seguro-de-carga-1.ghtml",
+   "resumo": "Quase seis meses após o início da verificação automática das apólices pela Agência Nacional de Transportes Terrestres (ANTT), as transportadoras rodoviárias de cargas passaram a ter a regularidade…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-24T15:26:01+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
-   "titulo": "Fim de ano exige atenção das empresas a direitos trabalhistas e prazos",
-   "link": "https://www.contabeis.com.br/noticias/81323/fim-de-ano-exige-atencao-das-empresas-a-direitos-trabalhistas-e-prazos/",
-   "resumo": "13º salário, férias , FGTS e reajustes coletivos estão entre as obrigações que contadores e profissionais de Departamento Pessoal devem acompanhar no encerramento do ano. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-24T10:00:02-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Véspera de Natal: bancos, Correios e comércio abrem dia 24?",
-   "link": "https://www.contabeis.com.br/noticias/81306/vespera-de-natal-bancos-correios-e-comercio-abrem-dia-24/",
-   "resumo": "Véspera de Natal não é feriado; bancos podem adotar horário especial, enquanto Correios e comércio têm funcionamento variável em 24 de dezembro. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-24T09:00:01-03:00",
+   "titulo": "Prazo para o cumprimento do PEPC se encerra na próxima quinta-feira (31)",
+   "link": "https://cfc.org.br/noticias/prazo-para-o-cumprimento-do-pepc-se-encerra-na-proxima-quinta-feira-31/",
+   "resumo": "Termina na próxima quinta-feira (31) o prazo para o cumprimento dos 40 pontos anuais do Programa de Educação Profissional Continuada (PEPC). Os cursos concluídos após essa data não serão aceitos para…",
+   "fonte": "CFC",
+   "data": "2026-12-24T14:10:22+00:00",
    "categoria": "Contabilidade",
-   "principal": true
+   "principal": false
   },
   {
-   "titulo": "Como o Bitcoin passou dos fóruns de tecnologia aos pregões de Wall Street",
-   "link": "https://jornalcontabil.com.br/noticia/como-o-bitcoin-passou-dos-foruns-de-tecnologia-aos-pregoes-de-wall-street/",
-   "resumo": "Em outubro de 2008, poucas semanas depois da quebra do banco americano Lehman Brothers, um documento de nove páginas começou a circular entre participantes de uma lista de discussão sobre…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-23T23:25:07+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
+   "titulo": "Lula assina decreto que altera atribuições de Conselho de Riscos Fiscais Judiciais",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/24/lula-assina-decreto-que-altera-atribuies-de-conselho-de-riscos-fiscais-judiciais.ghtml",
+   "resumo": "O presidente Luiz Inácio Lula da Silva assinou decreto na quarta-feira (23) que transforma o Conselho de Acompanhamento e Monitoramento de Riscos Fiscais Judiciais, vinculado à Advocacia-Geral da…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-24T13:33:34+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Lula pede retirada de 11 projetos de lei de tramitação ao Congresso Nacional",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/24/lula-pede-retirada-de-11-projetos-de-lei-de-tramitao-ao-congresso-nacional.ghtml",
+   "resumo": "O presidente Luiz Inácio Lula da Silva solicitou ao Congresso Nacional a retirada de 11 projetos de lei de tramitação. A mensagem foi publicada em edição do Diário Oficial da União (DOU) publicada…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-24T13:19:09+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
   },
   {
    "titulo": "Reforma Tributária fica para março de 2027; saiba o que muda para sua empresa",
@@ -194,6 +230,33 @@
    "principal": false
   },
   {
+   "titulo": "Salário mínimo de 2027 será de R$ 1.743. Aumento foi de 7,51%",
+   "link": "https://jornalcontabil.com.br/noticia/salario-minimo-de-2027-sera-de-r-1-743-aumento-foi-de-751/",
+   "resumo": "Novo valor começa a valer em 1º de janeiro e altera o cálculo de benefícios do INSS, pagamentos trabalhistas e contribuições O post Salário mínimo de 2027 será de R$ 1.743. Aumento foi de 7,51%…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-24T12:13:34+00:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+   "resumo": "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-24T12:06:00-03:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Trabalhar na véspera de Natal gera folga ou pagamento extra?",
+   "link": "https://www.contabeis.com.br/noticias/81308/trabalhar-na-vespera-de-natal-gera-folga-ou-pagamento-extra/",
+   "resumo": "Dia 24 de dezembro não é feriado e não garante compensação automática; veja regras para jornada, banco de horas e trabalho após a meia-noite. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-24T12:00:02-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
    "titulo": "Enel Ceará obtém direito a benefício fiscal da Sudene",
    "link": "https://valor.globo.com/empresas/noticia/2026/12/24/enel-cear-obtm-direito-a-benefcio-fiscal-da-sudene.ghtml",
    "resumo": "A Enel Ceará, antiga Companhia Energética do Ceará (Coelce), teve reconhecido, pela Receita Federal, o direito ao benefício fiscal de redução do imposto sobre a renda e adicionais, no âmbito dos…",
@@ -201,6 +264,15 @@
    "data": "2026-12-24T11:43:04+00:00",
    "categoria": "Tributário",
    "principal": false
+  },
+  {
+   "titulo": "Decreto nº 13.219 fixa salário mínimo de 2027 em R$ 1.743 e define dois valores por hora",
+   "link": "https://www.contabeis.com.br/noticias/81995/decreto-no-13-219-fixa-salario-minimo-de-2027-em-r-1-743-e-define-dois-valores-por-hora/",
+   "resumo": "Decreto fixa o salário mínimo de 2027 em R$ 1.743 por mês e R$ 58,10 por dia. Piso por hora muda em 16 de dezembro com a troca do divisor de 210 para 200. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-24T11:30:01-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
   },
   {
    "titulo": "OAB pede ao STF que a reforma tributária tenha início em 2028",
@@ -212,13 +284,22 @@
    "principal": false
   },
   {
-   "titulo": "IPCA-15 reacende temor do mercado sobre efeito inflacionário do fim da 6x1",
-   "link": "https://valor.globo.com/financas/intraday/post/2026/12/ipca-15-reacende-temor-do-mercado-sobre-efeito-inflacionario-do-fim-da-6x1.ghtml",
-   "resumo": "O fim da escala 6x1 voltou a assombrar o mercado financeiro já com o Natal batendo à porta. Embora o IPCA-15 de dezembro tenha vindo praticamente em linha com as expectativas, a deterioração de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-24T11:01:00+00:00",
+   "titulo": "Presente de Natal para funcionários gera encargos?",
+   "link": "https://www.contabeis.com.br/noticias/80752/presente-de-natal-para-funcionarios-gera-encargos/",
+   "resumo": "Cestas, cartões-presente e pagamentos em dinheiro têm tratamentos diferentes. Entenda quando o benefício pode gerar INSS , FGTS e Imposto de Renda . Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-24T11:00:02-03:00",
    "categoria": "Trabalhista",
-   "principal": false
+   "principal": true
+  },
+  {
+   "titulo": "Contabilidade em 2027: desafios e oportunidades",
+   "link": "https://www.contabeis.com.br/noticias/81279/contabilidade-em-2027-desafios-e-oportunidades/",
+   "resumo": "Marcelo Voigt aborda planejamento, inovação e mudanças para empresas contábeis Leia mais em https://www.contabeis.com.br/noticias/81279/contabilidade-em-2027-desafios-e-oportunidades/",
+   "fonte": "Contábeis",
+   "data": "2026-12-24T10:30:12-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Otimista com o real, Standard Chartered enfatiza necessidade de ajuste fiscal",
@@ -227,6 +308,24 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-24T10:01:00+00:00",
    "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Fim de ano exige atenção das empresas a direitos trabalhistas e prazos",
+   "link": "https://www.contabeis.com.br/noticias/81323/fim-de-ano-exige-atencao-das-empresas-a-direitos-trabalhistas-e-prazos/",
+   "resumo": "13º salário, férias , FGTS e reajustes coletivos estão entre as obrigações que contadores e profissionais de Departamento Pessoal devem acompanhar no encerramento do ano. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-24T10:00:02-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "O que da Justiça do Trabalho chega ao STF por reclamação",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/trabalho-previdencia-empresas/o-que-da-justica-do-trabalho-chega-ao-stf-por-reclamacao",
+   "resumo": "Da greve à pejotização, um guia das matérias que levam causas trabalhistas diretamente ao Supremo",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-24T10:00:01+00:00",
+   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -239,22 +338,13 @@
    "principal": false
   },
   {
-   "titulo": "Desajuste fiscal e um Natal indigesto para o Direito Financeiro",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/coluna-fiscal/desajuste-fiscal-e-um-natal-indigesto-para-o-direito-financeiro",
-   "resumo": "Não parece haver interesse em alterações mais estruturantes, deixando todos nós à espera de um milagre ou, como é mais provável, do próximo 'pacote”'",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-24T09:34:20+00:00",
+   "titulo": "Véspera de Natal: bancos, Correios e comércio abrem dia 24?",
+   "link": "https://www.contabeis.com.br/noticias/81306/vespera-de-natal-bancos-correios-e-comercio-abrem-dia-24/",
+   "resumo": "Véspera de Natal não é feriado; bancos podem adotar horário especial, enquanto Correios e comércio têm funcionamento variável em 24 de dezembro. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-24T09:00:01-03:00",
    "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Da soma dos votos à voz do Tribunal",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/da-soma-dos-votos-a-voz-do-tribunal",
-   "resumo": "Independência judicial, colegialidade e ética republicana como fundamentos da autoridade institucional",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-24T09:30:20+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
+   "principal": true
   },
   {
    "titulo": "Orçamento do Japão para ano fiscal 2027 deve saltar 25%, ao recorde de US$ 938 bilhões",
@@ -275,22 +365,13 @@
    "principal": false
   },
   {
-   "titulo": "Casas Bahia aprova ampliação de operação com fornecedores em até R$ 200 milhões",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/23/casas-bahia-aprova-ampliao-de-operao-com-fornecedores-em-at-r-200-milhes.ghtml",
-   "resumo": "O conselho de administração do Grupo Casas Bahia aprovou nesta quarta-feira (23) a abertura de uma segunda etapa (tranche) de sua operação de financiamento comercial com fornecedores, de até R$ 200…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T23:32:02+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Fazenda confirma permanência de Mathias Alencastro, Cristina Reis e Daniele Cardoso na gestão Trabuco",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/23/fazenda-confirma-permanencia-de-mathias-alencastro-cristina-reis-e-daniele-cardoso-na-gestao-trabuco.ghtml",
-   "resumo": "O Ministério da Fazenda informou que o futuro ministro, Luiz Carlos Trabuco, confirmou a permanência de Mathias Alencastro, atual secretário de Assuntos Internacionais, na equipe econômica. Também…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-23T20:46:53+00:00",
-   "categoria": "Tributário",
-   "principal": false
+   "titulo": "Como o Bitcoin passou dos fóruns de tecnologia aos pregões de Wall Street",
+   "link": "https://jornalcontabil.com.br/noticia/como-o-bitcoin-passou-dos-foruns-de-tecnologia-aos-pregoes-de-wall-street/",
+   "resumo": "Em outubro de 2008, poucas semanas depois da quebra do banco americano Lehman Brothers, um documento de nove páginas começou a circular entre participantes de uma lista de discussão sobre…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-23T23:25:07+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Empresa pode mudar a escala dos funcionários nas festas de fim de ano?",
@@ -298,33 +379,6 @@
    "resumo": "Nova escala 5x2 garante dois dias de descanso semanal e exige atenção das empresas ao organizar horários especiais para Natal e Ano-Novo O post Empresa pode mudar a escala dos funcionários nas festas…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-23T20:14:18+00:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Jovem aprendiz bate recorde: empresas precisam conferir as cotas",
-   "link": "https://jornalcontabil.com.br/noticia/jovem-aprendiz-bate-recorde-empresas-precisam-conferir-as-cotas/",
-   "resumo": "Brasil chegou a 747,5 mil contratos em outubro de 2026. Empresas devem observar a obrigação prevista na CLT O post Jovem aprendiz bate recorde: empresas precisam conferir as cotas apareceu primeiro…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-23T19:40:09+00:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Autônomos: campanha alerta para riscos de ficar sem INSS",
-   "link": "https://jornalcontabil.com.br/noticia/autonomos-campanha-alerta-para-riscos-de-ficar-sem-inss/",
-   "resumo": "Iniciativa busca alcançar quase 40 milhões de trabalhadores informais e mostrar que a contribuição previdenciária garante proteção em situações que vão além da aposentadoria. O post Autônomos:…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-23T19:03:54+00:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "INSS fecha agências no Natal: veja como ficam os atendimentos",
-   "link": "https://jornalcontabil.com.br/noticia/inss-fecha-agencias-no-natal-veja-como-ficam-os-atendimentos/",
-   "resumo": "Agências terão expediente reduzido nas vésperas dos feriados e não abrirão nos dias 25 de dezembro e 1º de janeiro O post INSS fecha agências no Natal: veja como ficam os atendimentos apareceu…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-23T17:21:14+00:00",
    "categoria": "Trabalhista",
    "principal": true
   },
@@ -428,42 +482,6 @@
    "principal": false
   },
   {
-   "titulo": "INSS negou o benefício? Agora existe uma nova chance de reanálise",
-   "link": "https://www.contabeis.com.br/noticias/81295/inss-negou-o-beneficio-agora-existe-uma-nova-chance-de-reanalise/",
-   "resumo": "Entenda como funciona a reanálise de benefício do INSS negado, em quais situações pode ser solicitada e o que observar para buscar nova avaliação. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-23T10:30:13-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Fim de ano: como preparar a empresa para 2027",
-   "link": "https://www.contabeis.com.br/noticias/81451/fim-de-ano-como-preparar-a-empresa-para-2027/",
-   "resumo": "Confira 6 pontos para organizar as finanças, revisar tributos e planejar as metas da empresa para 2027. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-23T10:00:02-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Ceia de Natal fica mais cara em 2026; veja itens com maior alta",
-   "link": "https://www.contabeis.com.br/noticias/81524/ceia-de-natal-fica-mais-cara-em-2026-veja-itens-com-maior-alta/",
-   "resumo": "Ceia de Natal para seis pessoas custa a partir de R$ 353,28 em 2026. Apesar da queda anual de 2,2%, os preços acumulam alta de 12,7% desde 2024. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-23T09:00:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Rodoviária do Rio prevê mais de 860 mil passageiros neste fim de ano",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano",
-   "resumo": "Considerado o segundo terminal da América Latina em movimentação de passageiros, a Rodoviária do Rio prevê receber mais de 865 mil viajantes até o dia 4 de janeiro de 2027. Estão previstos 433.580…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-23T07:27:00-03:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "Aprovados no EQT em 2026 devem cumprir o PEPC a partir do exercício 2027",
    "link": "https://cfc.org.br/noticias/aprovados-no-eqt-em-2026-devem-cumprir-o-pepc-a-partir-do-exercicio-2027/",
    "resumo": "Os profissionais aprovados nas edições de 2026 do Exame de Qualificação Técnica (EQT) devem cumprir o Programa de Educação Profissional Continuada (PEPC) apenas no ano seguinte ao da aprovação. A…",
@@ -480,24 +498,6 @@
    "data": "2026-12-22T17:10:03+00:00",
    "categoria": "Reforma Tributária",
    "principal": false
-  },
-  {
-   "titulo": "CFC divulga resultado final da 2ª edição do Exame de Qualificação Técnica de 2026",
-   "link": "https://cfc.org.br/noticias/cfc-divulga-resultado-final-da-2a-edicao-do-exame-de-qualificacao-tecnica-de-2026/",
-   "resumo": "Lista de aprovados nas provas de auditoria independente e perícia contábil está disponível para consulta Os profissionais da contabilidade que participaram da 2ª edição do Exame de Qualificação…",
-   "fonte": "CFC",
-   "data": "2026-12-22T15:10:00+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "13º salário: empresas podem pagar depois do dia 20 de dezembro?",
-   "link": "https://www.contabeis.com.br/noticias/80406/13o-salario-empresas-podem-pagar-depois-do-dia-20-de-dezembro/",
-   "resumo": "Segunda parcela do 13º salário deve ser antecipada em 2026, pois o prazo legal cai em um domingo. Confira as datas e regras. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-22T15:00:02-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
   },
   {
    "titulo": "e-BEF: empresas têm até dia 31 para evitar suspensão do CNPJ",
@@ -525,15 +525,6 @@
    "data": "2026-12-21T12:09:07+00:00",
    "categoria": "MEI",
    "principal": false
-  },
-  {
-   "titulo": "Dezembro: prazos de PGDAS-D, DCTFWeb, DeCripto, DME e DOI",
-   "link": "https://www.contabeis.com.br/noticias/81447/dezembro-prazos-de-pgdas-d-dctfweb-decripto-dme-e-doi/",
-   "resumo": "Dezembro termina com prazos para entrega de declarações do Simples Nacional , informações fiscais e operações com criptoativos, dinheiro em espécie e imóveis. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-21T10:00:02-03:00",
-   "categoria": "Simples Nacional",
-   "principal": true
   },
   {
    "titulo": "Número de pequenos negócios em atividade no Brasil cresce e alcança 24,6 milhões",
@@ -600,7 +591,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-24T13:18:22.119194+00:00",
+  "atualizado": "2026-12-24T16:00:51.805560+00:00",
   "meses": [
    {
     "ano": 2026,
