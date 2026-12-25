@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T19:00:17.856132+00:00",
+ "atualizado": "2026-12-25T21:50:31.262536+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -69,20 +69,20 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 29,
+   "no_tema": 31,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 7
+   "publicadas": 9
   }
  },
  "categorias": {
-  "Reforma Tributária": 8,
+  "Reforma Tributária": 9,
   "Trabalhista": 8,
-  "Contabilidade": 13,
+  "Contabilidade": 14,
+  "MEI": 4,
   "Tributário": 8,
   "Economia": 4,
   "Simples Nacional": 4,
-  "Legalização": 4,
-  "MEI": 4
+  "Legalização": 4
  },
  "itens": [
   {
@@ -140,6 +140,69 @@
    "principal": true
   },
   {
+   "titulo": "Um ano de entregas para o agro — e o trabalho continua",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/um-ano-de-entregas-para-o-agro-e-o-trabalho-continua",
+   "resumo": "Brasil colheu em 2026 uma safra recorde de 361,5 milhões de toneladas de grãos, exportando US$ 164,6 bilhões",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-25T21:07:33+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Tema 987 do STF e o risco de remoção preventiva: Lições do DSA",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/tema-987-do-stf-e-o-risco-de-remocao-preventiva-licoes-do-dsa",
+   "resumo": "Gestão pública deve superar a falsa oposição entre técnica e política e priorizar resultados, desenvolvimento nacional e compromisso social",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-25T21:02:53+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Desaprovação ao Congresso recua, mas é maior que no fim de 2022, aponta Datafolha",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/25/desaprovacao-ao-congresso-recua-mas-e-maior-que-no-fim-de-2022-aponta-datafolha.ghtml",
+   "resumo": "A avaliação negativa do Congresso Nacional caiu de 37% para 32% entre setembro e dezembro, período em que deputados e senadores aprovaram a redução da jornada de trabalho e o fim da escala 6x1,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-25T20:04:47+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Conflito da Nova Lei do Gás na ADI 7.862 e os riscos para abertura do mercado",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/conflito-da-nova-lei-do-gas-na-adi-7-862-e-os-riscos-para-abertura-do-mercado",
+   "resumo": "Impasse, que por anos se desenrolou nos gabinetes da ANP, encontrou agora no STF o seu árbitro",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-25T20:00:13+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Ex-ministra será chefe da comunicação da Fazenda sob Trabuco",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/25/ex-ministra-sera-chefe-da-comunicacao-da-fazenda-sob-trabuco.ghtml",
+   "resumo": "O Ministério da Fazenda anunciou nesta quinta-feira (24) a jornalista Helena Chagas como chefe da assessoria de comunicação da pasta durante a gestão de Luiz Carlos Trabuco. Chagas foi ministra-chefe…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-25T19:37:29+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "‘Manipulação de oncológicos será um desafio enorme’, afirma presidente da Anvisa",
+   "link": "https://www.jota.info/saude/manipulacao-de-oncologicos-sera-um-desafio-enorme-afirma-presidente-da-anvisa",
+   "resumo": "Ao JOTA, Leandro Safatle afirma ser preciso um olhar cuidadoso para regular a formulação de estéreis; questão de oferta será observada",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-25T19:00:39+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+   "resumo": "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação. O cancelamento começará em 1º de janeiro…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-25T17:05:00-03:00",
+   "categoria": "MEI",
+   "principal": false
+  },
+  {
    "titulo": "O destaque de Dino e a pergunta que o acordo da reforma evitou",
    "link": "https://www.jota.info/opiniao-e-analise/artigos/o-destaque-de-dino-e-a-pergunta-que-o-acordo-da-reforma-evitou",
    "resumo": "Plenário terá de dizer se acordo pode suspender a extinção do PIS e da Cofins prevista em emenda constitucional",
@@ -158,15 +221,6 @@
    "principal": false
   },
   {
-   "titulo": "STF: o que 2026 fragmentou dificilmente 2027 unirá",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/coluna-flavia-maia/stf-o-que-2026-fragmentou-dificilmente-2027-unira",
-   "resumo": "Em meio a episódios de derrubadas de decisões, Gilmar Mendes deixou público um conflito interno que não nasceu da noite para o dia",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-25T14:00:37+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Democratas dizem que irão se opor a qualquer ação militar dos EUA em Cuba",
    "link": "https://valor.globo.com/mundo/noticia/2026/12/25/democratas-dizem-que-iro-se-opor-a-qualquer-ao-militar-dos-eua-em-cuba.ghtml",
    "resumo": "Parlamentares democratas dos Estados Unidos sinalizaram que se irão se opor a qualquer intervenção militar em Cuba, em meio à escalada da retórica do governo do presidente Donald Trump contra a ilha…",
@@ -182,24 +236,6 @@
    "fonte": "JOTA Tributos",
    "data": "2026-12-25T13:00:41+00:00",
    "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "STJ reverte acórdão do TJMT que anulava sentença arbitral por falta de esclarecimento da perícia",
-   "link": "https://www.jota.info/coberturas-especiais/jurisprudente/stj-reverte-acordao-do-tjmt-que-anulava-sentenca-arbitral-por-falta-de-esclarecimento-da-pericia",
-   "resumo": "Segundo a 4ª Turma, \"nem mesmo o indeferimento da produção da prova pericial enseja a nulidade de sentença arbitral\"",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-25T12:49:04+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Será sua próxima música favorita uma melodia criada por um robô?",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/sera-sua-proxima-musica-favorita-uma-melodia-criada-por-um-robo",
-   "resumo": "É cada vez mais comum a criação em massa de músicas feitas por meio de inteligência artificial",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-25T12:23:40+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -244,15 +280,6 @@
    "resumo": "O avanço da inteligência artificial tem acelerado o desenvolvimento de dispositivos capazes de transformar sinais cerebrais em fala, uma tecnologia que pode beneficiar milhões de pessoas que perderam…",
    "fonte": "Valor Econômico",
    "data": "2026-12-25T09:00:00+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "O IVA dual não pode virar conta de somar no restaurante",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/o-iva-dual-nao-pode-virar-conta-de-somar-no-restaurante",
-   "resumo": "Cálculo do IBS e da CBS é regra de apuração, não de exibição: cardápio deve continuar mostrando o preço final",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-24T22:17:00+00:00",
    "categoria": "Reforma Tributária",
    "principal": false
   },
@@ -419,13 +446,13 @@
    "principal": true
   },
   {
-   "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
-   "resumo": "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-24T12:06:00-03:00",
-   "categoria": "Trabalhista",
-   "principal": false
+   "titulo": "Cashback da reforma tributária: quem recebe e a partir de quando",
+   "link": "https://jornalcontabil.com.br/noticia/cashback-da-reforma-tributaria-quem-recebe-2027/",
+   "resumo": "Famílias de baixa renda terão parte do imposto de volta nas compras feitas a partir de março de 2027. Em contas como luz e água, a devolução da CBS pode chegar a 100%. O post Cashback da reforma…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-24T12:24:53+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
   },
   {
    "titulo": "Trabalhar na véspera de Natal gera folga ou pagamento extra?",
@@ -500,15 +527,6 @@
    "principal": true
   },
   {
-   "titulo": "MEI: veja quem pode voltar à categoria em 2027 e como agir",
-   "link": "https://jornalcontabil.com.br/noticia/mei-veja-quem-pode-voltar-a-categoria-em-2027-e-como-agir/",
-   "resumo": "Alguns precisarão solicitar o reenquadramento em janeiro, enquanto outros voltarão automaticamente à categoria O post MEI: veja quem pode voltar à categoria em 2027 e como agir apareceu primeiro em…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-21T12:56:52+00:00",
-   "categoria": "MEI",
-   "principal": true
-  },
-  {
    "titulo": "Número de pequenos negócios em atividade no Brasil cresce e alcança 24,6 milhões",
    "link": "https://agenciasebrae.com.br/dados/numero-de-pequenos-negocios-em-atividade-no-brasil-cresce-e-alcanca-246-milhoes/",
    "resumo": "O Brasil alcançou, no terceiro trimestre de 2026, a marca de 24,6 milhões de pequenos negócios com CNPJ ativo. Isso representa um crescimento de 2,3% (+553,6 mil empreendimentos), na comparação com o…",
@@ -564,7 +582,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-25T19:00:40.355314+00:00",
+  "atualizado": "2026-12-25T21:50:58.725141+00:00",
   "meses": [
    {
     "ano": 2026,
