@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T09:59:46.073174+00:00",
+ "atualizado": "2026-12-25T13:09:29.671915+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 5
+   "publicadas": 7
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,22 +69,40 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 32,
+   "no_tema": 31,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 13
+   "publicadas": 10
   }
  },
  "categorias": {
+  "Trabalhista": 11,
+  "Reforma Tributária": 9,
   "Simples Nacional": 4,
   "Legalização": 4,
-  "Trabalhista": 11,
-  "Contabilidade": 14,
-  "Reforma Tributária": 9,
+  "Contabilidade": 13,
   "Tributário": 8,
   "Economia": 4,
   "MEI": 4
  },
  "itens": [
+  {
+   "titulo": "Banco de horas no fim do ano permite folgar no Natal e Ano-Novo?",
+   "link": "https://www.contabeis.com.br/noticias/81455/banco-de-horas-no-fim-do-ano-permite-folgar-no-natal-e-ano-novo/",
+   "resumo": "Compensação de jornada pode permitir folgas durante o recesso, mas depende das regras legais, do acordo aplicável e do saldo disponível do trabalhador. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-25T10:00:02-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "Novo DANFE da Reforma Tributária: veja campos de IBS e CBS",
+   "link": "https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/",
+   "resumo": "Novo leiaute do DANFE passa a apresentar IBS , CBS e Imposto Seletivo. Entenda os campos incluídos e o que empresas devem conferir. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-25T09:00:02-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
   {
    "titulo": "Como Abrir Empresa: Etapas, Escolha do CNAE, Fator R e Regime Tributário em 2027",
    "link": "https://jornalcontabil.com.br/noticia/como-abrir-empresa-cnae-fator-r/",
@@ -122,22 +140,67 @@
    "principal": true
   },
   {
-   "titulo": "VA, VR e cesta básica: regras para empresas no fim do ano",
-   "link": "https://www.contabeis.com.br/noticias/81374/va-vr-e-cesta-basica-regras-para-empresas-no-fim-do-ano/",
-   "resumo": "Empresas devem revisar contratos, benefícios e cadastro no PAT antes do fim do ano. Veja o que mudou no vale-alimentação, vale-refeição e cesta básica. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-24T15:00:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
+   "titulo": "Deduções de despesas com inovação tecnológica e os principais conflitos no Carf",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/por-dentro-do-carf/deducoes-de-despesas-com-inovacao-tecnologica-e-os-principais-conflitos-no-carf",
+   "resumo": "Demonstração robusta traz transparência e confiabilidade à substância das despesas decorrentes do incentivo",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-25T13:00:41+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
-   "titulo": "Inflação deve continuar pesando no bolso em 2027. O que pode ficar mais caro?",
-   "link": "https://jornalcontabil.com.br/noticia/inflacao-deve-continuar-pesando-no-bolso-em-2027-o-que-pode-ficar-mais-caro/",
-   "resumo": "Prévia da inflação encerrou dezembro com alta acumulada de 5,1% em 12 meses O post Inflação deve continuar pesando no bolso em 2027. O que pode ficar mais caro? apareceu primeiro em Jornal Contábil .",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-24T14:34:06+00:00",
+   "titulo": "STJ reverte acórdão do TJMT que anulava sentença arbitral por falta de esclarecimento da perícia",
+   "link": "https://www.jota.info/coberturas-especiais/jurisprudente/stj-reverte-acordao-do-tjmt-que-anulava-sentenca-arbitral-por-falta-de-esclarecimento-da-pericia",
+   "resumo": "Segundo a 4ª Turma, \"nem mesmo o indeferimento da produção da prova pericial enseja a nulidade de sentença arbitral\"",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-25T12:49:04+00:00",
    "categoria": "Contabilidade",
-   "principal": true
+   "principal": false
+  },
+  {
+   "titulo": "Será sua próxima música favorita uma melodia criada por um robô?",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/sera-sua-proxima-musica-favorita-uma-melodia-criada-por-um-robo",
+   "resumo": "É cada vez mais comum a criação em massa de músicas feitas por meio de inteligência artificial",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-25T12:23:40+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Novos arranjos redesenham o mercado de trabalho",
+   "link": "https://valor.globo.com/publicacoes/especiais/tendencias-do-futuro/noticia/2026/12/25/novos-arranjos-redesenham-o-mercado-de-trabalho.ghtml",
+   "resumo": "Ganhar mais sem assumir um cargo de chefia, trabalhar para uma empresa durante apenas alguns meses ou negociar os próprios horários sem abrir mão da carteira assinada são possibilidades que deverão…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-25T12:00:00+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Papa Leão XIV faz apelo de Natal sobre riscos da IA e sofrimento causado por guerras",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/25/papa-leo-xiv-faz-apelo-de-natal-sobre-riscos-da-ia-e-sofrimento-causado-por-guerras.ghtml",
+   "resumo": "Em uma fervorosa mensagem de Natal nesta sexta-feira (25), o papa Leão XIV pediu que o mundo “desperte” para os riscos da inteligência artificial (IA) e para o sofrimento humano causado nas guerras…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-25T11:32:27+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Proibição das bets: os prejuízos que já foram socializados e os que não devem ser",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/reg/proibicao-das-bets-os-prejuizos-que-ja-foram-socializados-e-os-que-nao-devem-ser",
+   "resumo": "A regulação de bets no Brasil falhou por ser tardia, mas o freio de arrumação chegou em boa hora",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-25T10:30:36+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Chef Henrique Fogaça não praticou fraude ao declarar IRPJ, decide Carf",
+   "link": "https://www.jota.info/tributos/chef-henrique-fogaca-nao-praticou-fraude-ao-declarar-irpj-decide-carf",
+   "resumo": "Venceu a posição de que a fiscalização não conseguiu juntar provas que comprovem a alegada fraude da operação",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-25T10:11:23+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
    "titulo": "Dispositivos cerebrais com IA podem abrir caminho para ‘vigilância mental’, alerta pesquisador",
@@ -158,15 +221,6 @@
    "principal": false
   },
   {
-   "titulo": "Você conhece o plenário virtual de repercussão geral do STF?",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/elas-no-jota/voce-conhece-o-plenario-virtual-de-repercussao-geral-do-stf",
-   "resumo": "Aspectos nem sempre conhecidos da sistemática da repercussão geral",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-25T05:08:02+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Em pronunciamento de Natal, Lula promete tarifa zero no transporte público e redução do preço dos alimentos",
    "link": "https://valor.globo.com/politica/noticia/2026/12/24/em-pronunciamento-de-natal-lula-promete-tarifa-zero-no-transporte-publico-e-reducao-do-preco-dos-alimentos.ghtml",
    "resumo": "O presidente Luiz Inácio Lula da Silva afirmou, nesta quinta-feira (24), que o governo pretende implementar, a partir de 2027, a tarifa zero nos fins de semana em todo o transporte público do país,…",
@@ -176,48 +230,12 @@
    "principal": false
   },
   {
-   "titulo": "Importação para uso próprio: impactos da consulta da Anvisa para a indústria",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/importacao-para-uso-proprio-impactos-da-consulta-da-anvisa-para-a-industria",
-   "resumo": "Registro e oferta local podem trazer ganhos expressivos à indústria, sobretudo de medicamentos órfãos",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-24T22:41:21+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "O IVA dual não pode virar conta de somar no restaurante",
    "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/o-iva-dual-nao-pode-virar-conta-de-somar-no-restaurante",
    "resumo": "Cálculo do IBS e da CBS é regra de apuração, não de exibição: cardápio deve continuar mostrando o preço final",
    "fonte": "JOTA Tributos",
    "data": "2026-12-24T22:17:00+00:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Avanços na luta contra o racismo no Judiciário: reflexões no Dia dos Direitos Humanos",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/avancos-na-luta-contra-o-racismo-no-judiciario-reflexoes-no-dia-dos-direitos-humanos",
-   "resumo": "Data comemorativa serve como lembrete de que combate ao racismo é parte indissociável do poder",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-24T20:37:53+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Alívio nos DTAs: O que muda com a nova regra de ativos diferidos dos bancos",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/24/o-que-muda-com-a-nova-regra-de-ativos-diferidos-dos-bancos.ghtml",
-   "resumo": "Os bancos, que há meses vinham discutindo mudanças nas regras de aproveitamento dos ativos fiscais diferidos (DTAs, na sigla em inglês), poderão aderir até o dia 31 deste mês ao novo regime, que…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-24T19:45:04+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Lei do carbono completa dois anos com regras pendentes",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/24/lei-do-carbono-completa-dois-anos-com-regras-pendentes-1.ghtml",
-   "resumo": "A Lei nº 15.042, que instituiu o Sistema Brasileiro de Comércio de Emissões de Gases de Efeito Estufa (SBCE), completou dois anos em 11 de dezembro de 2026, no mesmo mês em que vence o prazo assumido…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-24T19:20:51+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -248,24 +266,6 @@
    "principal": false
   },
   {
-   "titulo": "Governo formaliza prorrogação por 60 dias do imposto sobre exportação de petróleo",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/24/governo-formaliza-prorrogao-por-60-dias-do-imposto-sobre-exportao-de-petrleo.ghtml",
-   "resumo": "O governo federal formalizou a prorrogação por 60 dias da vigência da alíquota de 12% do Imposto de Exportação (IE) sobre o petróleo bruto. A medida consta de resolução do Comitê-Executivo de Gestão…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-24T17:00:29+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Escala 5x2: feriado conta como folga?",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/24/escala-5x2-feriado-conta-como-folga.ghtml",
-   "resumo": "A escala 5x2 foi implementada dias antes das celebrações de fim de ano. As comemorações de Natal e Ano Novo são feriados nacionais e não devem ser consideradas para os dois dias de descanso semanal…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-24T16:31:06+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
    "titulo": "Contribuição previdenciária do MEI será de R$ 87,15 em 2027",
    "link": "https://agenciasebrae.com.br/economia-e-politica/contribuicao-previdenciaria-do-mei-sera-de-r-8715-em-2027/",
    "resumo": "Os microempreendedores individuais (MEI) terão um novo valor de contribuição mensal à Previdência Social a partir de janeiro de 2027. Com o reajuste do salário mínimo, que passará de R$ 1.621 para R$…",
@@ -273,6 +273,24 @@
    "data": "2026-12-24T16:01:10+00:00",
    "categoria": "MEI",
    "principal": false
+  },
+  {
+   "titulo": "VA, VR e cesta básica: regras para empresas no fim do ano",
+   "link": "https://www.contabeis.com.br/noticias/81374/va-vr-e-cesta-basica-regras-para-empresas-no-fim-do-ano/",
+   "resumo": "Empresas devem revisar contratos, benefícios e cadastro no PAT antes do fim do ano. Veja o que mudou no vale-alimentação, vale-refeição e cesta básica. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-24T15:00:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Inflação deve continuar pesando no bolso em 2027. O que pode ficar mais caro?",
+   "link": "https://jornalcontabil.com.br/noticia/inflacao-deve-continuar-pesando-no-bolso-em-2027-o-que-pode-ficar-mais-caro/",
+   "resumo": "Prévia da inflação encerrou dezembro com alta acumulada de 5,1% em 12 meses O post Inflação deve continuar pesando no bolso em 2027. O que pode ficar mais caro? apareceu primeiro em Jornal Contábil .",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-24T14:34:06+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
@@ -325,15 +343,6 @@
    "resumo": "O prazo para adaptação à Reforma Tributária segue até o dia 28 de fevereiro de 2027. A confirmação do início das novas regras para o dia 1º de março de 2027 foi feita nesta quarta-feira (23), em nota…",
    "fonte": "Agência Sebrae",
    "data": "2026-12-24T13:10:31+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Reforma tributária tem 96 tópicos pendentes de regulamentação, diz levantamento",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/24/reforma-tributaria-tem-96-topicos-pendentes-de-regulamentacao-diz-levantamento.ghtml",
-   "resumo": "Apesar da edição de novos atos conjuntos entre a Receita Federal e o Comitê Gestor do IBS (CGIBS) nesta semana, ainda existem 96 tópicos totalmente pendentes de regulamentação, e outros 21…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-24T13:04:13+00:00",
    "categoria": "Reforma Tributária",
    "principal": false
   },
@@ -464,15 +473,6 @@
    "principal": true
   },
   {
-   "titulo": "Véspera de Natal: bancos, Correios e comércio abrem dia 24?",
-   "link": "https://www.contabeis.com.br/noticias/81306/vespera-de-natal-bancos-correios-e-comercio-abrem-dia-24/",
-   "resumo": "Véspera de Natal não é feriado; bancos podem adotar horário especial, enquanto Correios e comércio têm funcionamento variável em 24 de dezembro. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-24T09:00:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
    "titulo": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
    "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta-feira (23) os nomes que vão integrar a equipe econômica do quarto mandato do presidente Luiz Inácio Lula da Silva. A…",
@@ -480,15 +480,6 @@
    "data": "2026-12-23T15:22:00-03:00",
    "categoria": "Reforma Tributária",
    "principal": false
-  },
-  {
-   "titulo": "Recesso de fim de ano: empresa pode convocar funcionários?",
-   "link": "https://www.contabeis.com.br/noticias/80607/recesso-de-fim-de-ano-empresa-pode-convocar-funcionarios/",
-   "resumo": "Recesso não é previsto na CLT como direito obrigatório. Entenda quando a empresa pode manter equipes trabalhando e quais são os limites para convocar empregados. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-23T15:00:01-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
   },
   {
    "titulo": "MEI terá dívidas perdoadas a partir de janeiro, mas com condições",
@@ -609,7 +600,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-25T10:00:03.001882+00:00",
+  "atualizado": "2026-12-25T13:09:48.187852+00:00",
   "meses": [
    {
     "ano": 2026,
