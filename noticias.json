@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T04:09:54.818719+00:00",
+ "atualizado": "2026-12-25T07:27:34.405686+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -20,9 +20,9 @@
    "publicadas": 0
   },
   "ContNews": {
-   "lidas": 0,
+   "lidas": 3,
    "no_tema": 0,
-   "origem": "falhou (URLError)",
+   "origem": "https://www.contnews.com.br/feed/",
    "publicadas": 0
   },
   "Jornal Contábil": {
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 4
+   "publicadas": 5
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -71,7 +71,7 @@
    "lidas": 100,
    "no_tema": 31,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 13
+   "publicadas": 12
   }
  },
  "categorias": {
@@ -138,6 +138,24 @@
    "data": "2026-12-24T14:34:06+00:00",
    "categoria": "Contabilidade",
    "principal": true
+  },
+  {
+   "titulo": "Prevenção à lavagem de dinheiro em 2027: cinco lições do BC e do Coaf",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/prevencao-a-lavagem-de-dinheiro-em-2027-cinco-licoes-do-bc-e-do-coaf",
+   "resumo": "Quando o que está escrito coincide com o que é executado, o resultado são controles internos efetivos",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-25T07:06:24+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Você conhece o plenário virtual de repercussão geral do STF?",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/elas-no-jota/voce-conhece-o-plenario-virtual-de-repercussao-geral-do-stf",
+   "resumo": "Aspectos nem sempre conhecidos da sistemática da repercussão geral",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-25T05:08:02+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
   },
   {
    "titulo": "Em pronunciamento de Natal, Lula promete tarifa zero no transporte público e redução do preço dos alimentos",
@@ -227,15 +245,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-24T17:00:29+00:00",
    "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Balanço atrasado do BRB ainda de 2025 deve ser divulgado em janeiro, diz presidente",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/24/balanco-atrasado-do-brb-ainda-de-2025-deve-ser-divulgado-em-janeiro-diz-presidente.ghtml",
-   "resumo": "O presidente do Banco de Brasília (BRB), Nelson de Souza, afirmou nesta quinta-feira (24), em entrevista coletiva da qual também participou a governadora do Distrito Federal, Celina Leão (PP), que o…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-24T16:31:42+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -344,15 +353,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-24T12:57:18+00:00",
    "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "TJSP condena fornecedora por falta de insumos em loja do Subway próximo do Natal",
-   "link": "https://www.jota.info/justica/tjsp-condena-fornecedora-por-falta-de-insumos-em-loja-do-subway-proximo-do-natal",
-   "resumo": "Corte manteve R$ 10,6 mil de indenização por lucros cessantes e danos materiais, mas excluiu a reparação por dano moral",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-24T12:53:55+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -600,7 +600,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-25T04:10:14.993445+00:00",
+  "atualizado": "2026-12-25T07:27:55.226351+00:00",
   "meses": [
    {
     "ano": 2026,
