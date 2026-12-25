@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T01:23:57.153478+00:00",
+ "atualizado": "2026-12-25T04:09:54.818719+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -20,9 +20,9 @@
    "publicadas": 0
   },
   "ContNews": {
-   "lidas": 3,
+   "lidas": 0,
    "no_tema": 0,
-   "origem": "https://www.contnews.com.br/feed/",
+   "origem": "falhou (URLError)",
    "publicadas": 0
   },
   "Jornal Contábil": {
@@ -600,7 +600,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-25T01:24:19.777186+00:00",
+  "atualizado": "2026-12-25T04:10:14.993445+00:00",
   "meses": [
    {
     "ano": 2026,
