@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T21:52:38.039237+00:00",
+ "atualizado": "2026-12-25T01:23:57.153478+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -77,12 +77,12 @@
  "categorias": {
   "Simples Nacional": 4,
   "Legalização": 4,
-  "Trabalhista": 12,
-  "Contabilidade": 13,
+  "Trabalhista": 11,
+  "Contabilidade": 14,
   "Tributário": 8,
+  "Reforma Tributária": 8,
   "Economia": 4,
-  "MEI": 4,
-  "Reforma Tributária": 8
+  "MEI": 4
  },
  "itens": [
   {
@@ -138,6 +138,33 @@
    "data": "2026-12-24T14:34:06+00:00",
    "categoria": "Contabilidade",
    "principal": true
+  },
+  {
+   "titulo": "Em pronunciamento de Natal, Lula promete tarifa zero no transporte público e redução do preço dos alimentos",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/24/em-pronunciamento-de-natal-lula-promete-tarifa-zero-no-transporte-publico-e-reducao-do-preco-dos-alimentos.ghtml",
+   "resumo": "O presidente Luiz Inácio Lula da Silva afirmou, nesta quinta-feira (24), que o governo pretende implementar, a partir de 2027, a tarifa zero nos fins de semana em todo o transporte público do país,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-24T23:45:27+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Importação para uso próprio: impactos da consulta da Anvisa para a indústria",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/importacao-para-uso-proprio-impactos-da-consulta-da-anvisa-para-a-industria",
+   "resumo": "Registro e oferta local podem trazer ganhos expressivos à indústria, sobretudo de medicamentos órfãos",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-24T22:41:21+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "O IVA dual não pode virar conta de somar no restaurante",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/o-iva-dual-nao-pode-virar-conta-de-somar-no-restaurante",
+   "resumo": "Cálculo do IBS e da CBS é regra de apuração, não de exibição: cardápio deve continuar mostrando o preço final",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-24T22:17:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
   },
   {
    "titulo": "Avanços na luta contra o racismo no Judiciário: reflexões no Dia dos Direitos Humanos",
@@ -227,15 +254,6 @@
    "fonte": "Agência Sebrae",
    "data": "2026-12-24T16:01:10+00:00",
    "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "Fiscalização eletrônica muda a gestão do seguro de carga",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/24/fiscalizacao-eletronica-muda-a-gestao-do-seguro-de-carga-1.ghtml",
-   "resumo": "Quase seis meses após o início da verificação automática das apólices pela Agência Nacional de Transportes Terrestres (ANTT), as transportadoras rodoviárias de cargas passaram a ter a regularidade…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-24T15:26:01+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -392,15 +410,6 @@
    "principal": true
   },
   {
-   "titulo": "OAB pede ao STF que a reforma tributária tenha início em 2028",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/oab-pede-ao-stf-que-a-reforma-tributaria-tenha-inicio-em-2028",
-   "resumo": "De acordo com a OAB, o prazo se justifica pelas providências ainda necessárias para o início da reforma, como edição de atos regulamentares e realização de testes",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-24T11:15:38+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
    "titulo": "Quase 8 em cada 10 MEIs devem sentir menos os efeitos da Reforma Tributária",
    "link": "https://agenciasebrae.com.br/dados/quase-8-em-cada-10-meis-devem-sentir-menos-os-efeitos-da-reforma-tributaria/",
    "resumo": "Quase oito em cada dez microempreendedores individuais (MEIs) devem sentir menos os efeitos da Reforma Tributária, que começa nova fase de implementação em 2027. É o que indica a 14ª edição da…",
@@ -444,15 +453,6 @@
    "data": "2026-12-24T10:00:02-03:00",
    "categoria": "Trabalhista",
    "principal": true
-  },
-  {
-   "titulo": "O que da Justiça do Trabalho chega ao STF por reclamação",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/trabalho-previdencia-empresas/o-que-da-justica-do-trabalho-chega-ao-stf-por-reclamacao",
-   "resumo": "Da greve à pejotização, um guia das matérias que levam causas trabalhistas diretamente ao Supremo",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-24T10:00:01+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
   },
   {
    "titulo": "Véspera de Natal: bancos, Correios e comércio abrem dia 24?",
@@ -600,7 +600,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-24T21:53:08.627686+00:00",
+  "atualizado": "2026-12-25T01:24:19.777186+00:00",
   "meses": [
    {
     "ano": 2026,
