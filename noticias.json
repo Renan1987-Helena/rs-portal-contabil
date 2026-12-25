@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T07:27:34.405686+00:00",
+ "atualizado": "2026-12-25T09:59:46.073174+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -69,9 +69,9 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 31,
+   "no_tema": 32,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 12
+   "publicadas": 13
   }
  },
  "categorias": {
@@ -79,8 +79,8 @@
   "Legalização": 4,
   "Trabalhista": 11,
   "Contabilidade": 14,
+  "Reforma Tributária": 9,
   "Tributário": 8,
-  "Reforma Tributária": 8,
   "Economia": 4,
   "MEI": 4
  },
@@ -138,6 +138,15 @@
    "data": "2026-12-24T14:34:06+00:00",
    "categoria": "Contabilidade",
    "principal": true
+  },
+  {
+   "titulo": "Dispositivos cerebrais com IA podem abrir caminho para ‘vigilância mental’, alerta pesquisador",
+   "link": "https://valor.globo.com/inovacao/noticia/2026/12/25/dispositivos-cerebrais-com-ia-podem-abrir-caminho-para-vigilancia-mental-alerta-pesquisador.ghtml",
+   "resumo": "O avanço da inteligência artificial tem acelerado o desenvolvimento de dispositivos capazes de transformar sinais cerebrais em fala, uma tecnologia que pode beneficiar milhões de pessoas que perderam…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-25T09:00:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
   },
   {
    "titulo": "Prevenção à lavagem de dinheiro em 2027: cinco lições do BC e do Coaf",
@@ -600,7 +609,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-25T07:27:55.226351+00:00",
+  "atualizado": "2026-12-25T10:00:03.001882+00:00",
   "meses": [
    {
     "ano": 2026,
