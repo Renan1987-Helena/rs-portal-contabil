@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T13:09:29.671915+00:00",
+ "atualizado": "2026-12-25T15:56:03.698549+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 7
+   "publicadas": 6
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,22 +69,40 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 31,
+   "no_tema": 30,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 10
+   "publicadas": 9
   }
  },
  "categorias": {
-  "Trabalhista": 11,
-  "Reforma Tributária": 9,
+  "Contabilidade": 13,
+  "Trabalhista": 10,
+  "Reforma Tributária": 8,
   "Simples Nacional": 4,
   "Legalização": 4,
-  "Contabilidade": 13,
   "Tributário": 8,
   "Economia": 4,
   "MEI": 4
  },
  "itens": [
+  {
+   "titulo": "Empresa pode contratar trabalhador temporário diretamente?",
+   "link": "https://www.contabeis.com.br/noticias/81310/empresa-pode-contratar-trabalhador-temporario-diretamente/",
+   "resumo": "Entenda por que o trabalho temporário exige intermediação de empresa registrada e quais contratos podem ser feitos diretamente pelo empregador. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-25T12:00:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Balanço patrimonial: entenda como avaliar a empresa",
+   "link": "https://www.contabeis.com.br/noticias/81154/balanco-patrimonial-entenda-como-avaliar-a-empresa/",
+   "resumo": "Demonstrativo reúne bens, direitos e obrigações do negócio e ajuda empresários a analisar a situação financeira e tomar decisões. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-25T11:00:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
   {
    "titulo": "Banco de horas no fim do ano permite folgar no Natal e Ano-Novo?",
    "link": "https://www.contabeis.com.br/noticias/81455/banco-de-horas-no-fim-do-ano-permite-folgar-no-natal-e-ano-novo/",
@@ -122,22 +140,40 @@
    "principal": true
   },
   {
-   "titulo": "Confraternização da empresa: quem responde por acidentes e problemas na festa?",
-   "link": "https://jornalcontabil.com.br/noticia/confraternizacao-da-empresa-quem-responde-por-acidentes-e-problemas-na-festa/",
-   "resumo": "Acidentes, brigas e situações de assédio durante eventos corporativos podem gerar processos trabalhistas O post Confraternização da empresa: quem responde por acidentes e problemas na festa? apareceu…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-24T16:18:19+00:00",
-   "categoria": "Trabalhista",
-   "principal": true
+   "titulo": "O destaque de Dino e a pergunta que o acordo da reforma evitou",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-destaque-de-dino-e-a-pergunta-que-o-acordo-da-reforma-evitou",
+   "resumo": "Plenário terá de dizer se acordo pode suspender a extinção do PIS e da Cofins prevista em emenda constitucional",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-25T15:38:10+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
-   "titulo": "Compras pela internet disparam no Natal e crescem oito vezes mais que nas lojas físicas",
-   "link": "https://jornalcontabil.com.br/noticia/compras-pela-internet-disparam-no-natal-e-crescem-oito-vezes-mais-que-nas-lojas-fisicas/",
-   "resumo": "Levantamento da Visa aponta alta de 21,2% nos gastos do comércio eletrônico brasileiro durante a temporada de festas O post Compras pela internet disparam no Natal e crescem oito vezes mais que nas…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-24T15:05:35+00:00",
+   "titulo": "Maior seletividade de investidor pode deixar real mais dependente da política fiscal, diz banco suíço",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/25/maior-seletividade-de-investidor-pode-deixar-real-mais-dependente-da-politica-fiscal-diz-banco-suico.ghtml",
+   "resumo": "Os juros mais elevados nos Estados Unidos no ano que vem devem fazer com que os investidores globais olhem para os ativos considerados arriscados de forma mais seletiva. Por isso, o UBP, banco…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-25T15:36:13+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "STF: o que 2026 fragmentou dificilmente 2027 unirá",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/coluna-flavia-maia/stf-o-que-2026-fragmentou-dificilmente-2027-unira",
+   "resumo": "Em meio a episódios de derrubadas de decisões, Gilmar Mendes deixou público um conflito interno que não nasceu da noite para o dia",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-25T14:00:37+00:00",
    "categoria": "Contabilidade",
-   "principal": true
+   "principal": false
+  },
+  {
+   "titulo": "Democratas dizem que irão se opor a qualquer ação militar dos EUA em Cuba",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/25/democratas-dizem-que-iro-se-opor-a-qualquer-ao-militar-dos-eua-em-cuba.ghtml",
+   "resumo": "Parlamentares democratas dos Estados Unidos sinalizaram que se irão se opor a qualquer intervenção militar em Cuba, em meio à escalada da retórica do governo do presidente Donald Trump contra a ilha…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-25T13:43:18+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
    "titulo": "Deduções de despesas com inovação tecnológica e os principais conflitos no Carf",
@@ -185,21 +221,12 @@
    "principal": false
   },
   {
-   "titulo": "Proibição das bets: os prejuízos que já foram socializados e os que não devem ser",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/reg/proibicao-das-bets-os-prejuizos-que-ja-foram-socializados-e-os-que-nao-devem-ser",
-   "resumo": "A regulação de bets no Brasil falhou por ser tardia, mas o freio de arrumação chegou em boa hora",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-25T10:30:36+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Chef Henrique Fogaça não praticou fraude ao declarar IRPJ, decide Carf",
-   "link": "https://www.jota.info/tributos/chef-henrique-fogaca-nao-praticou-fraude-ao-declarar-irpj-decide-carf",
-   "resumo": "Venceu a posição de que a fiscalização não conseguiu juntar provas que comprovem a alegada fraude da operação",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-25T10:11:23+00:00",
-   "categoria": "Tributário",
+   "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
+   "resumo": "O dia 26 de dezembro é marcado pelo retorno de muitos consumidores às lojas para a troca dos presentes de Natal. Para evitar transtornos e surpresas, é necessário estar atento às regras do Código de…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-25T10:19:00-03:00",
+   "categoria": "Economia",
    "principal": false
   },
   {
@@ -209,24 +236,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-25T09:00:00+00:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Prevenção à lavagem de dinheiro em 2027: cinco lições do BC e do Coaf",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/prevencao-a-lavagem-de-dinheiro-em-2027-cinco-licoes-do-bc-e-do-coaf",
-   "resumo": "Quando o que está escrito coincide com o que é executado, o resultado são controles internos efetivos",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-25T07:06:24+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Em pronunciamento de Natal, Lula promete tarifa zero no transporte público e redução do preço dos alimentos",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/24/em-pronunciamento-de-natal-lula-promete-tarifa-zero-no-transporte-publico-e-reducao-do-preco-dos-alimentos.ghtml",
-   "resumo": "O presidente Luiz Inácio Lula da Silva afirmou, nesta quinta-feira (24), que o governo pretende implementar, a partir de 2027, a tarifa zero nos fins de semana em todo o transporte público do país,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-24T23:45:27+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -266,6 +275,15 @@
    "principal": false
   },
   {
+   "titulo": "Confraternização da empresa: quem responde por acidentes e problemas na festa?",
+   "link": "https://jornalcontabil.com.br/noticia/confraternizacao-da-empresa-quem-responde-por-acidentes-e-problemas-na-festa/",
+   "resumo": "Acidentes, brigas e situações de assédio durante eventos corporativos podem gerar processos trabalhistas O post Confraternização da empresa: quem responde por acidentes e problemas na festa? apareceu…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-24T16:18:19+00:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
    "titulo": "Contribuição previdenciária do MEI será de R$ 87,15 em 2027",
    "link": "https://agenciasebrae.com.br/economia-e-politica/contribuicao-previdenciaria-do-mei-sera-de-r-8715-em-2027/",
    "resumo": "Os microempreendedores individuais (MEI) terão um novo valor de contribuição mensal à Previdência Social a partir de janeiro de 2027. Com o reajuste do salário mínimo, que passará de R$ 1.621 para R$…",
@@ -273,6 +291,15 @@
    "data": "2026-12-24T16:01:10+00:00",
    "categoria": "MEI",
    "principal": false
+  },
+  {
+   "titulo": "Compras pela internet disparam no Natal e crescem oito vezes mais que nas lojas físicas",
+   "link": "https://jornalcontabil.com.br/noticia/compras-pela-internet-disparam-no-natal-e-crescem-oito-vezes-mais-que-nas-lojas-fisicas/",
+   "resumo": "Levantamento da Visa aponta alta de 21,2% nos gastos do comércio eletrônico brasileiro durante a temporada de festas O post Compras pela internet disparam no Natal e crescem oito vezes mais que nas…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-24T15:05:35+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "VA, VR e cesta básica: regras para empresas no fim do ano",
@@ -392,15 +419,6 @@
    "principal": true
   },
   {
-   "titulo": "Braskem obtém antidumping integral sobre polietileno dos EUA e Canadá até 2031",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/24/braskem-obtm-antidumping-integral-sobre-polietileno-dos-eua-e-canad-at-2031.ghtml",
-   "resumo": "A Braskem informou, na noite de ontem, que o Comitê-Executivo de Gestão (Gecex), da Câmara de Comércio Exterior, a aplicação integral dos direitos antidumping sobre as importações de resinas de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-24T12:17:50+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
    "resumo": "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira…",
@@ -444,42 +462,6 @@
    "data": "2026-12-24T11:00:02-03:00",
    "categoria": "Trabalhista",
    "principal": true
-  },
-  {
-   "titulo": "Contabilidade em 2027: desafios e oportunidades",
-   "link": "https://www.contabeis.com.br/noticias/81279/contabilidade-em-2027-desafios-e-oportunidades/",
-   "resumo": "Marcelo Voigt aborda planejamento, inovação e mudanças para empresas contábeis Leia mais em https://www.contabeis.com.br/noticias/81279/contabilidade-em-2027-desafios-e-oportunidades/",
-   "fonte": "Contábeis",
-   "data": "2026-12-24T10:30:12-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Otimista com o real, Standard Chartered enfatiza necessidade de ajuste fiscal",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/24/otimista-com-o-real-standard-chartered-enfatiza-necessidade-de-ajuste-fiscal.ghtml",
-   "resumo": "Os primeiros sinais da nova gestão do presidente Luiz Inácio Lula da Silva (PT) indicaram um aceno para algum esforço fiscal à frente. O apontamento é feito pelo diretor de estratégia soberana de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-24T10:01:00+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Fim de ano exige atenção das empresas a direitos trabalhistas e prazos",
-   "link": "https://www.contabeis.com.br/noticias/81323/fim-de-ano-exige-atencao-das-empresas-a-direitos-trabalhistas-e-prazos/",
-   "resumo": "13º salário, férias , FGTS e reajustes coletivos estão entre as obrigações que contadores e profissionais de Departamento Pessoal devem acompanhar no encerramento do ano. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-24T10:00:02-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
-   "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta-feira (23) os nomes que vão integrar a equipe econômica do quarto mandato do presidente Luiz Inácio Lula da Silva. A…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-23T15:22:00-03:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
   },
   {
    "titulo": "MEI terá dívidas perdoadas a partir de janeiro, mas com condições",
@@ -600,7 +582,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-25T13:09:48.187852+00:00",
+  "atualizado": "2026-12-25T15:56:23.670824+00:00",
   "meses": [
    {
     "ano": 2026,
