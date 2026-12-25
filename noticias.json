@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T15:56:03.698549+00:00",
+ "atualizado": "2026-12-25T19:00:17.856132+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -69,22 +69,49 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 30,
+   "no_tema": 29,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 9
+   "publicadas": 7
   }
  },
  "categorias": {
-  "Contabilidade": 13,
-  "Trabalhista": 10,
   "Reforma Tributária": 8,
-  "Simples Nacional": 4,
-  "Legalização": 4,
+  "Trabalhista": 8,
+  "Contabilidade": 13,
   "Tributário": 8,
   "Economia": 4,
+  "Simples Nacional": 4,
+  "Legalização": 4,
   "MEI": 4
  },
  "itens": [
+  {
+   "titulo": "IBS e CBS: o que acontece quando o cliente cancela uma compra depois do pagamento?",
+   "link": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-o-que-acontece-quando-o-cliente-cancela-uma-compra-depois-do-pagamento/",
+   "resumo": "Empresas precisarão controlar estornos, créditos e documentos fiscais para evitar cobranças indevidas O post IBS e CBS: o que acontece quando o cliente cancela uma compra depois do pagamento?…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-25T17:44:55+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Empresa pode escolher quando o funcionário tira férias?",
+   "link": "https://www.contabeis.com.br/noticias/81149/empresa-pode-escolher-quando-o-funcionario-tira-ferias/",
+   "resumo": "CLT permite que o empregador defina o período de férias , inclusive no fim do ano, mas exige aviso prévio e cumprimento de regras. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-25T15:00:01-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "Profissões em alta em 2027: veja áreas com salários de até R$ 93,5 mil",
+   "link": "https://www.contabeis.com.br/noticias/81456/profissoes-em-alta-em-2027-veja-areas-com-salarios-de-ate-r-93-5-mil/",
+   "resumo": "Guia Salarial 2027 aponta cargos em alta, salários de até R$ 93,5 mil e habilidades valorizadas em Contabilidade , Tecnologia e outras áreas. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-25T14:00:01-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
   {
    "titulo": "Empresa pode contratar trabalhador temporário diretamente?",
    "link": "https://www.contabeis.com.br/noticias/81310/empresa-pode-contratar-trabalhador-temporario-diretamente/",
@@ -110,33 +137,6 @@
    "fonte": "Contábeis",
    "data": "2026-12-25T10:00:02-03:00",
    "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Novo DANFE da Reforma Tributária: veja campos de IBS e CBS",
-   "link": "https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/",
-   "resumo": "Novo leiaute do DANFE passa a apresentar IBS , CBS e Imposto Seletivo. Entenda os campos incluídos e o que empresas devem conferir. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-25T09:00:02-03:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "Como Abrir Empresa: Etapas, Escolha do CNAE, Fator R e Regime Tributário em 2027",
-   "link": "https://jornalcontabil.com.br/noticia/como-abrir-empresa-cnae-fator-r/",
-   "resumo": "Resumo executivo Este artigo aprofunda o tema Como Abrir Empresa, CNAE e Fator R para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades públicas…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-24T17:24:27+00:00",
-   "categoria": "Simples Nacional",
-   "principal": true
-  },
-  {
-   "titulo": "CNPJ Técnico e Reforma Tributária: Cronograma, Riscos, Governança e Transição 2027",
-   "link": "https://jornalcontabil.com.br/noticia/cnpj-tecnico-reforma-tributaria-2027/",
-   "resumo": "Resumo executivo Este artigo aprofunda o tema CNPJ Técnico e Reforma Tributária (CBS/IBS) para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-24T17:02:47+00:00",
-   "categoria": "Legalização",
    "principal": true
   },
   {
@@ -230,6 +230,15 @@
    "principal": false
   },
   {
+   "titulo": "Novo DANFE da Reforma Tributária: veja campos de IBS e CBS",
+   "link": "https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/",
+   "resumo": "Novo leiaute do DANFE passa a apresentar IBS , CBS e Imposto Seletivo. Entenda os campos incluídos e o que empresas devem conferir. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-25T09:00:02-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
    "titulo": "Dispositivos cerebrais com IA podem abrir caminho para ‘vigilância mental’, alerta pesquisador",
    "link": "https://valor.globo.com/inovacao/noticia/2026/12/25/dispositivos-cerebrais-com-ia-podem-abrir-caminho-para-vigilancia-mental-alerta-pesquisador.ghtml",
    "resumo": "O avanço da inteligência artificial tem acelerado o desenvolvimento de dispositivos capazes de transformar sinais cerebrais em fala, uma tecnologia que pode beneficiar milhões de pessoas que perderam…",
@@ -248,22 +257,13 @@
    "principal": false
   },
   {
-   "titulo": "Ceia dividida entre famílias ganha força em São Paulo",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/24/ceia-dividida-entre-familias-ganha-forca-em-sao-paulo-1.ghtml",
-   "resumo": "A ceia de Natal segue como um dos principais momentos de compra de alimentos do ano no estado de São Paulo, e em 2026 ela chega com preços mais altos nas gôndolas. Na capital, na Grande São Paulo e…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-24T18:55:52+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Polícia prende segundo suspeito de participar do assassinato do prefeito de Rio Bonito (RJ)",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/24/polcia-prende-segundo-suspeito-de-participar-do-assassinato-do-prefeito-de-rio-bonito-rj.ghtml",
-   "resumo": "A Polícia Civil prendeu ontem o segundo suspeito de participar do assassinato de Marcos Abrahão (União Brasil), que era prefeito de Rio Bonito, na região metropolitana do Rio de Janeiro. Leonardo…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-24T17:19:13+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
+   "titulo": "Como Abrir Empresa: Etapas, Escolha do CNAE, Fator R e Regime Tributário em 2027",
+   "link": "https://jornalcontabil.com.br/noticia/como-abrir-empresa-cnae-fator-r/",
+   "resumo": "Resumo executivo Este artigo aprofunda o tema Como Abrir Empresa, CNAE e Fator R para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades públicas…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-24T17:24:27+00:00",
+   "categoria": "Simples Nacional",
+   "principal": true
   },
   {
    "titulo": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
@@ -273,6 +273,15 @@
    "data": "2026-12-24T17:17:00-03:00",
    "categoria": "Economia",
    "principal": false
+  },
+  {
+   "titulo": "CNPJ Técnico e Reforma Tributária: Cronograma, Riscos, Governança e Transição 2027",
+   "link": "https://jornalcontabil.com.br/noticia/cnpj-tecnico-reforma-tributaria-2027/",
+   "resumo": "Resumo executivo Este artigo aprofunda o tema CNPJ Técnico e Reforma Tributária (CBS/IBS) para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-24T17:02:47+00:00",
+   "categoria": "Legalização",
+   "principal": true
   },
   {
    "titulo": "Confraternização da empresa: quem responde por acidentes e problemas na festa?",
@@ -410,15 +419,6 @@
    "principal": true
   },
   {
-   "titulo": "Cashback da reforma tributária: quem recebe e a partir de quando",
-   "link": "https://jornalcontabil.com.br/noticia/cashback-da-reforma-tributaria-quem-recebe-2027/",
-   "resumo": "Famílias de baixa renda terão parte do imposto de volta nas compras feitas a partir de março de 2027. Em contas como luz e água, a devolução da CBS pode chegar a 100%. O post Cashback da reforma…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-24T12:24:53+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
    "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
    "resumo": "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira…",
@@ -437,15 +437,6 @@
    "principal": true
   },
   {
-   "titulo": "Decreto nº 13.219 fixa salário mínimo de 2027 em R$ 1.743 e define dois valores por hora",
-   "link": "https://www.contabeis.com.br/noticias/81995/decreto-no-13-219-fixa-salario-minimo-de-2027-em-r-1-743-e-define-dois-valores-por-hora/",
-   "resumo": "Decreto fixa o salário mínimo de 2027 em R$ 1.743 por mês e R$ 58,10 por dia. Piso por hora muda em 16 de dezembro com a troca do divisor de 210 para 200. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-24T11:30:01-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
    "titulo": "Quase 8 em cada 10 MEIs devem sentir menos os efeitos da Reforma Tributária",
    "link": "https://agenciasebrae.com.br/dados/quase-8-em-cada-10-meis-devem-sentir-menos-os-efeitos-da-reforma-tributaria/",
    "resumo": "Quase oito em cada dez microempreendedores individuais (MEIs) devem sentir menos os efeitos da Reforma Tributária, que começa nova fase de implementação em 2027. É o que indica a 14ª edição da…",
@@ -453,15 +444,6 @@
    "data": "2026-12-24T11:00:55+00:00",
    "categoria": "Reforma Tributária",
    "principal": false
-  },
-  {
-   "titulo": "Presente de Natal para funcionários gera encargos?",
-   "link": "https://www.contabeis.com.br/noticias/80752/presente-de-natal-para-funcionarios-gera-encargos/",
-   "resumo": "Cestas, cartões-presente e pagamentos em dinheiro têm tratamentos diferentes. Entenda quando o benefício pode gerar INSS , FGTS e Imposto de Renda . Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-24T11:00:02-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
   },
   {
    "titulo": "MEI terá dívidas perdoadas a partir de janeiro, mas com condições",
@@ -582,7 +564,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-25T15:56:23.670824+00:00",
+  "atualizado": "2026-12-25T19:00:40.355314+00:00",
   "meses": [
    {
     "ano": 2026,
