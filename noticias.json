@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T15:47:58.145466+00:00",
+ "atualizado": "2026-12-26T19:00:30.619684+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -20,9 +20,9 @@
    "publicadas": 0
   },
   "ContNews": {
-   "lidas": 3,
+   "lidas": 0,
    "no_tema": 0,
-   "origem": "https://www.contnews.com.br/feed/",
+   "origem": "falhou (URLError)",
    "publicadas": 0
   },
   "Jornal Contábil": {
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 5
+   "publicadas": 6
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,7 +69,7 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 27,
+   "no_tema": 25,
    "origem": "https://pox.globo.com/rss/valor/",
    "publicadas": 9
   }
@@ -77,7 +77,7 @@
  "categorias": {
   "Contabilidade": 14,
   "Reforma Tributária": 8,
-  "Trabalhista": 7,
+  "Trabalhista": 8,
   "Economia": 5,
   "Tributário": 8,
   "MEI": 4,
@@ -138,6 +138,15 @@
    "data": "2026-12-25T14:00:01-03:00",
    "categoria": "Trabalhista",
    "principal": true
+  },
+  {
+   "titulo": "O desafio do consignado: mais segurança ao aposentado, sem barreiras ao crédito",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-desafio-do-consignado-mais-seguranca-ao-aposentado-sem-barreiras-ao-credito",
+   "resumo": "INSS prepara revisão das regras do crédito consignado, com expectativa de publicação de nova instrução normativa",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-26T18:04:13+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
   },
   {
    "titulo": "Maturidade digital: a transformação da saúde pública de Goiás",
@@ -573,7 +582,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-26T15:48:18.428995+00:00",
+  "atualizado": "2026-12-26T19:01:01.951974+00:00",
   "meses": [
    {
     "ano": 2026,
