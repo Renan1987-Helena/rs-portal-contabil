@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T07:16:52.647402+00:00",
+ "atualizado": "2026-12-26T09:52:57.163564+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 7
+   "publicadas": 8
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -71,15 +71,15 @@
    "lidas": 100,
    "no_tema": 30,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 8
+   "publicadas": 7
   }
  },
  "categorias": {
   "Reforma Tributária": 9,
   "Trabalhista": 8,
   "Contabilidade": 14,
-  "MEI": 4,
   "Tributário": 8,
+  "MEI": 4,
   "Economia": 4,
   "Simples Nacional": 4,
   "Legalização": 4
@@ -140,6 +140,24 @@
    "principal": true
   },
   {
+   "titulo": "Pessoas jurídicas podem ser autoras de softwares, diz Carf",
+   "link": "https://www.jota.info/tributos/pessoas-juridicas-podem-ser-autoras-de-softwares-diz-carf",
+   "resumo": "Conselho derrubou cobranças de IRPJ contra a Microsoft do Brasil por deduções de valores remetidos ao exterior",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-26T09:12:49+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Patrocínio da Fatal Fans e os limites da ação civil pública",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/patrocinio-da-fatal-fans-e-os-limites-da-acao-civil-publica",
+   "resumo": "Retirada da marca Fatal Fans dos uniformes do Corinthians levanta debate sobre os limites da atuação do Ministério Público e do Judiciário na regulação da publicidade",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-26T07:38:58+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
    "titulo": "A reforma tributária também é um problema regulatório",
    "link": "https://www.jota.info/tributos/a-reforma-tributaria-tambem-e-um-problema-regulatorio",
    "resumo": "O Acórdão 3.290/2026 do TCU mostra como as regras da transição podem mudar o resultado de uma licitação",
@@ -182,15 +200,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-25T20:04:47+00:00",
    "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Conflito da Nova Lei do Gás na ADI 7.862 e os riscos para abertura do mercado",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/conflito-da-nova-lei-do-gas-na-adi-7-862-e-os-riscos-para-abertura-do-mercado",
-   "resumo": "Impasse, que por anos se desenrolou nos gabinetes da ANP, encontrou agora no STF o seu árbitro",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-25T20:00:13+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -254,15 +263,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-25T12:00:00+00:00",
    "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Papa Leão XIV faz apelo de Natal sobre riscos da IA e sofrimento causado por guerras",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/25/papa-leo-xiv-faz-apelo-de-natal-sobre-riscos-da-ia-e-sofrimento-causado-por-guerras.ghtml",
-   "resumo": "Em uma fervorosa mensagem de Natal nesta sexta-feira (25), o papa Leão XIV pediu que o mundo “desperte” para os riscos da inteligência artificial (IA) e para o sofrimento humano causado nas guerras…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-25T11:32:27+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -582,7 +582,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-26T07:17:15.062006+00:00",
+  "atualizado": "2026-12-26T09:53:34.550027+00:00",
   "meses": [
    {
     "ano": 2026,
