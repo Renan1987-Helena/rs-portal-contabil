@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T03:59:43.887871+00:00",
+ "atualizado": "2026-12-26T07:16:52.647402+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 6
+   "publicadas": 7
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -71,7 +71,7 @@
    "lidas": 100,
    "no_tema": 30,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 9
+   "publicadas": 8
   }
  },
  "categorias": {
@@ -138,6 +138,15 @@
    "data": "2026-12-25T10:00:02-03:00",
    "categoria": "Trabalhista",
    "principal": true
+  },
+  {
+   "titulo": "A reforma tributária também é um problema regulatório",
+   "link": "https://www.jota.info/tributos/a-reforma-tributaria-tambem-e-um-problema-regulatorio",
+   "resumo": "O Acórdão 3.290/2026 do TCU mostra como as regras da transição podem mudar o resultado de uma licitação",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-26T05:36:58+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
   },
   {
    "titulo": "A confissão que não condena pode diminuir a pena?",
@@ -273,15 +282,6 @@
    "data": "2026-12-25T09:00:02-03:00",
    "categoria": "Reforma Tributária",
    "principal": true
-  },
-  {
-   "titulo": "Dispositivos cerebrais com IA podem abrir caminho para ‘vigilância mental’, alerta pesquisador",
-   "link": "https://valor.globo.com/inovacao/noticia/2026/12/25/dispositivos-cerebrais-com-ia-podem-abrir-caminho-para-vigilancia-mental-alerta-pesquisador.ghtml",
-   "resumo": "O avanço da inteligência artificial tem acelerado o desenvolvimento de dispositivos capazes de transformar sinais cerebrais em fala, uma tecnologia que pode beneficiar milhões de pessoas que perderam…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-25T09:00:00+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
   },
   {
    "titulo": "Como Abrir Empresa: Etapas, Escolha do CNAE, Fator R e Regime Tributário em 2027",
@@ -582,7 +582,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-26T04:00:15.362253+00:00",
+  "atualizado": "2026-12-26T07:17:15.062006+00:00",
   "meses": [
    {
     "ano": 2026,
