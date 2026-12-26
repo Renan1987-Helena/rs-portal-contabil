@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T13:03:56.585634+00:00",
+ "atualizado": "2026-12-26T15:47:58.145466+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -71,20 +71,29 @@
    "lidas": 100,
    "no_tema": 27,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 8
+   "publicadas": 9
   }
  },
  "categorias": {
   "Contabilidade": 14,
   "Reforma Tributária": 8,
   "Trabalhista": 7,
+  "Economia": 5,
   "Tributário": 8,
   "MEI": 4,
-  "Economia": 4,
   "Simples Nacional": 4,
   "Legalização": 4
  },
  "itens": [
+  {
+   "titulo": "Fechamento de caixa: 7 conferências para fazer em dezembro",
+   "link": "https://www.contabeis.com.br/noticias/81141/fechamento-de-caixa-7-conferencias-para-fazer-em-dezembro/",
+   "resumo": "Foto: Towfiqu barbhuiya / Unsplash · Licença Unsplash Antes de encerrar 2026, empresários devem conferir saldos, recebimentos, pagamentos e estoque para identificar pendências e planejar o caixa de…",
+   "fonte": "Contábeis",
+   "data": "2026-12-26T11:00:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
   {
    "titulo": "Contabilidade para PMEs: o que organizar antes de 2027",
    "link": "https://www.contabeis.com.br/noticias/81457/contabilidade-para-pmes-o-que-organizar-antes-de-2027/",
@@ -131,13 +140,31 @@
    "principal": true
   },
   {
-   "titulo": "Empresa pode contratar trabalhador temporário diretamente?",
-   "link": "https://www.contabeis.com.br/noticias/81310/empresa-pode-contratar-trabalhador-temporario-diretamente/",
-   "resumo": "Entenda por que o trabalho temporário exige intermediação de empresa registrada e quais contratos podem ser feitos diretamente pelo empregador. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-25T12:00:02-03:00",
+   "titulo": "Maturidade digital: a transformação da saúde pública de Goiás",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/maturidade-digital-a-transformacao-da-saude-publica-de-goias",
+   "resumo": "A substituição de um modelo analógico para uma rede hospitalar digital, integrada e orientada por dados",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-26T15:11:30+00:00",
    "categoria": "Contabilidade",
-   "principal": true
+   "principal": false
+  },
+  {
+   "titulo": "Lula presta solidariedade a famílias das vítimas de incêndio em lar de idosos e defende vistorias",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/26/lula-presta-solidariedade-a-familias-das-vitimas-de-incendio-em-lar-de-idosos.ghtml",
+   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) prestou solidariedade às famílias dos 14 mortos em incêndio que aconteceu em uma casa de repouso em Porto Belo, litoral norte de Santa Catarina. Ele…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-26T14:53:54+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Morgan Stanley aposta no real em 2027, mas alerta para fragilidade fiscal",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/26/morgan-stanley-aposta-no-real-em-2027-mas-alerta-para-fragilidade-fiscal.ghtml",
+   "resumo": "A depreciação do câmbio brasileiro na segunda metade deste ano, devido à piora na percepção de risco fiscal, deixou o real mais barato frente ao dólar. Diante disso, a diretora de estratégia macro…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-26T13:03:01+00:00",
+   "categoria": "Economia",
+   "principal": false
   },
   {
    "titulo": "MTE deve articular viabilidade de automatizar registros do consignado CLT até abril",
@@ -173,15 +200,6 @@
    "fonte": "JOTA Tributos",
    "data": "2026-12-26T09:12:49+00:00",
    "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Patrocínio da Fatal Fans e os limites da ação civil pública",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/patrocinio-da-fatal-fans-e-os-limites-da-acao-civil-publica",
-   "resumo": "Retirada da marca Fatal Fans dos uniformes do Corinthians levanta debate sobre os limites da atuação do Ministério Público e do Judiciário na regulação da publicidade",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-26T07:38:58+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -246,6 +264,15 @@
    "data": "2026-12-25T13:43:18+00:00",
    "categoria": "Tributário",
    "principal": false
+  },
+  {
+   "titulo": "Empresa pode contratar trabalhador temporário diretamente?",
+   "link": "https://www.contabeis.com.br/noticias/81310/empresa-pode-contratar-trabalhador-temporario-diretamente/",
+   "resumo": "Entenda por que o trabalho temporário exige intermediação de empresa registrada e quais contratos podem ser feitos diretamente pelo empregador. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-25T12:00:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Balanço patrimonial: entenda como avaliar a empresa",
@@ -380,24 +407,6 @@
    "fonte": "CFC",
    "data": "2026-12-24T14:10:22+00:00",
    "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Estoque no fim do ano: como evitar perdas e reduzir desperdícios",
-   "link": "https://www.contabeis.com.br/noticias/81454/estoque-no-fim-do-ano-como-evitar-perdas-e-reduzir-desperdicios/",
-   "resumo": "Planejamento de compras, controle de validade e análise das vendas ajudam empresas a evitar mercadorias paradas e prejuízos durante o recesso. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-24T14:00:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Lula assina decreto que altera atribuições de Conselho de Riscos Fiscais Judiciais",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/24/lula-assina-decreto-que-altera-atribuies-de-conselho-de-riscos-fiscais-judiciais.ghtml",
-   "resumo": "O presidente Luiz Inácio Lula da Silva assinou decreto na quarta-feira (23) que transforma o Conselho de Acompanhamento e Monitoramento de Riscos Fiscais Judiciais, vinculado à Advocacia-Geral da…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-24T13:33:34+00:00",
-   "categoria": "Economia",
    "principal": false
   },
   {
@@ -564,7 +573,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-26T13:04:18.114481+00:00",
+  "atualizado": "2026-12-26T15:48:18.428995+00:00",
   "meses": [
    {
     "ano": 2026,
