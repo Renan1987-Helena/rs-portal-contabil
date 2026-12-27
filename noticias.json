@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T15:49:26.061896+00:00",
+ "atualizado": "2026-12-27T18:58:55.567505+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 9
+   "publicadas": 6
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -63,28 +63,55 @@
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 6,
+   "no_tema": 7,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 4
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 22,
+   "no_tema": 18,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 8
+   "publicadas": 9
   }
  },
  "categorias": {
+  "Contabilidade": 15,
   "Tributário": 8,
-  "Legalização": 4,
-  "Contabilidade": 16,
-  "Economia": 6,
   "Trabalhista": 7,
-  "Reforma Tributária": 8,
+  "Legalização": 5,
+  "Economia": 5,
+  "Reforma Tributária": 7,
   "MEI": 4,
   "Simples Nacional": 4
  },
  "itens": [
+  {
+   "titulo": "Como abrir conta bancária no Panamá sendo brasileiro: vantagens, requisitos e opções para empresas",
+   "link": "https://jornalcontabil.com.br/noticia/como-abrir-conta-bancaria-no-panama-sendo-brasileiro-vantagens-requisitos-e-opcoes-para-empresas/",
+   "resumo": "Contas em dólar, diversificação internacional e soluções para pessoas físicas, sociedades e fundações de interesse privado. O post Como abrir conta bancária no Panamá sendo brasileiro: vantagens,…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-27T17:31:38+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "GCAP 2027 e Ganho de Capital em Imóveis: Apuração, DARF 4600, Isenções e Declaração",
+   "link": "https://jornalcontabil.com.br/noticia/gcap-2027-ganho-de-capital-imoveis/",
+   "resumo": "Resumo executivo Este artigo aprofunda o tema GCAP 2027 e Ganho de Capital em Imóveis para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades públicas…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-27T16:30:38+00:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "Simulador de Escala e eSocial: Dimensionamento de Turnos, CCT e Prevenção de Passivos",
+   "link": "https://jornalcontabil.com.br/noticia/simulador-de-escala-turnos-esocial/",
+   "resumo": "Resumo executivo Este artigo aprofunda o tema Simulador de Escala, Turnos e eSocial para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades públicas…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-27T16:03:00+00:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
   {
    "titulo": "Documentos fiscais: o que guardar e por quanto tempo?",
    "link": "https://www.contabeis.com.br/noticias/81545/documentos-fiscais-o-que-guardar-e-por-quanto-tempo/",
@@ -113,31 +140,22 @@
    "principal": true
   },
   {
-   "titulo": "Fechamento de caixa: 7 conferências para fazer em dezembro",
-   "link": "https://www.contabeis.com.br/noticias/81141/fechamento-de-caixa-7-conferencias-para-fazer-em-dezembro/",
-   "resumo": "Foto: Towfiqu barbhuiya / Unsplash · Licença Unsplash Antes de encerrar 2026, empresários devem conferir saldos, recebimentos, pagamentos e estoque para identificar pendências e planejar o caixa de…",
-   "fonte": "Contábeis",
-   "data": "2026-12-26T11:00:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
+   "titulo": "Mappin Financeira completa 26 anos e reforça protagonismo nacional no crédito planejado",
+   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/27/mappin-financeira-completa-26-anos-e-reforcaprotagonismo-nacional-no-credito-planejado-1.ghtml",
+   "resumo": "A Mappin Financeira completou 26 anos no dia 24 de novembro e chega à marca com protagonismo nacional no crédito para quem produz. Com sede em Belo Horizonte e atendimento para todo o Brasil, a…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-27T16:27:08+00:00",
+   "categoria": "Legalização",
+   "principal": false
   },
   {
-   "titulo": "Contabilidade para PMEs: o que organizar antes de 2027",
-   "link": "https://www.contabeis.com.br/noticias/81457/contabilidade-para-pmes-o-que-organizar-antes-de-2027/",
-   "resumo": "Revisão de documentos, planejamento tributário, fluxo de caixa e obrigações fiscais ajudam pequenas e médias empresas a começar o ano com as contas organizadas. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-26T10:00:04-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Fornecedores: listas públicas para consultar antes de contratar",
-   "link": "https://www.contabeis.com.br/noticias/81311/fornecedores-listas-publicas-para-consultar-antes-de-contratar/",
-   "resumo": "Veja quais cadastros, certidões e listas públicas consultar antes de contratar fornecedores e como interpretar corretamente os resultados. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-26T09:00:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
+   "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
+   "resumo": "O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-27T15:24:00-03:00",
+   "categoria": "Legalização",
+   "principal": false
   },
   {
    "titulo": "A Bíblia segundo o Congresso Nacional",
@@ -239,29 +257,11 @@
    "principal": false
   },
   {
-   "titulo": "Carf permite enquadrar hotel flutuante no Repetro-Sped e derruba cobrança contra Petrobras",
-   "link": "https://www.jota.info/tributos/carf-permite-enquadrar-hotel-flutuante-no-repetro-sped-e-derruba-cobranca-contra-petrobras",
-   "resumo": "A PGFN argumentou que o Repetro é um regime excepcional e, por isso, deveria ser interpretado de forma restritiva",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-27T09:16:23+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Eleições constituintes, 40 anos depois: alertas para a democracia",
    "link": "https://www.jota.info/opiniao-e-analise/artigos/eleicoes-constituintes-40-anos-depois-alertas-para-a-democracia",
    "resumo": "Relembrar o pleito de 15 de novembro de 1986 é olhar para as promessas da redemocratização e para as ameaças que elas ainda enfrentam",
    "fonte": "JOTA Tributos",
    "data": "2026-12-27T09:04:41+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Reforma do Judiciário precisa recuperar credibilidade junto ao cidadão",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/reforma-do-judiciario-precisa-recuperar-credibilidade-junto-ao-cidadao",
-   "resumo": "A crise de confiança na Justiça está no topo, mas a solução está na base",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-27T07:11:21+00:00",
    "categoria": "Contabilidade",
    "principal": false
   },
@@ -275,13 +275,31 @@
    "principal": false
   },
   {
-   "titulo": "MTE deve articular viabilidade de automatizar registros do consignado CLT até abril",
-   "link": "https://www.jota.info/trabalho/mte-deve-articular-viabilidade-de-automatizar-registros-do-consignado-clt-ate-abril",
-   "resumo": "Pasta ainda deve fazer revisão normativa e trabalhar na melhoria de processos operacionais",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-26T13:00:15+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
+   "titulo": "Fechamento de caixa: 7 conferências para fazer em dezembro",
+   "link": "https://www.contabeis.com.br/noticias/81141/fechamento-de-caixa-7-conferencias-para-fazer-em-dezembro/",
+   "resumo": "Foto: Towfiqu barbhuiya / Unsplash · Licença Unsplash Antes de encerrar 2026, empresários devem conferir saldos, recebimentos, pagamentos e estoque para identificar pendências e planejar o caixa de…",
+   "fonte": "Contábeis",
+   "data": "2026-12-26T11:00:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Contabilidade para PMEs: o que organizar antes de 2027",
+   "link": "https://www.contabeis.com.br/noticias/81457/contabilidade-para-pmes-o-que-organizar-antes-de-2027/",
+   "resumo": "Revisão de documentos, planejamento tributário, fluxo de caixa e obrigações fiscais ajudam pequenas e médias empresas a começar o ano com as contas organizadas. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-26T10:00:04-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Fornecedores: listas públicas para consultar antes de contratar",
+   "link": "https://www.contabeis.com.br/noticias/81311/fornecedores-listas-publicas-para-consultar-antes-de-contratar/",
+   "resumo": "Veja quais cadastros, certidões e listas públicas consultar antes de contratar fornecedores e como interpretar corretamente os resultados. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-26T09:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "A reforma tributária também é um problema regulatório",
@@ -374,15 +392,6 @@
    "principal": true
   },
   {
-   "titulo": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
-   "resumo": "A plataforma P-79 atingiu a marca de 180 mil barris de petróleo por dia, sua capacidade nominal de produção, nesta quarta-feira (23), segundo informou a Petrobras. A unidade está instalada no campo…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-24T17:17:00-03:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "CNPJ Técnico e Reforma Tributária: Cronograma, Riscos, Governança e Transição 2027",
    "link": "https://jornalcontabil.com.br/noticia/cnpj-tecnico-reforma-tributaria-2027/",
    "resumo": "Resumo executivo Este artigo aprofunda o tema CNPJ Técnico e Reforma Tributária (CBS/IBS) para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades…",
@@ -428,15 +437,6 @@
    "principal": true
   },
   {
-   "titulo": "Suas notas de R$ 50, R$ 100 e R$ 200 podem sair de circulação? Confira!",
-   "link": "https://jornalcontabil.com.br/noticia/suas-notas-de-r-50-r-100-e-r-200-podem-sair-de-circulacao-confira/",
-   "resumo": "Projeto de lei nº 6.814/2026 propõe retirar gradualmente as cédulas de circulação. O post Suas notas de R$ 50, R$ 100 e R$ 200 podem sair de circulação? Confira! apareceu primeiro em Jornal Contábil .",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-24T14:11:15+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
    "titulo": "Prazo para o cumprimento do PEPC se encerra na próxima quinta-feira (31)",
    "link": "https://cfc.org.br/noticias/prazo-para-o-cumprimento-do-pepc-se-encerra-na-proxima-quinta-feira-31/",
    "resumo": "Termina na próxima quinta-feira (31) o prazo para o cumprimento dos 40 pontos anuais do Programa de Educação Profissional Continuada (PEPC). Os cursos concluídos após essa data não serão aceitos para…",
@@ -470,15 +470,6 @@
    "fonte": "Contábeis",
    "data": "2026-12-24T12:30:02-03:00",
    "categoria": "Simples Nacional",
-   "principal": true
-  },
-  {
-   "titulo": "Cashback da reforma tributária: quem recebe e a partir de quando",
-   "link": "https://jornalcontabil.com.br/noticia/cashback-da-reforma-tributaria-quem-recebe-2027/",
-   "resumo": "Famílias de baixa renda terão parte do imposto de volta nas compras feitas a partir de março de 2027. Em contas como luz e água, a devolução da CBS pode chegar a 100%. O post Cashback da reforma…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-24T12:24:53+00:00",
-   "categoria": "Reforma Tributária",
    "principal": true
   },
   {
@@ -545,15 +536,6 @@
    "principal": false
   },
   {
-   "titulo": "e-BEF: empresas têm até dia 31 para evitar suspensão do CNPJ",
-   "link": "https://jornalcontabil.com.br/noticia/e-bef-empresas-tem-ate-dia-31-para-evitar-suspensao-do-cnpj/",
-   "resumo": "Formulário identifica os verdadeiros beneficiários de empresas e entidades. É importante conferir as regras. O post e-BEF: empresas têm até dia 31 para evitar suspensão do CNPJ apareceu primeiro em…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-22T12:36:36+00:00",
-   "categoria": "Legalização",
-   "principal": true
-  },
-  {
    "titulo": "MEI: veja quem pode voltar à categoria em 2027 e como agir",
    "link": "https://jornalcontabil.com.br/noticia/mei-veja-quem-pode-voltar-a-categoria-em-2027-e-como-agir/",
    "resumo": "Alguns precisarão solicitar o reenquadramento em janeiro, enquanto outros voltarão automaticamente à categoria O post MEI: veja quem pode voltar à categoria em 2027 e como agir apareceu primeiro em…",
@@ -600,7 +582,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-27T15:49:50.304735+00:00",
+  "atualizado": "2026-12-27T18:59:30.945281+00:00",
   "meses": [
    {
     "ano": 2026,
