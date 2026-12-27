@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T07:16:06.223101+00:00",
+ "atualizado": "2026-12-27T09:54:03.253327+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -140,6 +140,24 @@
    "principal": true
   },
   {
+   "titulo": "Carf permite enquadrar hotel flutuante no Repetro-Sped e derruba cobrança contra Petrobras",
+   "link": "https://www.jota.info/tributos/carf-permite-enquadrar-hotel-flutuante-no-repetro-sped-e-derruba-cobranca-contra-petrobras",
+   "resumo": "A PGFN argumentou que o Repetro é um regime excepcional e, por isso, deveria ser interpretado de forma restritiva",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-27T09:16:23+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Eleições constituintes, 40 anos depois: alertas para a democracia",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/eleicoes-constituintes-40-anos-depois-alertas-para-a-democracia",
+   "resumo": "Relembrar o pleito de 15 de novembro de 1986 é olhar para as promessas da redemocratização e para as ameaças que elas ainda enfrentam",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-27T09:04:41+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
    "titulo": "Reforma do Judiciário precisa recuperar credibilidade junto ao cidadão",
    "link": "https://www.jota.info/opiniao-e-analise/artigos/reforma-do-judiciario-precisa-recuperar-credibilidade-junto-ao-cidadao",
    "resumo": "A crise de confiança na Justiça está no topo, mas a solução está na base",
@@ -172,15 +190,6 @@
    "resumo": "Sistematizar controle de convencionalidade exige identificar, nas decisões, a obrigação internacional pertinente",
    "fonte": "JOTA Tributos",
    "data": "2026-12-27T06:52:20+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "A interferência estrangeira nas eleições de 2026",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/a-interferencia-estrangeira-nas-eleicoes-de-2026",
-   "resumo": "Tarifas, sanções e pressão diplomática de um governo estrangeiro e as plataformas digitais como a camada mais de ingerência",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-26T19:04:39+00:00",
    "categoria": "Contabilidade",
    "principal": false
   },
@@ -272,15 +281,6 @@
    "fonte": "Agência Brasil",
    "data": "2026-12-25T17:05:00-03:00",
    "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "O destaque de Dino e a pergunta que o acordo da reforma evitou",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-destaque-de-dino-e-a-pergunta-que-o-acordo-da-reforma-evitou",
-   "resumo": "Plenário terá de dizer se acordo pode suspender a extinção do PIS e da Cofins prevista em emenda constitucional",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-25T15:38:10+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -591,7 +591,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-27T07:16:50.954413+00:00",
+  "atualizado": "2026-12-27T09:54:34.391411+00:00",
   "meses": [
    {
     "ano": 2026,
