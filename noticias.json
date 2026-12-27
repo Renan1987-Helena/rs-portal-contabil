@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T18:58:55.567505+00:00",
+ "atualizado": "2026-12-27T21:48:06.646923+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 6
+   "publicadas": 7
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -71,20 +71,38 @@
    "lidas": 100,
    "no_tema": 18,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 9
+   "publicadas": 8
   }
  },
  "categorias": {
-  "Contabilidade": 15,
+  "Reforma Tributária": 8,
+  "Contabilidade": 14,
   "Tributário": 8,
   "Trabalhista": 7,
   "Legalização": 5,
   "Economia": 5,
-  "Reforma Tributária": 7,
   "MEI": 4,
   "Simples Nacional": 4
  },
  "itens": [
+  {
+   "titulo": "Imóveis na Reforma Tributária: o que muda para quem aluga ou vende?",
+   "link": "https://jornalcontabil.com.br/noticia/imoveis-na-reforma-tributaria-o-que-muda-para-quem-aluga-ou-vende/",
+   "resumo": "Novos tributos terão regras específicas para o mercado imobiliário, com limites para pessoas físicas, redução de alíquotas e descontos na base de cálculo. O post Imóveis na Reforma Tributária: o que…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-27T19:38:37+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Brindes e doações entram na Reforma Tributária? Entenda quando haverá cobrança de IBS e CBS",
+   "link": "https://jornalcontabil.com.br/noticia/brindes-e-doacoes-entram-na-reforma-tributaria-entenda-quando-havera-cobranca-de-ibs-e-cbs/",
+   "resumo": "Legislação prevê situações em que o fornecimento sem cobrança também gera tributação O post Brindes e doações entram na Reforma Tributária? Entenda quando haverá cobrança de IBS e CBS apareceu…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-27T19:04:03+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
   {
    "titulo": "Como abrir conta bancária no Panamá sendo brasileiro: vantagens, requisitos e opções para empresas",
    "link": "https://jornalcontabil.com.br/noticia/como-abrir-conta-bancaria-no-panama-sendo-brasileiro-vantagens-requisitos-e-opcoes-para-empresas/",
@@ -122,22 +140,13 @@
    "principal": true
   },
   {
-   "titulo": "CNPJ baixado, inapto, nulo ou ativo? Entenda as diferenças",
-   "link": "https://www.contabeis.com.br/noticias/81325/cnpj-baixado-inapto-nulo-ou-ativo-entenda-as-diferencas/",
-   "resumo": "Situação cadastral indica se a inscrição da empresa está ativa, irregular ou encerrada; veja o que cada status significa e como consultar o registro. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-27T10:00:01-03:00",
-   "categoria": "Legalização",
-   "principal": true
-  },
-  {
-   "titulo": "Apenas 5% se dizem preparados para se aposentar, aponta pesquisa",
-   "link": "https://www.contabeis.com.br/noticias/81312/apenas-5-se-dizem-preparados-para-se-aposentar-aponta-pesquisa/",
-   "resumo": "Pesquisa mostra que 95% ainda não têm recursos suficientes para a aposentadoria . Veja como identificar a diferença entre renda esperada e necessária. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-27T09:00:01-03:00",
+   "titulo": "A IA tornou os advogados mais produtivos. Mas estamos perdendo a capacidade de revisar?",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/a-ia-tornou-os-advogados-mais-produtivos-mas-estamos-perdendo-a-capacidade-de-revisar",
+   "resumo": "Os erros da inteligência artificial revelam não apenas os limites da tecnologia, mas também os da nossa atuação profissional",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-27T20:49:06+00:00",
    "categoria": "Contabilidade",
-   "principal": true
+   "principal": false
   },
   {
    "titulo": "Mappin Financeira completa 26 anos e reforça protagonismo nacional no crédito planejado",
@@ -248,6 +257,15 @@
    "principal": false
   },
   {
+   "titulo": "CNPJ baixado, inapto, nulo ou ativo? Entenda as diferenças",
+   "link": "https://www.contabeis.com.br/noticias/81325/cnpj-baixado-inapto-nulo-ou-ativo-entenda-as-diferencas/",
+   "resumo": "Situação cadastral indica se a inscrição da empresa está ativa, irregular ou encerrada; veja o que cada status significa e como consultar o registro. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-27T10:00:01-03:00",
+   "categoria": "Legalização",
+   "principal": true
+  },
+  {
    "titulo": "Decisão do STF abre caminho para agências de publicidade recuperarem créditos tributários",
    "link": "https://valor.globo.com/empresas/marketing/noticia/2026/12/27/decisao-do-stf-abre-caminho-para-agencias-de-publicidade-recuperarem-creditos-tributarios.ghtml",
    "resumo": "Cerca de 800 agências de publicidade no Estado de São Paulo podem se beneficiar da decisão do Supremo Tribunal Federal (STF) que excluiu o Imposto Sobre Serviços (ISS) da base de cálculo do PIS e da…",
@@ -264,6 +282,15 @@
    "data": "2026-12-27T09:04:41+00:00",
    "categoria": "Contabilidade",
    "principal": false
+  },
+  {
+   "titulo": "Apenas 5% se dizem preparados para se aposentar, aponta pesquisa",
+   "link": "https://www.contabeis.com.br/noticias/81312/apenas-5-se-dizem-preparados-para-se-aposentar-aponta-pesquisa/",
+   "resumo": "Pesquisa mostra que 95% ainda não têm recursos suficientes para a aposentadoria . Veja como identificar a diferença entre renda esperada e necessária. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-27T09:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "O desafio do consignado: mais segurança ao aposentado, sem barreiras ao crédito",
@@ -307,15 +334,6 @@
    "resumo": "O Acórdão 3.290/2026 do TCU mostra como as regras da transição podem mudar o resultado de uma licitação",
    "fonte": "JOTA Tributos",
    "data": "2026-12-26T05:36:58+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Ex-ministra será chefe da comunicação da Fazenda sob Trabuco",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/25/ex-ministra-sera-chefe-da-comunicacao-da-fazenda-sob-trabuco.ghtml",
-   "resumo": "O Ministério da Fazenda anunciou nesta quinta-feira (24) a jornalista Helena Chagas como chefe da assessoria de comunicação da pasta durante a gestão de Luiz Carlos Trabuco. Chagas foi ministra-chefe…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-25T19:37:29+00:00",
    "categoria": "Reforma Tributária",
    "principal": false
   },
@@ -417,24 +435,6 @@
    "data": "2026-12-24T16:01:10+00:00",
    "categoria": "MEI",
    "principal": false
-  },
-  {
-   "titulo": "Compras pela internet disparam no Natal e crescem oito vezes mais que nas lojas físicas",
-   "link": "https://jornalcontabil.com.br/noticia/compras-pela-internet-disparam-no-natal-e-crescem-oito-vezes-mais-que-nas-lojas-fisicas/",
-   "resumo": "Levantamento da Visa aponta alta de 21,2% nos gastos do comércio eletrônico brasileiro durante a temporada de festas O post Compras pela internet disparam no Natal e crescem oito vezes mais que nas…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-24T15:05:35+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Inflação deve continuar pesando no bolso em 2027. O que pode ficar mais caro?",
-   "link": "https://jornalcontabil.com.br/noticia/inflacao-deve-continuar-pesando-no-bolso-em-2027-o-que-pode-ficar-mais-caro/",
-   "resumo": "Prévia da inflação encerrou dezembro com alta acumulada de 5,1% em 12 meses O post Inflação deve continuar pesando no bolso em 2027. O que pode ficar mais caro? apareceu primeiro em Jornal Contábil .",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-24T14:34:06+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
   },
   {
    "titulo": "Prazo para o cumprimento do PEPC se encerra na próxima quinta-feira (31)",
@@ -582,7 +582,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-27T18:59:30.945281+00:00",
+  "atualizado": "2026-12-27T21:48:31.814748+00:00",
   "meses": [
    {
     "ano": 2026,
