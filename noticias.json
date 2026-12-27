@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T09:54:03.253327+00:00",
+ "atualizado": "2026-12-27T13:07:06.664780+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -69,22 +69,40 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 22,
+   "no_tema": 23,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 6
+   "publicadas": 8
   }
  },
  "categorias": {
-  "Contabilidade": 16,
-  "Reforma Tributária": 7,
-  "Trabalhista": 8,
+  "Legalização": 4,
+  "Contabilidade": 15,
+  "Reforma Tributária": 8,
+  "Trabalhista": 9,
+  "Economia": 6,
   "Tributário": 8,
-  "Economia": 5,
   "MEI": 4,
-  "Simples Nacional": 4,
-  "Legalização": 4
+  "Simples Nacional": 4
  },
  "itens": [
+  {
+   "titulo": "CNPJ baixado, inapto, nulo ou ativo? Entenda as diferenças",
+   "link": "https://www.contabeis.com.br/noticias/81325/cnpj-baixado-inapto-nulo-ou-ativo-entenda-as-diferencas/",
+   "resumo": "Situação cadastral indica se a inscrição da empresa está ativa, irregular ou encerrada; veja o que cada status significa e como consultar o registro. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-27T10:00:01-03:00",
+   "categoria": "Legalização",
+   "principal": true
+  },
+  {
+   "titulo": "Apenas 5% se dizem preparados para se aposentar, aponta pesquisa",
+   "link": "https://www.contabeis.com.br/noticias/81312/apenas-5-se-dizem-preparados-para-se-aposentar-aponta-pesquisa/",
+   "resumo": "Pesquisa mostra que 95% ainda não têm recursos suficientes para a aposentadoria . Veja como identificar a diferença entre renda esperada e necessária. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-27T09:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
   {
    "titulo": "Fechamento de caixa: 7 conferências para fazer em dezembro",
    "link": "https://www.contabeis.com.br/noticias/81141/fechamento-de-caixa-7-conferencias-para-fazer-em-dezembro/",
@@ -122,22 +140,67 @@
    "principal": true
   },
   {
-   "titulo": "Empresa pode escolher quando o funcionário tira férias?",
-   "link": "https://www.contabeis.com.br/noticias/81149/empresa-pode-escolher-quando-o-funcionario-tira-ferias/",
-   "resumo": "CLT permite que o empregador defina o período de férias , inclusive no fim do ano, mas exige aviso prévio e cumprimento de regras. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-25T15:00:01-03:00",
+   "titulo": "Governo publica decreto que regulamenta salário-paternidade e prevê licença de 20 dias em 2029",
+   "link": "https://www.jota.info/trabalho/governo-publica-decreto-que-regulamenta-salario-paternidade-e-preve-licenca-de-20-dias-em-2029",
+   "resumo": "Benefício será concedido a segurado que se dedicar a cuidados de criança em razão de nascimento, adoção ou guarda judicial",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-27T13:00:24+00:00",
    "categoria": "Trabalhista",
-   "principal": true
+   "principal": false
   },
   {
-   "titulo": "Profissões em alta em 2027: veja áreas com salários de até R$ 93,5 mil",
-   "link": "https://www.contabeis.com.br/noticias/81456/profissoes-em-alta-em-2027-veja-areas-com-salarios-de-ate-r-93-5-mil/",
-   "resumo": "Guia Salarial 2027 aponta cargos em alta, salários de até R$ 93,5 mil e habilidades valorizadas em Contabilidade , Tecnologia e outras áreas. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-25T14:00:01-03:00",
+   "titulo": "Adiar início da reforma tributária é gesto de boa-fé, afirma Ceron",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/27/adiar-inicio-da-reforma-tributaria-e-gesto-de-boa-fe-afirma-ceron.ghtml",
+   "resumo": "De saída do Ministério da Fazenda após quatro anos à frente da secretaria do Tesouro Nacional e depois da secretaria-executiva da pasta, Rogério Ceron afirmou ao Valor que o adiamento da…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-27T12:56:37+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "PEC do ajuste fiscal é maior avanço no marco das PPPs nos últimos 20 anos, afirma Rogério Ceron",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/27/pec-do-ajuste-fiscal-maior-avano-no-marco-das-ppps-nos-ltimos-20-anos-afirma-rogrio-ceron.ghtml",
+   "resumo": "As medidas aprovadas na Proposta de Emenda à Constituição (PEC) do ajuste fiscal para reduzir o risco de inadimplência do poder público em contratos de concessões e Parcerias Público-Privadas (PPPs)…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-27T11:53:50+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Pimco: Brasil precisa ‘ir além dos anúncios’ no campo fiscal",
+   "link": "https://valor.globo.com/financas/intraday/post/2026/12/pimco-brasil-precisa-ir-alem-dos-anuncios-no-campo-fiscal-1.ghtml",
+   "resumo": "Apesar do governo Lula 4 já ter nomeado uma equipe econômica “crível”, com primeiras medidas fiscais “encorajadoras”, “o Brasil precisa ir além dos anúncios e entregar reformas fiscais estruturais…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-27T11:34:23+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Retrospectiva trabalhista 2026: a EC 141 e o novo mapa das relações de trabalho",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/retrospectiva-trabalhista-2026-a-ec-141-e-o-novo-mapa-das-relacoes-de-trabalho",
+   "resumo": "O balanço de um ano de mudanças estruturais e de temas ainda sem tese",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-27T11:12:33+00:00",
    "categoria": "Trabalhista",
-   "principal": true
+   "principal": false
+  },
+  {
+   "titulo": "Agenda de mercados: ata do Fed e dados fiscais do Brasil marcam última semana do ano",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/27/agenda-de-mercados-ata-do-fed-e-dados-fiscais-do-brasil-marcam-ultima-semana-do-ano.ghtml",
+   "resumo": "Os últimos pregões de 2026 devem ser marcados pela redução expressiva da liquidez nos mercados financeiros, em meio às comemorações de Ano-Novo. No Brasil, a B3 não terá negociações na quinta e na…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-27T10:55:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Decisão do STF abre caminho para agências de publicidade recuperarem créditos tributários",
+   "link": "https://valor.globo.com/empresas/marketing/noticia/2026/12/27/decisao-do-stf-abre-caminho-para-agencias-de-publicidade-recuperarem-creditos-tributarios.ghtml",
+   "resumo": "Cerca de 800 agências de publicidade no Estado de São Paulo podem se beneficiar da decisão do Supremo Tribunal Federal (STF) que excluiu o Imposto Sobre Serviços (ISS) da base de cálculo do PIS e da…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-27T10:00:00+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
    "titulo": "Carf permite enquadrar hotel flutuante no Repetro-Sped e derruba cobrança contra Petrobras",
@@ -185,15 +248,6 @@
    "principal": false
   },
   {
-   "titulo": "Tribunal de Contas e Convencionalidade: controle observando direitos humanos",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/tribunal-de-contas-e-convencionalidade-controle-observando-direitos-humanos",
-   "resumo": "Sistematizar controle de convencionalidade exige identificar, nas decisões, a obrigação internacional pertinente",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-27T06:52:20+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "O desafio do consignado: mais segurança ao aposentado, sem barreiras ao crédito",
    "link": "https://www.jota.info/opiniao-e-analise/artigos/o-desafio-do-consignado-mais-seguranca-ao-aposentado-sem-barreiras-ao-credito",
    "resumo": "INSS prepara revisão das regras do crédito consignado, com expectativa de publicação de nova instrução normativa",
@@ -208,15 +262,6 @@
    "resumo": "O presidente Luiz Inácio Lula da Silva (PT) prestou solidariedade às famílias dos 14 mortos em incêndio que aconteceu em uma casa de repouso em Porto Belo, litoral norte de Santa Catarina. Ele…",
    "fonte": "Valor Econômico",
    "data": "2026-12-26T14:53:54+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Morgan Stanley aposta no real em 2027, mas alerta para fragilidade fiscal",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/26/morgan-stanley-aposta-no-real-em-2027-mas-alerta-para-fragilidade-fiscal.ghtml",
-   "resumo": "A depreciação do câmbio brasileiro na segunda metade deste ano, devido à piora na percepção de risco fiscal, deixou o real mais barato frente ao dólar. Diante disso, a diretora de estratégia macro…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-26T13:03:01+00:00",
    "categoria": "Economia",
    "principal": false
   },
@@ -239,30 +284,12 @@
    "principal": false
   },
   {
-   "titulo": "Pessoas jurídicas podem ser autoras de softwares, diz Carf",
-   "link": "https://www.jota.info/tributos/pessoas-juridicas-podem-ser-autoras-de-softwares-diz-carf",
-   "resumo": "Conselho derrubou cobranças de IRPJ contra a Microsoft do Brasil por deduções de valores remetidos ao exterior",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-26T09:12:49+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "A reforma tributária também é um problema regulatório",
    "link": "https://www.jota.info/tributos/a-reforma-tributaria-tambem-e-um-problema-regulatorio",
    "resumo": "O Acórdão 3.290/2026 do TCU mostra como as regras da transição podem mudar o resultado de uma licitação",
    "fonte": "JOTA Tributos",
    "data": "2026-12-26T05:36:58+00:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Desaprovação ao Congresso recua, mas é maior que no fim de 2022, aponta Datafolha",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/25/desaprovacao-ao-congresso-recua-mas-e-maior-que-no-fim-de-2022-aponta-datafolha.ghtml",
-   "resumo": "A avaliação negativa do Congresso Nacional caiu de 37% para 32% entre setembro e dezembro, período em que deputados e senadores aprovaram a redução da jornada de trabalho e o fim da escala 6x1,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-25T20:04:47+00:00",
-   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -284,13 +311,22 @@
    "principal": false
   },
   {
-   "titulo": "Maior seletividade de investidor pode deixar real mais dependente da política fiscal, diz banco suíço",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/25/maior-seletividade-de-investidor-pode-deixar-real-mais-dependente-da-politica-fiscal-diz-banco-suico.ghtml",
-   "resumo": "Os juros mais elevados nos Estados Unidos no ano que vem devem fazer com que os investidores globais olhem para os ativos considerados arriscados de forma mais seletiva. Por isso, o UBP, banco…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-25T15:36:13+00:00",
-   "categoria": "Economia",
-   "principal": false
+   "titulo": "Empresa pode escolher quando o funcionário tira férias?",
+   "link": "https://www.contabeis.com.br/noticias/81149/empresa-pode-escolher-quando-o-funcionario-tira-ferias/",
+   "resumo": "CLT permite que o empregador defina o período de férias , inclusive no fim do ano, mas exige aviso prévio e cumprimento de regras. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-25T15:00:01-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "Profissões em alta em 2027: veja áreas com salários de até R$ 93,5 mil",
+   "link": "https://www.contabeis.com.br/noticias/81456/profissoes-em-alta-em-2027-veja-areas-com-salarios-de-ate-r-93-5-mil/",
+   "resumo": "Guia Salarial 2027 aponta cargos em alta, salários de até R$ 93,5 mil e habilidades valorizadas em Contabilidade , Tecnologia e outras áreas. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-25T14:00:01-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
   },
   {
    "titulo": "Empresa pode contratar trabalhador temporário diretamente?",
@@ -326,15 +362,6 @@
    "fonte": "Contábeis",
    "data": "2026-12-25T10:00:02-03:00",
    "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Novo DANFE da Reforma Tributária: veja campos de IBS e CBS",
-   "link": "https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/",
-   "resumo": "Novo leiaute do DANFE passa a apresentar IBS , CBS e Imposto Seletivo. Entenda os campos incluídos e o que empresas devem conferir. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-25T09:00:02-03:00",
-   "categoria": "Reforma Tributária",
    "principal": true
   },
   {
@@ -388,15 +415,6 @@
    "resumo": "Levantamento da Visa aponta alta de 21,2% nos gastos do comércio eletrônico brasileiro durante a temporada de festas O post Compras pela internet disparam no Natal e crescem oito vezes mais que nas…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-24T15:05:35+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "VA, VR e cesta básica: regras para empresas no fim do ano",
-   "link": "https://www.contabeis.com.br/noticias/81374/va-vr-e-cesta-basica-regras-para-empresas-no-fim-do-ano/",
-   "resumo": "Empresas devem revisar contratos, benefícios e cadastro no PAT antes do fim do ano. Veja o que mudou no vale-alimentação, vale-refeição e cesta básica. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-24T15:00:02-03:00",
    "categoria": "Contabilidade",
    "principal": true
   },
@@ -461,6 +479,15 @@
    "fonte": "Contábeis",
    "data": "2026-12-24T12:30:02-03:00",
    "categoria": "Simples Nacional",
+   "principal": true
+  },
+  {
+   "titulo": "Cashback da reforma tributária: quem recebe e a partir de quando",
+   "link": "https://jornalcontabil.com.br/noticia/cashback-da-reforma-tributaria-quem-recebe-2027/",
+   "resumo": "Famílias de baixa renda terão parte do imposto de volta nas compras feitas a partir de março de 2027. Em contas como luz e água, a devolução da CBS pode chegar a 100%. O post Cashback da reforma…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-24T12:24:53+00:00",
+   "categoria": "Reforma Tributária",
    "principal": true
   },
   {
@@ -545,15 +572,6 @@
    "principal": false
   },
   {
-   "titulo": "Nanoempreendedor pode trabalhar sem CNPJ e nota fiscal. Veja as regras",
-   "link": "https://jornalcontabil.com.br/noticia/nanoempreendedor-pode-trabalhar-sem-cnpj-e-nota-fiscal-veja-as-regras/",
-   "resumo": "Decreto dispensa pequenos trabalhadores por conta própria de algumas obrigações fiscais O post Nanoempreendedor pode trabalhar sem CNPJ e nota fiscal. Veja as regras apareceu primeiro em Jornal…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-17T18:30:46+00:00",
-   "categoria": "Legalização",
-   "principal": true
-  },
-  {
    "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-viabiliza-destinacao-de-mais-de-7-mil-itens-para-acoes-sociais-da-ufpe-em-parceria-com-a-seap",
    "resumo": "A Receita Federal e a Secretaria de Administração Penitenciária e Ressocialização de Pernambuco (Seap/PE) realizaram ontem (9) a destinação de mais de 7 mil itens à Universidade Federal de Pernambuco…",
@@ -591,7 +609,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-27T09:54:34.391411+00:00",
+  "atualizado": "2026-12-27T13:07:29.043163+00:00",
   "meses": [
    {
     "ano": 2026,
