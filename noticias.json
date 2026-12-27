@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T01:20:24.495362+00:00",
+ "atualizado": "2026-12-27T04:04:28.454483+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -582,7 +582,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-27T01:21:13.543145+00:00",
+  "atualizado": "2026-12-27T04:05:04.439059+00:00",
   "meses": [
    {
     "ano": 2026,
@@ -1553,165 +1553,6 @@
       ]
      },
      {
-      "data": "2026-12-23",
-      "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-23-12-2026",
-      "tributos": [
-       {
-        "grupo": "IOF",
-        "regimes": [],
-        "itens": [
-         {
-          "codigo": "1150",
-          "descricao": "Operações de Crédito - Pessoa Jurídica",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "7893",
-          "descricao": "Operações de Crédito - Pessoa Física",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "4290",
-          "descricao": "Operações de Câmbio - Entrada de moeda",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5220",
-          "descricao": "Operações de Câmbio - Saída de moeda",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "6854",
-          "descricao": "Aplicações Financeiras",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "6895",
-          "descricao": "Factoring",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "3467",
-          "descricao": "Seguros",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "4028",
-          "descricao": "Ouro, Ativo Financeiro",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "IRRF",
-        "regimes": [
-         "simples",
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "8053",
-          "descricao": "Rendimentos de Capital - Títulos de renda fixa - Pessoa Física",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "3426",
-          "descricao": "Rendimentos de Capital - Títulos de renda fixa - Pessoa Jurídica",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "6800",
-          "descricao": "Rendimentos de Capital - Fundo de Investimento sujeito à tributação periódica",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "6813",
-          "descricao": "Rendimentos de Capital - Fundo de Investimento em Ações",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5273",
-          "descricao": "Rendimentos de Capital - Operações de swap",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "8468",
-          "descricao": "Rendimentos de Capital - Day-Trade - Operações em Bolsas",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5557",
-          "descricao": "Rendimentos de Capital - Ganhos líquidos em operações em bolsas e assemelhados",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5706",
-          "descricao": "Rendimentos de Capital - Juros remuneratórios do capital próprio",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5232",
-          "descricao": "Rendimentos de Capital - Fundos de Investimento Imobiliário (FII) e Fundos de Investimento nas Cadeias Produtivas do Agronegócio (Fiagro) - Resgate ou amortização de cotas ou distribuição de rendimentos",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "0924",
-          "descricao": "Rendimentos de Capital - Demais rendimentos de capital",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "3699",
-          "descricao": "Rendimentos de Capital - Aplicações financeiras em ativos de infraestrutura - Tributação Exclusiva",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5029",
-          "descricao": "Rendimentos de Capital - Ganho de Capital - Integralização de Cotas com Ativos",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5035",
-          "descricao": "Rendimentos de Capital - Fundos de Investimento",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "1605",
-          "descricao": "Rendimentos de Capital - Fundo de Investimento em Participações (FIP), Fundo de Investimento em Índice de Mercado (Exchange Traded Fund - ETF), Fundo de Investimento em Direitos Creditórios (FIDC) e Fundo Multimercado (FIM)",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5286",
-          "descricao": "Rendimentos de Residentes ou Domiciliados no Exterior - Aplicações Financeiras",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "9453",
-          "descricao": "Rendimentos de Residentes ou Domiciliados no Exterior - Juros remuneratórios de capital próprio",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "0916",
-          "descricao": "Outros Rendimentos - Prêmios obtidos em concursos e sorteios",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "8673",
-          "descricao": "Outros Rendimentos - Prêmios obtidos em bingos",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "9385",
-          "descricao": "Outros Rendimentos - Multas e vantagens",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         }
-        ]
-       }
-      ],
-      "declaracoes": [],
-      "calculados": []
-     },
-     {
       "data": "2026-12-24",
       "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-24-12-2026",
       "tributos": [
@@ -2398,60 +2239,6 @@
     "nome": "Janeiro de 2027",
     "receita_mes": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro",
     "dias": [
-     {
-      "data": "2027-01-05",
-      "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/dia-05-01-2027",
-      "tributos": [
-       {
-        "grupo": "CPSS",
-        "regimes": [],
-        "itens": [
-         {
-          "codigo": "1661",
-          "descricao": "CPSS - Servidor Civil Ativo",
-          "periodo": "3º decêndio mês anterior (31/12/2026)"
-         },
-         {
-          "codigo": "1700",
-          "descricao": "CPSS - Servidor Civil Inativo",
-          "periodo": "3º decêndio mês anterior (31/12/2026)"
-         },
-         {
-          "codigo": "1717",
-          "descricao": "CPSS - Pensionista Civil",
-          "periodo": "3º decêndio mês anterior (31/12/2026)"
-         },
-         {
-          "codigo": "1769",
-          "descricao": "CPSS - Patronal - Servidor Civil Ativo - Operação Intra-Orçamentária",
-          "periodo": "3º decêndio mês anterior (31/12/2026)"
-         },
-         {
-          "codigo": "1814",
-          "descricao": "CPSS - Patronal - Servidor no Exterior - Operação Intra-Orçamentária",
-          "periodo": "3º decêndio mês anterior (31/12/2026)"
-         },
-         {
-          "codigo": "1723",
-          "descricao": "CPSS - Servidor Civil Ativo - Precatório Judicial e Requisição de Pequeno Valor",
-          "periodo": "3º decêndio mês anterior (31/12/2026)"
-         },
-         {
-          "codigo": "1730",
-          "descricao": "CPSS - Servidor Civil Inativo - Precatório Judicial e Requisição de Pequeno Valor",
-          "periodo": "3º decêndio mês anterior (31/12/2026)"
-         },
-         {
-          "codigo": "1752",
-          "descricao": "CPSS - Pensionista - Precatório Judicial e Requisição de Pequeno Valor",
-          "periodo": "3º decêndio mês anterior (31/12/2026)"
-         }
-        ]
-       }
-      ],
-      "declaracoes": [],
-      "calculados": []
-     },
      {
       "data": "2027-01-06",
       "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/dia-06-01-2027",
