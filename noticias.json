@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T13:24:34.456627+00:00",
+ "atualizado": "2026-12-28T16:02:18.083240+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -63,80 +63,134 @@
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 7,
+   "no_tema": 8,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 4
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 23,
+   "no_tema": 16,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 12
+   "publicadas": 9
   }
  },
  "categorias": {
-  "Reforma Tributária": 8,
-  "Contabilidade": 15,
-  "Economia": 5,
   "Tributário": 10,
-  "Trabalhista": 6,
-  "Legalização": 4,
+  "Contabilidade": 17,
+  "Trabalhista": 4,
   "MEI": 4,
+  "Economia": 4,
+  "Reforma Tributária": 6,
+  "Legalização": 4,
   "Simples Nacional": 4
  },
  "itens": [
   {
-   "titulo": "Imposto Seletivo adiado para março. Veja quais produtos terão nova tributação e o que muda no bolso",
-   "link": "https://jornalcontabil.com.br/noticia/imposto-seletivo-adiado-para-marco-veja-quais-produtos-terao-nova-tributacao-e-o-que-muda-no-bolso/",
-   "resumo": "Empresas e contadores precisam observar as regras que entram em vigor em 2027 O post Imposto Seletivo adiado para março. Veja quais produtos terão nova tributação e o que muda no bolso apareceu…",
+   "titulo": "Retenção de impostos: nova norma exige atenção a partir de janeiro",
+   "link": "https://jornalcontabil.com.br/noticia/retencao-de-impostos-nova-norma-exige-atencao-a-partir-de-janeiro/",
+   "resumo": "IN RFB nº 2.356/2026 reúne regras de IRRF e CSLL em um único regulamento e exige revisão dos procedimentos de pagamento, conferência de notas fiscais e recolhimento O post Retenção de impostos: nova…",
    "fonte": "Jornal Contábil",
-   "data": "2026-12-28T12:51:54+00:00",
-   "categoria": "Reforma Tributária",
+   "data": "2026-12-28T15:27:24+00:00",
+   "categoria": "Tributário",
    "principal": true
   },
   {
-   "titulo": "Dmed 2027: Receita libera leiaute e contadores já podem se preparar",
-   "link": "https://jornalcontabil.com.br/noticia/dmed-2027-receita-libera-leiaute-e-contadores-ja-podem-se-preparar/",
-   "resumo": "Ato Declaratório Executivo Cofis nº 20/2026 estabelece as especificações do PGD Dmed 2027 O post Dmed 2027: Receita libera leiaute e contadores já podem se preparar apareceu primeiro em Jornal…",
+   "titulo": "Concurso do Banco Central paga R$ 20 mil e aceita diploma de qualquer área",
+   "link": "https://jornalcontabil.com.br/noticia/concurso-do-banco-central-2026-contadores/",
+   "resumo": "Editais saíram nesta segunda-feira (28) com 150 vagas. Contador encontra matéria conhecida no perfil de Supervisão, mas terá de estudar regras próprias dos bancos O post Concurso do Banco Central…",
    "fonte": "Jornal Contábil",
-   "data": "2026-12-28T12:00:19+00:00",
+   "data": "2026-12-28T14:58:18+00:00",
    "categoria": "Contabilidade",
    "principal": true
   },
   {
-   "titulo": "Como organizar o planejamento da força de trabalho para 2027",
-   "link": "https://www.contabeis.com.br/noticias/81550/como-organizar-o-planejamento-da-forca-de-trabalho-para-2027/",
-   "resumo": "Empresas devem relacionar contratações, produtividade e orçamento para definir o quadro de funcionários em 2027. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-28T10:00:01-03:00",
+   "titulo": "Ganhava dois salários mínimos em 2025? Você pode ficar sem o PIS em 2027",
+   "link": "https://jornalcontabil.com.br/noticia/pis-em-2027-dois-salarios-minimos-limite/",
+   "resumo": "Limite de renda agora é de R$ 2.874 por mês, abaixo dos dois salários mínimos de 2025. Hora extra e comissão também entram na conta O post Ganhava dois salários mínimos em 2025? Você pode ficar sem o…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-28T14:46:55+00:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "Inteligência artificial muda a forma de ler os balanços das grandes empresas",
+   "link": "https://jornalcontabil.com.br/noticia/inteligencia-artificial-muda-a-forma-de-ler-os-balancos-das-grandes-empresas/",
+   "resumo": "Em 1996, a comissão de valores mobiliários dos Estados Unidos concluiu uma etapa decisiva da implantação do EDGAR, sistema eletrônico que reúne documentos enviados pelas companhias ao regulador…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-28T14:16:01+00:00",
    "categoria": "Contabilidade",
    "principal": true
   },
   {
-   "titulo": "Inteligência artificial pode afetar entrada de jovens no trabalho",
-   "link": "https://www.contabeis.com.br/noticias/81320/inteligencia-artificial-pode-afetar-entrada-de-jovens-no-trabalho/",
-   "resumo": "FMI estima que a inteligência artificial afetará 40% dos empregos no mundo e poderá dificultar o primeiro emprego e transformar a rotina contábil. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-28T09:00:01-03:00",
+   "titulo": "Novo limite do MEI começa em 2027? O que o governo decidiu",
+   "link": "https://jornalcontabil.com.br/noticia/novo-limite-do-mei-comeca-em-2027/",
+   "resumo": "Teto sobe para R$ 110 mil em 1º de janeiro, segundo a lei. Falta, porém, a sanção do Orçamento, condição que pouca gente comentou O post Novo limite do MEI começa em 2027? O que o governo decidiu…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-28T13:53:39+00:00",
+   "categoria": "MEI",
+   "principal": true
+  },
+  {
+   "titulo": "Big techs terão contribuição de 5% em 2027. Veja quem será atingido",
+   "link": "https://jornalcontabil.com.br/noticia/big-techs-terao-contribuicao-de-5-em-2027-veja-quem-sera-atingido/",
+   "resumo": "A cobrança começa em abril e exige atenção ao faturamento e às operações digitais O post Big techs terão contribuição de 5% em 2027. Veja quem será atingido apareceu primeiro em Jornal Contábil .",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-28T13:50:05+00:00",
    "categoria": "Contabilidade",
    "principal": true
   },
   {
-   "titulo": "Imóveis na Reforma Tributária: o que muda para quem aluga ou vende?",
-   "link": "https://jornalcontabil.com.br/noticia/imoveis-na-reforma-tributaria-o-que-muda-para-quem-aluga-ou-vende/",
-   "resumo": "Novos tributos terão regras específicas para o mercado imobiliário, com limites para pessoas físicas, redução de alíquotas e descontos na base de cálculo. O post Imóveis na Reforma Tributária: o que…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-27T19:38:37+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
+   "titulo": "Aumento de impostos sobre cigarros favorece mercado ilegal, diz estudo",
+   "link": "https://valor.globo.com/conteudo-de-marca/bat/noticia/2026/12/28/aumento-de-impostos-sobre-cigarros-favorece-mercado-ilegal-diz-estudo.ghtml",
+   "resumo": "Longe de reduzir o consumo, o aumento de impostos sobre cigarros pode impulsionar o mercado ilegal, fortalecer redes criminosas e derrubar a arrecadação. É o que indica um estudo da Oxford Economics,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T15:31:53+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
-   "titulo": "Brindes e doações entram na Reforma Tributária? Entenda quando haverá cobrança de IBS e CBS",
-   "link": "https://jornalcontabil.com.br/noticia/brindes-e-doacoes-entram-na-reforma-tributaria-entenda-quando-havera-cobranca-de-ibs-e-cbs/",
-   "resumo": "Legislação prevê situações em que o fornecimento sem cobrança também gera tributação O post Brindes e doações entram na Reforma Tributária? Entenda quando haverá cobrança de IBS e CBS apareceu…",
+   "titulo": "Com ou sem ministério, digital terá maior centralidade no Lula 4, diz secretário do MGI",
+   "link": "https://www.jota.info/executivo/com-ou-sem-ministerio-digital-tera-maior-centralidade-no-lula-4-diz-secretario-do-mgi",
+   "resumo": "Em entrevista ao JOTA, Rogério Mascarenhas também prevê avanços em parceria em computação em nuvem para 2027",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-28T15:25:36+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Fachin propõe regras para barrar guerra de liminares e restringir pedidos de vista",
+   "link": "https://www.jota.info/stf/do-supremo/fachin-propoe-regras-para-barrar-guerra-de-liminares-e-restringir-pedidos-de-vista",
+   "resumo": "Presidente do STF abordou pontos que foram alvo de controvérsia entre ministros neste ano",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-28T14:54:41+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "O que está acontecendo em Cuba? Entenda ataque dos EUA",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/28/o-que-esta-acontecendo-em-cuba.ghtml",
+   "resumo": "O presidente americano, Donald Trump, afirmou nesta segunda-feira (28) que os Estados Unidos atacaram instalações militares e destruíram drones ofensivos na capital de Cuba, Havana, após um longo…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T14:30:39+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Custo de capital, segurança jurídica e teste de credibilidade para PPP federal",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/custo-de-capital-seguranca-juridica-e-teste-de-credibilidade-para-ppp-federal",
+   "resumo": "Setor de infraestrutura chega a 2027 com uma carteira robusta, mas um ambiente macroeconômico que joga contra",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-28T14:16:00+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "MEI com dois funcionários em 2027: quanto custa contratar o segundo?",
+   "link": "https://jornalcontabil.com.br/noticia/mei-com-dois-funcionarios-2027-quanto-custa/",
+   "resumo": "Regra começa em 1º de janeiro. Com o novo salário mínimo, cada empregado custa ao menos R$ 25,8 mil por ano ao microempreendedor O post MEI com dois funcionários em 2027: quanto custa contratar o…",
    "fonte": "Jornal Contábil",
-   "data": "2026-12-27T19:04:03+00:00",
-   "categoria": "Reforma Tributária",
+   "data": "2026-12-28T13:34:03+00:00",
+   "categoria": "MEI",
    "principal": true
   },
   {
@@ -158,48 +212,21 @@
    "principal": false
   },
   {
-   "titulo": "BC bate recorde de liquidações desde 2002 ainda sem reformulação de regimes de resolução",
-   "link": "https://www.jota.info/tributos-e-empresas/mercado/bc-bate-recorde-de-liquidacoes-desde-2002-ainda-sem-reformulacao-de-regimes-de-resolucao",
-   "resumo": "Lei que rege liquidações extrajudiciais é de 1974; projeto que atualiza regras está parado na Câmara desde rejeição do relatório, em outubro",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-28T13:00:20+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
+   "titulo": "Imposto Seletivo adiado para março. Veja quais produtos terão nova tributação e o que muda no bolso",
+   "link": "https://jornalcontabil.com.br/noticia/imposto-seletivo-adiado-para-marco-veja-quais-produtos-terao-nova-tributacao-e-o-que-muda-no-bolso/",
+   "resumo": "Empresas e contadores precisam observar as regras que entram em vigor em 2027 O post Imposto Seletivo adiado para março. Veja quais produtos terão nova tributação e o que muda no bolso apareceu…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-28T12:51:54+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
   },
   {
-   "titulo": "Colateral digital: acesso ao crédito e à economia digital",
-   "link": "https://www.jota.info/coberturas-especiais/inclusao-economica/colateral-digital-acesso-ao-credito-e-a-economia-digital",
-   "resumo": "Modelo de financiamento que usa o próprio aparelho como garantia atende a um segmento historicamente excluído do crédito formal",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-28T13:00:13+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Inadimplência sobe para 5,2% em novembro, novo recorde",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/28/inadimplencia-no-credito-sobe-para-52percent-em-novembro-novo-recorde.ghtml",
-   "resumo": "A inadimplência média das operações de crédito subiu de 5,1% em outubro para 5,2% em novembro e atingiu o recorde da série histórica, iniciada em março de 2011. Os dados foram divulgados pelo Banco…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T12:39:12+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Passagens no Free Flow sobem 232% com tags ConectCar em 2026",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/28/passagens-no-free-flow-sobem-232-com-tags-conectcar-em-2026-1.ghtml",
-   "resumo": "O pedágio eletrônico sem cancelas, conhecido como Free Flow, ganhou espaço nas rodovias brasileiras em 2026. Entre janeiro e novembro, o volume de passagens pelo sistema realizadas com tags da…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T12:30:52+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Agenda de empresas: Vale renova contrato com MRS por 15 anos; CSN vende SWT",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/28/agenda-de-empresas-vale-renova-contrato-com-mrs-por-15-anos-csn-vende-swt.ghtml",
-   "resumo": "Vale A Vale renovou por mais 15 anos seu contrato com a MRS Logística para transporte ferroviário de produtos a partir dos terminais de carregamento em Minas Gerais até terminais portuários…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T12:29:05+00:00",
-   "categoria": "Tributário",
+   "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+   "resumo": "Apesar do adiamento em dois meses do início da reforma tributária, o percentual de notas fiscais com o destaque da Contribuição sobre Bens e Serviços (CBS) não caiu. Conforme os dados mais recentes…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-28T12:27:00-03:00",
+   "categoria": "Reforma Tributária",
    "principal": false
   },
   {
@@ -212,6 +239,15 @@
    "principal": false
   },
   {
+   "titulo": "Anuidade CFC 2027: confira os valores para pagamento em janeiro",
+   "link": "https://www.contabeis.com.br/noticias/81333/anuidade-cfc-2027-confira-os-valores-para-pagamento-em-janeiro/",
+   "resumo": "Confira os valores da anuidade CFC 2027, os descontos de até 15% e os prazos para pagamento e adesão ao Domicílio Eletrônico. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-28T12:00:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
    "titulo": "Exame de Suficiência 2027: inclua a conquista do registro profissional nos seus planos para o próximo ano",
    "link": "https://cfc.org.br/noticias/exame-de-suficiencia-2027-inclua-a-conquista-do-registro-profissional-nos-seus-planos-para-o-proximo-ano/",
    "resumo": "Com três edições previstas, estudantes e bacharéis em Ciências Contábeis já podem organizar a preparação para o certame A chegada de um novo ano é uma oportunidade para estabelecer metas e planejar…",
@@ -219,6 +255,24 @@
    "data": "2026-12-28T11:18:00+00:00",
    "categoria": "Contabilidade",
    "principal": false
+  },
+  {
+   "titulo": "Empresa pode parcelar impostos atrasados? Veja as opções",
+   "link": "https://www.contabeis.com.br/noticias/81546/empresa-pode-parcelar-impostos-atrasados-veja-as-opcoes/",
+   "resumo": "Empresas podem negociar tributos em atraso com a Receita Federal e a PGFN; modalidades incluem parcelamento em até 60 vezes e transação com descontos. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-28T11:00:02-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "Vai se aposentar em 2027? O maior erro pode estar nos seus documentos!",
+   "link": "https://www.contabeis.com.br/noticias/81296/vai-se-aposentar-em-2027-o-maior-erro-pode-estar-nos-seus-documentos/",
+   "resumo": "Vai pedir aposentadoria em 2027? Veja quais documentos e períodos de contribuição conferir para evitar problemas na análise do INSS . Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-28T10:30:13-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
   },
   {
    "titulo": "Exportações: chefe de divisão da PGFN alerta para decisões divergentes sobre IBS/CBS",
@@ -230,30 +284,30 @@
    "principal": false
   },
   {
+   "titulo": "Como organizar o planejamento da força de trabalho para 2027",
+   "link": "https://www.contabeis.com.br/noticias/81550/como-organizar-o-planejamento-da-forca-de-trabalho-para-2027/",
+   "resumo": "Empresas devem relacionar contratações, produtividade e orçamento para definir o quadro de funcionários em 2027. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-28T10:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Inteligência artificial pode afetar entrada de jovens no trabalho",
+   "link": "https://www.contabeis.com.br/noticias/81320/inteligencia-artificial-pode-afetar-entrada-de-jovens-no-trabalho/",
+   "resumo": "FMI estima que a inteligência artificial afetará 40% dos empregos no mundo e poderá dificultar o primeiro emprego e transformar a rotina contábil. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-28T09:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
    "titulo": "Cibersegurança: IA ajuda mais quem ataca do que quem defende",
    "link": "https://valor.globo.com/inovacao/coluna/ciberseguranca-ia-ajuda-mais-quem-ataca-do-que-quem-defende.ghtml",
    "resumo": "O debate sobre os riscos da inteligência artificial (IA) costuma oscilar entre o desemprego em massa e a extinção da humanidade. Enquanto isso, um dano já está em curso e é hoje, provavelmente, o…",
    "fonte": "Valor Econômico",
    "data": "2026-12-28T09:00:01+00:00",
    "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Empresas vencem em 28,8% das decisões sobre IBS e CBS no ICMS",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/28/empresas-vencem-em-288-das-decisoes-sobre-ibs-e-cbs-no-icms.ghtml",
-   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T08:00:00+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Adiar início da reforma tributária é gesto de boa-fé, afirma Ceron",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/28/adiar-inicio-da-reforma-tributaria-e-gesto-de-boa-fe-afirma-ceron.ghtml",
-   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T08:00:00+00:00",
-   "categoria": "Reforma Tributária",
    "principal": false
   },
   {
@@ -284,30 +338,12 @@
    "principal": false
   },
   {
-   "titulo": "Como abrir conta bancária no Panamá sendo brasileiro: vantagens, requisitos e opções para empresas",
-   "link": "https://jornalcontabil.com.br/noticia/como-abrir-conta-bancaria-no-panama-sendo-brasileiro-vantagens-requisitos-e-opcoes-para-empresas/",
-   "resumo": "Contas em dólar, diversificação internacional e soluções para pessoas físicas, sociedades e fundações de interesse privado. O post Como abrir conta bancária no Panamá sendo brasileiro: vantagens,…",
+   "titulo": "Imóveis na Reforma Tributária: o que muda para quem aluga ou vende?",
+   "link": "https://jornalcontabil.com.br/noticia/imoveis-na-reforma-tributaria-o-que-muda-para-quem-aluga-ou-vende/",
+   "resumo": "Novos tributos terão regras específicas para o mercado imobiliário, com limites para pessoas físicas, redução de alíquotas e descontos na base de cálculo. O post Imóveis na Reforma Tributária: o que…",
    "fonte": "Jornal Contábil",
-   "data": "2026-12-27T17:31:38+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "GCAP 2027 e Ganho de Capital em Imóveis: Apuração, DARF 4600, Isenções e Declaração",
-   "link": "https://jornalcontabil.com.br/noticia/gcap-2027-ganho-de-capital-imoveis/",
-   "resumo": "Resumo executivo Este artigo aprofunda o tema GCAP 2027 e Ganho de Capital em Imóveis para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades públicas…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-27T16:30:38+00:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Simulador de Escala e eSocial: Dimensionamento de Turnos, CCT e Prevenção de Passivos",
-   "link": "https://jornalcontabil.com.br/noticia/simulador-de-escala-turnos-esocial/",
-   "resumo": "Resumo executivo Este artigo aprofunda o tema Simulador de Escala, Turnos e eSocial para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades públicas…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-27T16:03:00+00:00",
-   "categoria": "Trabalhista",
+   "data": "2026-12-27T19:38:37+00:00",
+   "categoria": "Reforma Tributária",
    "principal": true
   },
   {
@@ -317,15 +353,6 @@
    "fonte": "Agência Brasil",
    "data": "2026-12-27T15:24:00-03:00",
    "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "Governo publica decreto que regulamenta salário-paternidade e prevê licença de 20 dias em 2029",
-   "link": "https://www.jota.info/trabalho/governo-publica-decreto-que-regulamenta-salario-paternidade-e-preve-licenca-de-20-dias-em-2029",
-   "resumo": "Benefício será concedido a segurado que se dedicar a cuidados de criança em razão de nascimento, adoção ou guarda judicial",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-27T13:00:24+00:00",
-   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -401,33 +428,6 @@
    "principal": false
   },
   {
-   "titulo": "Empresa pode escolher quando o funcionário tira férias?",
-   "link": "https://www.contabeis.com.br/noticias/81149/empresa-pode-escolher-quando-o-funcionario-tira-ferias/",
-   "resumo": "CLT permite que o empregador defina o período de férias , inclusive no fim do ano, mas exige aviso prévio e cumprimento de regras. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-25T15:00:01-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Profissões em alta em 2027: veja áreas com salários de até R$ 93,5 mil",
-   "link": "https://www.contabeis.com.br/noticias/81456/profissoes-em-alta-em-2027-veja-areas-com-salarios-de-ate-r-93-5-mil/",
-   "resumo": "Guia Salarial 2027 aponta cargos em alta, salários de até R$ 93,5 mil e habilidades valorizadas em Contabilidade , Tecnologia e outras áreas. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-25T14:00:01-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
-   "resumo": "O dia 26 de dezembro é marcado pelo retorno de muitos consumidores às lojas para a troca dos presentes de Natal. Para evitar transtornos e surpresas, é necessário estar atento às regras do Código de…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-25T10:19:00-03:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "Como Abrir Empresa: Etapas, Escolha do CNAE, Fator R e Regime Tributário em 2027",
    "link": "https://jornalcontabil.com.br/noticia/como-abrir-empresa-cnae-fator-r/",
    "resumo": "Resumo executivo Este artigo aprofunda o tema Como Abrir Empresa, CNAE e Fator R para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades públicas…",
@@ -500,38 +500,11 @@
    "principal": false
   },
   {
-   "titulo": "MEI terá dívidas perdoadas a partir de janeiro, mas com condições",
-   "link": "https://jornalcontabil.com.br/noticia/mei-tera-dividas-perdoadas-a-partir-de-janeiro-mas-com-condicoes/",
-   "resumo": "PGFN fará o cancelamento automático de débitos previdenciários vencidos até 13 de outubro de 2026 O post MEI terá dívidas perdoadas a partir de janeiro, mas com condições apareceu primeiro em Jornal…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-23T11:34:51+00:00",
-   "categoria": "MEI",
-   "principal": true
-  },
-  {
-   "titulo": "Simples Nacional: Resolução CGSN nº 199 define quando ajustar a apuração de IBS e CBS",
-   "link": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/",
-   "resumo": "Resolução CGSN nº 199 define quando empresas do Simples devem ajustar IBS e CBS e como apurar os tributos enquanto faltarem dados de receita e folha em 2027. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-23T11:30:01-03:00",
-   "categoria": "Simples Nacional",
-   "principal": true
-  },
-  {
    "titulo": "Lavagem de dinheiro: saiba reconhecer os sinais de alerta na atividade contábil",
    "link": "https://cfc.org.br/noticias/lavagem-de-dinheiro-saiba-reconhecer-os-sinais-de-alerta/",
    "resumo": "Conhecimento técnico e atenção às operações dos clientes ajudam a prevenir a utilização de empresas e serviços contábeis na ocultação de recursos ilícitos. Uma empresa recém-constituída que apresenta…",
    "fonte": "CFC",
    "data": "2026-12-23T11:00:00+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "“2027 será um grande ano para fortalecer ainda mais o empreendedorismo”, diz presidente do Sebrae",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/2027-sera-um-grande-ano-para-fortalecer-ainda-mais-o-empreendedorismo-diz-presidente-do-sebrae/",
-   "resumo": "Mudanças na legislação, ampliação do acesso ao crédito, inovação tecnológica e abertura de novos mercados deverão criar condições favoráveis ao crescimento dos pequenos negócios brasileiros em 2027.…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-22T21:05:59+00:00",
    "categoria": "Contabilidade",
    "principal": false
   },
@@ -545,13 +518,13 @@
    "principal": false
   },
   {
-   "titulo": "MEI: veja quem pode voltar à categoria em 2027 e como agir",
-   "link": "https://jornalcontabil.com.br/noticia/mei-veja-quem-pode-voltar-a-categoria-em-2027-e-como-agir/",
-   "resumo": "Alguns precisarão solicitar o reenquadramento em janeiro, enquanto outros voltarão automaticamente à categoria O post MEI: veja quem pode voltar à categoria em 2027 e como agir apareceu primeiro em…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-21T12:56:52+00:00",
-   "categoria": "MEI",
-   "principal": true
+   "titulo": "Prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular termina no domingo (20)",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/prazo-para-cancelar-a-opcao-pelo-simples-nacional-ou-pelo-regime-regular-termina-no-domingo-20/",
+   "resumo": "Atenção, microempresas (ME) e empresas de pequeno porte (EPP)! Termina no próximo domingo (20) o prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular de recolhimento do Imposto…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-17T19:50:17+00:00",
+   "categoria": "Simples Nacional",
+   "principal": false
   },
   {
    "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
@@ -591,7 +564,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-28T13:24:56.760472+00:00",
+  "atualizado": "2026-12-28T16:02:49.159182+00:00",
   "meses": [
    {
     "ano": 2026,
