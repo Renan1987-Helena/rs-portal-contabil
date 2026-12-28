@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T04:16:42.066181+00:00",
+ "atualizado": "2026-12-28T07:46:44.336484+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 7
+   "publicadas": 8
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -76,7 +76,7 @@
  },
  "categorias": {
   "Reforma Tributária": 8,
-  "Contabilidade": 14,
+  "Contabilidade": 15,
   "Tributário": 8,
   "Trabalhista": 7,
   "Legalização": 5,
@@ -140,6 +140,24 @@
    "principal": true
   },
   {
+   "titulo": "Cinquenta anos de trabalho conjunto entre CVM e Abrasca",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/cinquenta-anos-de-trabalho-conjunto-entre-cvm-e-abrasca",
+   "resumo": "Uma história de confiança e construção do Brasil",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-28T07:30:20+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Controle abstrato no STJ? O art. 256-S do RISTJ",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/controle-abstrato-no-stj-o-art-256-s-do-ristj",
+   "resumo": "Regimento interno criou mecanismo que permite revisão de entendimento consolidado em tema repetitivo",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-28T06:09:33+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
    "titulo": "Balanço do ESG: um ano de transição e dilemas regulatórios",
    "link": "https://www.jota.info/opiniao-e-analise/colunas/praticas-esg/balanco-do-esg-um-ano-de-transicao-e-dilemas-regulatorios",
    "resumo": "Após período de expansão, a agenda ESG ingressou em uma fase de maior complexidade institucional, política e regulatória",
@@ -173,15 +191,6 @@
    "fonte": "Agência Brasil",
    "data": "2026-12-27T15:24:00-03:00",
    "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "A Bíblia segundo o Congresso Nacional",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/a-biblia-segundo-o-congresso-nacional",
-   "resumo": "Projeto de lei que restringe mudanças na Bíblia foi aprovado no início de dezembro e remetido à sanção presidencial",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-27T14:55:33+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -582,7 +591,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-28T04:17:18.659609+00:00",
+  "atualizado": "2026-12-28T07:47:15.013350+00:00",
   "meses": [
    {
     "ano": 2026,
