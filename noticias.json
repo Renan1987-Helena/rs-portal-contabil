@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T07:46:44.336484+00:00",
+ "atualizado": "2026-12-28T10:17:24.723696+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -69,18 +69,18 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 16,
+   "no_tema": 19,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 8
+   "publicadas": 12
   }
  },
  "categorias": {
-  "Reforma Tributária": 8,
+  "Reforma Tributária": 10,
   "Contabilidade": 15,
-  "Tributário": 8,
+  "Tributário": 10,
   "Trabalhista": 7,
-  "Legalização": 5,
   "Economia": 5,
+  "Legalização": 5,
   "MEI": 4,
   "Simples Nacional": 4
  },
@@ -140,6 +140,132 @@
    "principal": true
   },
   {
+   "titulo": "Compra de tempo publicitário não é serviço técnico e fica sem IRRF, decide Carf",
+   "link": "https://www.jota.info/tributos/compra-de-tempo-publicitario-nao-e-servico-tecnico-e-fica-sem-irrf-decide-carf",
+   "resumo": "Conselheiros analisaram o contrato em que a Discovery no Brasil comprou os tempos do canal da emissora na Espanha",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-28T10:06:38+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Exportações: chefe de divisão da PGFN alerta para decisões divergentes sobre IBS/CBS",
+   "link": "https://www.jota.info/tributos/exportacoes-chefe-de-divisao-da-pgfn-alerta-para-decisoes-divergentes-sobre-ibs-cbs",
+   "resumo": "Procurador-chefe da Fazenda cita decisões diferentes em ações do CECIEx sobre suspensão de alíquotas e defende maior protagonismo da União nas discussões sobre o IBS",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-28T10:00:08+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "STJ nega dedução de JCP da base do PIS/Cofins",
+   "link": "https://www.jota.info/tributos/stj-nega-deducao-de-jcp-da-base-do-pis-cofins",
+   "resumo": "Empresas do Banco Mercantil do Brasil que buscavam abater despesas com pagamento de JCP aos acionistas",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-28T09:19:17+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Cibersegurança: IA ajuda mais quem ataca do que quem defende",
+   "link": "https://valor.globo.com/inovacao/coluna/ciberseguranca-ia-ajuda-mais-quem-ataca-do-que-quem-defende.ghtml",
+   "resumo": "O debate sobre os riscos da inteligência artificial (IA) costuma oscilar entre o desemprego em massa e a extinção da humanidade. Enquanto isso, um dano já está em curso e é hoje, provavelmente, o…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T09:00:01+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Protagonismo climático do Brasil esbarra em transição energética",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/28/protagonismo-climatico-do-brasil-esbarra-em-transicao-energetica.ghtml",
+   "resumo": "Marina Grossi: “Principal legado de Lula 3 foi tornar a sustentabilidade transversal à política econômica e retomar o protagonismo internacional do Brasil” Divulgação “Esse foi o governo mais…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T08:00:01+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Empresas vencem em 28,8% das decisões sobre IBS e CBS no ICMS",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/28/empresas-vencem-em-288-das-decisoes-sobre-ibs-e-cbs-no-icms.ghtml",
+   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T08:00:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Adiar início da reforma tributária é gesto de boa-fé, afirma Ceron",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/28/adiar-inicio-da-reforma-tributaria-e-gesto-de-boa-fe-afirma-ceron.ghtml",
+   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T08:00:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Inflação ainda mostra sinais de pressão, apesar da economia fraca",
+   "link": "https://valor.globo.com/opiniao/coluna/inflacao-ainda-mostra-sinais-de-pressao-apesar-da-economia-fraca.ghtml",
+   "resumo": "O resultado da prévia da inflação oficial de dezembro mostrou um quadro com pressões ainda relevantes sobre alguns preços, apesar da forte desaceleração em curso da economia. As cotações de alimentos…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T08:00:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Discussões judiciais trabalhistas de maior impacto ficaram para 2027",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/28/discussoes-judiciais-trabalhistas-de-maior-impacto-ficaram-para-2027.ghtml",
+   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T08:00:00+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Proventos recuam 40% sob impacto de tributação e juros",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/28/proventos-recuam-40-sob-impacto-de-tributacao-e-juros.ghtml",
+   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T08:00:00+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Pagamento de proventos cai 40% em 2026, para o menor nível desde 2020",
+   "link": "https://valor.globo.com/impresso/noticia/2026/12/28/pagamento-de-proventos-cai-40-em-2026-para-o-menor-nivel-desde-2020.ghtml",
+   "resumo": "Juros altos, resultados mais fracos das empresas e a tributação de dividendos provocaram uma queda de 40% no pagamento de proventos pelas companhias abertas em 2026, um recuo de R$ 140 bilhões em…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T08:00:00+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Galípolo e Trabuco em busca da harmonia",
+   "link": "https://valor.globo.com/brasil/coluna/galipolo-e-trabuco-em-busca-da-harmonia.ghtml",
+   "resumo": "A partir da semana que vem, o presidente do Banco Central, Gabriel Galípolo, terá um novo interlocutor na busca de harmonia entre as políticas monetária e fiscal: o futuro ministro da Fazenda, Luiz…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T08:00:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Mudança em DTA alivia capital de bancos",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/28/mudanca-em-dta-alivia-capital-de-bancos.ghtml",
+   "resumo": "Uma mudança nas regras de utilização de ativos fiscais diferidos (DTAs, na sigla em inglês) dos bancos, cujo estoque passa de R$ 160 bilhões, poderá aliviar a pressão sobre o capital das instituições…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T08:00:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Desequilíbrio fiscal: barreira ao crescimento",
+   "link": "https://valor.globo.com/opiniao/coluna/desequilibrio-fiscal-barreira-ao-crescimento.ghtml",
+   "resumo": "Nos últimos 45 anos, a produtividade brasileira cresceu apenas 0,5% ao ano. Nos últimos 15, cresceu ainda menos, cerca de 0,2% ao ano. Para efeito de comparação, a produtividade chilena cresceu 1,8%…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T08:00:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
    "titulo": "Cinquenta anos de trabalho conjunto entre CVM e Abrasca",
    "link": "https://www.jota.info/opiniao-e-analise/artigos/cinquenta-anos-de-trabalho-conjunto-entre-cvm-e-abrasca",
    "resumo": "Uma história de confiança e construção do Brasil",
@@ -167,15 +293,6 @@
    "principal": false
   },
   {
-   "titulo": "A IA tornou os advogados mais produtivos. Mas estamos perdendo a capacidade de revisar?",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/a-ia-tornou-os-advogados-mais-produtivos-mas-estamos-perdendo-a-capacidade-de-revisar",
-   "resumo": "Os erros da inteligência artificial revelam não apenas os limites da tecnologia, mas também os da nossa atuação profissional",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-27T20:49:06+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Mappin Financeira completa 26 anos e reforça protagonismo nacional no crédito planejado",
    "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/27/mappin-financeira-completa-26-anos-e-reforcaprotagonismo-nacional-no-credito-planejado-1.ghtml",
    "resumo": "A Mappin Financeira completou 26 anos no dia 24 de novembro e chega à marca com protagonismo nacional no crédito para quem produz. Com sede em Belo Horizonte e atendimento para todo o Brasil, a…",
@@ -194,57 +311,12 @@
    "principal": false
   },
   {
-   "titulo": "Presidente do BC de Israel renuncia ao cargo",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/27/presidente-do-bc-de-israel-renuncia-ao-cargo.ghtml",
-   "resumo": "O presidente do banco central de Israel, Amir Yaron, anunciou sua renúncia neste domingo, mas informou que permanecerá no cargo até março, a fim de dar tempo para a nomeação de um sucessor. Yaron…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-27T14:54:42+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "‘Encruzilhada fiscal’ afasta Brasil das apostas preferidas do BNP Paribas",
-   "link": "https://valor.globo.com/financas/intraday/post/2026/12/encruzilhada-fiscal-afasta-brasil-das-apostas-preferidas-do-bnp-paribas.ghtml",
-   "resumo": "Em um ano no qual a expectativa para os mercados emergentes é positiva e em que o “carry trade” pode continuar a ter influência nos negócios, o Brasil está longe de estar entre as preferências do BNP…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-27T13:04:00+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "Governo publica decreto que regulamenta salário-paternidade e prevê licença de 20 dias em 2029",
    "link": "https://www.jota.info/trabalho/governo-publica-decreto-que-regulamenta-salario-paternidade-e-preve-licenca-de-20-dias-em-2029",
    "resumo": "Benefício será concedido a segurado que se dedicar a cuidados de criança em razão de nascimento, adoção ou guarda judicial",
    "fonte": "JOTA Tributos",
    "data": "2026-12-27T13:00:24+00:00",
    "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Adiar início da reforma tributária é gesto de boa-fé, afirma Ceron",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/27/adiar-inicio-da-reforma-tributaria-e-gesto-de-boa-fe-afirma-ceron.ghtml",
-   "resumo": "De saída do Ministério da Fazenda após quatro anos à frente da secretaria do Tesouro Nacional e depois da secretaria-executiva da pasta, Rogério Ceron afirmou ao Valor que o adiamento da…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-27T12:56:37+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "PEC do ajuste fiscal é maior avanço no marco das PPPs nos últimos 20 anos, afirma Rogério Ceron",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/27/pec-do-ajuste-fiscal-maior-avano-no-marco-das-ppps-nos-ltimos-20-anos-afirma-rogrio-ceron.ghtml",
-   "resumo": "As medidas aprovadas na Proposta de Emenda à Constituição (PEC) do ajuste fiscal para reduzir o risco de inadimplência do poder público em contratos de concessões e Parcerias Público-Privadas (PPPs)…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-27T11:53:50+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Pimco: Brasil precisa ‘ir além dos anúncios’ no campo fiscal",
-   "link": "https://valor.globo.com/financas/intraday/post/2026/12/pimco-brasil-precisa-ir-alem-dos-anuncios-no-campo-fiscal-1.ghtml",
-   "resumo": "Apesar do governo Lula 4 já ter nomeado uma equipe econômica “crível”, com primeiras medidas fiscais “encorajadoras”, “o Brasil precisa ir além dos anúncios e entregar reformas fiscais estruturais…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-27T11:34:23+00:00",
-   "categoria": "Economia",
    "principal": false
   },
   {
@@ -266,15 +338,6 @@
    "principal": false
   },
   {
-   "titulo": "Agenda de mercados: ata do Fed e dados fiscais do Brasil marcam última semana do ano",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/27/agenda-de-mercados-ata-do-fed-e-dados-fiscais-do-brasil-marcam-ultima-semana-do-ano.ghtml",
-   "resumo": "Os últimos pregões de 2026 devem ser marcados pela redução expressiva da liquidez nos mercados financeiros, em meio às comemorações de Ano-Novo. No Brasil, a B3 não terá negociações na quinta e na…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-27T10:55:00+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "CNPJ baixado, inapto, nulo ou ativo? Entenda as diferenças",
    "link": "https://www.contabeis.com.br/noticias/81325/cnpj-baixado-inapto-nulo-ou-ativo-entenda-as-diferencas/",
    "resumo": "Situação cadastral indica se a inscrição da empresa está ativa, irregular ou encerrada; veja o que cada status significa e como consultar o registro. Leia mais em…",
@@ -284,15 +347,6 @@
    "principal": true
   },
   {
-   "titulo": "Decisão do STF abre caminho para agências de publicidade recuperarem créditos tributários",
-   "link": "https://valor.globo.com/empresas/marketing/noticia/2026/12/27/decisao-do-stf-abre-caminho-para-agencias-de-publicidade-recuperarem-creditos-tributarios.ghtml",
-   "resumo": "Cerca de 800 agências de publicidade no Estado de São Paulo podem se beneficiar da decisão do Supremo Tribunal Federal (STF) que excluiu o Imposto Sobre Serviços (ISS) da base de cálculo do PIS e da…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-27T10:00:00+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Apenas 5% se dizem preparados para se aposentar, aponta pesquisa",
    "link": "https://www.contabeis.com.br/noticias/81312/apenas-5-se-dizem-preparados-para-se-aposentar-aponta-pesquisa/",
    "resumo": "Pesquisa mostra que 95% ainda não têm recursos suficientes para a aposentadoria . Veja como identificar a diferença entre renda esperada e necessária. Leia mais em…",
@@ -300,15 +354,6 @@
    "data": "2026-12-27T09:00:01-03:00",
    "categoria": "Contabilidade",
    "principal": true
-  },
-  {
-   "titulo": "O desafio do consignado: mais segurança ao aposentado, sem barreiras ao crédito",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-desafio-do-consignado-mais-seguranca-ao-aposentado-sem-barreiras-ao-credito",
-   "resumo": "INSS prepara revisão das regras do crédito consignado, com expectativa de publicação de nova instrução normativa",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-26T18:04:13+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
   },
   {
    "titulo": "Fechamento de caixa: 7 conferências para fazer em dezembro",
@@ -336,15 +381,6 @@
    "data": "2026-12-26T09:00:01-03:00",
    "categoria": "Contabilidade",
    "principal": true
-  },
-  {
-   "titulo": "A reforma tributária também é um problema regulatório",
-   "link": "https://www.jota.info/tributos/a-reforma-tributaria-tambem-e-um-problema-regulatorio",
-   "resumo": "O Acórdão 3.290/2026 do TCU mostra como as regras da transição podem mudar o resultado de uma licitação",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-26T05:36:58+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
   },
   {
    "titulo": "IBS e CBS: o que acontece quando o cliente cancela uma compra depois do pagamento?",
@@ -591,7 +627,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-28T07:47:15.013350+00:00",
+  "atualizado": "2026-12-28T10:17:57.386230+00:00",
   "meses": [
    {
     "ano": 2026,
