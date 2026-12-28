@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T10:17:24.723696+00:00",
+ "atualizado": "2026-12-28T13:24:34.456627+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 8
+   "publicadas": 4
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,22 +69,58 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 19,
+   "no_tema": 23,
    "origem": "https://pox.globo.com/rss/valor/",
    "publicadas": 12
   }
  },
  "categorias": {
-  "Reforma Tributária": 10,
+  "Reforma Tributária": 8,
   "Contabilidade": 15,
-  "Tributário": 10,
-  "Trabalhista": 7,
   "Economia": 5,
-  "Legalização": 5,
+  "Tributário": 10,
+  "Trabalhista": 6,
+  "Legalização": 4,
   "MEI": 4,
   "Simples Nacional": 4
  },
  "itens": [
+  {
+   "titulo": "Imposto Seletivo adiado para março. Veja quais produtos terão nova tributação e o que muda no bolso",
+   "link": "https://jornalcontabil.com.br/noticia/imposto-seletivo-adiado-para-marco-veja-quais-produtos-terao-nova-tributacao-e-o-que-muda-no-bolso/",
+   "resumo": "Empresas e contadores precisam observar as regras que entram em vigor em 2027 O post Imposto Seletivo adiado para março. Veja quais produtos terão nova tributação e o que muda no bolso apareceu…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-28T12:51:54+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Dmed 2027: Receita libera leiaute e contadores já podem se preparar",
+   "link": "https://jornalcontabil.com.br/noticia/dmed-2027-receita-libera-leiaute-e-contadores-ja-podem-se-preparar/",
+   "resumo": "Ato Declaratório Executivo Cofis nº 20/2026 estabelece as especificações do PGD Dmed 2027 O post Dmed 2027: Receita libera leiaute e contadores já podem se preparar apareceu primeiro em Jornal…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-28T12:00:19+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Como organizar o planejamento da força de trabalho para 2027",
+   "link": "https://www.contabeis.com.br/noticias/81550/como-organizar-o-planejamento-da-forca-de-trabalho-para-2027/",
+   "resumo": "Empresas devem relacionar contratações, produtividade e orçamento para definir o quadro de funcionários em 2027. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-28T10:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Inteligência artificial pode afetar entrada de jovens no trabalho",
+   "link": "https://www.contabeis.com.br/noticias/81320/inteligencia-artificial-pode-afetar-entrada-de-jovens-no-trabalho/",
+   "resumo": "FMI estima que a inteligência artificial afetará 40% dos empregos no mundo e poderá dificultar o primeiro emprego e transformar a rotina contábil. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-28T09:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
   {
    "titulo": "Imóveis na Reforma Tributária: o que muda para quem aluga ou vende?",
    "link": "https://jornalcontabil.com.br/noticia/imoveis-na-reforma-tributaria-o-que-muda-para-quem-aluga-ou-vende/",
@@ -102,6 +138,150 @@
    "data": "2026-12-27T19:04:03+00:00",
    "categoria": "Reforma Tributária",
    "principal": true
+  },
+  {
+   "titulo": "Para a T.Rowe Price, real deve se desvalorizar diante de combinação de cortes na Selic e alta de juros do Fed",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/28/para-a-trowe-price-real-deve-se-desvalorizar-diante-de-combinao-de-cortes-na-selic-e-alta-de-juros-do-fed.ghtml",
+   "resumo": "A perspectiva de uma redução dos juros no Brasil em meio à continuidade do aperto monetário nos Estados Unidos pode enfraquecer um dos principais pilares de sustentação do real em 2027. E, em um…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T13:19:59+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Lula reúne-se com Audo Faleiro e Amorim para discutir crise em Cuba após ataque dos EUA",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/28/lula-reune-se-com-audo-faleiro-e-amorim-para-discutir-crise-em-cuba-apos-ataque-dos-eua.ghtml",
+   "resumo": "O presidente Luiz Inácio Lula da Silva está reunido na manhã desta segunda-feira (28) com os embaixadores Audo Araújo Faleiro, futuro ministro das Relações Exteriores, e Celso Amorim, assessor-chefe…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T13:18:34+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "BC bate recorde de liquidações desde 2002 ainda sem reformulação de regimes de resolução",
+   "link": "https://www.jota.info/tributos-e-empresas/mercado/bc-bate-recorde-de-liquidacoes-desde-2002-ainda-sem-reformulacao-de-regimes-de-resolucao",
+   "resumo": "Lei que rege liquidações extrajudiciais é de 1974; projeto que atualiza regras está parado na Câmara desde rejeição do relatório, em outubro",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-28T13:00:20+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Colateral digital: acesso ao crédito e à economia digital",
+   "link": "https://www.jota.info/coberturas-especiais/inclusao-economica/colateral-digital-acesso-ao-credito-e-a-economia-digital",
+   "resumo": "Modelo de financiamento que usa o próprio aparelho como garantia atende a um segmento historicamente excluído do crédito formal",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-28T13:00:13+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Inadimplência sobe para 5,2% em novembro, novo recorde",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/28/inadimplencia-no-credito-sobe-para-52percent-em-novembro-novo-recorde.ghtml",
+   "resumo": "A inadimplência média das operações de crédito subiu de 5,1% em outubro para 5,2% em novembro e atingiu o recorde da série histórica, iniciada em março de 2011. Os dados foram divulgados pelo Banco…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T12:39:12+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Passagens no Free Flow sobem 232% com tags ConectCar em 2026",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/28/passagens-no-free-flow-sobem-232-com-tags-conectcar-em-2026-1.ghtml",
+   "resumo": "O pedágio eletrônico sem cancelas, conhecido como Free Flow, ganhou espaço nas rodovias brasileiras em 2026. Entre janeiro e novembro, o volume de passagens pelo sistema realizadas com tags da…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T12:30:52+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Agenda de empresas: Vale renova contrato com MRS por 15 anos; CSN vende SWT",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/28/agenda-de-empresas-vale-renova-contrato-com-mrs-por-15-anos-csn-vende-swt.ghtml",
+   "resumo": "Vale A Vale renovou por mais 15 anos seu contrato com a MRS Logística para transporte ferroviário de produtos a partir dos terminais de carregamento em Minas Gerais até terminais portuários…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T12:29:05+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Escala 5x2 é aprovada por 71%, mas cresce preocupação para empresas, mostra Datafolha",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/28/escala-5x2-e-aprovada-por-71percent-mas-cresce-preocupacao-para-empresas-mostra-datafolha.ghtml",
+   "resumo": "A maioria da população brasileira aprova o fim da escala 6x1 e vê impactos positivos na própria qualidade de vida e dos demais trabalhadores, mas também há preocupações crescentes com os efeitos da…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T12:23:32+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Exame de Suficiência 2027: inclua a conquista do registro profissional nos seus planos para o próximo ano",
+   "link": "https://cfc.org.br/noticias/exame-de-suficiencia-2027-inclua-a-conquista-do-registro-profissional-nos-seus-planos-para-o-proximo-ano/",
+   "resumo": "Com três edições previstas, estudantes e bacharéis em Ciências Contábeis já podem organizar a preparação para o certame A chegada de um novo ano é uma oportunidade para estabelecer metas e planejar…",
+   "fonte": "CFC",
+   "data": "2026-12-28T11:18:00+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Exportações: chefe de divisão da PGFN alerta para decisões divergentes sobre IBS/CBS",
+   "link": "https://www.jota.info/tributos/exportacoes-chefe-de-divisao-da-pgfn-alerta-para-decisoes-divergentes-sobre-ibs-cbs",
+   "resumo": "Procurador-chefe da Fazenda cita decisões diferentes em ações do CECIEx sobre suspensão de alíquotas e defende maior protagonismo da União nas discussões sobre o IBS",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-28T10:00:08+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Cibersegurança: IA ajuda mais quem ataca do que quem defende",
+   "link": "https://valor.globo.com/inovacao/coluna/ciberseguranca-ia-ajuda-mais-quem-ataca-do-que-quem-defende.ghtml",
+   "resumo": "O debate sobre os riscos da inteligência artificial (IA) costuma oscilar entre o desemprego em massa e a extinção da humanidade. Enquanto isso, um dano já está em curso e é hoje, provavelmente, o…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T09:00:01+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Empresas vencem em 28,8% das decisões sobre IBS e CBS no ICMS",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/28/empresas-vencem-em-288-das-decisoes-sobre-ibs-e-cbs-no-icms.ghtml",
+   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T08:00:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Adiar início da reforma tributária é gesto de boa-fé, afirma Ceron",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/28/adiar-inicio-da-reforma-tributaria-e-gesto-de-boa-fe-afirma-ceron.ghtml",
+   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T08:00:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Discussões judiciais trabalhistas de maior impacto ficaram para 2027",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/28/discussoes-judiciais-trabalhistas-de-maior-impacto-ficaram-para-2027.ghtml",
+   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T08:00:00+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Galípolo e Trabuco em busca da harmonia",
+   "link": "https://valor.globo.com/brasil/coluna/galipolo-e-trabuco-em-busca-da-harmonia.ghtml",
+   "resumo": "A partir da semana que vem, o presidente do Banco Central, Gabriel Galípolo, terá um novo interlocutor na busca de harmonia entre as políticas monetária e fiscal: o futuro ministro da Fazenda, Luiz…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T08:00:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Mudança em DTA alivia capital de bancos",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/28/mudanca-em-dta-alivia-capital-de-bancos.ghtml",
+   "resumo": "Uma mudança nas regras de utilização de ativos fiscais diferidos (DTAs, na sigla em inglês) dos bancos, cujo estoque passa de R$ 160 bilhões, poderá aliviar a pressão sobre o capital das instituições…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T08:00:00+00:00",
+   "categoria": "Economia",
+   "principal": false
   },
   {
    "titulo": "Como abrir conta bancária no Panamá sendo brasileiro: vantagens, requisitos e opções para empresas",
@@ -131,177 +311,6 @@
    "principal": true
   },
   {
-   "titulo": "Documentos fiscais: o que guardar e por quanto tempo?",
-   "link": "https://www.contabeis.com.br/noticias/81545/documentos-fiscais-o-que-guardar-e-por-quanto-tempo/",
-   "resumo": "Foto: Wesley Tingey / Unsplash · Licença Unsplash Empresas devem conservar notas fiscais, arquivos XML , livros contábeis e comprovantes; prazo varia conforme o documento e a obrigação tributária.…",
-   "fonte": "Contábeis",
-   "data": "2026-12-27T11:00:01-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Compra de tempo publicitário não é serviço técnico e fica sem IRRF, decide Carf",
-   "link": "https://www.jota.info/tributos/compra-de-tempo-publicitario-nao-e-servico-tecnico-e-fica-sem-irrf-decide-carf",
-   "resumo": "Conselheiros analisaram o contrato em que a Discovery no Brasil comprou os tempos do canal da emissora na Espanha",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-28T10:06:38+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Exportações: chefe de divisão da PGFN alerta para decisões divergentes sobre IBS/CBS",
-   "link": "https://www.jota.info/tributos/exportacoes-chefe-de-divisao-da-pgfn-alerta-para-decisoes-divergentes-sobre-ibs-cbs",
-   "resumo": "Procurador-chefe da Fazenda cita decisões diferentes em ações do CECIEx sobre suspensão de alíquotas e defende maior protagonismo da União nas discussões sobre o IBS",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-28T10:00:08+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "STJ nega dedução de JCP da base do PIS/Cofins",
-   "link": "https://www.jota.info/tributos/stj-nega-deducao-de-jcp-da-base-do-pis-cofins",
-   "resumo": "Empresas do Banco Mercantil do Brasil que buscavam abater despesas com pagamento de JCP aos acionistas",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-28T09:19:17+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Cibersegurança: IA ajuda mais quem ataca do que quem defende",
-   "link": "https://valor.globo.com/inovacao/coluna/ciberseguranca-ia-ajuda-mais-quem-ataca-do-que-quem-defende.ghtml",
-   "resumo": "O debate sobre os riscos da inteligência artificial (IA) costuma oscilar entre o desemprego em massa e a extinção da humanidade. Enquanto isso, um dano já está em curso e é hoje, provavelmente, o…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T09:00:01+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Protagonismo climático do Brasil esbarra em transição energética",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/28/protagonismo-climatico-do-brasil-esbarra-em-transicao-energetica.ghtml",
-   "resumo": "Marina Grossi: “Principal legado de Lula 3 foi tornar a sustentabilidade transversal à política econômica e retomar o protagonismo internacional do Brasil” Divulgação “Esse foi o governo mais…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T08:00:01+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Empresas vencem em 28,8% das decisões sobre IBS e CBS no ICMS",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/28/empresas-vencem-em-288-das-decisoes-sobre-ibs-e-cbs-no-icms.ghtml",
-   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T08:00:00+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Adiar início da reforma tributária é gesto de boa-fé, afirma Ceron",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/28/adiar-inicio-da-reforma-tributaria-e-gesto-de-boa-fe-afirma-ceron.ghtml",
-   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T08:00:00+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Inflação ainda mostra sinais de pressão, apesar da economia fraca",
-   "link": "https://valor.globo.com/opiniao/coluna/inflacao-ainda-mostra-sinais-de-pressao-apesar-da-economia-fraca.ghtml",
-   "resumo": "O resultado da prévia da inflação oficial de dezembro mostrou um quadro com pressões ainda relevantes sobre alguns preços, apesar da forte desaceleração em curso da economia. As cotações de alimentos…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T08:00:00+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Discussões judiciais trabalhistas de maior impacto ficaram para 2027",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/28/discussoes-judiciais-trabalhistas-de-maior-impacto-ficaram-para-2027.ghtml",
-   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T08:00:00+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Proventos recuam 40% sob impacto de tributação e juros",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/28/proventos-recuam-40-sob-impacto-de-tributacao-e-juros.ghtml",
-   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T08:00:00+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Pagamento de proventos cai 40% em 2026, para o menor nível desde 2020",
-   "link": "https://valor.globo.com/impresso/noticia/2026/12/28/pagamento-de-proventos-cai-40-em-2026-para-o-menor-nivel-desde-2020.ghtml",
-   "resumo": "Juros altos, resultados mais fracos das empresas e a tributação de dividendos provocaram uma queda de 40% no pagamento de proventos pelas companhias abertas em 2026, um recuo de R$ 140 bilhões em…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T08:00:00+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Galípolo e Trabuco em busca da harmonia",
-   "link": "https://valor.globo.com/brasil/coluna/galipolo-e-trabuco-em-busca-da-harmonia.ghtml",
-   "resumo": "A partir da semana que vem, o presidente do Banco Central, Gabriel Galípolo, terá um novo interlocutor na busca de harmonia entre as políticas monetária e fiscal: o futuro ministro da Fazenda, Luiz…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T08:00:00+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Mudança em DTA alivia capital de bancos",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/28/mudanca-em-dta-alivia-capital-de-bancos.ghtml",
-   "resumo": "Uma mudança nas regras de utilização de ativos fiscais diferidos (DTAs, na sigla em inglês) dos bancos, cujo estoque passa de R$ 160 bilhões, poderá aliviar a pressão sobre o capital das instituições…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T08:00:00+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Desequilíbrio fiscal: barreira ao crescimento",
-   "link": "https://valor.globo.com/opiniao/coluna/desequilibrio-fiscal-barreira-ao-crescimento.ghtml",
-   "resumo": "Nos últimos 45 anos, a produtividade brasileira cresceu apenas 0,5% ao ano. Nos últimos 15, cresceu ainda menos, cerca de 0,2% ao ano. Para efeito de comparação, a produtividade chilena cresceu 1,8%…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T08:00:00+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Cinquenta anos de trabalho conjunto entre CVM e Abrasca",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/cinquenta-anos-de-trabalho-conjunto-entre-cvm-e-abrasca",
-   "resumo": "Uma história de confiança e construção do Brasil",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-28T07:30:20+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Controle abstrato no STJ? O art. 256-S do RISTJ",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/controle-abstrato-no-stj-o-art-256-s-do-ristj",
-   "resumo": "Regimento interno criou mecanismo que permite revisão de entendimento consolidado em tema repetitivo",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-28T06:09:33+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Balanço do ESG: um ano de transição e dilemas regulatórios",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/praticas-esg/balanco-do-esg-um-ano-de-transicao-e-dilemas-regulatorios",
-   "resumo": "Após período de expansão, a agenda ESG ingressou em uma fase de maior complexidade institucional, política e regulatória",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-28T04:14:31+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Mappin Financeira completa 26 anos e reforça protagonismo nacional no crédito planejado",
-   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/27/mappin-financeira-completa-26-anos-e-reforcaprotagonismo-nacional-no-credito-planejado-1.ghtml",
-   "resumo": "A Mappin Financeira completou 26 anos no dia 24 de novembro e chega à marca com protagonismo nacional no crédito para quem produz. Com sede em Belo Horizonte e atendimento para todo o Brasil, a…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-27T16:27:08+00:00",
-   "categoria": "Legalização",
-   "principal": false
-  },
-  {
    "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
    "resumo": "O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que…",
@@ -320,13 +329,13 @@
    "principal": false
   },
   {
-   "titulo": "Retrospectiva trabalhista 2026: a EC 141 e o novo mapa das relações de trabalho",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/retrospectiva-trabalhista-2026-a-ec-141-e-o-novo-mapa-das-relacoes-de-trabalho",
-   "resumo": "O balanço de um ano de mudanças estruturais e de temas ainda sem tese",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-27T11:12:33+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
+   "titulo": "Documentos fiscais: o que guardar e por quanto tempo?",
+   "link": "https://www.contabeis.com.br/noticias/81545/documentos-fiscais-o-que-guardar-e-por-quanto-tempo/",
+   "resumo": "Foto: Wesley Tingey / Unsplash · Licença Unsplash Empresas devem conservar notas fiscais, arquivos XML , livros contábeis e comprovantes; prazo varia conforme o documento e a obrigação tributária.…",
+   "fonte": "Contábeis",
+   "data": "2026-12-27T11:00:01-03:00",
+   "categoria": "Tributário",
+   "principal": true
   },
   {
    "titulo": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
@@ -383,15 +392,6 @@
    "principal": true
   },
   {
-   "titulo": "IBS e CBS: o que acontece quando o cliente cancela uma compra depois do pagamento?",
-   "link": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-o-que-acontece-quando-o-cliente-cancela-uma-compra-depois-do-pagamento/",
-   "resumo": "Empresas precisarão controlar estornos, créditos e documentos fiscais para evitar cobranças indevidas O post IBS e CBS: o que acontece quando o cliente cancela uma compra depois do pagamento?…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-25T17:44:55+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
    "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
    "resumo": "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação. O cancelamento começará em 1º de janeiro…",
@@ -419,24 +419,6 @@
    "principal": true
   },
   {
-   "titulo": "Empresa pode contratar trabalhador temporário diretamente?",
-   "link": "https://www.contabeis.com.br/noticias/81310/empresa-pode-contratar-trabalhador-temporario-diretamente/",
-   "resumo": "Entenda por que o trabalho temporário exige intermediação de empresa registrada e quais contratos podem ser feitos diretamente pelo empregador. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-25T12:00:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Balanço patrimonial: entenda como avaliar a empresa",
-   "link": "https://www.contabeis.com.br/noticias/81154/balanco-patrimonial-entenda-como-avaliar-a-empresa/",
-   "resumo": "Demonstrativo reúne bens, direitos e obrigações do negócio e ajuda empresários a analisar a situação financeira e tomar decisões. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-25T11:00:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
    "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
    "resumo": "O dia 26 de dezembro é marcado pelo retorno de muitos consumidores às lojas para a troca dos presentes de Natal. Para evitar transtornos e surpresas, é necessário estar atento às regras do Código de…",
@@ -461,15 +443,6 @@
    "fonte": "Jornal Contábil",
    "data": "2026-12-24T17:02:47+00:00",
    "categoria": "Legalização",
-   "principal": true
-  },
-  {
-   "titulo": "Confraternização da empresa: quem responde por acidentes e problemas na festa?",
-   "link": "https://jornalcontabil.com.br/noticia/confraternizacao-da-empresa-quem-responde-por-acidentes-e-problemas-na-festa/",
-   "resumo": "Acidentes, brigas e situações de assédio durante eventos corporativos podem gerar processos trabalhistas O post Confraternização da empresa: quem responde por acidentes e problemas na festa? apareceu…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-24T16:18:19+00:00",
-   "categoria": "Trabalhista",
    "principal": true
   },
   {
@@ -572,15 +545,6 @@
    "principal": false
   },
   {
-   "titulo": "Contabilidade ganha voz no STF: CFC e Fenacon integram debate sobre a Reforma Tributária",
-   "link": "https://cfc.org.br/noticias/stf-admite-cfc-e-fenacon-em-acao-sobre-a-reforma-tributaria/",
-   "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), admitiu o CFC e a Fenacon como amici curiae na Ação Direta de Inconstitucionalidade (ADI) 8.053, que trata da implementação da Reforma…",
-   "fonte": "CFC",
-   "data": "2026-12-22T17:10:03+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
    "titulo": "MEI: veja quem pode voltar à categoria em 2027 e como agir",
    "link": "https://jornalcontabil.com.br/noticia/mei-veja-quem-pode-voltar-a-categoria-em-2027-e-como-agir/",
    "resumo": "Alguns precisarão solicitar o reenquadramento em janeiro, enquanto outros voltarão automaticamente à categoria O post MEI: veja quem pode voltar à categoria em 2027 e como agir apareceu primeiro em…",
@@ -627,7 +591,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-28T10:17:57.386230+00:00",
+  "atualizado": "2026-12-28T13:24:56.760472+00:00",
   "meses": [
    {
     "ano": 2026,
