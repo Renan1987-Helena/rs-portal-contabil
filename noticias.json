@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T16:02:18.083240+00:00",
+ "atualizado": "2026-12-28T19:08:49.165034+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -65,26 +65,53 @@
    "lidas": 10,
    "no_tema": 8,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
-   "publicadas": 4
+   "publicadas": 6
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 16,
+   "no_tema": 18,
    "origem": "https://pox.globo.com/rss/valor/",
    "publicadas": 9
   }
  },
  "categorias": {
-  "Tributário": 10,
-  "Contabilidade": 17,
-  "Trabalhista": 4,
-  "MEI": 4,
+  "Contabilidade": 18,
+  "Reforma Tributária": 4,
+  "Tributário": 11,
+  "Trabalhista": 5,
+  "MEI": 5,
   "Economia": 4,
-  "Reforma Tributária": 6,
   "Legalização": 4,
   "Simples Nacional": 4
  },
  "itens": [
+  {
+   "titulo": "Vai tirar o CRC? Esperar até janeiro pode cortar a anuidade de 2027 pela metade",
+   "link": "https://jornalcontabil.com.br/noticia/tirar-o-crc-2026-ou-2027-anuidade/",
+   "resumo": "Quem se registra ainda em 2026 paga R$ 374,50 no ano que vem. Já quem faz o pedido em janeiro paga R$ 187,25, mas a espera não serve para todo mundo O post Vai tirar o CRC? Esperar até janeiro pode…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-28T18:35:46+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Crédito mais difícil em 2027. Como pequenas empresas podem se preparar",
+   "link": "https://jornalcontabil.com.br/noticia/credito-mais-dificil-em-2027-como-pequenas-empresas-podem-se-preparar/",
+   "resumo": "Pesquisa da Febraban aponta crescimento menor da carteira de crédito e aumento da preocupação com a inadimplência O post Crédito mais difícil em 2027. Como pequenas empresas podem se preparar…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-28T18:10:12+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Reforma Tributária pode mudar o valor de contratos. É preciso rever acordos",
+   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-pode-mudar-o-valor-de-contratos-e-preciso-rever-acordos/",
+   "resumo": "Mudanças na carga tributária podem provocar redução ou aumento de preços, dependendo do perfil de cada fornecedor O post Reforma Tributária pode mudar o valor de contratos. É preciso rever acordos…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-28T17:15:44+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
   {
    "titulo": "Retenção de impostos: nova norma exige atenção a partir de janeiro",
    "link": "https://jornalcontabil.com.br/noticia/retencao-de-impostos-nova-norma-exige-atencao-a-partir-de-janeiro/",
@@ -95,6 +122,15 @@
    "principal": true
   },
   {
+   "titulo": "Certidão negativa: importância e como emitir",
+   "link": "https://www.contabeis.com.br/noticias/81544/certidao-negativa-importancia-e-como-emitir/",
+   "resumo": "Saiba para que serve a certidão negativa de débitos, quando ela é exigida e como emitir o documento para a empresa. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-28T15:00:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
    "titulo": "Concurso do Banco Central paga R$ 20 mil e aceita diploma de qualquer área",
    "link": "https://jornalcontabil.com.br/noticia/concurso-do-banco-central-2026-contadores/",
    "resumo": "Editais saíram nesta segunda-feira (28) com 150 vagas. Contador encontra matéria conhecida no perfil de Supervisão, mas terá de estudar regras próprias dos bancos O post Concurso do Banco Central…",
@@ -102,6 +138,105 @@
    "data": "2026-12-28T14:58:18+00:00",
    "categoria": "Contabilidade",
    "principal": true
+  },
+  {
+   "titulo": "Tesouro projeta Dívida Bruta do Governo Geral em 83,8% do PIB em 2026 e trajetória crescente até 2031",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/28/tesouro-projeta-divida-bruta-do-governo-geral-em-838percent-do-pib-em-2026-e-trajetoria-crescente-ate-2031.ghtml",
+   "resumo": "O Tesouro Nacional elevou em 4 pontos percentuais do Produto Interno Bruto (PIB), em média, a trajetória projetada para a Dívida Bruta do Governo Geral (DBGG). Dos 83,8% do PIB esperados para 2026, a…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T18:54:59+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Ataque dos EUA a Cuba abre caminho para perpetuar extrema direita pós-Trump",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/democracia-em-transe/ataque-dos-eua-a-cuba-abre-caminho-para-perpetuar-extrema-direita-pos-trump",
+   "resumo": "Provável queda do regime de esquerda será símbolo de força de movimento reacionário",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-28T18:30:28+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Ataque a Cuba foi antecipação de Trump para evitar limites impostos por novo Congresso, diz diplomata",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/28/ataque-a-cuba-foi-antecipao-de-trump-para-evitar-limites-impostos-por-novo-congresso-diz-diplomata.ghtml",
+   "resumo": "O ataque dos Estados Unidos a Cuba na madrugada desta segunda-feira (28) é um sinal de que o presidente americano, Donald Trump, vai atuar para não ser visto como um \"pato manco\" nos dois últimos…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T17:30:47+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "BC abre concurso com 150 vagas e salários de até R$ 20 mil",
+   "link": "https://valor.globo.com/brasil/concursos-publicos/noticia/2026/12/28/bc-abre-concurso-com-150-vagas-e-salrios-de-at-r-20-mil.ghtml",
+   "resumo": "O Banco Central (BC) abriu concurso público com 150 vagas imediatas, além de cadastro de reserva, divididas em dois editais para níveis médio e superior, com salários iniciais de R$ 8.300 a R$ 20…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T17:27:39+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Grupos de combate à corrupção do MPF bloquearam R$ 17 bi de organizações criminosas em 2026",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/28/grupos-de-combate-a-corrupcao-do-mpf-bloquearam-r-17-bi-de-organizacoes-criminosas-em-2026.ghtml",
+   "resumo": "O Grupo Nacional de Apoio ao Enfrentamento ao Crime Organizado (Gaeco nacional) da Procuradoria-Geral da República (PGR) atuou em 2026 em 63 operações em parcerias com outros órgãos, como Polícia…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T17:26:38+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Saiba como se proteger de golpes com falso ‘Pix MEI’ e cobranças indevidas",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/saiba-como-se-proteger-de-golpes-com-falso-pix-mei-e-cobrancas-indevidas/",
+   "resumo": "O avanço da digitalização nos pequenos negócios trouxe agilidade às vendas, mas também exige atenção redobrada contra a ação de criminosos virtuais. Neste fim de ano, Sebrae alerta os…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-28T17:19:16+00:00",
+   "categoria": "MEI",
+   "principal": false
+  },
+  {
+   "titulo": "Senador brasileiro recorrerá a congressistas dos EUA após ataque militar a Cuba",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/28/senador-brasileiro-recorrer-a-congressistas-dos-eua-aps-ataque-militar-a-cuba.ghtml",
+   "resumo": "O presidente da Comissão de Relações Exteriores do Senado, Nelsinho Trad (PSD-MS), afirmou nesta segunda-feira (28) que deve recorrer a parlamentares americanos para discutir os efeitos geopolíticos…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T17:02:13+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Quem é Benedita da Silva, ministra dos Direitos e Proteção à Pessoa Idosa no Lula 4",
+   "link": "https://www.jota.info/executivo/quem-e-benedita-da-silva-cotada-para-ser-ministra-de-lula-a-partir-de-2027",
+   "resumo": "Deputada federal é a primeira mulher negra eleita senadora e governadora no Brasil e comandou o ministério da Assistência Social no 1° mandato de Lula",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-28T16:30:20+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Brasil prevê R$ 383 bilhões em obras e enfrenta desafio de qualificação",
+   "link": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/28/brasil-preve-r-383-bilhoes-em-obras-e-enfrenta-desafio-de-qualificacao-1.ghtml",
+   "resumo": "O Brasil chega a 2027 com uma carteira estimada de investimentos em infraestrutura que soma cerca de R$ 383 bilhões. O montante reúne projetos de rodovias, ferrovias, saneamento e portos, com…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T16:16:35+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Quem é Reginaldo Lopes, que substitui Sidônio como novo ministro da Secom do Lula 4",
+   "link": "https://www.jota.info/executivo/quem-e-reginaldo-lopes-que-substitui-sidonio-como-novo-ministro-da-secom-do-lula-4",
+   "resumo": "Sem experiência em comunicação, deputado mineiro está no sétimo mandato e ganhou espaço na campanha de reeleição de Lula",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-28T16:12:12+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Aumento de impostos sobre cigarros favorece mercado ilegal, diz estudo",
+   "link": "https://valor.globo.com/conteudo-de-marca/bat/noticia/2026/12/28/aumento-de-impostos-sobre-cigarros-favorece-mercado-ilegal-diz-estudo.ghtml",
+   "resumo": "Longe de reduzir o consumo, o aumento de impostos sobre cigarros pode impulsionar o mercado ilegal, fortalecer redes criminosas e derrubar a arrecadação. É o que indica um estudo da Oxford Economics,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T15:31:53+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
    "titulo": "Ganhava dois salários mínimos em 2025? Você pode ficar sem o PIS em 2027",
@@ -122,6 +257,15 @@
    "principal": true
   },
   {
+   "titulo": "Como trocar de contador? Veja o passo a passo para sua empresa",
+   "link": "https://www.contabeis.com.br/noticias/81458/como-trocar-de-contador-veja-o-passo-a-passo-para-sua-empresa/",
+   "resumo": "Entenda como escolher um novo escritório contábil, organizar documentos e fazer a transição sem perder o controle das obrigações da empresa. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-28T14:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
    "titulo": "Novo limite do MEI começa em 2027? O que o governo decidiu",
    "link": "https://jornalcontabil.com.br/noticia/novo-limite-do-mei-comeca-em-2027/",
    "resumo": "Teto sobe para R$ 110 mil em 1º de janeiro, segundo a lei. Falta, porém, a sanção do Orçamento, condição que pouca gente comentou O post Novo limite do MEI começa em 2027? O que o governo decidiu…",
@@ -129,60 +273,6 @@
    "data": "2026-12-28T13:53:39+00:00",
    "categoria": "MEI",
    "principal": true
-  },
-  {
-   "titulo": "Big techs terão contribuição de 5% em 2027. Veja quem será atingido",
-   "link": "https://jornalcontabil.com.br/noticia/big-techs-terao-contribuicao-de-5-em-2027-veja-quem-sera-atingido/",
-   "resumo": "A cobrança começa em abril e exige atenção ao faturamento e às operações digitais O post Big techs terão contribuição de 5% em 2027. Veja quem será atingido apareceu primeiro em Jornal Contábil .",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-28T13:50:05+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Aumento de impostos sobre cigarros favorece mercado ilegal, diz estudo",
-   "link": "https://valor.globo.com/conteudo-de-marca/bat/noticia/2026/12/28/aumento-de-impostos-sobre-cigarros-favorece-mercado-ilegal-diz-estudo.ghtml",
-   "resumo": "Longe de reduzir o consumo, o aumento de impostos sobre cigarros pode impulsionar o mercado ilegal, fortalecer redes criminosas e derrubar a arrecadação. É o que indica um estudo da Oxford Economics,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T15:31:53+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Com ou sem ministério, digital terá maior centralidade no Lula 4, diz secretário do MGI",
-   "link": "https://www.jota.info/executivo/com-ou-sem-ministerio-digital-tera-maior-centralidade-no-lula-4-diz-secretario-do-mgi",
-   "resumo": "Em entrevista ao JOTA, Rogério Mascarenhas também prevê avanços em parceria em computação em nuvem para 2027",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-28T15:25:36+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Fachin propõe regras para barrar guerra de liminares e restringir pedidos de vista",
-   "link": "https://www.jota.info/stf/do-supremo/fachin-propoe-regras-para-barrar-guerra-de-liminares-e-restringir-pedidos-de-vista",
-   "resumo": "Presidente do STF abordou pontos que foram alvo de controvérsia entre ministros neste ano",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-28T14:54:41+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "O que está acontecendo em Cuba? Entenda ataque dos EUA",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/28/o-que-esta-acontecendo-em-cuba.ghtml",
-   "resumo": "O presidente americano, Donald Trump, afirmou nesta segunda-feira (28) que os Estados Unidos atacaram instalações militares e destruíram drones ofensivos na capital de Cuba, Havana, após um longo…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T14:30:39+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Custo de capital, segurança jurídica e teste de credibilidade para PPP federal",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/custo-de-capital-seguranca-juridica-e-teste-de-credibilidade-para-ppp-federal",
-   "resumo": "Setor de infraestrutura chega a 2027 com uma carteira robusta, mas um ambiente macroeconômico que joga contra",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-28T14:16:00+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
   },
   {
    "titulo": "MEI com dois funcionários em 2027: quanto custa contratar o segundo?",
@@ -203,22 +293,13 @@
    "principal": false
   },
   {
-   "titulo": "Lula reúne-se com Audo Faleiro e Amorim para discutir crise em Cuba após ataque dos EUA",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/28/lula-reune-se-com-audo-faleiro-e-amorim-para-discutir-crise-em-cuba-apos-ataque-dos-eua.ghtml",
-   "resumo": "O presidente Luiz Inácio Lula da Silva está reunido na manhã desta segunda-feira (28) com os embaixadores Audo Araújo Faleiro, futuro ministro das Relações Exteriores, e Celso Amorim, assessor-chefe…",
+   "titulo": "Dólar ronda estabilidade ante o real com investidores monitorando ataque dos EUA a Cuba",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/28/dolar-a-vista-ronda-a-estabilidade-e-real-vai-na-contramao-em-dia-de-cautela-externa.ghtml",
+   "resumo": "O dólar comercial ronda a estabilidade no início da última semana de negócios nos mercados financeiros em 2026. A moeda brasileira exibe um desempenho relativo positivo hoje, à medida que pares…",
    "fonte": "Valor Econômico",
-   "data": "2026-12-28T13:18:34+00:00",
-   "categoria": "Tributário",
+   "data": "2026-12-28T12:55:04+00:00",
+   "categoria": "Trabalhista",
    "principal": false
-  },
-  {
-   "titulo": "Imposto Seletivo adiado para março. Veja quais produtos terão nova tributação e o que muda no bolso",
-   "link": "https://jornalcontabil.com.br/noticia/imposto-seletivo-adiado-para-marco-veja-quais-produtos-terao-nova-tributacao-e-o-que-muda-no-bolso/",
-   "resumo": "Empresas e contadores precisam observar as regras que entram em vigor em 2027 O post Imposto Seletivo adiado para março. Veja quais produtos terão nova tributação e o que muda no bolso apareceu…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-28T12:51:54+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
   },
   {
    "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
@@ -227,15 +308,6 @@
    "fonte": "Agência Brasil",
    "data": "2026-12-28T12:27:00-03:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Escala 5x2 é aprovada por 71%, mas cresce preocupação para empresas, mostra Datafolha",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/28/escala-5x2-e-aprovada-por-71percent-mas-cresce-preocupacao-para-empresas-mostra-datafolha.ghtml",
-   "resumo": "A maioria da população brasileira aprova o fim da escala 6x1 e vê impactos positivos na própria qualidade de vida e dos demais trabalhadores, mas também há preocupações crescentes com os efeitos da…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T12:23:32+00:00",
-   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -302,51 +374,6 @@
    "principal": true
   },
   {
-   "titulo": "Cibersegurança: IA ajuda mais quem ataca do que quem defende",
-   "link": "https://valor.globo.com/inovacao/coluna/ciberseguranca-ia-ajuda-mais-quem-ataca-do-que-quem-defende.ghtml",
-   "resumo": "O debate sobre os riscos da inteligência artificial (IA) costuma oscilar entre o desemprego em massa e a extinção da humanidade. Enquanto isso, um dano já está em curso e é hoje, provavelmente, o…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T09:00:01+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Discussões judiciais trabalhistas de maior impacto ficaram para 2027",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/28/discussoes-judiciais-trabalhistas-de-maior-impacto-ficaram-para-2027.ghtml",
-   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T08:00:00+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Galípolo e Trabuco em busca da harmonia",
-   "link": "https://valor.globo.com/brasil/coluna/galipolo-e-trabuco-em-busca-da-harmonia.ghtml",
-   "resumo": "A partir da semana que vem, o presidente do Banco Central, Gabriel Galípolo, terá um novo interlocutor na busca de harmonia entre as políticas monetária e fiscal: o futuro ministro da Fazenda, Luiz…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T08:00:00+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Mudança em DTA alivia capital de bancos",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/28/mudanca-em-dta-alivia-capital-de-bancos.ghtml",
-   "resumo": "Uma mudança nas regras de utilização de ativos fiscais diferidos (DTAs, na sigla em inglês) dos bancos, cujo estoque passa de R$ 160 bilhões, poderá aliviar a pressão sobre o capital das instituições…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T08:00:00+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Imóveis na Reforma Tributária: o que muda para quem aluga ou vende?",
-   "link": "https://jornalcontabil.com.br/noticia/imoveis-na-reforma-tributaria-o-que-muda-para-quem-aluga-ou-vende/",
-   "resumo": "Novos tributos terão regras específicas para o mercado imobiliário, com limites para pessoas físicas, redução de alíquotas e descontos na base de cálculo. O post Imóveis na Reforma Tributária: o que…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-27T19:38:37+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
    "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
    "resumo": "O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que…",
@@ -401,30 +428,21 @@
    "principal": true
   },
   {
-   "titulo": "Contabilidade para PMEs: o que organizar antes de 2027",
-   "link": "https://www.contabeis.com.br/noticias/81457/contabilidade-para-pmes-o-que-organizar-antes-de-2027/",
-   "resumo": "Revisão de documentos, planejamento tributário, fluxo de caixa e obrigações fiscais ajudam pequenas e médias empresas a começar o ano com as contas organizadas. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-26T10:00:04-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Fornecedores: listas públicas para consultar antes de contratar",
-   "link": "https://www.contabeis.com.br/noticias/81311/fornecedores-listas-publicas-para-consultar-antes-de-contratar/",
-   "resumo": "Veja quais cadastros, certidões e listas públicas consultar antes de contratar fornecedores e como interpretar corretamente os resultados. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-26T09:00:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
    "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
    "resumo": "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação. O cancelamento começará em 1º de janeiro…",
    "fonte": "Agência Brasil",
    "data": "2026-12-25T17:05:00-03:00",
    "categoria": "MEI",
+   "principal": false
+  },
+  {
+   "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
+   "resumo": "O dia 26 de dezembro é marcado pelo retorno de muitos consumidores às lojas para a troca dos presentes de Natal. Para evitar transtornos e surpresas, é necessário estar atento às regras do Código de…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-25T10:19:00-03:00",
+   "categoria": "Economia",
    "principal": false
   },
   {
@@ -435,6 +453,15 @@
    "data": "2026-12-24T17:24:27+00:00",
    "categoria": "Simples Nacional",
    "principal": true
+  },
+  {
+   "titulo": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
+   "resumo": "A plataforma P-79 atingiu a marca de 180 mil barris de petróleo por dia, sua capacidade nominal de produção, nesta quarta-feira (23), segundo informou a Petrobras. A unidade está instalada no campo…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-24T17:17:00-03:00",
+   "categoria": "Economia",
+   "principal": false
   },
   {
    "titulo": "CNPJ Técnico e Reforma Tributária: Cronograma, Riscos, Governança e Transição 2027",
@@ -464,15 +491,6 @@
    "principal": false
   },
   {
-   "titulo": "Reforma Tributária fica para março de 2027; saiba o que muda para sua empresa",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-fica-para-marco-de-2027-saiba-o-que-muda-para-sua-empresa/",
-   "resumo": "O prazo para adaptação à Reforma Tributária segue até o dia 28 de fevereiro de 2027. A confirmação do início das novas regras para o dia 1º de março de 2027 foi feita nesta quarta-feira (23), em nota…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-24T13:10:31+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
    "titulo": "Prazo para emissão de notas fiscais é prorrogado para março de 2027",
    "link": "https://jornalcontabil.com.br/noticia/prazo-para-emissao-de-notas-fiscais-e-prorrogado-para-marco-de-2027/",
    "resumo": "Ato Conjunto RFB/CGIBS nº 27 altera o cronograma de obrigatoriedade dos documentos fiscais eletrônicos; mudança também alcança empresas do Simples Nacional. O post Prazo para emissão de notas fiscais…",
@@ -491,15 +509,6 @@
    "principal": true
   },
   {
-   "titulo": "Quase 8 em cada 10 MEIs devem sentir menos os efeitos da Reforma Tributária",
-   "link": "https://agenciasebrae.com.br/dados/quase-8-em-cada-10-meis-devem-sentir-menos-os-efeitos-da-reforma-tributaria/",
-   "resumo": "Quase oito em cada dez microempreendedores individuais (MEIs) devem sentir menos os efeitos da Reforma Tributária, que começa nova fase de implementação em 2027. É o que indica a 14ª edição da…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-24T11:00:55+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
    "titulo": "Lavagem de dinheiro: saiba reconhecer os sinais de alerta na atividade contábil",
    "link": "https://cfc.org.br/noticias/lavagem-de-dinheiro-saiba-reconhecer-os-sinais-de-alerta/",
    "resumo": "Conhecimento técnico e atenção às operações dos clientes ajudam a prevenir a utilização de empresas e serviços contábeis na ocultação de recursos ilícitos. Uma empresa recém-constituída que apresenta…",
@@ -515,6 +524,15 @@
    "fonte": "CFC",
    "data": "2026-12-22T20:00:00+00:00",
    "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "CGU e Sebrae lançam guia para descomplicar a integridade nos pequenos negócios",
+   "link": "https://agenciasebrae.com.br/cultura-empreendedora/cgu-e-sebrae-lancam-guia-para-descomplicar-a-integridade-nos-pequenos-negocios/",
+   "resumo": "Fazer parte da cadeia de fornecedores de grandes empresas ou conquistar contratos com o poder público passa, cada vez mais, pela adoção de práticas de integridade. Para aproximar os donos de micro e…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-22T12:23:19+00:00",
+   "categoria": "Economia",
    "principal": false
   },
   {
@@ -564,7 +582,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-28T16:02:49.159182+00:00",
+  "atualizado": "2026-12-28T19:09:21.823141+00:00",
   "meses": [
    {
     "ano": 2026,
