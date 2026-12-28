@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T01:29:12.098375+00:00",
+ "atualizado": "2026-12-28T04:16:42.066181+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -69,7 +69,7 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 17,
+   "no_tema": 16,
    "origem": "https://pox.globo.com/rss/valor/",
    "publicadas": 8
   }
@@ -138,6 +138,15 @@
    "data": "2026-12-27T11:00:01-03:00",
    "categoria": "Tributário",
    "principal": true
+  },
+  {
+   "titulo": "Balanço do ESG: um ano de transição e dilemas regulatórios",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/praticas-esg/balanco-do-esg-um-ano-de-transicao-e-dilemas-regulatorios",
+   "resumo": "Após período de expansão, a agenda ESG ingressou em uma fase de maior complexidade institucional, política e regulatória",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-28T04:14:31+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
   },
   {
    "titulo": "A IA tornou os advogados mais produtivos. Mas estamos perdendo a capacidade de revisar?",
@@ -272,15 +281,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-27T10:00:00+00:00",
    "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Eleições constituintes, 40 anos depois: alertas para a democracia",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/eleicoes-constituintes-40-anos-depois-alertas-para-a-democracia",
-   "resumo": "Relembrar o pleito de 15 de novembro de 1986 é olhar para as promessas da redemocratização e para as ameaças que elas ainda enfrentam",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-27T09:04:41+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -582,7 +582,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-28T01:29:51.704403+00:00",
+  "atualizado": "2026-12-28T04:17:18.659609+00:00",
   "meses": [
    {
     "ano": 2026,
