@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T19:08:49.165034+00:00",
+ "atualizado": "2026-12-28T21:53:43.770599+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -63,28 +63,46 @@
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 8,
+   "no_tema": 6,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 6
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 18,
+   "no_tema": 15,
    "origem": "https://pox.globo.com/rss/valor/",
    "publicadas": 9
   }
  },
  "categorias": {
   "Contabilidade": 18,
+  "Trabalhista": 5,
   "Reforma Tributária": 4,
   "Tributário": 11,
-  "Trabalhista": 5,
   "MEI": 5,
   "Economia": 4,
   "Legalização": 4,
   "Simples Nacional": 4
  },
  "itens": [
+  {
+   "titulo": "Feriados de 2027 trazem mudanças na rotina das empresas",
+   "link": "https://jornalcontabil.com.br/noticia/feriados-de-2027-trazem-mudancas-na-rotina-das-empresas/",
+   "resumo": "Ano terá sete feriados em dias úteis e três aos sábados. Empresas precisam organizar escalas, folgas e pagamentos O post Feriados de 2027 trazem mudanças na rotina das empresas apareceu primeiro em…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-28T20:05:23+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Trabalhadores informais podem ficar sem proteção do INSS. O que fazer?",
+   "link": "https://jornalcontabil.com.br/noticia/trabalhadores-informais-podem-ficar-sem-protecao-do-inss-o-que-fazer/",
+   "resumo": "Campanha do governo busca ampliar o número de contribuintes e mostrar que a Previdência oferece proteção além da aposentadoria O post Trabalhadores informais podem ficar sem proteção do INSS. O que…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-28T19:20:15+00:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
   {
    "titulo": "Vai tirar o CRC? Esperar até janeiro pode cortar a anuidade de 2027 pela metade",
    "link": "https://jornalcontabil.com.br/noticia/tirar-o-crc-2026-ou-2027-anuidade/",
@@ -122,22 +140,67 @@
    "principal": true
   },
   {
-   "titulo": "Certidão negativa: importância e como emitir",
-   "link": "https://www.contabeis.com.br/noticias/81544/certidao-negativa-importancia-e-como-emitir/",
-   "resumo": "Saiba para que serve a certidão negativa de débitos, quando ela é exigida e como emitir o documento para a empresa. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-28T15:00:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
+   "titulo": "Juros futuros melhoram após estresse geopolítico e fecham perto dos ajustes",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/28/juros-futuros-melhoram-apos-estresse-geopolitico-e-fecham-perto-dos-ajustes.ghtml",
+   "resumo": "Os juros futuros terminaram o pregão desta segunda-feira com movimentos modestos, em dia de baixa liquidez e ausência de direcionadores locais para os negócios à medida que se aproxima o Ano Novo. O…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T20:37:59+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
-   "titulo": "Concurso do Banco Central paga R$ 20 mil e aceita diploma de qualquer área",
-   "link": "https://jornalcontabil.com.br/noticia/concurso-do-banco-central-2026-contadores/",
-   "resumo": "Editais saíram nesta segunda-feira (28) com 150 vagas. Contador encontra matéria conhecida no perfil de Supervisão, mas terá de estudar regras próprias dos bancos O post Concurso do Banco Central…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-28T14:58:18+00:00",
+   "titulo": "CIDE-Digital pode tratar rivais de forma desigual e gerar disputas judiciais, avaliam especialistas",
+   "link": "https://www.jota.info/tributos/cide-digital-pode-tratar-rivais-de-forma-desigual-e-gerar-disputas-judiciais-avaliam-especialistas",
+   "resumo": "Conceitos deixados para regulamentação, como uso intensivo de mão de obra e grupo econômico, estão entre os pontos de preocupação",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-28T20:21:19+00:00",
    "categoria": "Contabilidade",
-   "principal": true
+   "principal": false
+  },
+  {
+   "titulo": "Quem é Gilberto Kassab, confirmado por Lula no Ministério das Cidades",
+   "link": "https://www.jota.info/executivo/quem-e-gilberto-kassab-confirmado-por-lula-no-ministerio-das-cidades",
+   "resumo": "Fundador do PSD e camaleão político, Kassab foi vice de José Serra, prefeito de São Paulo e ministro nos governos Dilma e Temer",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-28T20:00:48+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Número 2 do Planejamento é cotado para nova assessoria econômica do Planalto, diz fonte",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/28/nmero-2-do-planejamento-cotado-para-nova-assessoria-econmica-do-planalto-diz-fonte.ghtml",
+   "resumo": "Atual número dois do Ministério do Planejamento, Guilherme Mello pode ocupar a assessoria especial para temas econômicos que o presidente Luiz Inácio Lula da Silva avalia criar no Palácio do…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T19:28:41+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Ministérios propõem ‘ciclo’ a subsídios federais que inclui metas e análise de resultados",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/28/ministerios-propoem-ciclo-a-subsidios-federais-que-inclui-metas-e-analise-de-resultados.ghtml",
+   "resumo": "Um grupo de trabalho formado pelos ministérios da Fazenda e do Planejamento e Orçamento divulgou nesta segunda feira (28) o relatório final com regras para organizar benefícios tributários federais…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T19:28:11+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Controle sem filtro de realidade: inelegível por abrigar oito famílias",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/gestao-politica-sociedade/controle-e-sem-filtro-de-realidade-inelegivel-por-abrigar-oito-familias",
+   "resumo": "Tribunais de Contas, Ministério Público e Judiciário devem calibrar exigências à capacidade real de cada município",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-28T19:15:11+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Internacionalização entra no planejamento de empresas brasileiras",
+   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/28/internacionalizacao-entra-no-planejamento-de-empresas-brasileiras-1.ghtml",
+   "resumo": "A busca por oportunidades fora do Brasil tem levado empresas de diferentes setores a avaliar alternativas para ampliar mercados, diversificar operações e reduzir a dependência de um único ambiente…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-28T19:09:56+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
    "titulo": "Tesouro projeta Dívida Bruta do Governo Geral em 83,8% do PIB em 2026 e trajetória crescente até 2031",
@@ -176,39 +239,12 @@
    "principal": false
   },
   {
-   "titulo": "Grupos de combate à corrupção do MPF bloquearam R$ 17 bi de organizações criminosas em 2026",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/28/grupos-de-combate-a-corrupcao-do-mpf-bloquearam-r-17-bi-de-organizacoes-criminosas-em-2026.ghtml",
-   "resumo": "O Grupo Nacional de Apoio ao Enfrentamento ao Crime Organizado (Gaeco nacional) da Procuradoria-Geral da República (PGR) atuou em 2026 em 63 operações em parcerias com outros órgãos, como Polícia…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T17:26:38+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Saiba como se proteger de golpes com falso ‘Pix MEI’ e cobranças indevidas",
    "link": "https://agenciasebrae.com.br/economia-e-politica/saiba-como-se-proteger-de-golpes-com-falso-pix-mei-e-cobrancas-indevidas/",
    "resumo": "O avanço da digitalização nos pequenos negócios trouxe agilidade às vendas, mas também exige atenção redobrada contra a ação de criminosos virtuais. Neste fim de ano, Sebrae alerta os…",
    "fonte": "Agência Sebrae",
    "data": "2026-12-28T17:19:16+00:00",
    "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "Senador brasileiro recorrerá a congressistas dos EUA após ataque militar a Cuba",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/28/senador-brasileiro-recorrer-a-congressistas-dos-eua-aps-ataque-militar-a-cuba.ghtml",
-   "resumo": "O presidente da Comissão de Relações Exteriores do Senado, Nelsinho Trad (PSD-MS), afirmou nesta segunda-feira (28) que deve recorrer a parlamentares americanos para discutir os efeitos geopolíticos…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T17:02:13+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Quem é Benedita da Silva, ministra dos Direitos e Proteção à Pessoa Idosa no Lula 4",
-   "link": "https://www.jota.info/executivo/quem-e-benedita-da-silva-cotada-para-ser-ministra-de-lula-a-partir-de-2027",
-   "resumo": "Deputada federal é a primeira mulher negra eleita senadora e governadora no Brasil e comandou o ministério da Assistência Social no 1° mandato de Lula",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-28T16:30:20+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -221,22 +257,13 @@
    "principal": false
   },
   {
-   "titulo": "Quem é Reginaldo Lopes, que substitui Sidônio como novo ministro da Secom do Lula 4",
-   "link": "https://www.jota.info/executivo/quem-e-reginaldo-lopes-que-substitui-sidonio-como-novo-ministro-da-secom-do-lula-4",
-   "resumo": "Sem experiência em comunicação, deputado mineiro está no sétimo mandato e ganhou espaço na campanha de reeleição de Lula",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-28T16:12:12+00:00",
+   "titulo": "Certidão negativa: importância e como emitir",
+   "link": "https://www.contabeis.com.br/noticias/81544/certidao-negativa-importancia-e-como-emitir/",
+   "resumo": "Saiba para que serve a certidão negativa de débitos, quando ela é exigida e como emitir o documento para a empresa. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-28T15:00:02-03:00",
    "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Aumento de impostos sobre cigarros favorece mercado ilegal, diz estudo",
-   "link": "https://valor.globo.com/conteudo-de-marca/bat/noticia/2026/12/28/aumento-de-impostos-sobre-cigarros-favorece-mercado-ilegal-diz-estudo.ghtml",
-   "resumo": "Longe de reduzir o consumo, o aumento de impostos sobre cigarros pode impulsionar o mercado ilegal, fortalecer redes criminosas e derrubar a arrecadação. É o que indica um estudo da Oxford Economics,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T15:31:53+00:00",
-   "categoria": "Tributário",
-   "principal": false
+   "principal": true
   },
   {
    "titulo": "Ganhava dois salários mínimos em 2025? Você pode ficar sem o PIS em 2027",
@@ -245,15 +272,6 @@
    "fonte": "Jornal Contábil",
    "data": "2026-12-28T14:46:55+00:00",
    "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Inteligência artificial muda a forma de ler os balanços das grandes empresas",
-   "link": "https://jornalcontabil.com.br/noticia/inteligencia-artificial-muda-a-forma-de-ler-os-balancos-das-grandes-empresas/",
-   "resumo": "Em 1996, a comissão de valores mobiliários dos Estados Unidos concluiu uma etapa decisiva da implantação do EDGAR, sistema eletrônico que reúne documentos enviados pelas companhias ao regulador…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-28T14:16:01+00:00",
-   "categoria": "Contabilidade",
    "principal": true
   },
   {
@@ -290,15 +308,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-28T13:19:59+00:00",
    "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Dólar ronda estabilidade ante o real com investidores monitorando ataque dos EUA a Cuba",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/28/dolar-a-vista-ronda-a-estabilidade-e-real-vai-na-contramao-em-dia-de-cautela-externa.ghtml",
-   "resumo": "O dólar comercial ronda a estabilidade no início da última semana de negócios nos mercados financeiros em 2026. A moeda brasileira exibe um desempenho relativo positivo hoje, à medida que pares…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T12:55:04+00:00",
-   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -345,15 +354,6 @@
    "data": "2026-12-28T10:30:13-03:00",
    "categoria": "Trabalhista",
    "principal": true
-  },
-  {
-   "titulo": "Exportações: chefe de divisão da PGFN alerta para decisões divergentes sobre IBS/CBS",
-   "link": "https://www.jota.info/tributos/exportacoes-chefe-de-divisao-da-pgfn-alerta-para-decisoes-divergentes-sobre-ibs-cbs",
-   "resumo": "Procurador-chefe da Fazenda cita decisões diferentes em ações do CECIEx sobre suspensão de alíquotas e defende maior protagonismo da União nas discussões sobre o IBS",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-28T10:00:08+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
   },
   {
    "titulo": "Como organizar o planejamento da força de trabalho para 2027",
@@ -582,7 +582,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-28T19:09:21.823141+00:00",
+  "atualizado": "2026-12-28T21:54:08.010540+00:00",
   "meses": [
    {
     "ano": 2026,
