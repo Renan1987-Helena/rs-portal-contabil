@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T19:12:15.309916+00:00",
+ "atualizado": "2026-12-29T21:55:04.747257+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -59,32 +59,50 @@
    "lidas": 40,
    "no_tema": 31,
    "origem": "https://agenciasebrae.com.br/tag/mei/feed/ + simples-nacional (10) + formalizacao (10) + agenciasebrae.com.br (10)",
-   "publicadas": 5
+   "publicadas": 4
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 6,
+   "no_tema": 5,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 4
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 15,
+   "no_tema": 21,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 10
+   "publicadas": 12
   }
  },
  "categorias": {
+  "Tributário": 12,
+  "Reforma Tributária": 5,
   "MEI": 4,
-  "Reforma Tributária": 4,
-  "Tributário": 10,
-  "Contabilidade": 18,
   "Trabalhista": 7,
   "Economia": 4,
+  "Contabilidade": 16,
   "Legalização": 4,
   "Simples Nacional": 4
  },
  "itens": [
+  {
+   "titulo": "Retenção de impostos 2027: quem paga deve recolher",
+   "link": "https://jornalcontabil.com.br/noticia/retencao-de-impostos-2027-quem-paga-deve-recolher/",
+   "resumo": "Nova norma da Receita Federal determina que documentos de cobrança informem valores brutos e tributos retidos; contratante deve pagar apenas o valor líquido O post Retenção de impostos 2027: quem…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-29T20:10:27+00:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "Reforma Tributária: falta de definições técnicas preocupa contadores",
+   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-falta-de-definicoes-tecnicas-preocupa-contadores/",
+   "resumo": "Entidades de tecnologia cobram soluções para falhas em sistemas, regras e ambientes de testes. Contadores também podem sentir os efeitos O post Reforma Tributária: falta de definições técnicas…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-29T19:12:42+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
   {
    "titulo": "MEI que passou do limite de faturamento pode voltar ao regime em janeiro?",
    "link": "https://jornalcontabil.com.br/noticia/mei-que-passou-do-limite-de-faturamento-pode-voltar-ao-regime-em-janeiro/",
@@ -122,22 +140,67 @@
    "principal": true
   },
   {
-   "titulo": "Anuidade CFC 2027 pode ser parcelada em até cinco vezes. Confira!",
-   "link": "https://jornalcontabil.com.br/noticia/anuidade-cfc-2027-pode-ser-parcelada-em-ate-cinco-vezes-confira/",
-   "resumo": "Resolução estabelece condições para dividir o pagamento, prevê juros e multa e determina quando o parcelamento pode ser cancelado O post Anuidade CFC 2027 pode ser parcelada em até cinco vezes.…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-29T14:40:15+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
+   "titulo": "Marco Aurélio vence queda de braço no PT, mas deve enfrentar resistência de outros Poderes à frente do MJ",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/29/marco-aurlio-vence-queda-de-brao-no-pt-mas-deve-enfrentar-resistncia-de-outros-poderes-frente-do-mj.ghtml",
+   "resumo": "Marco Aurélio de Carvalho Joédson Alves/Agência Brasil Um dos quadros mais próximos do presidente Luiz Inácio Lula da Silva, o advogado Marco Aurélio de Carvalho, coordenador do Grupo Prerrogativas,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T21:40:19+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
   },
   {
-   "titulo": "Substituição tributária do ICMS: entenda como funciona e quando se aplica",
-   "link": "https://www.contabeis.com.br/noticias/81326/substituicao-tributaria-do-icms-entenda-como-funciona-e-quando-se-aplica/",
-   "resumo": "A substituição tributária concentra o recolhimento do ICMS em um contribuinte da cadeia. Entenda quem paga, como calcular o imposto e qual é o papel da MVA e do CEST. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-29T14:00:01-03:00",
-   "categoria": "Tributário",
-   "principal": true
+   "titulo": "É factível esforço fiscal para entregar superávit primário acima de R$ 80 bilhões em 2027, diz Leal",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/29/factvel-esforo-fiscal-para-entregar-supervit-primrio-acima-de-r-80-bilhes-em-2027-diz-leal.ghtml",
+   "resumo": "O secretário do Tesouro Nacional, Daniel Cardoso Leal, disse nesta terça-feira (29) que é factível o governo central \"entregar\" um esforço fiscal para fechar 2027 com superávit primário acima de R$…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T20:08:07+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Como reduzir o absenteísmo sem aumentar a pressão sobre as equipes",
+   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/29/como-reduzir-o-absenteismo-sem-aumentar-a-pressao-sobre-as-equipes-1.ghtml",
+   "resumo": "O Brasil concedeu 4,13 milhões de benefícios por incapacidade temporária em 2025, 15% a mais do que em 2024, segundo o Ministério da Previdência Social. O dado revela só uma parte do absenteísmo,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T20:06:02+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Reforma tributária leva empresas a rever benefícios e contratos de saúde",
+   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/29/reforma-tributaria-leva-empresas-a-rever-beneficios-e-contratos-de-saude-1.ghtml",
+   "resumo": "A cobrança da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) começa em março de 2027, data prevista em acordo homologado no Supremo Tribunal Federal. A mudança…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T20:04:40+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Consórcio imobiliário não é investimento — e pode virar uma armadilha",
+   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/29/consorcio-imobiliario-nao-e-investimento-e-pode-virar-uma-armadilha-1.ghtml",
+   "resumo": "Por: Pedro Correa Gomes de Souza, OAB/SP 374.644 Anunciar consórcio imobiliário como alternativa de investimento tornou-se comum, mas uma análise jurídica rápida revela o oposto: Contrariamente às…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T19:56:20+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Daniel Vorcaro, do Banco Master, é levado a hospital após sentir dores abdominais",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/29/daniel-vorcaro-do-banco-master-e-levado-a-hospital-apos-sentir-dores-abdominais.ghtml",
+   "resumo": "O ex-banqueiro Daniel Vorcaro, do Banco Master, foi internado nesta segunda-feira (28) no Hospital DF Star para realização de exames após sentir dores abdominais em sua cela na Papudinha, em…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T19:49:23+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Déficit primário do governo central será em torno de 0,5% do PIB em 2026, diz secretário do Tesouro",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/29/deficit-primario-sera-em-torno-de-04percent-e-05percent-do-pib-em-2026-diz-secretario-do-tesouro.ghtml",
+   "resumo": "O secretário do Tesouro Nacional, Daniel Cardoso Leal, disse nesta terça-feira (29) que o déficit primário do governo central em 2026 será em torno de 0,4% a 0,5% do Produto Interno Bruto (PIB), o…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T19:07:32+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
   },
   {
    "titulo": "Na ONU, Brasil chama de 'ficção' justificativa dos EUA contra Cuba e critica interferência ampla na região",
@@ -149,30 +212,12 @@
    "principal": false
   },
   {
-   "titulo": "Lula define Marco Aurélio Carvalho para o Ministério da Justiça",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/29/lula-define-marco-aurlio-carvalho-para-o-ministrio-da-justia.ghtml",
-   "resumo": "O presidente Luiz Inácio Lula da Silva definiu o advogado e coordenador do Grupo Prerrogativas, Marco Aurélio de Carvalho (PT), para assumir o Ministério da Justiça. O nome de Carvalho para a pasta…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T18:44:19+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "BNDES aprova financiamento de R$ 140 milhões para modernizar sistema de saneamento em Santa Catarina",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/29/bndes-aprova-financiamento-de-r-140-milhes-para-modernizar-sistema-de-saneamento-em-santa-catarina.ghtml",
-   "resumo": "O Banco Nacional de Desenvolvimento Econômico e Social (BNDES) aprovou financiamento de R$ 140 milhões para a Pomerwasser Ambiental investir em melhorias dos sistemas de abastecimento de água e de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T18:41:34+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Governo central tem déficit primário de R$ 9 bilhões em novembro",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/29/governo-central-tem-deficit-primario-de-r-9-bilhoes-em-novembro.ghtml",
-   "resumo": "O governo central registrou déficit primário de R$ 9,061 bilhões em novembro, conforme divulgado pelo Tesouro Nacional. Foi o menor para o mês desde 2024, quando somou R$ 4,930 bilhões em valores…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T17:53:54+00:00",
-   "categoria": "Trabalhista",
+   "titulo": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
+   "resumo": "O governo federal teria alcançado superávit primário em 2026 se não fossem as medidas adotadas para conter a alta dos combustíveis provocada pela guerra no Oriente Médio. A afirmação foi feita nesta…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-29T17:33:00-03:00",
+   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -221,15 +266,6 @@
    "principal": false
   },
   {
-   "titulo": "Receita identifica 60 fundos com patrimônio de R$ 38,3 bilhões usados em esquemas de lavagem de dinheiro",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/29/receita-identifica-60-fundos-com-patrimnio-de-r-383-bilhes-usados-em-esquemas-de-lavagem-de-dinheiro.ghtml",
-   "resumo": "Ao menos 60 fundos de investimento, com patrimônio líquido de R$ 38,3 bilhões, foram utilizados em esquemas de lavagem de dinheiro identificados em quatro operações deflagradas entre 2025 e 2026,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T16:10:16+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Déficit do Governo Central cai 55% em novembro",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
    "resumo": "O Governo Central, formado pelo Tesouro Nacional, Previdência Social e Banco Central, registrou déficit primário de R$ 9,1 bilhões em novembro de 2026. O resultado representa queda de 55% em relação…",
@@ -266,6 +302,24 @@
    "principal": false
   },
   {
+   "titulo": "Anuidade CFC 2027 pode ser parcelada em até cinco vezes. Confira!",
+   "link": "https://jornalcontabil.com.br/noticia/anuidade-cfc-2027-pode-ser-parcelada-em-ate-cinco-vezes-confira/",
+   "resumo": "Resolução estabelece condições para dividir o pagamento, prevê juros e multa e determina quando o parcelamento pode ser cancelado O post Anuidade CFC 2027 pode ser parcelada em até cinco vezes.…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-29T14:40:15+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Substituição tributária do ICMS: entenda como funciona e quando se aplica",
+   "link": "https://www.contabeis.com.br/noticias/81326/substituicao-tributaria-do-icms-entenda-como-funciona-e-quando-se-aplica/",
+   "resumo": "A substituição tributária concentra o recolhimento do ICMS em um contribuinte da cadeia. Entenda quem paga, como calcular o imposto e qual é o papel da MVA e do CEST. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-29T14:00:01-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
    "titulo": "Abordagem indevida de cliente gera condenação de churrascaria",
    "link": "https://valor.globo.com/legislacao/noticia/2026/12/29/abordagem-indevida-de-cliente-gera-condenacao-de-churrascaria.ghtml",
    "resumo": "A 1ª Turma Recursal dos Juizados Especiais do Distrito Federal manteve a condenação da churrascaria Barbacoa ao pagamento de R$ 3 mil por danos morais a uma consumidora que foi abordada na saída do…",
@@ -280,24 +334,6 @@
    "resumo": "Nova regra da Reforma Tributária prevê emissão de NFS-e para determinadas locações. Prazo mudou para março O post Aluguel de imóveis terá nota fiscal em 2027: veja quem precisa emitir apareceu…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-29T13:23:13+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "Pernod Ricard monitora de perto situação em Cuba após ataques dos EUA",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/29/pernod-ricard-monitora-de-perto-situao-em-cuba-aps-ataques-dos-eua.ghtml",
-   "resumo": "A Pernod Ricard, que produz rum cubano em uma empresa conjunta com o governo da ilha desde a década de 1990, afirmou nesta terça-feira (29) que está “monitorando de perto” a situação após os ataques…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T12:55:02+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "IBS e CBS: nova tabela inclui oito códigos de classificação tributária",
-   "link": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-nova-tabela-inclui-oito-codigos-de-classificacao-tributaria/",
-   "resumo": "Atualização publicada em dezembro traz novos enquadramentos para operações fiscais e exige atenção de contadores O post IBS e CBS: nova tabela inclui oito códigos de classificação tributária apareceu…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-29T12:47:00+00:00",
    "categoria": "Reforma Tributária",
    "principal": true
   },
@@ -374,31 +410,13 @@
    "principal": true
   },
   {
-   "titulo": "Feriados de 2027 trazem mudanças na rotina das empresas",
-   "link": "https://jornalcontabil.com.br/noticia/feriados-de-2027-trazem-mudancas-na-rotina-das-empresas/",
-   "resumo": "Ano terá sete feriados em dias úteis e três aos sábados. Empresas precisam organizar escalas, folgas e pagamentos O post Feriados de 2027 trazem mudanças na rotina das empresas apareceu primeiro em…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-28T20:05:23+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Trabalhadores informais podem ficar sem proteção do INSS. O que fazer?",
-   "link": "https://jornalcontabil.com.br/noticia/trabalhadores-informais-podem-ficar-sem-protecao-do-inss-o-que-fazer/",
-   "resumo": "Campanha do governo busca ampliar o número de contribuintes e mostrar que a Previdência oferece proteção além da aposentadoria O post Trabalhadores informais podem ficar sem proteção do INSS. O que…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-28T19:20:15+00:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Vai tirar o CRC? Esperar até janeiro pode cortar a anuidade de 2027 pela metade",
-   "link": "https://jornalcontabil.com.br/noticia/tirar-o-crc-2026-ou-2027-anuidade/",
-   "resumo": "Quem se registra ainda em 2026 paga R$ 374,50 no ano que vem. Já quem faz o pedido em janeiro paga R$ 187,25, mas a espera não serve para todo mundo O post Vai tirar o CRC? Esperar até janeiro pode…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-28T18:35:46+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
+   "titulo": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
+   "resumo": "O governo federal pretende submeter os benefícios tributários a um sistema de monitoramento e avaliação periódica de resultados. A proposta consta de relatório divulgado nesta segunda-feira (28) por…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-28T19:58:00-03:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
    "titulo": "Saiba como se proteger de golpes com falso ‘Pix MEI’ e cobranças indevidas",
@@ -446,24 +464,6 @@
    "principal": false
   },
   {
-   "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até 28/2",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-28-2",
-   "resumo": "O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-27T15:24:00-03:00",
-   "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
-   "resumo": "O Banco do Brasil (BB) anunciou medidas emergenciais para apoiar famílias, empresas e produtores rurais atingidos pelas fortes chuvas registradas em Mato Grosso do Sul durante o Natal. O pacote…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-27T11:00:00-03:00",
-   "categoria": "Legalização",
-   "principal": false
-  },
-  {
    "titulo": "CNPJ baixado, inapto, nulo ou ativo? Entenda as diferenças",
    "link": "https://www.contabeis.com.br/noticias/81325/cnpj-baixado-inapto-nulo-ou-ativo-entenda-as-diferencas/",
    "resumo": "Situação cadastral indica se a inscrição da empresa está ativa, irregular ou encerrada; veja o que cada status significa e como consultar o registro. Leia mais em…",
@@ -479,6 +479,15 @@
    "fonte": "Jornal Contábil",
    "data": "2026-12-24T17:24:27+00:00",
    "categoria": "Simples Nacional",
+   "principal": true
+  },
+  {
+   "titulo": "CNPJ Técnico e Reforma Tributária: Cronograma, Riscos, Governança e Transição 2027",
+   "link": "https://jornalcontabil.com.br/noticia/cnpj-tecnico-reforma-tributaria-2027/",
+   "resumo": "Resumo executivo Este artigo aprofunda o tema CNPJ Técnico e Reforma Tributária (CBS/IBS) para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-24T17:02:47+00:00",
+   "categoria": "Legalização",
    "principal": true
   },
   {
@@ -518,6 +527,15 @@
    "principal": false
   },
   {
+   "titulo": "e-BEF: empresas têm até dia 31 para evitar suspensão do CNPJ",
+   "link": "https://jornalcontabil.com.br/noticia/e-bef-empresas-tem-ate-dia-31-para-evitar-suspensao-do-cnpj/",
+   "resumo": "Formulário identifica os verdadeiros beneficiários de empresas e entidades. É importante conferir as regras. O post e-BEF: empresas têm até dia 31 para evitar suspensão do CNPJ apareceu primeiro em…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-22T12:36:36+00:00",
+   "categoria": "Legalização",
+   "principal": true
+  },
+  {
    "titulo": "Prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular termina no domingo (20)",
    "link": "https://agenciasebrae.com.br/economia-e-politica/prazo-para-cancelar-a-opcao-pelo-simples-nacional-ou-pelo-regime-regular-termina-no-domingo-20/",
    "resumo": "Atenção, microempresas (ME) e empresas de pequeno porte (EPP)! Termina no próximo domingo (20) o prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular de recolhimento do Imposto…",
@@ -543,15 +561,6 @@
    "data": "2026-12-10T16:10:40-03:00",
    "categoria": "Tributário",
    "principal": true
-  },
-  {
-   "titulo": "Marco regulatório inédito: novas regras da Anvisa ampliam oportunidades para produtores de cosméticos artesanais",
-   "link": "https://agenciasebrae.com.br/cultura-empreendedora/marco-regulatorio-inedito-novas-regras-da-anvisa-ampliam-oportunidades-para-produtores-de-cosmeticos-artesanais/",
-   "resumo": "A produção de cosméticos artesanais no Brasil passa a contar com regras específicas que prometem reduzir a burocracia e abrir novas oportunidades para os pequenos negócios. A Agência Nacional de…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-10-14T12:54:09+00:00",
-   "categoria": "Economia",
-   "principal": false
   },
   {
    "titulo": "Notícias da Receita Federal",
@@ -582,7 +591,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-29T19:12:52.548483+00:00",
+  "atualizado": "2026-12-29T21:55:31.943697+00:00",
   "meses": [
    {
     "ano": 2026,
