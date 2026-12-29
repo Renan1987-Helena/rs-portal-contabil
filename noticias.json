@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T16:02:21.887404+00:00",
+ "atualizado": "2026-12-29T19:12:15.309916+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 6
+   "publicadas": 4
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -59,32 +59,50 @@
    "lidas": 40,
    "no_tema": 31,
    "origem": "https://agenciasebrae.com.br/tag/mei/feed/ + simples-nacional (10) + formalizacao (10) + agenciasebrae.com.br (10)",
-   "publicadas": 4
+   "publicadas": 5
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 7,
+   "no_tema": 6,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 4
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 13,
+   "no_tema": 15,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 7
+   "publicadas": 10
   }
  },
  "categorias": {
   "MEI": 4,
-  "Contabilidade": 17,
-  "Reforma Tributária": 5,
-  "Trabalhista": 6,
+  "Reforma Tributária": 4,
+  "Tributário": 10,
+  "Contabilidade": 18,
+  "Trabalhista": 7,
   "Economia": 4,
-  "Tributário": 9,
   "Legalização": 4,
   "Simples Nacional": 4
  },
  "itens": [
+  {
+   "titulo": "MEI que passou do limite de faturamento pode voltar ao regime em janeiro?",
+   "link": "https://jornalcontabil.com.br/noticia/mei-que-passou-do-limite-de-faturamento-pode-voltar-ao-regime-em-janeiro/",
+   "resumo": "Prazo para solicitar o reenquadramento termina em janeiro O post MEI que passou do limite de faturamento pode voltar ao regime em janeiro? apareceu primeiro em Jornal Contábil .",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-29T18:35:47+00:00",
+   "categoria": "MEI",
+   "principal": true
+  },
+  {
+   "titulo": "IBS e CBS nas notas fiscais e as alíquotas que empresas devem informar em 2027",
+   "link": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-nas-notas-fiscais-e-as-aliquotas-que-empresas-devem-informar-em-2027/",
+   "resumo": "Receita Federal esclareceu como ficará o preenchimento dos documentos fiscais durante os dois primeiros meses do ano O post IBS e CBS nas notas fiscais e as alíquotas que empresas devem informar em…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-29T17:52:58+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
   {
    "titulo": "Contribuição do MEI maior em 2027. Veja novo valor a desembolsar",
    "link": "https://jornalcontabil.com.br/noticia/contribuicao-do-mei-maior-em-2027-veja-novo-valor-a-desembolsar/",
@@ -92,6 +110,15 @@
    "fonte": "Jornal Contábil",
    "data": "2026-12-29T15:30:43+00:00",
    "categoria": "MEI",
+   "principal": true
+  },
+  {
+   "titulo": "Regime tributário: quem pode optar por cada modelo?",
+   "link": "https://www.contabeis.com.br/noticias/81542/regime-tributario-quem-pode-optar-por-cada-modelo/",
+   "resumo": "Entenda os limites de faturamento, as atividades permitidas e as regras para escolher entre Simples Nacional , Lucro Presumido e Lucro Real . Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-29T15:00:01-03:00",
+   "categoria": "Tributário",
    "principal": true
   },
   {
@@ -104,40 +131,112 @@
    "principal": true
   },
   {
-   "titulo": "Aluguel de imóveis terá nota fiscal em 2027: veja quem precisa emitir",
-   "link": "https://jornalcontabil.com.br/noticia/aluguel-de-imoveis-tera-nota-fiscal-em-2027-veja-quem-precisa-emitir/",
-   "resumo": "Nova regra da Reforma Tributária prevê emissão de NFS-e para determinadas locações. Prazo mudou para março O post Aluguel de imóveis terá nota fiscal em 2027: veja quem precisa emitir apareceu…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-29T13:23:13+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "IBS e CBS: nova tabela inclui oito códigos de classificação tributária",
-   "link": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-nova-tabela-inclui-oito-codigos-de-classificacao-tributaria/",
-   "resumo": "Atualização publicada em dezembro traz novos enquadramentos para operações fiscais e exige atenção de contadores O post IBS e CBS: nova tabela inclui oito códigos de classificação tributária apareceu…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-29T12:47:00+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "Lei nº 15.601 entra em vigor e fixa FGTS de 2% a 6% no contrato de primeiro emprego",
-   "link": "https://www.contabeis.com.br/noticias/82020/lei-no-15-601-entra-em-vigor-e-fixa-fgts-de-2-a-6-no-contrato-de-primeiro-emprego/",
-   "resumo": "Lei nº 15.601 define o FGTS no contrato de primeiro emprego e limita as vagas pela média da folha. Confira os percentuais e a exceção para MEI e Simples. Leia mais em…",
+   "titulo": "Substituição tributária do ICMS: entenda como funciona e quando se aplica",
+   "link": "https://www.contabeis.com.br/noticias/81326/substituicao-tributaria-do-icms-entenda-como-funciona-e-quando-se-aplica/",
+   "resumo": "A substituição tributária concentra o recolhimento do ICMS em um contribuinte da cadeia. Entenda quem paga, como calcular o imposto e qual é o papel da MVA e do CEST. Leia mais em…",
    "fonte": "Contábeis",
-   "data": "2026-12-29T12:30:01-03:00",
-   "categoria": "Trabalhista",
+   "data": "2026-12-29T14:00:01-03:00",
+   "categoria": "Tributário",
    "principal": true
   },
   {
-   "titulo": "Benefícios trabalhistas: confira os mais desejados para 2027",
-   "link": "https://www.contabeis.com.br/noticias/81368/beneficios-trabalhistas-confira-os-mais-desejados-para-2027/",
-   "resumo": "Foto: Sasun Bughdaryan / Unsplash · Licença Unsplash Pesquisa com 500 brasileiros aponta os benefícios trabalhistas mais desejados para 2027, com destaque para plano de saúde, flexibilidade e bônus.…",
-   "fonte": "Contábeis",
-   "data": "2026-12-29T12:00:01-03:00",
+   "titulo": "Na ONU, Brasil chama de 'ficção' justificativa dos EUA contra Cuba e critica interferência ampla na região",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/29/na-onu-brasil-chama-de-fico-justificativa-dos-eua-contra-cuba-e-critica-interferncia-ampla-na-regio.ghtml",
+   "resumo": "Em reunião de emergência do Conselho de Segurança da ONU nesta terça-feira (29), Sérgio Danese, representante permanente do Brasil junto à organização, chamou de \"ficção\" a justificativa dos Estados…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T18:57:59+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Lula define Marco Aurélio Carvalho para o Ministério da Justiça",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/29/lula-define-marco-aurlio-carvalho-para-o-ministrio-da-justia.ghtml",
+   "resumo": "O presidente Luiz Inácio Lula da Silva definiu o advogado e coordenador do Grupo Prerrogativas, Marco Aurélio de Carvalho (PT), para assumir o Ministério da Justiça. O nome de Carvalho para a pasta…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T18:44:19+00:00",
    "categoria": "Trabalhista",
-   "principal": true
+   "principal": false
+  },
+  {
+   "titulo": "BNDES aprova financiamento de R$ 140 milhões para modernizar sistema de saneamento em Santa Catarina",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/29/bndes-aprova-financiamento-de-r-140-milhes-para-modernizar-sistema-de-saneamento-em-santa-catarina.ghtml",
+   "resumo": "O Banco Nacional de Desenvolvimento Econômico e Social (BNDES) aprovou financiamento de R$ 140 milhões para a Pomerwasser Ambiental investir em melhorias dos sistemas de abastecimento de água e de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T18:41:34+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Governo central tem déficit primário de R$ 9 bilhões em novembro",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/29/governo-central-tem-deficit-primario-de-r-9-bilhoes-em-novembro.ghtml",
+   "resumo": "O governo central registrou déficit primário de R$ 9,061 bilhões em novembro, conforme divulgado pelo Tesouro Nacional. Foi o menor para o mês desde 2024, quando somou R$ 4,930 bilhões em valores…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T17:53:54+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "O que 2026 ensinou ao setor elétrico latino-americano e o que esperar de 2027",
+   "link": "https://www.jota.info/energia/o-que-2026-ensinou-ao-setor-eletrico-latino-americano-e-o-que-esperar-de-2027",
+   "resumo": "Debate hoje é sobre como preparar as redes para operar um sistema mais descentralizado, digital, resiliente e com novas demandas de consumo",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-29T17:27:24+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Saiba quem é Marco Aurélio de Carvalho, escolhido por Lula para o Ministério da Justiça",
+   "link": "https://www.jota.info/executivo/saiba-quem-e-marco-aurelio-de-carvalho-escolhido-por-lula-para-o-ministerio-da-justica",
+   "resumo": "Advogado e militante petista terá como missões desenvolver a relação institucional com o STF e propor a reforma do Judiciário",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-29T17:25:10+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Quais países da América Latina já foram atacados pelos EUA? Relembre",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/29/quais-paises-da-america-latina-ja-foram-atacados-pelos-eua-relembre.ghtml",
+   "resumo": "Os Estados Unidos bombardearam instalações militares de Cuba na última segunda-feira (28). O episódio acontece quase um ano depois do ataque em Caracas, na Venezuela, em que as forças americanas…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T16:49:32+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Em meio a crise institucional, CVM enfrenta disparada de afastamentos de servidores por licença médica",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/29/em-meio-a-crise-institucional-cvm-enfrenta-disparada-de-afastamentos-de-servidores-por-licena-mdica.ghtml",
+   "resumo": "Em meio a dificuldades orçamentárias, escassez de pessoal e suspeitas de interferência política na atuação da Comissão de Valores Mobiliários (CVM), o número de dias de afastamento dos servidores da…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T16:30:57+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Contratação pelos pequenos negócios contribui para desemprego cair a 5%, menor taxa da série histórica",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/contratacao-pelos-pequenos-negocios-contribui-para-desemprego-cair-a-5-menor-taxa-da-serie-historica/",
+   "resumo": "Os pequenos negócios, que representam mais de 96% das empresas ativas no país, contribuíram para que o Brasil atingisse a menor taxa de desemprego da história. É o que mostra a Pesquisa Nacional por…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-29T16:18:55+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Receita identifica 60 fundos com patrimônio de R$ 38,3 bilhões usados em esquemas de lavagem de dinheiro",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/29/receita-identifica-60-fundos-com-patrimnio-de-r-383-bilhes-usados-em-esquemas-de-lavagem-de-dinheiro.ghtml",
+   "resumo": "Ao menos 60 fundos de investimento, com patrimônio líquido de R$ 38,3 bilhões, foram utilizados em esquemas de lavagem de dinheiro identificados em quatro operações deflagradas entre 2025 e 2026,…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T16:10:16+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Déficit do Governo Central cai 55% em novembro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
+   "resumo": "O Governo Central, formado pelo Tesouro Nacional, Previdência Social e Banco Central, registrou déficit primário de R$ 9,1 bilhões em novembro de 2026. O resultado representa queda de 55% em relação…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-29T16:00:00-03:00",
+   "categoria": "Trabalhista",
+   "principal": false
   },
   {
    "titulo": "Dívida chega a 92,1% do PIB em 2031 e recua nos anos seguintes, projeta Tesouro",
@@ -167,15 +266,6 @@
    "principal": false
   },
   {
-   "titulo": "Autorizações aeroportuárias: como ampliar capacidade sem comprometer concorrência?",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/mulheres-na-regulacao/autorizacoes-aeroportuarias-como-ampliar-capacidade-sem-comprometer-concorrencia",
-   "resumo": "Revisão da política de autorizações exige atenção às assimetrias regulatórias entre os regimes de outorga",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-29T14:45:23+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Abordagem indevida de cliente gera condenação de churrascaria",
    "link": "https://valor.globo.com/legislacao/noticia/2026/12/29/abordagem-indevida-de-cliente-gera-condenacao-de-churrascaria.ghtml",
    "resumo": "A 1ª Turma Recursal dos Juizados Especiais do Distrito Federal manteve a condenação da churrascaria Barbacoa ao pagamento de R$ 3 mil por danos morais a uma consumidora que foi abordada na saída do…",
@@ -185,31 +275,13 @@
    "principal": false
   },
   {
-   "titulo": "Adoção de tecnologias ajuda a explicar queda da desocupação, diz IBGE",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/29/adoo-de-tecnologias-ajuda-a-explicar-queda-da-desocupao-diz-ibge.ghtml",
-   "resumo": "A adoção de novas tecnologias nas relações de trabalho é a principal razão para a redução da taxa de desocupação nos últimos anos. A afirmação é de William Kratochwill, analista da Pesquisa Nacional…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T13:56:36+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Ferramenta gratuita ajuda produtor rural a planejar escala 5x2",
-   "link": "https://valor.globo.com/conteudo-de-marca/a-forca-do-campo/noticia/2026/12/29/ferramenta-gratuita-ajuda-produtor-rural-a-planejar-escala-5x2.ghtml",
-   "resumo": "Reorganizar equipes, garantir a continuidade das atividades no campo e dimensionar os custos com mão de obra estão entre os desafios dos produtores rurais diante das novas regras trabalhistas. Para…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T13:37:15+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "STJ julgará incidência de contribuições previdenciárias e de IR sobre hora repouso alimentação",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/29/stj-julgara-incidencia-de-contribuicoes-previdenciarias-e-de-ir-sobre-hora-repouso-alimentacao.ghtml",
-   "resumo": "A 1ª Seção do Superior Tribunal de Justiça (STJ) vai definir se os valores pagos pela supressão do intervalo para hora do repouso ou alimentação (HRA) têm natureza remuneratória ou indenizatória após…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T13:00:00+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
+   "titulo": "Aluguel de imóveis terá nota fiscal em 2027: veja quem precisa emitir",
+   "link": "https://jornalcontabil.com.br/noticia/aluguel-de-imoveis-tera-nota-fiscal-em-2027-veja-quem-precisa-emitir/",
+   "resumo": "Nova regra da Reforma Tributária prevê emissão de NFS-e para determinadas locações. Prazo mudou para março O post Aluguel de imóveis terá nota fiscal em 2027: veja quem precisa emitir apareceu…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-29T13:23:13+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
   },
   {
    "titulo": "Pernod Ricard monitora de perto situação em Cuba após ataques dos EUA",
@@ -219,6 +291,33 @@
    "data": "2026-12-29T12:55:02+00:00",
    "categoria": "Economia",
    "principal": false
+  },
+  {
+   "titulo": "IBS e CBS: nova tabela inclui oito códigos de classificação tributária",
+   "link": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-nova-tabela-inclui-oito-codigos-de-classificacao-tributaria/",
+   "resumo": "Atualização publicada em dezembro traz novos enquadramentos para operações fiscais e exige atenção de contadores O post IBS e CBS: nova tabela inclui oito códigos de classificação tributária apareceu…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-29T12:47:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Lei nº 15.601 entra em vigor e fixa FGTS de 2% a 6% no contrato de primeiro emprego",
+   "link": "https://www.contabeis.com.br/noticias/82020/lei-no-15-601-entra-em-vigor-e-fixa-fgts-de-2-a-6-no-contrato-de-primeiro-emprego/",
+   "resumo": "Lei nº 15.601 define o FGTS no contrato de primeiro emprego e limita as vagas pela média da folha. Confira os percentuais e a exceção para MEI e Simples. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-29T12:30:01-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "Benefícios trabalhistas: confira os mais desejados para 2027",
+   "link": "https://www.contabeis.com.br/noticias/81368/beneficios-trabalhistas-confira-os-mais-desejados-para-2027/",
+   "resumo": "Foto: Sasun Bughdaryan / Unsplash · Licença Unsplash Pesquisa com 500 brasileiros aponta os benefícios trabalhistas mais desejados para 2027, com destaque para plano de saúde, flexibilidade e bônus.…",
+   "fonte": "Contábeis",
+   "data": "2026-12-29T12:00:01-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
   },
   {
    "titulo": "MEI: confira o que muda em 2027 e conheça os principais prazos",
@@ -248,30 +347,12 @@
    "principal": true
   },
   {
-   "titulo": "STJ permite dedução de bônus e remuneração variável de administradores do IRPJ",
-   "link": "https://www.jota.info/tributos/stj-permite-deducao-de-bonus-e-remuneracao-variavel-de-administradores-do-irpj",
-   "resumo": "Decisão é para os casos em que os pagamentos estejam previstos em instrumentos contratuais e sejam escriturados",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-29T10:30:11+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Desemprego cai para 5%, menor taxa desde 2012",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012",
    "resumo": "A taxa de desemprego caiu para 5% no trimestre encerrado em novembro, a menor da série histórica, iniciada em 2012. O recuo foi de 0,3 ponto percentual (p.p.) em relação ao trimestre encerrado em…",
    "fonte": "Agência Brasil",
    "data": "2026-12-29T10:17:00-03:00",
    "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "Adiamento da reforma tributária e segurança jurídica",
-   "link": "https://www.jota.info/coberturas-especiais/jurisprudente/adiamento-da-reforma-tributaria-e-seguranca-juridica",
-   "resumo": "Paralisação de julgamento do STF sobre início da Reforma gera insegurança sobre tributos devidos em janeiro e fevereiro de 2027",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-29T10:00:40+00:00",
-   "categoria": "Reforma Tributária",
    "principal": false
   },
   {
@@ -291,24 +372,6 @@
    "data": "2026-12-29T09:00:02-03:00",
    "categoria": "Contabilidade",
    "principal": true
-  },
-  {
-   "titulo": "A interpretação da Receita Federal que fabrica litígios desnecessários",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/macrolitigancia-fiscal/a-interpretacao-da-receita-federal-que-fabrica-litigios-desnecessarios",
-   "resumo": "Enquanto o Estado busca reduzir litígios, o Fisco condiciona a dedução de perdas a ações judiciais inviáveis",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-29T08:30:13+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Carf julgou R$ 572,1 bilhões em disputas tributárias em 2026",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/29/carf-julgou-r-5721-bilhoes-em-disputas-tributarias-em-2026.ghtml",
-   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T08:00:00+00:00",
-   "categoria": "Tributário",
-   "principal": false
   },
   {
    "titulo": "Feriados de 2027 trazem mudanças na rotina das empresas",
@@ -338,15 +401,6 @@
    "principal": true
   },
   {
-   "titulo": "Crédito mais difícil em 2027. Como pequenas empresas podem se preparar",
-   "link": "https://jornalcontabil.com.br/noticia/credito-mais-dificil-em-2027-como-pequenas-empresas-podem-se-preparar/",
-   "resumo": "Pesquisa da Febraban aponta crescimento menor da carteira de crédito e aumento da preocupação com a inadimplência O post Crédito mais difícil em 2027. Como pequenas empresas podem se preparar…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-28T18:10:12+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
    "titulo": "Saiba como se proteger de golpes com falso ‘Pix MEI’ e cobranças indevidas",
    "link": "https://agenciasebrae.com.br/economia-e-politica/saiba-como-se-proteger-de-golpes-com-falso-pix-mei-e-cobrancas-indevidas/",
    "resumo": "O avanço da digitalização nos pequenos negócios trouxe agilidade às vendas, mas também exige atenção redobrada contra a ação de criminosos virtuais. Neste fim de ano, Sebrae alerta os…",
@@ -354,15 +408,6 @@
    "data": "2026-12-28T17:19:16+00:00",
    "categoria": "MEI",
    "principal": false
-  },
-  {
-   "titulo": "Reforma Tributária pode mudar o valor de contratos. É preciso rever acordos",
-   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-pode-mudar-o-valor-de-contratos-e-preciso-rever-acordos/",
-   "resumo": "Mudanças na carga tributária podem provocar redução ou aumento de preços, dependendo do perfil de cada fornecedor O post Reforma Tributária pode mudar o valor de contratos. É preciso rever acordos…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-28T17:15:44+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
   },
   {
    "titulo": "Certidão negativa: importância e como emitir",
@@ -383,15 +428,6 @@
    "principal": true
   },
   {
-   "titulo": "Novo limite do MEI começa em 2027? O que o governo decidiu",
-   "link": "https://jornalcontabil.com.br/noticia/novo-limite-do-mei-comeca-em-2027/",
-   "resumo": "Teto sobe para R$ 110 mil em 1º de janeiro, segundo a lei. Falta, porém, a sanção do Orçamento, condição que pouca gente comentou O post Novo limite do MEI começa em 2027? O que o governo decidiu…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-28T13:53:39+00:00",
-   "categoria": "MEI",
-   "principal": true
-  },
-  {
    "titulo": "Anuidade CFC 2027: confira os valores para pagamento em janeiro",
    "link": "https://www.contabeis.com.br/noticias/81333/anuidade-cfc-2027-confira-os-valores-para-pagamento-em-janeiro/",
    "resumo": "Confira os valores da anuidade CFC 2027, os descontos de até 15% e os prazos para pagamento e adesão ao Domicílio Eletrônico. Leia mais em…",
@@ -408,15 +444,6 @@
    "data": "2026-12-28T11:18:00+00:00",
    "categoria": "Contabilidade",
    "principal": false
-  },
-  {
-   "titulo": "Empresa pode parcelar impostos atrasados? Veja as opções",
-   "link": "https://www.contabeis.com.br/noticias/81546/empresa-pode-parcelar-impostos-atrasados-veja-as-opcoes/",
-   "resumo": "Empresas podem negociar tributos em atraso com a Receita Federal e a PGFN; modalidades incluem parcelamento em até 60 vezes e transação com descontos. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-28T11:00:02-03:00",
-   "categoria": "Tributário",
-   "principal": true
   },
   {
    "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até 28/2",
@@ -446,15 +473,6 @@
    "principal": true
   },
   {
-   "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
-   "resumo": "O dia 26 de dezembro é marcado pelo retorno de muitos consumidores às lojas para a troca dos presentes de Natal. Para evitar transtornos e surpresas, é necessário estar atento às regras do Código de…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-25T10:19:00-03:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "Como Abrir Empresa: Etapas, Escolha do CNAE, Fator R e Regime Tributário em 2027",
    "link": "https://jornalcontabil.com.br/noticia/como-abrir-empresa-cnae-fator-r/",
    "resumo": "Resumo executivo Este artigo aprofunda o tema Como Abrir Empresa, CNAE e Fator R para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades públicas…",
@@ -478,15 +496,6 @@
    "resumo": "Ato Conjunto RFB/CGIBS nº 27 altera o cronograma de obrigatoriedade dos documentos fiscais eletrônicos; mudança também alcança empresas do Simples Nacional. O post Prazo para emissão de notas fiscais…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-24T13:02:29+00:00",
-   "categoria": "Simples Nacional",
-   "principal": true
-  },
-  {
-   "titulo": "Simples Nacional: discussão do PLP 108/21 sobre os tetos fica para 2027, diz Motta",
-   "link": "https://www.contabeis.com.br/noticias/81997/simples-nacional-discussao-do-plp-108-21-sobre-os-tetos-fica-para-2027-diz-motta/",
-   "resumo": "Motta indica que a Câmara retomará em 2027 a discussão dos limites do Simples. Veja o que prevê o parecer e quais valores considerar no planejamento de janeiro. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-24T12:30:02-03:00",
    "categoria": "Simples Nacional",
    "principal": true
   },
@@ -516,6 +525,15 @@
    "data": "2026-12-17T19:50:17+00:00",
    "categoria": "Simples Nacional",
    "principal": false
+  },
+  {
+   "titulo": "PGDAS-D muda em 2027: Receita libera documentação para adaptação",
+   "link": "https://jornalcontabil.com.br/noticia/pgdas-d-muda-em-2027-receita-libera-documentacao-para-adaptacao/",
+   "resumo": "Contadores e desenvolvedores já podem consultar as especificações técnicas e preparar as adaptações para a Reforma O post PGDAS-D muda em 2027: Receita libera documentação para adaptação apareceu…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-16T17:51:36+00:00",
+   "categoria": "Simples Nacional",
+   "principal": true
   },
   {
    "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
@@ -564,7 +582,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-29T16:03:02.065998+00:00",
+  "atualizado": "2026-12-29T19:12:52.548483+00:00",
   "meses": [
    {
     "ano": 2026,
