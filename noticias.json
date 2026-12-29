@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T02:04:40.919787+00:00",
+ "atualizado": "2026-12-29T05:09:56.146050+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -65,13 +65,13 @@
    "lidas": 10,
    "no_tema": 6,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
-   "publicadas": 5
+   "publicadas": 4
   },
   "Valor Econômico": {
    "lidas": 100,
    "no_tema": 18,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 9
+   "publicadas": 10
   }
  },
  "categorias": {
@@ -79,8 +79,8 @@
   "Trabalhista": 5,
   "Reforma Tributária": 4,
   "Tributário": 11,
-  "MEI": 4,
   "Economia": 4,
+  "MEI": 4,
   "Legalização": 4,
   "Simples Nacional": 4
  },
@@ -138,6 +138,24 @@
    "data": "2026-12-28T15:27:24+00:00",
    "categoria": "Tributário",
    "principal": true
+  },
+  {
+   "titulo": "Bichara é otimista com a Reforma Tributária, mas prevê transição difícil",
+   "link": "https://valor.globo.com/conteudo-de-marca/galdino/noticia/2026/12/29/bichara-e-otimista-com-a-reforma-tributaria-mas-preve-transicao-dificil.ghtml",
+   "resumo": "“Estamos mais perto do porto do que do naufrágio”, diz o advogado Luiz Gustavo Bichara sobre a Reforma Tributária. Referência em direito tributário no país, ele avalia que a reestruturação deverá…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T03:05:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "MPF alerta para riscos de projeto que proíbe discriminação de bancos a pessoas politicamente expostas",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/28/mpf-alerta-para-riscos-de-projeto-que-probe-discriminao-de-bancos-a-pessoas-politicamente-expostas.ghtml",
+   "resumo": "O Ministério Público Federal (MPF) emitiu uma nota técnica, nesta segunda-feira (28), em que aponta ressalvas ao projeto de lei que proíbe instituições financeiras de negar a abertura de conta ou a…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T02:33:12+00:00",
+   "categoria": "Economia",
+   "principal": false
   },
   {
    "titulo": "Lula critica ataques dos EUA contra Cuba e cobra Conselho de Segurança da ONU",
@@ -300,24 +318,6 @@
    "data": "2026-12-28T13:34:03+00:00",
    "categoria": "MEI",
    "principal": true
-  },
-  {
-   "titulo": "Para a T.Rowe Price, real deve se desvalorizar diante de combinação de cortes na Selic e alta de juros do Fed",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/28/para-a-trowe-price-real-deve-se-desvalorizar-diante-de-combinao-de-cortes-na-selic-e-alta-de-juros-do-fed.ghtml",
-   "resumo": "A perspectiva de uma redução dos juros no Brasil em meio à continuidade do aperto monetário nos Estados Unidos pode enfraquecer um dos principais pilares de sustentação do real em 2027. E, em um…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T13:19:59+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
-   "resumo": "Apesar do adiamento em dois meses do início da reforma tributária, o percentual de notas fiscais com o destaque da Contribuição sobre Bens e Serviços (CBS) não caiu. Conforme os dados mais recentes…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-28T12:27:00-03:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
   },
   {
    "titulo": "Anuidade CFC 2027: confira os valores para pagamento em janeiro",
@@ -573,7 +573,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-29T02:05:09.916105+00:00",
+  "atualizado": "2026-12-29T05:10:22.935402+00:00",
   "meses": [
    {
     "ano": 2026,
