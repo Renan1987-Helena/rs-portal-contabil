@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T10:05:12.221276+00:00",
+ "atualizado": "2026-12-29T13:18:11.835950+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -75,16 +75,43 @@
   }
  },
  "categorias": {
-  "Contabilidade": 18,
-  "Trabalhista": 5,
   "Reforma Tributária": 5,
-  "Tributário": 11,
+  "Tributário": 12,
+  "Contabilidade": 16,
+  "Trabalhista": 6,
   "Economia": 4,
   "MEI": 4,
   "Legalização": 4,
   "Simples Nacional": 4
  },
  "itens": [
+  {
+   "titulo": "IBS e CBS: nova tabela inclui oito códigos de classificação tributária",
+   "link": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-nova-tabela-inclui-oito-codigos-de-classificacao-tributaria/",
+   "resumo": "Atualização publicada em dezembro traz novos enquadramentos para operações fiscais e exige atenção de contadores O post IBS e CBS: nova tabela inclui oito códigos de classificação tributária apareceu…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-29T12:47:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Tributos, impostos, taxas e contribuições: saiba o que muda de um para outro",
+   "link": "https://www.contabeis.com.br/noticias/81459/tributos-impostos-taxas-e-contribuicoes-saiba-o-que-muda-de-um-para-outro/",
+   "resumo": "Impostos, taxas e contribuições fazem parte do sistema tributário brasileiro, mas têm regras diferentes. Entenda os conceitos, conheça exemplos e veja o que muda com a Reforma Tributária . Leia mais…",
+   "fonte": "Contábeis",
+   "data": "2026-12-29T10:00:02-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "Empresas familiares representam 90% dos negócios no Brasil, revela Sebrae",
+   "link": "https://www.contabeis.com.br/noticias/81331/empresas-familiares-representam-90-dos-negocios-no-brasil-revela-sebrae/",
+   "resumo": "Empresas familiares representam 90% dos negócios no Brasil, aponta o Sebrae. Veja os desafios da sucessão e como planejar a continuidade da gestão. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-29T09:00:02-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
   {
    "titulo": "Feriados de 2027 trazem mudanças na rotina das empresas",
    "link": "https://jornalcontabil.com.br/noticia/feriados-de-2027-trazem-mudancas-na-rotina-das-empresas/",
@@ -113,31 +140,67 @@
    "principal": true
   },
   {
-   "titulo": "Crédito mais difícil em 2027. Como pequenas empresas podem se preparar",
-   "link": "https://jornalcontabil.com.br/noticia/credito-mais-dificil-em-2027-como-pequenas-empresas-podem-se-preparar/",
-   "resumo": "Pesquisa da Febraban aponta crescimento menor da carteira de crédito e aumento da preocupação com a inadimplência O post Crédito mais difícil em 2027. Como pequenas empresas podem se preparar…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-28T18:10:12+00:00",
+   "titulo": "STJ julgará incidência de contribuições previdenciárias e de IR sobre hora repouso alimentação",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/29/stj-julgara-incidencia-de-contribuicoes-previdenciarias-e-de-ir-sobre-hora-repouso-alimentacao.ghtml",
+   "resumo": "A 1ª Seção do Superior Tribunal de Justiça (STJ) vai definir se os valores pagos pela supressão do intervalo para hora do repouso ou alimentação (HRA) têm natureza remuneratória ou indenizatória após…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T13:00:00+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Pernod Ricard monitora de perto situação em Cuba após ataques dos EUA",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/29/pernod-ricard-monitora-de-perto-situao-em-cuba-aps-ataques-dos-eua.ghtml",
+   "resumo": "A Pernod Ricard, que produz rum cubano em uma empresa conjunta com o governo da ilha desde a década de 1990, afirmou nesta terça-feira (29) que está “monitorando de perto” a situação após os ataques…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T12:55:02+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "MEI: confira o que muda em 2027 e conheça os principais prazos",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/mei-confira-o-que-muda-em-2027-e-conheca-os-principais-prazos/",
+   "resumo": "O ano de 2027 será marcado por importantes mudanças para os microempreendedores individuais (MEI), categoria que já soma quase 18 milhões de empreendedores no Brasil, segundo dados da Receita Federal…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-29T11:44:25+00:00",
+   "categoria": "MEI",
+   "principal": false
+  },
+  {
+   "titulo": "Agenda do dia: Pnad Contínua, IGP-M e resultado primário do governos são destaques",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/29/agenda-do-dia-pnad-contnua-igp-m-e-resultado-primrio-do-governos-so-destaques.ghtml",
+   "resumo": "A agenda desta terça-feira tem como destaques as divulgações da Pnad Contínua de novembro, bem como o IGP-M de dezembro. Além disso, o Tesouro Nacional publica o resultado primário do governo de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T10:47:27+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Liminares impedem empresas de usar Natal e Ano Novo como folga semanal na escala 5×2",
+   "link": "https://www.jota.info/trabalho/liminares-impedem-empresas-de-usar-natal-e-ano-novo-como-folga-semanal-na-escala-5x2",
+   "resumo": "Decisões no Pará e na Bahia admitem coincidência casual entre feriado e descanso semanal, mas vetam escala montada para todos funcionários",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-29T10:30:12+00:00",
    "categoria": "Contabilidade",
-   "principal": true
+   "principal": false
   },
   {
-   "titulo": "Reforma Tributária pode mudar o valor de contratos. É preciso rever acordos",
-   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-pode-mudar-o-valor-de-contratos-e-preciso-rever-acordos/",
-   "resumo": "Mudanças na carga tributária podem provocar redução ou aumento de preços, dependendo do perfil de cada fornecedor O post Reforma Tributária pode mudar o valor de contratos. É preciso rever acordos…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-28T17:15:44+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "Retenção de impostos: nova norma exige atenção a partir de janeiro",
-   "link": "https://jornalcontabil.com.br/noticia/retencao-de-impostos-nova-norma-exige-atencao-a-partir-de-janeiro/",
-   "resumo": "IN RFB nº 2.356/2026 reúne regras de IRRF e CSLL em um único regulamento e exige revisão dos procedimentos de pagamento, conferência de notas fiscais e recolhimento O post Retenção de impostos: nova…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-28T15:27:24+00:00",
+   "titulo": "STJ permite dedução de bônus e remuneração variável de administradores do IRPJ",
+   "link": "https://www.jota.info/tributos/stj-permite-deducao-de-bonus-e-remuneracao-variavel-de-administradores-do-irpj",
+   "resumo": "Decisão é para os casos em que os pagamentos estejam previstos em instrumentos contratuais e sejam escriturados",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-29T10:30:11+00:00",
    "categoria": "Tributário",
-   "principal": true
+   "principal": false
+  },
+  {
+   "titulo": "Nota de Brasil, Canadá e México é importante reação contra ação militar dos EUA em Cuba",
+   "link": "https://www.jota.info/internacional/nota-de-brasil-canada-e-mexico-e-importante-reacao-contra-acao-militar-dos-eua-em-cuba",
+   "resumo": "Segundo o texto, cabe ao povo cubano decidir seu próprio futuro, em paz, de acordo com suas aspirações e sem ingerências",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-29T10:22:12+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
   },
   {
    "titulo": "Adiamento da reforma tributária e segurança jurídica",
@@ -185,15 +248,6 @@
    "principal": false
   },
   {
-   "titulo": "A análise econômica do direito na Justiça Criminal",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/direito-economia-mercado/a-analise-economica-do-direito-na-justica-criminal",
-   "resumo": "O que a ciência econômica pode oferecer ao magistrado na interpretação do Direito Penal?",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-29T08:00:23+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Seguro garantia e o direito ao crédito de IBS e CBS",
    "link": "https://valor.globo.com/legislacao/coluna/seguro-garantia-e-o-direito-ao-credito-de-ibs-e-cbs.ghtml",
    "resumo": "A partir de 2027, com a cobrança efetiva da CBS, as empresas que usam o seguro garantia para garantir débitos tributários, na esfera administrativa ou judicial, passarão a suportar IBS e CBS…",
@@ -206,24 +260,6 @@
    "titulo": "Carf julgou R$ 572,1 bilhões em disputas tributárias em 2026",
    "link": "https://valor.globo.com/legislacao/noticia/2026/12/29/carf-julgou-r-5721-bilhoes-em-disputas-tributarias-em-2026.ghtml",
    "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T08:00:00+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Operações bloquearam R$ 17 bi do crime em 2026",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/29/operacoes-bloquearam-r-17-bi-do-crime-em-2026.ghtml",
-   "resumo": "O Grupo Nacional de Apoio ao Enfrentamento ao Crime Organizado (Gaeco nacional), da Procuradoria-Geral da República (PGR), atuou em 2026 em 63 operações em parcerias com outros órgãos, como Polícia…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T08:00:00+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Carf julgou R$ 572 bi em disputas tributárias no ano",
-   "link": "https://valor.globo.com/impresso/noticia/2026/12/29/carf-julgou-r-572-bi-em-disputas-tributarias-no-ano.ghtml",
-   "resumo": "O Conselho Administrativo de Recursos Fiscais (Carf) julgou neste ano 25,3 mil processos, que discutiram R$ 572,1 bilhões, mostra balanço preliminar apresentado ao Valor. Com as sessões realizadas…",
    "fonte": "Valor Econômico",
    "data": "2026-12-29T08:00:00+00:00",
    "categoria": "Tributário",
@@ -248,31 +284,22 @@
    "principal": false
   },
   {
-   "titulo": "Lula afirma que ações dos EUA em Cuba são ‘inaceitáveis’ e ‘afrontam’ América Latina",
-   "link": "https://www.jota.info/internacional/lula-afirma-que-acoes-dos-eua-em-cuba-sao-inaceitaveis-e-afrontam-america-latina",
-   "resumo": "Presidente do Brasil diz ser urgente reunião do Conselho de Segurança da ONU para a 'busca do diálogo e da paz'",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-28T23:15:14+00:00",
-   "categoria": "Contabilidade",
+   "titulo": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
+   "resumo": "O governo federal pretende submeter os benefícios tributários a um sistema de monitoramento e avaliação periódica de resultados. A proposta consta de relatório divulgado nesta segunda-feira (28) por…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-28T19:58:00-03:00",
+   "categoria": "Tributário",
    "principal": false
   },
   {
-   "titulo": "CIDE-Digital pode tratar rivais de forma desigual e gerar disputas judiciais, avaliam especialistas",
-   "link": "https://www.jota.info/tributos/cide-digital-pode-tratar-rivais-de-forma-desigual-e-gerar-disputas-judiciais-avaliam-especialistas",
-   "resumo": "Conceitos deixados para regulamentação, como uso intensivo de mão de obra e grupo econômico, estão entre os pontos de preocupação",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-28T20:21:19+00:00",
+   "titulo": "Crédito mais difícil em 2027. Como pequenas empresas podem se preparar",
+   "link": "https://jornalcontabil.com.br/noticia/credito-mais-dificil-em-2027-como-pequenas-empresas-podem-se-preparar/",
+   "resumo": "Pesquisa da Febraban aponta crescimento menor da carteira de crédito e aumento da preocupação com a inadimplência O post Crédito mais difícil em 2027. Como pequenas empresas podem se preparar…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-28T18:10:12+00:00",
    "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Ministérios propõem ‘ciclo’ a subsídios federais que inclui metas e análise de resultados",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/28/ministerios-propoem-ciclo-a-subsidios-federais-que-inclui-metas-e-analise-de-resultados.ghtml",
-   "resumo": "Um grupo de trabalho formado pelos ministérios da Fazenda e do Planejamento e Orçamento divulgou nesta segunda feira (28) o relatório final com regras para organizar benefícios tributários federais…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T19:28:11+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
+   "principal": true
   },
   {
    "titulo": "Saiba como se proteger de golpes com falso ‘Pix MEI’ e cobranças indevidas",
@@ -284,21 +311,30 @@
    "principal": false
   },
   {
+   "titulo": "Reforma Tributária pode mudar o valor de contratos. É preciso rever acordos",
+   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-pode-mudar-o-valor-de-contratos-e-preciso-rever-acordos/",
+   "resumo": "Mudanças na carga tributária podem provocar redução ou aumento de preços, dependendo do perfil de cada fornecedor O post Reforma Tributária pode mudar o valor de contratos. É preciso rever acordos…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-28T17:15:44+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Retenção de impostos: nova norma exige atenção a partir de janeiro",
+   "link": "https://jornalcontabil.com.br/noticia/retencao-de-impostos-nova-norma-exige-atencao-a-partir-de-janeiro/",
+   "resumo": "IN RFB nº 2.356/2026 reúne regras de IRRF e CSLL em um único regulamento e exige revisão dos procedimentos de pagamento, conferência de notas fiscais e recolhimento O post Retenção de impostos: nova…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-28T15:27:24+00:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
    "titulo": "Certidão negativa: importância e como emitir",
    "link": "https://www.contabeis.com.br/noticias/81544/certidao-negativa-importancia-e-como-emitir/",
    "resumo": "Saiba para que serve a certidão negativa de débitos, quando ela é exigida e como emitir o documento para a empresa. Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-28T15:00:02-03:00",
    "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Ganhava dois salários mínimos em 2025? Você pode ficar sem o PIS em 2027",
-   "link": "https://jornalcontabil.com.br/noticia/pis-em-2027-dois-salarios-minimos-limite/",
-   "resumo": "Limite de renda agora é de R$ 2.874 por mês, abaixo dos dois salários mínimos de 2025. Hora extra e comissão também entram na conta O post Ganhava dois salários mínimos em 2025? Você pode ficar sem o…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-28T14:46:55+00:00",
-   "categoria": "Trabalhista",
    "principal": true
   },
   {
@@ -419,33 +455,6 @@
    "principal": true
   },
   {
-   "titulo": "Apenas 5% se dizem preparados para se aposentar, aponta pesquisa",
-   "link": "https://www.contabeis.com.br/noticias/81312/apenas-5-se-dizem-preparados-para-se-aposentar-aponta-pesquisa/",
-   "resumo": "Pesquisa mostra que 95% ainda não têm recursos suficientes para a aposentadoria . Veja como identificar a diferença entre renda esperada e necessária. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-27T09:00:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Fechamento de caixa: 7 conferências para fazer em dezembro",
-   "link": "https://www.contabeis.com.br/noticias/81141/fechamento-de-caixa-7-conferencias-para-fazer-em-dezembro/",
-   "resumo": "Foto: Towfiqu barbhuiya / Unsplash · Licença Unsplash Antes de encerrar 2026, empresários devem conferir saldos, recebimentos, pagamentos e estoque para identificar pendências e planejar o caixa de…",
-   "fonte": "Contábeis",
-   "data": "2026-12-26T11:00:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
-   "resumo": "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação. O cancelamento começará em 1º de janeiro…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-25T17:05:00-03:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
    "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
    "resumo": "O dia 26 de dezembro é marcado pelo retorno de muitos consumidores às lojas para a troca dos presentes de Natal. Para evitar transtornos e surpresas, é necessário estar atento às regras do Código de…",
@@ -518,15 +527,6 @@
    "principal": false
   },
   {
-   "titulo": "CGU e Sebrae lançam guia para descomplicar a integridade nos pequenos negócios",
-   "link": "https://agenciasebrae.com.br/cultura-empreendedora/cgu-e-sebrae-lancam-guia-para-descomplicar-a-integridade-nos-pequenos-negocios/",
-   "resumo": "Fazer parte da cadeia de fornecedores de grandes empresas ou conquistar contratos com o poder público passa, cada vez mais, pela adoção de práticas de integridade. Para aproximar os donos de micro e…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-22T12:23:19+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "Prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular termina no domingo (20)",
    "link": "https://agenciasebrae.com.br/economia-e-politica/prazo-para-cancelar-a-opcao-pelo-simples-nacional-ou-pelo-regime-regular-termina-no-domingo-20/",
    "resumo": "Atenção, microempresas (ME) e empresas de pequeno porte (EPP)! Termina no próximo domingo (20) o prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular de recolhimento do Imposto…",
@@ -582,7 +582,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-29T10:05:37.414657+00:00",
+  "atualizado": "2026-12-29T13:18:49.013602+00:00",
   "meses": [
    {
     "ano": 2026,
