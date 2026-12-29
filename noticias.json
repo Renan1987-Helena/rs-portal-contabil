@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T07:38:46.509332+00:00",
+ "atualizado": "2026-12-29T10:05:12.221276+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 4
+   "publicadas": 8
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,15 +69,15 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 18,
+   "no_tema": 15,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 10
+   "publicadas": 7
   }
  },
  "categorias": {
   "Contabilidade": 18,
   "Trabalhista": 5,
-  "Reforma Tributária": 4,
+  "Reforma Tributária": 5,
   "Tributário": 11,
   "Economia": 4,
   "MEI": 4,
@@ -140,6 +140,96 @@
    "principal": true
   },
   {
+   "titulo": "Adiamento da reforma tributária e segurança jurídica",
+   "link": "https://www.jota.info/coberturas-especiais/jurisprudente/adiamento-da-reforma-tributaria-e-seguranca-juridica",
+   "resumo": "Paralisação de julgamento do STF sobre início da Reforma gera insegurança sobre tributos devidos em janeiro e fevereiro de 2027",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-29T10:00:40+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "A interpretação da Receita Federal que fabrica litígios desnecessários",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/macrolitigancia-fiscal/a-interpretacao-da-receita-federal-que-fabrica-litigios-desnecessarios",
+   "resumo": "Enquanto o Estado busca reduzir litígios, o Fisco condiciona a dedução de perdas a ações judiciais inviáveis",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-29T08:30:13+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Dinheiro em caixa no fim do ano: a mudança na LRF que começa a valer em 2027",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/dinheiro-em-caixa-no-fim-do-ano-a-mudanca-na-lrf-que-comeca-a-valer-em-2027",
+   "resumo": "Falta de caixa no fim do ano trava benefícios fiscais e pode atingir a folha de pessoal a partir do ano que vem",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-29T08:30:08+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Para não perder a corrida da IA, Brasil precisa se tornar digital",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/para-nao-perder-a-corrida-da-ia-brasil-precisa-se-tornar-digital",
+   "resumo": "País já investiu para conectar; agora precisa de regras modernas e investimento para transformar rede em produtividade",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-29T08:20:26+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Apertem os cintos, o repouso sumiu!",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/releitura-trabalhista/apertem-os-cintos-o-repouso-sumiu",
+   "resumo": "Decreto que fixa salário mínimo de 2027 não acompanhou mudança trazida pela emenda da escala 5x2",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-29T08:15:54+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "A análise econômica do direito na Justiça Criminal",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/direito-economia-mercado/a-analise-economica-do-direito-na-justica-criminal",
+   "resumo": "O que a ciência econômica pode oferecer ao magistrado na interpretação do Direito Penal?",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-29T08:00:23+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Seguro garantia e o direito ao crédito de IBS e CBS",
+   "link": "https://valor.globo.com/legislacao/coluna/seguro-garantia-e-o-direito-ao-credito-de-ibs-e-cbs.ghtml",
+   "resumo": "A partir de 2027, com a cobrança efetiva da CBS, as empresas que usam o seguro garantia para garantir débitos tributários, na esfera administrativa ou judicial, passarão a suportar IBS e CBS…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T08:00:00+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Carf julgou R$ 572,1 bilhões em disputas tributárias em 2026",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/29/carf-julgou-r-5721-bilhoes-em-disputas-tributarias-em-2026.ghtml",
+   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T08:00:00+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Operações bloquearam R$ 17 bi do crime em 2026",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/29/operacoes-bloquearam-r-17-bi-do-crime-em-2026.ghtml",
+   "resumo": "O Grupo Nacional de Apoio ao Enfrentamento ao Crime Organizado (Gaeco nacional), da Procuradoria-Geral da República (PGR), atuou em 2026 em 63 operações em parcerias com outros órgãos, como Polícia…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T08:00:00+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Carf julgou R$ 572 bi em disputas tributárias no ano",
+   "link": "https://valor.globo.com/impresso/noticia/2026/12/29/carf-julgou-r-572-bi-em-disputas-tributarias-no-ano.ghtml",
+   "resumo": "O Conselho Administrativo de Recursos Fiscais (Carf) julgou neste ano 25,3 mil processos, que discutiram R$ 572,1 bilhões, mostra balanço preliminar apresentado ao Valor. Com as sessões realizadas…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T08:00:00+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
    "titulo": "Bichara é otimista com a Reforma Tributária, mas prevê transição difícil",
    "link": "https://valor.globo.com/conteudo-de-marca/galdino/noticia/2026/12/29/bichara-e-otimista-com-a-reforma-tributaria-mas-preve-transicao-dificil.ghtml",
    "resumo": "“Estamos mais perto do porto do que do naufrágio”, diz o advogado Luiz Gustavo Bichara sobre a Reforma Tributária. Referência em direito tributário no país, ele avalia que a reestruturação deverá…",
@@ -158,15 +248,6 @@
    "principal": false
   },
   {
-   "titulo": "Lula critica ataques dos EUA contra Cuba e cobra Conselho de Segurança da ONU",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/28/lula-critica-ataques-dos-eua-contra-cuba-e-cobra-conselho-de-seguranca-da-onu.ghtml",
-   "resumo": "Ricardo Stuckert/PR O presidente Luiz Inácio Lula da Silva (PT) criticou os ataques dos Estados Unidos contra Cuba e cobrou ações do Conselho de Segurança da Organização das Nações Unidas (ONU), por…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T23:15:16+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Lula afirma que ações dos EUA em Cuba são ‘inaceitáveis’ e ‘afrontam’ América Latina",
    "link": "https://www.jota.info/internacional/lula-afirma-que-acoes-dos-eua-em-cuba-sao-inaceitaveis-e-afrontam-america-latina",
    "resumo": "Presidente do Brasil diz ser urgente reunião do Conselho de Segurança da ONU para a 'busca do diálogo e da paz'",
@@ -176,47 +257,11 @@
    "principal": false
   },
   {
-   "titulo": "Em recuperação judicial, Casas Bahia acumula prejuízo de R$ 16,2 bi até outubro",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/28/em-recuperao-judicial-casas-bahia-acumula-prejuzo-de-r-162-bi-at-outubro.ghtml",
-   "resumo": "O Grupo Casas Bahia, em recuperação judicial, registrou uma receita líquida de R$ 782,5 milhões no mês de outubro, queda de 60% em relação ao patamar de agosto, enquanto o prejuízo acumulado de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T22:29:04+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Embaixador cubano chama pretexto dos EUA de 'calunioso' e nega que país tenha armas para atacar",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/28/embaixador-cubano-chama-pretexto-dos-eua-de-calunioso-e-nega-que-pais-tenha-armas-para-atacar.ghtml",
-   "resumo": "O presidente dos EUA Donald Trump postou na sua rede social imagens do suposto arsenal que teria sido atingido em Cuba no ataque americano Donald Trump via Truth Social / via REUTERS Após os ataques…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T22:21:11+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Futuro ministro, Kassab diz que governo Lula terá base mais ampla no Congresso em novo mandato",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/28/futuro-ministro-kassab-diz-que-governo-lula-ter-base-mais-ampla-no-congresso-em-novo-mandato.ghtml",
-   "resumo": "Gilberto Kassab Edilson Dantas/O Globo - 19/6/2025 O presidente nacional do PSD e futuro ministro das Cidades, Gilberto Kassab, afirmou nesta segunda-feira (28) que o quarto mandato do presidente…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T22:13:15+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "CIDE-Digital pode tratar rivais de forma desigual e gerar disputas judiciais, avaliam especialistas",
    "link": "https://www.jota.info/tributos/cide-digital-pode-tratar-rivais-de-forma-desigual-e-gerar-disputas-judiciais-avaliam-especialistas",
    "resumo": "Conceitos deixados para regulamentação, como uso intensivo de mão de obra e grupo econômico, estão entre os pontos de preocupação",
    "fonte": "JOTA Tributos",
    "data": "2026-12-28T20:21:19+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Quem é Gilberto Kassab, confirmado por Lula no Ministério das Cidades",
-   "link": "https://www.jota.info/executivo/quem-e-gilberto-kassab-confirmado-por-lula-no-ministerio-das-cidades",
-   "resumo": "Fundador do PSD e camaleão político, Kassab foi vice de José Serra, prefeito de São Paulo e ministro nos governos Dilma e Temer",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-28T20:00:48+00:00",
    "categoria": "Contabilidade",
    "principal": false
   },
@@ -230,48 +275,12 @@
    "principal": false
   },
   {
-   "titulo": "Controle sem filtro de realidade: inelegível por abrigar oito famílias",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/gestao-politica-sociedade/controle-e-sem-filtro-de-realidade-inelegivel-por-abrigar-oito-familias",
-   "resumo": "Tribunais de Contas, Ministério Público e Judiciário devem calibrar exigências à capacidade real de cada município",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-28T19:15:11+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Tesouro projeta Dívida Bruta do Governo Geral em 83,8% do PIB em 2026 e trajetória crescente até 2031",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/28/tesouro-projeta-divida-bruta-do-governo-geral-em-838percent-do-pib-em-2026-e-trajetoria-crescente-ate-2031.ghtml",
-   "resumo": "O Tesouro Nacional elevou em 4 pontos percentuais do Produto Interno Bruto (PIB), em média, a trajetória projetada para a Dívida Bruta do Governo Geral (DBGG). Dos 83,8% do PIB esperados para 2026, a…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T18:54:59+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "BC abre concurso com 150 vagas e salários de até R$ 20 mil",
-   "link": "https://valor.globo.com/brasil/concursos-publicos/noticia/2026/12/28/bc-abre-concurso-com-150-vagas-e-salrios-de-at-r-20-mil.ghtml",
-   "resumo": "O Banco Central (BC) abriu concurso público com 150 vagas imediatas, além de cadastro de reserva, divididas em dois editais para níveis médio e superior, com salários iniciais de R$ 8.300 a R$ 20…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T17:27:39+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
    "titulo": "Saiba como se proteger de golpes com falso ‘Pix MEI’ e cobranças indevidas",
    "link": "https://agenciasebrae.com.br/economia-e-politica/saiba-como-se-proteger-de-golpes-com-falso-pix-mei-e-cobrancas-indevidas/",
    "resumo": "O avanço da digitalização nos pequenos negócios trouxe agilidade às vendas, mas também exige atenção redobrada contra a ação de criminosos virtuais. Neste fim de ano, Sebrae alerta os…",
    "fonte": "Agência Sebrae",
    "data": "2026-12-28T17:19:16+00:00",
    "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "Brasil prevê R$ 383 bilhões em obras e enfrenta desafio de qualificação",
-   "link": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/28/brasil-preve-r-383-bilhoes-em-obras-e-enfrenta-desafio-de-qualificacao-1.ghtml",
-   "resumo": "O Brasil chega a 2027 com uma carteira estimada de investimentos em infraestrutura que soma cerca de R$ 383 bilhões. O montante reúne projetos de rodovias, ferrovias, saneamento e portos, com…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-28T16:16:35+00:00",
-   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -573,7 +582,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-29T07:39:20.054764+00:00",
+  "atualizado": "2026-12-29T10:05:37.414657+00:00",
   "meses": [
    {
     "ano": 2026,
