@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T13:15:31.911497+00:00",
+ "atualizado": "2026-12-30T16:01:48.717384+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -27,7 +27,7 @@
   },
   "Jornal Contábil": {
    "lidas": 50,
-   "no_tema": 40,
+   "no_tema": 39,
    "origem": "https://jornalcontabil.com.br/feed/ + mei (10) + simples-nacional (10) + abertura-de-empresa (10) + cnpj (10) + falhou: https://jornalcontabil.com.br/tag/baixa-de-empresa/feed/",
    "publicadas": 12
   },
@@ -63,28 +63,55 @@
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 8,
+   "no_tema": 7,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 4
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 16,
+   "no_tema": 14,
    "origem": "https://pox.globo.com/rss/valor/",
    "publicadas": 10
   }
  },
  "categorias": {
+  "Trabalhista": 7,
+  "MEI": 5,
   "Reforma Tributária": 5,
-  "Contabilidade": 16,
-  "Legalização": 4,
+  "Contabilidade": 14,
   "Tributário": 12,
   "Economia": 5,
-  "Trabalhista": 6,
-  "MEI": 4,
+  "Legalização": 4,
   "Simples Nacional": 4
  },
  "itens": [
+  {
+   "titulo": "INSS começa a pagar benefícios em 25 de janeiro. Veja o calendário",
+   "link": "https://jornalcontabil.com.br/noticia/inss-comeca-a-pagar-beneficios-em-25-de-janeiro-veja-o-calendario/",
+   "resumo": "Aposentados e pensionistas terão datas diferentes conforme o valor recebido e o número final do benefício O post INSS começa a pagar benefícios em 25 de janeiro. Veja o calendário apareceu primeiro…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-30T15:06:36+00:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "Professor particular pode ser MEI em 2027? Veja como calcular o limite",
+   "link": "https://jornalcontabil.com.br/noticia/professor-particular-pode-ser-mei-em-2027-veja-como-calcular-o-limite/",
+   "resumo": "Dez mensalidades por ano e aulas extras nas férias exigem planejamento para não ultrapassar o faturamento O post Professor particular pode ser MEI em 2027? Veja como calcular o limite apareceu…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-30T13:57:58+00:00",
+   "categoria": "MEI",
+   "principal": true
+  },
+  {
+   "titulo": "Benefícios trabalhistas: descubra os 10 mais oferecidos em 2026",
+   "link": "https://www.contabeis.com.br/noticias/81370/beneficios-trabalhistas-descubra-os-10-mais-oferecidos-em-2026/",
+   "resumo": "Vale-transporte e alimentação lideram os benefícios trabalhistas mais citados em vagas de emprego; veja o ranking e compare com as preferências dos profissionais. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-30T12:00:01-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
   {
    "titulo": "Reforma Tributária: veja o que muda em janeiro e em março de 2027",
    "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-veja-o-que-muda-em-janeiro-e-em-marco-de-2027/",
@@ -104,40 +131,22 @@
    "principal": true
   },
   {
-   "titulo": "Impostos atrasados: veja o que pode acontecer com o CNPJ",
-   "link": "https://www.contabeis.com.br/noticias/81460/impostos-atrasados-veja-o-que-pode-acontecer-com-o-cnpj/",
-   "resumo": "Falta de pagamento de tributos pode gerar multas, juros , inscrição em dívida ativa, protesto e exclusão do Simples Nacional . Leia mais em…",
+   "titulo": "Nota fiscal: veja o que muda para empresas em 2027",
+   "link": "https://www.contabeis.com.br/noticias/81562/nota-fiscal-veja-o-que-muda-para-empresas-em-2027/",
+   "resumo": "Reforma Tributária altera prazos e exigências para emissão de notas fiscais. Veja o que empresas devem revisar antes da virada do ano. Leia mais em…",
    "fonte": "Contábeis",
-   "data": "2026-12-30T10:00:03-03:00",
-   "categoria": "Legalização",
+   "data": "2026-12-30T11:00:02-03:00",
+   "categoria": "Reforma Tributária",
    "principal": true
   },
   {
-   "titulo": "Contabilidade ganha destaque e oferece oportunidades em 2027",
-   "link": "https://www.contabeis.com.br/noticias/81434/contabilidade-ganha-destaque-e-oferece-oportunidades-em-2027/",
-   "resumo": "Guia Salarial 2027 aponta salários de até R$ 93.550 para CFOs e destaca competências e oportunidades para profissionais da contabilidade . Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-30T09:00:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Lista de casamento com Pix ou presentes físicos? Veja como escolher",
-   "link": "https://jornalcontabil.com.br/noticia/lista-de-casamento-com-pix-ou-presentes-fisicos-veja-como-escolher/",
-   "resumo": "Quem já tem a casa montada pode preferir cotas para a lua de mel. Para quem vai morar junto pela primeira vez, a entrega de produtos pode resolver parte da mudança. O post Lista de casamento com Pix…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-29T23:26:45+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Retenção de impostos 2027: quem paga deve recolher",
-   "link": "https://jornalcontabil.com.br/noticia/retencao-de-impostos-2027-quem-paga-deve-recolher/",
-   "resumo": "Nova norma da Receita Federal determina que documentos de cobrança informem valores brutos e tributos retidos; contratante deve pagar apenas o valor líquido O post Retenção de impostos 2027: quem…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-29T20:10:27+00:00",
-   "categoria": "Tributário",
-   "principal": true
+   "titulo": "Fim da escala 6x1 tem 'zero' relação com fechamento de vagas de trabalho em novembro, diz Marinho",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/30/fim-da-escala-6x1-tem-zero-relao-com-fechamento-de-vagas-de-trabalho-em-novembro-diz-marinho.ghtml",
+   "resumo": "O ministro do Trabalho e Emprego, Luiz Marinho, afirmou nesta quarta-feira (30) que o fim da escala de trabalho 6x1 não teve influência sobre o fechamento líquido de 12.751 vagas com carteira…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T15:03:11+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
   },
   {
    "titulo": "Quem é Guilherme Boulos, que seguirá na Secretaria-Geral da Presidência no Lula 4",
@@ -155,6 +164,15 @@
    "fonte": "JOTA Tributos",
    "data": "2026-12-30T13:00:00+00:00",
    "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra",
+   "resumo": "A remuneração de trabalhadores contratados por safra não será considerada no cálculo da renda familiar mensal para manutenção de benefícios sociais, como o Bolsa Família. A medida está prevista na…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-30T12:54:00-03:00",
+   "categoria": "MEI",
    "principal": false
   },
   {
@@ -221,6 +239,15 @@
    "principal": false
   },
   {
+   "titulo": "ASO de retorno ao trabalho é obrigatório?",
+   "link": "https://www.contabeis.com.br/noticias/81297/aso-de-retorno-ao-trabalho-e-obrigatorio/",
+   "resumo": "Entenda quando o ASO de retorno ao trabalho deve ser realizado após afastamento por saúde e quais cuidados empresas e profissionais de RH precisam observar. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-30T10:30:13-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
    "titulo": "Appy faz sugestões para reforma tributária corporativa, mas vê dificuldade política",
    "link": "https://www.jota.info/tributos/appy-faz-sugestoes-para-reforma-tributaria-corporativa-mas-ve-dificuldade-politica",
    "resumo": "Ao JOTA, economista e ex-secretário da reforma tributária cita quatro eixos que precisam de novas regras",
@@ -239,6 +266,15 @@
    "principal": false
   },
   {
+   "titulo": "Impostos atrasados: veja o que pode acontecer com o CNPJ",
+   "link": "https://www.contabeis.com.br/noticias/81460/impostos-atrasados-veja-o-que-pode-acontecer-com-o-cnpj/",
+   "resumo": "Falta de pagamento de tributos pode gerar multas, juros , inscrição em dívida ativa, protesto e exclusão do Simples Nacional . Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-30T10:00:03-03:00",
+   "categoria": "Legalização",
+   "principal": true
+  },
+  {
    "titulo": "Carf nega alíquota zero de PIS/Cofins sobre venda de cosméticos por farmacêutica",
    "link": "https://www.jota.info/tributos/carf-nega-aliquota-zero-de-pis-cofins-sobre-venda-de-cosmeticos-por-farmaceutica",
    "resumo": "Veto à alíquota zero para industriais e importadores também vale para as vendas de produtos que eles não industrializam ou importam",
@@ -248,13 +284,13 @@
    "principal": false
   },
   {
-   "titulo": "Robôs chegam aos salões de padarias, cafés e restaurantes para driblar falta de mão de obra",
-   "link": "https://valor.globo.com/inovacao/noticia/2026/12/30/robos-chegam-aos-saloes-de-padarias-cafes-e-restaurantes-para-driblar-falta-de-mao-de-obra.ghtml",
-   "resumo": "A busca por mais produtividade e eficiência está levando padarias, cafés e restaurantes a incorporar uma nova categoria de funcionários ao salão: robôs. Equipados para transportar pratos, bebidas e…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T09:00:00+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
+   "titulo": "Contabilidade ganha destaque e oferece oportunidades em 2027",
+   "link": "https://www.contabeis.com.br/noticias/81434/contabilidade-ganha-destaque-e-oferece-oportunidades-em-2027/",
+   "resumo": "Guia Salarial 2027 aponta salários de até R$ 93.550 para CFOs e destaca competências e oportunidades para profissionais da contabilidade . Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-30T09:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
@@ -311,6 +347,33 @@
    "principal": false
   },
   {
+   "titulo": "Receita paga lote da malha fina do Imposto de Renda nesta quarta",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta",
+   "resumo": "Cerca de 141 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco acertarão as contas com o Leão. A Receita Federal paga nesta quarta-feira (30) o lote da malha fina…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-30T07:14:00-03:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Lista de casamento com Pix ou presentes físicos? Veja como escolher",
+   "link": "https://jornalcontabil.com.br/noticia/lista-de-casamento-com-pix-ou-presentes-fisicos-veja-como-escolher/",
+   "resumo": "Quem já tem a casa montada pode preferir cotas para a lua de mel. Para quem vai morar junto pela primeira vez, a entrega de produtos pode resolver parte da mudança. O post Lista de casamento com Pix…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-29T23:26:45+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Retenção de impostos 2027: quem paga deve recolher",
+   "link": "https://jornalcontabil.com.br/noticia/retencao-de-impostos-2027-quem-paga-deve-recolher/",
+   "resumo": "Nova norma da Receita Federal determina que documentos de cobrança informem valores brutos e tributos retidos; contratante deve pagar apenas o valor líquido O post Retenção de impostos 2027: quem…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-29T20:10:27+00:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
    "titulo": "Reforma Tributária: falta de definições técnicas preocupa contadores",
    "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-falta-de-definicoes-tecnicas-preocupa-contadores/",
    "resumo": "Entidades de tecnologia cobram soluções para falhas em sistemas, regras e ambientes de testes. Contadores também podem sentir os efeitos O post Reforma Tributária: falta de definições técnicas…",
@@ -329,15 +392,6 @@
    "principal": true
   },
   {
-   "titulo": "IBS e CBS nas notas fiscais e as alíquotas que empresas devem informar em 2027",
-   "link": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-nas-notas-fiscais-e-as-aliquotas-que-empresas-devem-informar-em-2027/",
-   "resumo": "Receita Federal esclareceu como ficará o preenchimento dos documentos fiscais durante os dois primeiros meses do ano O post IBS e CBS nas notas fiscais e as alíquotas que empresas devem informar em…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-29T17:52:58+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
    "titulo": "Contratação pelos pequenos negócios contribui para desemprego cair a 5%, menor taxa da série histórica",
    "link": "https://agenciasebrae.com.br/economia-e-politica/contratacao-pelos-pequenos-negocios-contribui-para-desemprego-cair-a-5-menor-taxa-da-serie-historica/",
    "resumo": "Os pequenos negócios, que representam mais de 96% das empresas ativas no país, contribuíram para que o Brasil atingisse a menor taxa de desemprego da história. É o que mostra a Pesquisa Nacional por…",
@@ -347,39 +401,12 @@
    "principal": false
   },
   {
-   "titulo": "Déficit do Governo Central cai 55% em novembro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
-   "resumo": "O Governo Central, formado pelo Tesouro Nacional, Previdência Social e Banco Central, registrou déficit primário de R$ 9,1 bilhões em novembro de 2026. O resultado representa queda de 55% em relação…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-29T16:00:00-03:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Contribuição do MEI maior em 2027. Veja novo valor a desembolsar",
-   "link": "https://jornalcontabil.com.br/noticia/contribuicao-do-mei-maior-em-2027-veja-novo-valor-a-desembolsar/",
-   "resumo": "Reajuste do salário mínimo aumenta a contribuição previdenciária dos microempreendedores; novos valores começam a valer na competência de janeiro O post Contribuição do MEI maior em 2027. Veja novo…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-29T15:30:43+00:00",
-   "categoria": "MEI",
-   "principal": true
-  },
-  {
    "titulo": "Regime tributário: quem pode optar por cada modelo?",
    "link": "https://www.contabeis.com.br/noticias/81542/regime-tributario-quem-pode-optar-por-cada-modelo/",
    "resumo": "Entenda os limites de faturamento, as atividades permitidas e as regras para escolher entre Simples Nacional , Lucro Presumido e Lucro Real . Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-29T15:00:01-03:00",
    "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Anuidade CFC 2027 pode ser parcelada em até cinco vezes. Confira!",
-   "link": "https://jornalcontabil.com.br/noticia/anuidade-cfc-2027-pode-ser-parcelada-em-ate-cinco-vezes-confira/",
-   "resumo": "Resolução estabelece condições para dividir o pagamento, prevê juros e multa e determina quando o parcelamento pode ser cancelado O post Anuidade CFC 2027 pode ser parcelada em até cinco vezes.…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-29T14:40:15+00:00",
-   "categoria": "Contabilidade",
    "principal": true
   },
   {
@@ -437,42 +464,6 @@
    "principal": true
   },
   {
-   "titulo": "Desemprego cai para 5%, menor taxa desde 2012",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012",
-   "resumo": "A taxa de desemprego caiu para 5% no trimestre encerrado em novembro, a menor da série histórica, iniciada em 2012. O recuo foi de 0,3 ponto percentual (p.p.) em relação ao trimestre encerrado em…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-29T10:17:00-03:00",
-   "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "Tributos, impostos, taxas e contribuições: saiba o que muda de um para outro",
-   "link": "https://www.contabeis.com.br/noticias/81459/tributos-impostos-taxas-e-contribuicoes-saiba-o-que-muda-de-um-para-outro/",
-   "resumo": "Impostos, taxas e contribuições fazem parte do sistema tributário brasileiro, mas têm regras diferentes. Entenda os conceitos, conheça exemplos e veja o que muda com a Reforma Tributária . Leia mais…",
-   "fonte": "Contábeis",
-   "data": "2026-12-29T10:00:02-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Empresas familiares representam 90% dos negócios no Brasil, revela Sebrae",
-   "link": "https://www.contabeis.com.br/noticias/81331/empresas-familiares-representam-90-dos-negocios-no-brasil-revela-sebrae/",
-   "resumo": "Empresas familiares representam 90% dos negócios no Brasil, aponta o Sebrae. Veja os desafios da sucessão e como planejar a continuidade da gestão. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-29T09:00:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Certidão negativa: importância e como emitir",
-   "link": "https://www.contabeis.com.br/noticias/81544/certidao-negativa-importancia-e-como-emitir/",
-   "resumo": "Saiba para que serve a certidão negativa de débitos, quando ela é exigida e como emitir o documento para a empresa. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-28T15:00:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
    "titulo": "Exame de Suficiência 2027: inclua a conquista do registro profissional nos seus planos para o próximo ano",
    "link": "https://cfc.org.br/noticias/exame-de-suficiencia-2027-inclua-a-conquista-do-registro-profissional-nos-seus-planos-para-o-proximo-ano/",
    "resumo": "Com três edições previstas, estudantes e bacharéis em Ciências Contábeis já podem organizar a preparação para o certame A chegada de um novo ano é uma oportunidade para estabelecer metas e planejar…",
@@ -497,6 +488,15 @@
    "fonte": "Jornal Contábil",
    "data": "2026-12-24T17:24:27+00:00",
    "categoria": "Simples Nacional",
+   "principal": true
+  },
+  {
+   "titulo": "CNPJ Técnico e Reforma Tributária: Cronograma, Riscos, Governança e Transição 2027",
+   "link": "https://jornalcontabil.com.br/noticia/cnpj-tecnico-reforma-tributaria-2027/",
+   "resumo": "Resumo executivo Este artigo aprofunda o tema CNPJ Técnico e Reforma Tributária (CBS/IBS) para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-24T17:02:47+00:00",
+   "categoria": "Legalização",
    "principal": true
   },
   {
@@ -591,7 +591,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-30T13:16:06.799184+00:00",
+  "atualizado": "2026-12-30T16:02:14.174746+00:00",
   "meses": [
    {
     "ano": 2026,
