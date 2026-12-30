@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T10:00:59.011795+00:00",
+ "atualizado": "2026-12-30T13:15:31.911497+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 5
+   "publicadas": 6
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -63,7 +63,7 @@
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 5,
+   "no_tema": 8,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 4
   },
@@ -71,20 +71,56 @@
    "lidas": 100,
    "no_tema": 16,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 13
+   "publicadas": 10
   }
  },
  "categorias": {
-  "Contabilidade": 16,
-  "Tributário": 13,
   "Reforma Tributária": 5,
-  "MEI": 4,
-  "Economia": 5,
+  "Contabilidade": 16,
   "Legalização": 4,
-  "Trabalhista": 7,
+  "Tributário": 12,
+  "Economia": 5,
+  "Trabalhista": 6,
+  "MEI": 4,
   "Simples Nacional": 4
  },
  "itens": [
+  {
+   "titulo": "Reforma Tributária: veja o que muda em janeiro e em março de 2027",
+   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-veja-o-que-muda-em-janeiro-e-em-marco-de-2027/",
+   "resumo": "Empresas terão novas exigências para documentos eletrônicos e apuração do Simples Nacional O post Reforma Tributária: veja o que muda em janeiro e em março de 2027 apareceu primeiro em Jornal…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-30T11:46:02+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Pix terá novas regras para empréstimos e pagamentos em 2027",
+   "link": "https://jornalcontabil.com.br/noticia/pix-tera-novas-regras-para-emprestimos-e-pagamentos-em-2027/",
+   "resumo": "Bancos terão de reforçar informações sobre empréstimos, obter autorização dos clientes e oferecer mais controle sobre pagamentos O post Pix terá novas regras para empréstimos e pagamentos em 2027…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-30T11:36:42+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Impostos atrasados: veja o que pode acontecer com o CNPJ",
+   "link": "https://www.contabeis.com.br/noticias/81460/impostos-atrasados-veja-o-que-pode-acontecer-com-o-cnpj/",
+   "resumo": "Falta de pagamento de tributos pode gerar multas, juros , inscrição em dívida ativa, protesto e exclusão do Simples Nacional . Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-30T10:00:03-03:00",
+   "categoria": "Legalização",
+   "principal": true
+  },
+  {
+   "titulo": "Contabilidade ganha destaque e oferece oportunidades em 2027",
+   "link": "https://www.contabeis.com.br/noticias/81434/contabilidade-ganha-destaque-e-oferece-oportunidades-em-2027/",
+   "resumo": "Guia Salarial 2027 aponta salários de até R$ 93.550 para CFOs e destaca competências e oportunidades para profissionais da contabilidade . Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-30T09:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
   {
    "titulo": "Lista de casamento com Pix ou presentes físicos? Veja como escolher",
    "link": "https://jornalcontabil.com.br/noticia/lista-de-casamento-com-pix-ou-presentes-fisicos-veja-como-escolher/",
@@ -102,6 +138,177 @@
    "data": "2026-12-29T20:10:27+00:00",
    "categoria": "Tributário",
    "principal": true
+  },
+  {
+   "titulo": "Quem é Guilherme Boulos, que seguirá na Secretaria-Geral da Presidência no Lula 4",
+   "link": "https://www.jota.info/executivo/quem-e-guilherme-boulos-que-seguira-na-secretaria-geral-da-presidencia-no-lula-4",
+   "resumo": "Ministro construiu trajetória no MTST, disputou a Presidência e se aproximou do presidente nos últimos anos",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-30T13:03:47+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "BC espera normatizar distribuição de produtos de captação no 1º semestre de 2027",
+   "link": "https://www.jota.info/tributos-e-empresas/mercado/bc-espera-normatizar-distribuicao-de-produtos-de-captacao-no-1o-semestre-de-2027",
+   "resumo": "Texto proposto pelo resultado está em consulta pública, aberta para contribuições até 24 de janeiro",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-30T13:00:00+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Proibição de redes sociais para menores de 15 anos entra em vigor na Grécia no Ano Novo",
+   "link": "https://valor.globo.com/inovacao/noticia/2026/12/30/proibicao-de-redes-sociais-para-menores-de-15-anos-entra-em-vigor-na-grecia-no-ano-novo.ghtml",
+   "resumo": "Crianças menores de 15 anos na Grécia não poderão mais ter contas em redes sociais a partir de 1º de janeiro, com o país prestes a se tornar o primeiro da União Europeia a implementar uma proibição…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T12:48:12+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Fachin autoriza repasse de R$ 3 bi a sete estados em antecipação de precatórios do Fundef",
+   "link": "https://www.jota.info/stf/do-supremo/fachin-autoriza-repasse-de-r-3-bi-a-sete-estados-em-antecipacao-de-precatorios-do-fundef",
+   "resumo": "Presidente do STF determina transferência após Luiz Fux ter homologado pedido da União e estados",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-30T12:39:41+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Brasil parte para o ataque e aciona reciprocidade contra a União Europeia",
+   "link": "https://www.jota.info/internacional/brasil-parte-para-o-ataque-e-aciona-reciprocidade-contra-a-uniao-europeia",
+   "resumo": "Iniciativa se dá após tentativa de negociar desde setembro saída para as restrições às exportações brasileiras de carnes, mel e pescados",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-30T12:32:33+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Incerteza com economia recua 7 pontos em dezembro, diz FGV",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/30/incerteza-com-economia-recua-7-pontos-em-dezembro-diz-fgv.ghtml",
+   "resumo": "O Indicador de Incerteza da Economia (IIE-Br) da Fundação Getulio Vargas (FGV) encerrou o ano em 112,6 pontos. O resultado representa um recuo de 7 pontos em relação a novembro, que ficou em 119,6…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T12:16:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Setor público consolidado registra déficit primário de R$ 12,407 bi em novembro",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/30/setor-publico-consolidado-registra-deficit-primario-de-r-12407-bi-em-novembro.ghtml",
+   "resumo": "O setor público consolidado fechou novembro com déficit primário de R$ 12,407 bilhões, conforme divulgou o Banco Central (BC) nesta quarta-feira (30). Em novembro do ano passado, o resultado havia…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T11:55:41+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Agenda do dia: Ata do Fed e Caged são destaques",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/30/agenda-do-dia-ata-do-fed-e-caged-sao-destaques.ghtml",
+   "resumo": "A agenda desta quarta-feira (30) que marca o último pregão nos mercados brasileiros de 2026 tem como destaque a divulgação da ata da última reunião do Comitê Federal de Mercado Aberto (Fomc) do…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T11:11:54+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Bolsas da Europa avançam e devem registrar melhor mês desde abril; ata do Fed em foco",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/30/bolsas-da-europa-avanam-e-devem-registrar-melhor-ms-desde-abril-ata-do-fed-em-foco.ghtml",
+   "resumo": "As bolsas da Europa operam em alta nesta quarta-feira, impulsionadas pelos setores de saúde e produtos químicos, caminhando para o seu maior ganho mensal desde abril, enquanto os investidores…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T11:02:31+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Appy faz sugestões para reforma tributária corporativa, mas vê dificuldade política",
+   "link": "https://www.jota.info/tributos/appy-faz-sugestoes-para-reforma-tributaria-corporativa-mas-ve-dificuldade-politica",
+   "resumo": "Ao JOTA, economista e ex-secretário da reforma tributária cita quatro eixos que precisam de novas regras",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-30T10:30:09+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Atenção, MEI: novo teto de faturamento começa sexta-feira",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/atencao-mei-novo-teto-de-faturamento-comeca-sexta-feira/",
+   "resumo": "Os quase 18 milhões de microempreendedores individuais (MEI) poderão faturar até R$ 110 mil a partir desta sexta-feira (1º). O novo valor, que não sofria reajuste havia quase uma década, foi aprovado…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-30T10:21:31+00:00",
+   "categoria": "MEI",
+   "principal": false
+  },
+  {
+   "titulo": "Carf nega alíquota zero de PIS/Cofins sobre venda de cosméticos por farmacêutica",
+   "link": "https://www.jota.info/tributos/carf-nega-aliquota-zero-de-pis-cofins-sobre-venda-de-cosmeticos-por-farmaceutica",
+   "resumo": "Veto à alíquota zero para industriais e importadores também vale para as vendas de produtos que eles não industrializam ou importam",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-30T09:34:47+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Robôs chegam aos salões de padarias, cafés e restaurantes para driblar falta de mão de obra",
+   "link": "https://valor.globo.com/inovacao/noticia/2026/12/30/robos-chegam-aos-saloes-de-padarias-cafes-e-restaurantes-para-driblar-falta-de-mao-de-obra.ghtml",
+   "resumo": "A busca por mais produtividade e eficiência está levando padarias, cafés e restaurantes a incorporar uma nova categoria de funcionários ao salão: robôs. Equipados para transportar pratos, bebidas e…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T09:00:00+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
+   "resumo": "A partir desta sexta-feira (1º), quem investir em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa terá de pagar 5% de Imposto de Renda…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-30T08:06:00-03:00",
+   "categoria": "Legalização",
+   "principal": false
+  },
+  {
+   "titulo": "Renda fixa predomina em 2026 e gestores armam mais defesa para 2027",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/30/renda-fixa-predomina-em-2026-e-gestores-armam-mais-defesa-para-2027.ghtml",
+   "resumo": "Leichsenring: “O consumidor está claramente afogado nas suas obrigações” Rogerio Vieira/Valor Em um ano de instabilidade e pouca disposição de investidores para assumir riscos, juros e inflação deram…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T08:00:01+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Tributária é legado, mas ganhos demorarão a aparecer",
+   "link": "https://valor.globo.com/brasil/coluna/tributaria-e-legado-mas-ganhos-demorarao-a-aparecer.ghtml",
+   "resumo": "Possivelmente o maior legado do terceiro mandato de Luiz Inácio Lula da Silva na economia, a reforma tributária terá dificuldades em ganhar corações e mentes dos brasileiros. Matéria exclusiva para…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T08:00:01+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Aumento de custas federais pode reduzir judicialização",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/30/aumento-de-custas-federais-pode-reduzir-judicializacao.ghtml",
+   "resumo": "Levar um caso à Justiça Federal ou recorrer ao Superior Tribunal de Justiça (STJ) vai ficar muito mais caro em 2027. A partir de 1º de janeiro, o teto das custas judiciais passa de R$ 1,9 mil para R$…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T08:00:01+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "PL 2.564/25 e o poder de polícia por satélite",
+   "link": "https://valor.globo.com/legislacao/coluna/pl-2-564-25-e-o-poder-de-policia-por-satelite.ghtml",
+   "resumo": "O avanço do sensoriamento remoto alterou significativamente a fiscalização ambiental no Brasil. Ferramentas de satélite ampliaram a capacidade de órgãos como o Ibama de identificar desmatamentos com…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T08:00:01+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Abono salarial: prazo para saque termina nesta quarta-feira",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira",
+   "resumo": "Os trabalhadores com direito ao abono salarial 2026, referente ao ano-base 2024, têm até esta quarta-feira (30) para sacar o benefício. Segundo a Caixa Econômica Federal , ainda existem…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-30T07:27:00-03:00",
+   "categoria": "Trabalhista",
+   "principal": false
   },
   {
    "titulo": "Reforma Tributária: falta de definições técnicas preocupa contadores",
@@ -131,195 +338,6 @@
    "principal": true
   },
   {
-   "titulo": "Contribuição do MEI maior em 2027. Veja novo valor a desembolsar",
-   "link": "https://jornalcontabil.com.br/noticia/contribuicao-do-mei-maior-em-2027-veja-novo-valor-a-desembolsar/",
-   "resumo": "Reajuste do salário mínimo aumenta a contribuição previdenciária dos microempreendedores; novos valores começam a valer na competência de janeiro O post Contribuição do MEI maior em 2027. Veja novo…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-29T15:30:43+00:00",
-   "categoria": "MEI",
-   "principal": true
-  },
-  {
-   "titulo": "Carf nega alíquota zero de PIS/Cofins sobre venda de cosméticos por farmacêutica",
-   "link": "https://www.jota.info/tributos/carf-nega-aliquota-zero-de-pis-cofins-sobre-venda-de-cosmeticos-por-farmaceutica",
-   "resumo": "Veto à alíquota zero para industriais e importadores também vale para as vendas de produtos que eles não industrializam ou importam",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-30T09:34:47+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "O pacote natalino do ministro Fachin contra o monocratismo",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-pacote-natalino-do-ministro-fachin-contra-o-monocratismo",
-   "resumo": "Emenda Regimental busca fortalecer a colegialidade no Supremo Tribunal Federal",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-30T08:30:34+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Como identificar a traição parlamentar na votação do presidente?",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/defensor-legis/como-identificar-a-traicao-parlamentar-na-votacao-do-presidente",
-   "resumo": "Os expedientes históricos para rastrear votos e as vulnerabilidades do procedimento de eleição da Mesa do Senado",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-30T08:30:09+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Recorrer ao STJ ficará mais caro: o que muda a partir de janeiro de 2027",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/recorrer-ao-stj-ficara-mais-caro-o-que-muda-a-partir-de-janeiro-de-2027",
-   "resumo": "Novo regime de custas eleva em até 397 vezes o valor do preparo recursal",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-30T08:15:00+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Da PSV 150 à EC 143: Congresso e STF decidem o mesmo tema sem se ouvir",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/da-psv-150-a-ec-143-congresso-e-stf-decidem-o-mesmo-tema-sem-se-ouvir",
-   "resumo": "Súmula contra pautas-bomba e emenda do ajuste fiscal chegaram na mesma semana, com alcances e sanções diferentes",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-30T08:05:18+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Tributária é legado, mas ganhos demorarão a aparecer",
-   "link": "https://valor.globo.com/brasil/coluna/tributaria-e-legado-mas-ganhos-demorarao-a-aparecer.ghtml",
-   "resumo": "Possivelmente o maior legado do terceiro mandato de Luiz Inácio Lula da Silva na economia, a reforma tributária terá dificuldades em ganhar corações e mentes dos brasileiros. Matéria exclusiva para…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T08:00:01+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "PL 2.564/25 e o poder de polícia por satélite",
-   "link": "https://valor.globo.com/legislacao/coluna/pl-2-564-25-e-o-poder-de-policia-por-satelite.ghtml",
-   "resumo": "O avanço do sensoriamento remoto alterou significativamente a fiscalização ambiental no Brasil. Ferramentas de satélite ampliaram a capacidade de órgãos como o Ibama de identificar desmatamentos com…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T08:00:01+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Bolsa sobe e juros recuam com sinalização sobre fiscal",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/30/bolsa-sobe-e-juros-recuam-com-sinalizacao-sobre-fiscal.ghtml",
-   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T08:00:01+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Justiça obriga Estados a fechar transações tributárias com varejista",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/30/justica-obriga-estados-a-fechar-transacoes-tributarias-com-varejista.ghtml",
-   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T08:00:00+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Dono do 1º CNPJ do Brasil, BB recebe também o primeiro código alfanumérico",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/29/dono-do-1-cnpj-do-brasil-bb-recebe-tambm-o-primeiro-cdigo-alfanumrico.ghtml",
-   "resumo": "Ana Paula Paiva/Valor Dono do primeiro número de Cadastro Nacional de Pessoa Jurídica (CNPJ) do país, o 00.000.000/0001-91, o Banco do Brasil estreou também o novo padrão alfanumérico, ficando com o…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T23:08:16+00:00",
-   "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "Alcolumbre autoriza aumento do auxílio-moradia e da cota parlamentar dos senadores",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/29/alcolumbre-autoriza-aumento-do-auxilio-moradia-e-da-cota-parlamentar-dos-senadores.ghtml",
-   "resumo": "O presidente do Senado, Davi Alcolumbre (União-AP), autorizou o reajuste do auxílio-moradia e da cota parlamentar dos senadores, além de ampliar as possibilidades de uso da verba para incluir a…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T23:06:42+00:00",
-   "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "Bráulio Borges não integrará mais equipe de Trabuco e Vilma Pinto é cotada, diz fonte",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/29/brulio-borges-no-integrar-mais-equipe-de-trabuco-e-vilma-pinto-cotada-diz-fonte.ghtml",
-   "resumo": "O economista Bráulio Borges não vai mais integrar a futura equipe do Ministério da Fazenda, informou fonte a par do assunto. Ele havia sido anunciado como ocupante de uma das subsecretarias da…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T21:59:03+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Marco Aurélio vence queda de braço no PT, mas deve enfrentar resistência de outros Poderes à frente do MJ",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/29/marco-aurlio-vence-queda-de-brao-no-pt-mas-deve-enfrentar-resistncia-de-outros-poderes-frente-do-mj.ghtml",
-   "resumo": "Marco Aurélio de Carvalho Joédson Alves/Agência Brasil Um dos quadros mais próximos do presidente Luiz Inácio Lula da Silva, o advogado Marco Aurélio de Carvalho, coordenador do Grupo Prerrogativas,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T21:40:19+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Ibovespa avança com apoio de BB e Petrobras, além de sinalizações do secretário do Tesouro",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/29/ibovespa-avanca-com-apoio-de-bb-e-petrobras-alem-de-sinalizacoes-do-secretario-do-tesouro.ghtml",
-   "resumo": "Depois de abrir perto dos 167 mil pontos, o Ibovespa foi ampliando os ganhos ao longo desta terça-feira. Apoiado pelo avanço das ações do Banco do Brasil e da Petrobras, o índice obteve suporte para…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T21:22:52+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Como reduzir o absenteísmo sem aumentar a pressão sobre as equipes",
-   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/29/como-reduzir-o-absenteismo-sem-aumentar-a-pressao-sobre-as-equipes-1.ghtml",
-   "resumo": "O Brasil concedeu 4,13 milhões de benefícios por incapacidade temporária em 2025, 15% a mais do que em 2024, segundo o Ministério da Previdência Social. O dado revela só uma parte do absenteísmo,…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T20:06:02+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Reforma tributária leva empresas a rever benefícios e contratos de saúde",
-   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/29/reforma-tributaria-leva-empresas-a-rever-beneficios-e-contratos-de-saude-1.ghtml",
-   "resumo": "A cobrança da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) começa em março de 2027, data prevista em acordo homologado no Supremo Tribunal Federal. A mudança…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T20:04:40+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Brasil aciona Lei da Reciprocidade contra União Europeia",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
-   "resumo": "O governo brasileiro informou, nesta terça-feira (29), que acionou mecanismos previstos na Lei da Reciprocidade Econômica para adoção de “contramedidas provisórias” em relação à União Europeia (UE)…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-29T19:58:00-03:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Daniel Vorcaro, do Banco Master, é levado a hospital após sentir dores abdominais",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/29/daniel-vorcaro-do-banco-master-e-levado-a-hospital-apos-sentir-dores-abdominais.ghtml",
-   "resumo": "O ex-banqueiro Daniel Vorcaro, do Banco Master, foi internado nesta segunda-feira (28) no Hospital DF Star para realização de exames após sentir dores abdominais em sua cela na Papudinha, em…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T19:49:23+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Déficit primário do governo central será em torno de 0,5% do PIB em 2026, diz secretário do Tesouro",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/29/deficit-primario-sera-em-torno-de-04percent-e-05percent-do-pib-em-2026-diz-secretario-do-tesouro.ghtml",
-   "resumo": "O secretário do Tesouro Nacional, Daniel Cardoso Leal, disse nesta terça-feira (29) que o déficit primário do governo central em 2026 será em torno de 0,4% a 0,5% do Produto Interno Bruto (PIB), o…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T19:07:32+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
-   "resumo": "O governo federal teria alcançado superávit primário em 2026 se não fossem as medidas adotadas para conter a alta dos combustíveis provocada pela guerra no Oriente Médio. A afirmação foi feita nesta…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-29T17:33:00-03:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Contratação pelos pequenos negócios contribui para desemprego cair a 5%, menor taxa da série histórica",
    "link": "https://agenciasebrae.com.br/economia-e-politica/contratacao-pelos-pequenos-negocios-contribui-para-desemprego-cair-a-5-menor-taxa-da-serie-historica/",
    "resumo": "Os pequenos negócios, que representam mais de 96% das empresas ativas no país, contribuíram para que o Brasil atingisse a menor taxa de desemprego da história. É o que mostra a Pesquisa Nacional por…",
@@ -336,6 +354,15 @@
    "data": "2026-12-29T16:00:00-03:00",
    "categoria": "Trabalhista",
    "principal": false
+  },
+  {
+   "titulo": "Contribuição do MEI maior em 2027. Veja novo valor a desembolsar",
+   "link": "https://jornalcontabil.com.br/noticia/contribuicao-do-mei-maior-em-2027-veja-novo-valor-a-desembolsar/",
+   "resumo": "Reajuste do salário mínimo aumenta a contribuição previdenciária dos microempreendedores; novos valores começam a valer na competência de janeiro O post Contribuição do MEI maior em 2027. Veja novo…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-29T15:30:43+00:00",
+   "categoria": "MEI",
+   "principal": true
   },
   {
    "titulo": "Regime tributário: quem pode optar por cada modelo?",
@@ -362,24 +389,6 @@
    "fonte": "Contábeis",
    "data": "2026-12-29T14:00:01-03:00",
    "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Aluguel de imóveis terá nota fiscal em 2027: veja quem precisa emitir",
-   "link": "https://jornalcontabil.com.br/noticia/aluguel-de-imoveis-tera-nota-fiscal-em-2027-veja-quem-precisa-emitir/",
-   "resumo": "Nova regra da Reforma Tributária prevê emissão de NFS-e para determinadas locações. Prazo mudou para março O post Aluguel de imóveis terá nota fiscal em 2027: veja quem precisa emitir apareceu…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-29T13:23:13+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "IBS e CBS: nova tabela inclui oito códigos de classificação tributária",
-   "link": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-nova-tabela-inclui-oito-codigos-de-classificacao-tributaria/",
-   "resumo": "Atualização publicada em dezembro traz novos enquadramentos para operações fiscais e exige atenção de contadores O post IBS e CBS: nova tabela inclui oito códigos de classificação tributária apareceu…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-29T12:47:00+00:00",
-   "categoria": "Reforma Tributária",
    "principal": true
   },
   {
@@ -455,38 +464,11 @@
    "principal": true
   },
   {
-   "titulo": "Saiba como se proteger de golpes com falso ‘Pix MEI’ e cobranças indevidas",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/saiba-como-se-proteger-de-golpes-com-falso-pix-mei-e-cobrancas-indevidas/",
-   "resumo": "O avanço da digitalização nos pequenos negócios trouxe agilidade às vendas, mas também exige atenção redobrada contra a ação de criminosos virtuais. Neste fim de ano, Sebrae alerta os…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-28T17:19:16+00:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
    "titulo": "Certidão negativa: importância e como emitir",
    "link": "https://www.contabeis.com.br/noticias/81544/certidao-negativa-importancia-e-como-emitir/",
    "resumo": "Saiba para que serve a certidão negativa de débitos, quando ela é exigida e como emitir o documento para a empresa. Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-28T15:00:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Como trocar de contador? Veja o passo a passo para sua empresa",
-   "link": "https://www.contabeis.com.br/noticias/81458/como-trocar-de-contador-veja-o-passo-a-passo-para-sua-empresa/",
-   "resumo": "Entenda como escolher um novo escritório contábil, organizar documentos e fazer a transição sem perder o controle das obrigações da empresa. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-28T14:00:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Anuidade CFC 2027: confira os valores para pagamento em janeiro",
-   "link": "https://www.contabeis.com.br/noticias/81333/anuidade-cfc-2027-confira-os-valores-para-pagamento-em-janeiro/",
-   "resumo": "Confira os valores da anuidade CFC 2027, os descontos de até 15% e os prazos para pagamento e adesão ao Domicílio Eletrônico. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-28T12:00:02-03:00",
    "categoria": "Contabilidade",
    "principal": true
   },
@@ -609,7 +591,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-30T10:01:37.178624+00:00",
+  "atualizado": "2026-12-30T13:16:06.799184+00:00",
   "meses": [
    {
     "ano": 2026,
