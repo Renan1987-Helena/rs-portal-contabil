@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T19:09:26.408976+00:00",
+ "atualizado": "2026-12-30T21:55:57.993099+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -63,28 +63,37 @@
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 7,
+   "no_tema": 8,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 4
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 21,
+   "no_tema": 24,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 14
+   "publicadas": 16
   }
  },
  "categorias": {
+  "Contabilidade": 17,
   "Trabalhista": 9,
-  "Contabilidade": 16,
+  "Reforma Tributária": 5,
   "Tributário": 10,
   "Economia": 5,
   "Legalização": 5,
-  "Reforma Tributária": 4,
   "MEI": 5,
   "Simples Nacional": 4
  },
  "itens": [
+  {
+   "titulo": "A Fatura do Clima: Como o Verão Extremo e o El Niño Vão Pesar no Bolso do Brasileiro em 2027",
+   "link": "https://jornalcontabil.com.br/noticia/a-fatura-do-clima-como-o-verao-extremo-e-o-el-nino-vao-pesar-no-bolso-do-brasileiro-em-2027/",
+   "resumo": "À medida que 2026 chega ao fim, uma preocupação que vai além das previsões meteorológicas domina o orçamento das famílias e as mesas dos economistas: em 2027, o clima deixará de ser apenas assunto de…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-30T19:10:36+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
   {
    "titulo": "Banco de horas exige revisão após mudança na jornada de trabalho",
    "link": "https://jornalcontabil.com.br/noticia/banco-de-horas-exige-revisao-apos-mudanca-na-jornada-de-trabalho/",
@@ -131,13 +140,49 @@
    "principal": true
   },
   {
-   "titulo": "Inventário de estoque: veja por que fazer antes do fim do ano",
-   "link": "https://www.contabeis.com.br/noticias/81552/inventario-de-estoque-veja-por-que-fazer-antes-do-fim-do-ano/",
-   "resumo": "Contagem de estoque ajuda a identificar divergências, ajustar registros contábeis e fiscais e preparar a empresa para o fechamento anual. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-30T15:00:01-03:00",
+   "titulo": "Receita e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/30/receita-e-comit-gestor-do-ibs-anunciam-implementao-gradual-do-split-payment-a-partir-de-2027.ghtml",
+   "resumo": "A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) informaram, em nota, que a primeira etapa de implementação do split payment ocorrerá gradualmente, a partir de 2027, com…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T21:23:28+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Como acervos pedagógicos prontos reduzem custos e horas de planejamento nas escolas privadas",
+   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/30/como-acervos-pedagogicos-prontos-reduzem-custos-e-horas-de-planejamento-nas-escolas-privadas-1.ghtml",
+   "resumo": "Na gestão de escolas privadas de educação infantil, boa parte do orçamento de folha de pagamento é consumida fora da sala de aula. Horas semanais dedicadas à busca dispersa de exercícios, formatação…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T21:12:27+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Assaí diz que aceitou ser fiador do GPA para evitar anos de incerteza jurídica",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/30/assa-diz-que-aceitou-ser-fiador-do-gpa-para-evitar-anos-de-incerteza-jurdica.ghtml",
+   "resumo": "Em apresentação a investidores nesta quarta-feira (30), o diretor-presidente do Assaí, Belmiro Gomes, justificou a entrada da rede como fiadora do acordo tributário do GPA com a União, alegando que o…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T20:42:36+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Dólar avança no último pregão do ano e sobe 4,39% contra o real em 2026",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/30/dolar-avanca-no-ultimo-pregao-do-ano-e-sobe-439percent-contra-o-real-em-2026.ghtml",
+   "resumo": "O dólar comercial encerrou a última sessão de 2026 em alta, após ter sido negociado próximo da estabilidade durante boa parte do pregão. Participantes do mercado notam que o movimento de valorização…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T20:22:31+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Brasil tem o pior novembro para geração de empregos desde 2020, diz Caged",
+   "link": "https://www.jota.info/tributos-e-empresas/mercado/brasil-tem-o-pior-novembro-para-geracao-de-empregos-desde-2020-diz-caged",
+   "resumo": "País fechou 12.751 novos postos de trabalho formais; número é o resultado de 1.909.758 admissões e 1.922.509 desligamentos",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-30T20:19:32+00:00",
    "categoria": "Contabilidade",
-   "principal": true
+   "principal": false
   },
   {
    "titulo": "França e Itália vivem avalanche de ciberataques turbinados por agentes de IA",
@@ -151,10 +196,19 @@
   {
    "titulo": "Moraes rejeita reduzir pena de Jair Bolsonaro após lei da dosimetria",
    "link": "https://www.jota.info/stf/do-supremo/moraes-rejeita-reduzir-pena-de-jair-bolsonaro-apos-lei-da-dosimetria",
-   "resumo": "Pena do ex-presidente, atualmente em prisão domiciliar, em Brasília, foi mantida em 27 anos e 3 meses",
+   "resumo": "Pena do ex-presidente, atualmente em prisão domiciliar, em Brasília, foi mantida em 27 anos e 3 meses; defesa diz que irá recorrer",
    "fonte": "JOTA Tributos",
    "data": "2026-12-30T18:43:18+00:00",
    "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Reforma tributária: holdings podem preservar redutor do IBS e da CBS na transferência de imóveis",
+   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/30/reforma-tributaria-holdings-podem-preservar-redutor-do-ibs-e-da-cbs-na-transferencia-de-imoveis-1.ghtml",
+   "resumo": "A transferência de imóveis para holdings patrimoniais a partir de 2027 merece atenção de empresários, investidores e famílias que utilizam essas empresas para administrar seus bens. Segundo Bruno…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T18:41:00+00:00",
+   "categoria": "Reforma Tributária",
    "principal": false
   },
   {
@@ -194,6 +248,15 @@
    "principal": false
   },
   {
+   "titulo": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil",
+   "resumo": "Entrou em vigor, nesta quarta-feira (30), as regras da Lei Antidesmatamento da União Europeia (EUDR, na sigla em inglês). A legislação exige dos exportadores a comprovação de que os produtos não…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-30T17:25:00-03:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
    "titulo": "IA mais inteligente que humanos, explosão de ataques cibernéticos e 100 mil robôs: 15 previsões de executivo da Microsoft para 2027",
    "link": "https://valor.globo.com/inovacao/noticia/2026/12/30/ia-superara-capacidade-humana-ate-o-fim-de-2027-preve-executivo-da-microsoft.ghtml",
    "resumo": "Até o final de 2027, a inteligência artificial se tornará mais inteligente e capaz do que qualquer ser humano, de acordo com Mustafa Suleyman, CEO da Microsoft AI. “Estamos vivenciando a chegada de…",
@@ -221,6 +284,15 @@
    "principal": false
   },
   {
+   "titulo": "Dívida pública federal sobre 1,82% em novembro e vai a R$ 9,67 tri",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-sobre-182-em-novembro-e-vai-r-967-tri",
+   "resumo": "Novas emissões de títulos públicos e a incorporação de juros ao valor principal elevaram a dívida pública federal (DPF) em 1,82% em novembro, para R$ 9,67 trilhões, mostra o Relatório Mensal da…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-30T16:51:00-03:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
    "titulo": "Interesse da classe C por ações e fundos cresce três vezes em dez anos",
    "link": "https://www.jota.info/tributos-e-empresas/mercado/interesse-da-classe-c-por-acoes-e-fundos-cresce-tres-vezes-em-dez-anos",
    "resumo": "Fatia dos brasileiros desse grupo que buscam realizar investimentos passou de 17% para 51%, diz estudo",
@@ -230,31 +302,22 @@
    "principal": false
   },
   {
-   "titulo": "Camilo Santana anuncia nomes para secretarias do PAC e de análise governamental da Casa Civil",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/30/camilo-santana-anuncia-nomes-para-secretarias-do-pac-e-de-anlise-governamental-da-casa-civil.ghtml",
-   "resumo": "O senador e futuro ministro da Casa Civil, Camilo Santana (PT-CE), anunciou nesta quarta-feira (30) a advogada Fernanda Pacobahyba para comandar a Secretaria Especial de Análise Governamental e o…",
+   "titulo": "Projeto do Brasil é premiado como um dos 6 melhores do mundo",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/30/projeto-do-brasil-e-premiado-como-um-dos-6-melhores-do-mundo-1.ghtml",
+   "resumo": "O projeto Liberdade para Trabalhar, do Instituto Liberal de São Paulo (ILISP), foi um dos seis premiados na edição de 2026 do Templeton Freedom Award, em 12 de novembro, em Nova York. A Atlas Network…",
    "fonte": "Valor Econômico",
-   "data": "2026-12-30T16:08:39+00:00",
-   "categoria": "Tributário",
+   "data": "2026-12-30T15:56:18+00:00",
+   "categoria": "Legalização",
    "principal": false
   },
   {
-   "titulo": "Bancos de todo o mundo reforçam defesas cibernéticas em meio a onda de ataques de fim de ano",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/30/bancos-de-todo-o-mundo-reforam-defesas-cibernticas-em-meio-a-onda-de-ataques-de-fim-de-ano.ghtml",
-   "resumo": "Bancos em todo o mundo estão reforçando a segurança cibernética após uma onda de ataques que interrompeu os serviços financeiros durante os feriados de fim de ano. As medidas adotadas na Ásia e na…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T16:06:08+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Fim da escala 6x1 tem 'zero' relação com fechamento de vagas de trabalho em novembro, diz Marinho",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/30/fim-da-escala-6x1-tem-zero-relao-com-fechamento-de-vagas-de-trabalho-em-novembro-diz-marinho.ghtml",
-   "resumo": "O ministro do Trabalho e Emprego, Luiz Marinho, afirmou nesta quarta-feira (30) que o fim da escala de trabalho 6x1 não teve influência sobre o fechamento líquido de 12.751 vagas com carteira…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T15:03:11+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
+   "titulo": "Inventário de estoque: veja por que fazer antes do fim do ano",
+   "link": "https://www.contabeis.com.br/noticias/81552/inventario-de-estoque-veja-por-que-fazer-antes-do-fim-do-ano/",
+   "resumo": "Contagem de estoque ajuda a identificar divergências, ajustar registros contábeis e fiscais e preparar a empresa para o fechamento anual. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-30T15:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Gestão financeira em 2027: IA passa a ter orçamento e dono",
@@ -320,15 +383,6 @@
    "principal": false
   },
   {
-   "titulo": "Proibição de redes sociais para menores de 15 anos entra em vigor na Grécia no Ano Novo",
-   "link": "https://valor.globo.com/inovacao/noticia/2026/12/30/proibicao-de-redes-sociais-para-menores-de-15-anos-entra-em-vigor-na-grecia-no-ano-novo.ghtml",
-   "resumo": "Crianças menores de 15 anos na Grécia não poderão mais ter contas em redes sociais a partir de 1º de janeiro, com o país prestes a se tornar o primeiro da União Europeia a implementar uma proibição…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T12:48:12+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Benefícios trabalhistas: descubra os 10 mais oferecidos em 2026",
    "link": "https://www.contabeis.com.br/noticias/81370/beneficios-trabalhistas-descubra-os-10-mais-oferecidos-em-2026/",
    "resumo": "Vale-transporte e alimentação lideram os benefícios trabalhistas mais citados em vagas de emprego; veja o ranking e compare com as preferências dos profissionais. Leia mais em…",
@@ -344,15 +398,6 @@
    "fonte": "Jornal Contábil",
    "data": "2026-12-30T11:46:02+00:00",
    "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "Pix terá novas regras para empréstimos e pagamentos em 2027",
-   "link": "https://jornalcontabil.com.br/noticia/pix-tera-novas-regras-para-emprestimos-e-pagamentos-em-2027/",
-   "resumo": "Bancos terão de reforçar informações sobre empréstimos, obter autorização dos clientes e oferecer mais controle sobre pagamentos O post Pix terá novas regras para empréstimos e pagamentos em 2027…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-30T11:36:42+00:00",
-   "categoria": "Contabilidade",
    "principal": true
   },
   {
@@ -372,15 +417,6 @@
    "data": "2026-12-30T10:30:13-03:00",
    "categoria": "Contabilidade",
    "principal": true
-  },
-  {
-   "titulo": "Appy faz sugestões para reforma tributária corporativa, mas vê dificuldade política",
-   "link": "https://www.jota.info/tributos/appy-faz-sugestoes-para-reforma-tributaria-corporativa-mas-ve-dificuldade-politica",
-   "resumo": "Ao JOTA, economista e ex-secretário da reforma tributária cita quatro eixos que precisam de novas regras",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-30T10:30:09+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
   },
   {
    "titulo": "Atenção, MEI: novo teto de faturamento começa sexta-feira",
@@ -408,24 +444,6 @@
    "data": "2026-12-30T09:00:01-03:00",
    "categoria": "Contabilidade",
    "principal": true
-  },
-  {
-   "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
-   "resumo": "A partir desta sexta-feira (1º), quem investir em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa terá de pagar 5% de Imposto de Renda…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-30T08:06:00-03:00",
-   "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "Abono salarial: prazo para saque termina nesta quarta-feira",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira",
-   "resumo": "Os trabalhadores com direito ao abono salarial 2026, referente ao ano-base 2024, têm até esta quarta-feira (30) para sacar o benefício. Segundo a Caixa Econômica Federal , ainda existem…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-30T07:27:00-03:00",
-   "categoria": "Trabalhista",
-   "principal": false
   },
   {
    "titulo": "MEI que passou do limite de faturamento pode voltar ao regime em janeiro?",
@@ -609,7 +627,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-30T19:09:54.031033+00:00",
+  "atualizado": "2026-12-30T21:56:27.626856+00:00",
   "meses": [
    {
     "ano": 2026,
