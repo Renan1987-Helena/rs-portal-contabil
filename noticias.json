@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T21:55:04.747257+00:00",
+ "atualizado": "2026-12-30T01:21:00.548466+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -69,22 +69,31 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 21,
+   "no_tema": 25,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 12
+   "publicadas": 14
   }
  },
  "categorias": {
-  "Tributário": 12,
-  "Reforma Tributária": 5,
+  "Contabilidade": 17,
+  "Tributário": 11,
+  "Reforma Tributária": 6,
   "MEI": 4,
-  "Trabalhista": 7,
-  "Economia": 4,
-  "Contabilidade": 16,
   "Legalização": 4,
+  "Economia": 5,
+  "Trabalhista": 7,
   "Simples Nacional": 4
  },
  "itens": [
+  {
+   "titulo": "Lista de casamento com Pix ou presentes físicos? Veja como escolher",
+   "link": "https://jornalcontabil.com.br/noticia/lista-de-casamento-com-pix-ou-presentes-fisicos-veja-como-escolher/",
+   "resumo": "Quem já tem a casa montada pode preferir cotas para a lua de mel. Para quem vai morar junto pela primeira vez, a entrega de produtos pode resolver parte da mudança. O post Lista de casamento com Pix…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-29T23:26:45+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
   {
    "titulo": "Retenção de impostos 2027: quem paga deve recolher",
    "link": "https://jornalcontabil.com.br/noticia/retencao-de-impostos-2027-quem-paga-deve-recolher/",
@@ -131,13 +140,31 @@
    "principal": true
   },
   {
-   "titulo": "Regime tributário: quem pode optar por cada modelo?",
-   "link": "https://www.contabeis.com.br/noticias/81542/regime-tributario-quem-pode-optar-por-cada-modelo/",
-   "resumo": "Entenda os limites de faturamento, as atividades permitidas e as regras para escolher entre Simples Nacional , Lucro Presumido e Lucro Real . Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-29T15:00:01-03:00",
-   "categoria": "Tributário",
-   "principal": true
+   "titulo": "Dono do 1º CNPJ do Brasil, BB recebe também o primeiro código alfanumérico",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/29/dono-do-1-cnpj-do-brasil-bb-recebe-tambm-o-primeiro-cdigo-alfanumrico.ghtml",
+   "resumo": "Ana Paula Paiva/Valor Dono do primeiro número de Cadastro Nacional de Pessoa Jurídica (CNPJ) do país, o 00.000.000/0001-91, o Banco do Brasil estreou também o novo padrão alfanumérico, ficando com o…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T23:08:16+00:00",
+   "categoria": "Legalização",
+   "principal": false
+  },
+  {
+   "titulo": "Alcolumbre autoriza aumento do auxílio-moradia e da cota parlamentar dos senadores",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/29/alcolumbre-autoriza-aumento-do-auxilio-moradia-e-da-cota-parlamentar-dos-senadores.ghtml",
+   "resumo": "O presidente do Senado, Davi Alcolumbre (União-AP), autorizou o reajuste do auxílio-moradia e da cota parlamentar dos senadores, além de ampliar as possibilidades de uso da verba para incluir a…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T23:06:42+00:00",
+   "categoria": "Legalização",
+   "principal": false
+  },
+  {
+   "titulo": "Bráulio Borges não integrará mais equipe de Trabuco e Vilma Pinto é cotada, diz fonte",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/29/brulio-borges-no-integrar-mais-equipe-de-trabuco-e-vilma-pinto-cotada-diz-fonte.ghtml",
+   "resumo": "O economista Bráulio Borges não vai mais integrar a futura equipe do Ministério da Fazenda, informou fonte a par do assunto. Ele havia sido anunciado como ocupante de uma das subsecretarias da…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T21:59:03+00:00",
+   "categoria": "Economia",
+   "principal": false
   },
   {
    "titulo": "Marco Aurélio vence queda de braço no PT, mas deve enfrentar resistência de outros Poderes à frente do MJ",
@@ -146,6 +173,15 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-29T21:40:19+00:00",
    "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Ibovespa avança com apoio de BB e Petrobras, além de sinalizações do secretário do Tesouro",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/29/ibovespa-avanca-com-apoio-de-bb-e-petrobras-alem-de-sinalizacoes-do-secretario-do-tesouro.ghtml",
+   "resumo": "Depois de abrir perto dos 167 mil pontos, o Ibovespa foi ampliando os ganhos ao longo desta terça-feira. Apoiado pelo avanço das ações do Banco do Brasil e da Petrobras, o índice obteve suporte para…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-29T21:22:52+00:00",
+   "categoria": "Economia",
    "principal": false
   },
   {
@@ -173,6 +209,15 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-29T20:04:40+00:00",
    "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Brasil aciona Lei da Reciprocidade contra União Europeia",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+   "resumo": "O governo brasileiro informou, nesta terça-feira (29), que acionou mecanismos previstos na Lei da Reciprocidade Econômica para adoção de “contramedidas provisórias” em relação à União Europeia (UE)…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-29T19:58:00-03:00",
+   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -222,7 +267,7 @@
   },
   {
    "titulo": "O que 2026 ensinou ao setor elétrico latino-americano e o que esperar de 2027",
-   "link": "https://www.jota.info/energia/o-que-2026-ensinou-ao-setor-eletrico-latino-americano-e-o-que-esperar-de-2027",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-que-2026-ensinou-ao-setor-eletrico-latino-americano-e-o-que-esperar-de-2027",
    "resumo": "Debate hoje é sobre como preparar as redes para operar um sistema mais descentralizado, digital, resiliente e com novas demandas de consumo",
    "fonte": "JOTA Tributos",
    "data": "2026-12-29T17:27:24+00:00",
@@ -236,15 +281,6 @@
    "fonte": "JOTA Tributos",
    "data": "2026-12-29T17:25:10+00:00",
    "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Quais países da América Latina já foram atacados pelos EUA? Relembre",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/29/quais-paises-da-america-latina-ja-foram-atacados-pelos-eua-relembre.ghtml",
-   "resumo": "Os Estados Unidos bombardearam instalações militares de Cuba na última segunda-feira (28). O episódio acontece quase um ano depois do ataque em Caracas, na Venezuela, em que as forças americanas…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T16:49:32+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -293,6 +329,15 @@
    "principal": false
   },
   {
+   "titulo": "Regime tributário: quem pode optar por cada modelo?",
+   "link": "https://www.contabeis.com.br/noticias/81542/regime-tributario-quem-pode-optar-por-cada-modelo/",
+   "resumo": "Entenda os limites de faturamento, as atividades permitidas e as regras para escolher entre Simples Nacional , Lucro Presumido e Lucro Real . Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-29T15:00:01-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
    "titulo": "Mercado de trabalho aponta para acomodação em 2027 e desemprego seguirá nas mínimas, diz FGV Ibre",
    "link": "https://valor.globo.com/brasil/noticia/2026/12/29/mercado-de-trabalho-aponta-para-acomodacao-em-2027-e-desemprego-seguira-nas-minimas-diz-fgv-ibre.ghtml",
    "resumo": "O mercado de trabalho brasileiro apresenta sinais de acomodação que devem se intensificar ao longo de 2027, na avaliação de Janaína Feijó, economista do Instituto Brasileiro de Economia da Fundação…",
@@ -320,20 +365,20 @@
    "principal": true
   },
   {
-   "titulo": "Abordagem indevida de cliente gera condenação de churrascaria",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/29/abordagem-indevida-de-cliente-gera-condenacao-de-churrascaria.ghtml",
-   "resumo": "A 1ª Turma Recursal dos Juizados Especiais do Distrito Federal manteve a condenação da churrascaria Barbacoa ao pagamento de R$ 3 mil por danos morais a uma consumidora que foi abordada na saída do…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T14:00:01+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "Aluguel de imóveis terá nota fiscal em 2027: veja quem precisa emitir",
    "link": "https://jornalcontabil.com.br/noticia/aluguel-de-imoveis-tera-nota-fiscal-em-2027-veja-quem-precisa-emitir/",
    "resumo": "Nova regra da Reforma Tributária prevê emissão de NFS-e para determinadas locações. Prazo mudou para março O post Aluguel de imóveis terá nota fiscal em 2027: veja quem precisa emitir apareceu…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-29T13:23:13+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "IBS e CBS: nova tabela inclui oito códigos de classificação tributária",
+   "link": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-nova-tabela-inclui-oito-codigos-de-classificacao-tributaria/",
+   "resumo": "Atualização publicada em dezembro traz novos enquadramentos para operações fiscais e exige atenção de contadores O post IBS e CBS: nova tabela inclui oito códigos de classificação tributária apareceu…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-29T12:47:00+00:00",
    "categoria": "Reforma Tributária",
    "principal": true
   },
@@ -410,15 +455,6 @@
    "principal": true
   },
   {
-   "titulo": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
-   "resumo": "O governo federal pretende submeter os benefícios tributários a um sistema de monitoramento e avaliação periódica de resultados. A proposta consta de relatório divulgado nesta segunda-feira (28) por…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-28T19:58:00-03:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Saiba como se proteger de golpes com falso ‘Pix MEI’ e cobranças indevidas",
    "link": "https://agenciasebrae.com.br/economia-e-politica/saiba-como-se-proteger-de-golpes-com-falso-pix-mei-e-cobrancas-indevidas/",
    "resumo": "O avanço da digitalização nos pequenos negócios trouxe agilidade às vendas, mas também exige atenção redobrada contra a ação de criminosos virtuais. Neste fim de ano, Sebrae alerta os…",
@@ -482,15 +518,6 @@
    "principal": true
   },
   {
-   "titulo": "CNPJ Técnico e Reforma Tributária: Cronograma, Riscos, Governança e Transição 2027",
-   "link": "https://jornalcontabil.com.br/noticia/cnpj-tecnico-reforma-tributaria-2027/",
-   "resumo": "Resumo executivo Este artigo aprofunda o tema CNPJ Técnico e Reforma Tributária (CBS/IBS) para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-24T17:02:47+00:00",
-   "categoria": "Legalização",
-   "principal": true
-  },
-  {
    "titulo": "Prazo para o cumprimento do PEPC se encerra na próxima quinta-feira (31)",
    "link": "https://cfc.org.br/noticias/prazo-para-o-cumprimento-do-pepc-se-encerra-na-proxima-quinta-feira-31/",
    "resumo": "Termina na próxima quinta-feira (31) o prazo para o cumprimento dos 40 pontos anuais do Programa de Educação Profissional Continuada (PEPC). Os cursos concluídos após essa data não serão aceitos para…",
@@ -525,15 +552,6 @@
    "data": "2026-12-22T20:00:00+00:00",
    "categoria": "Contabilidade",
    "principal": false
-  },
-  {
-   "titulo": "e-BEF: empresas têm até dia 31 para evitar suspensão do CNPJ",
-   "link": "https://jornalcontabil.com.br/noticia/e-bef-empresas-tem-ate-dia-31-para-evitar-suspensao-do-cnpj/",
-   "resumo": "Formulário identifica os verdadeiros beneficiários de empresas e entidades. É importante conferir as regras. O post e-BEF: empresas têm até dia 31 para evitar suspensão do CNPJ apareceu primeiro em…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-22T12:36:36+00:00",
-   "categoria": "Legalização",
-   "principal": true
   },
   {
    "titulo": "Prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular termina no domingo (20)",
@@ -591,7 +609,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-29T21:55:31.943697+00:00",
+  "atualizado": "2026-12-30T01:21:29.025274+00:00",
   "meses": [
    {
     "ano": 2026,
