@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T07:28:05.052939+00:00",
+ "atualizado": "2026-12-30T10:00:59.011795+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 4
+   "publicadas": 5
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,18 +69,18 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 26,
+   "no_tema": 16,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 14
+   "publicadas": 13
   }
  },
  "categorias": {
-  "Contabilidade": 17,
-  "Tributário": 11,
-  "Reforma Tributária": 6,
+  "Contabilidade": 16,
+  "Tributário": 13,
+  "Reforma Tributária": 5,
   "MEI": 4,
-  "Legalização": 4,
   "Economia": 5,
+  "Legalização": 4,
   "Trabalhista": 7,
   "Simples Nacional": 4
  },
@@ -140,6 +140,87 @@
    "principal": true
   },
   {
+   "titulo": "Carf nega alíquota zero de PIS/Cofins sobre venda de cosméticos por farmacêutica",
+   "link": "https://www.jota.info/tributos/carf-nega-aliquota-zero-de-pis-cofins-sobre-venda-de-cosmeticos-por-farmaceutica",
+   "resumo": "Veto à alíquota zero para industriais e importadores também vale para as vendas de produtos que eles não industrializam ou importam",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-30T09:34:47+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "O pacote natalino do ministro Fachin contra o monocratismo",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-pacote-natalino-do-ministro-fachin-contra-o-monocratismo",
+   "resumo": "Emenda Regimental busca fortalecer a colegialidade no Supremo Tribunal Federal",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-30T08:30:34+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Como identificar a traição parlamentar na votação do presidente?",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/defensor-legis/como-identificar-a-traicao-parlamentar-na-votacao-do-presidente",
+   "resumo": "Os expedientes históricos para rastrear votos e as vulnerabilidades do procedimento de eleição da Mesa do Senado",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-30T08:30:09+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Recorrer ao STJ ficará mais caro: o que muda a partir de janeiro de 2027",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/recorrer-ao-stj-ficara-mais-caro-o-que-muda-a-partir-de-janeiro-de-2027",
+   "resumo": "Novo regime de custas eleva em até 397 vezes o valor do preparo recursal",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-30T08:15:00+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Da PSV 150 à EC 143: Congresso e STF decidem o mesmo tema sem se ouvir",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/da-psv-150-a-ec-143-congresso-e-stf-decidem-o-mesmo-tema-sem-se-ouvir",
+   "resumo": "Súmula contra pautas-bomba e emenda do ajuste fiscal chegaram na mesma semana, com alcances e sanções diferentes",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-30T08:05:18+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Tributária é legado, mas ganhos demorarão a aparecer",
+   "link": "https://valor.globo.com/brasil/coluna/tributaria-e-legado-mas-ganhos-demorarao-a-aparecer.ghtml",
+   "resumo": "Possivelmente o maior legado do terceiro mandato de Luiz Inácio Lula da Silva na economia, a reforma tributária terá dificuldades em ganhar corações e mentes dos brasileiros. Matéria exclusiva para…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T08:00:01+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "PL 2.564/25 e o poder de polícia por satélite",
+   "link": "https://valor.globo.com/legislacao/coluna/pl-2-564-25-e-o-poder-de-policia-por-satelite.ghtml",
+   "resumo": "O avanço do sensoriamento remoto alterou significativamente a fiscalização ambiental no Brasil. Ferramentas de satélite ampliaram a capacidade de órgãos como o Ibama de identificar desmatamentos com…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T08:00:01+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Bolsa sobe e juros recuam com sinalização sobre fiscal",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/30/bolsa-sobe-e-juros-recuam-com-sinalizacao-sobre-fiscal.ghtml",
+   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T08:00:01+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Justiça obriga Estados a fechar transações tributárias com varejista",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/30/justica-obriga-estados-a-fechar-transacoes-tributarias-com-varejista.ghtml",
+   "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T08:00:00+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
    "titulo": "Dono do 1º CNPJ do Brasil, BB recebe também o primeiro código alfanumérico",
    "link": "https://valor.globo.com/financas/noticia/2026/12/29/dono-do-1-cnpj-do-brasil-bb-recebe-tambm-o-primeiro-cdigo-alfanumrico.ghtml",
    "resumo": "Ana Paula Paiva/Valor Dono do primeiro número de Cadastro Nacional de Pessoa Jurídica (CNPJ) do país, o 00.000.000/0001-91, o Banco do Brasil estreou também o novo padrão alfanumérico, ficando com o…",
@@ -185,15 +266,6 @@
    "principal": false
   },
   {
-   "titulo": "É factível esforço fiscal para entregar superávit primário acima de R$ 80 bilhões em 2027, diz Leal",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/29/factvel-esforo-fiscal-para-entregar-supervit-primrio-acima-de-r-80-bilhes-em-2027-diz-leal.ghtml",
-   "resumo": "O secretário do Tesouro Nacional, Daniel Cardoso Leal, disse nesta terça-feira (29) que é factível o governo central \"entregar\" um esforço fiscal para fechar 2027 com superávit primário acima de R$…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T20:08:07+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "Como reduzir o absenteísmo sem aumentar a pressão sobre as equipes",
    "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/29/como-reduzir-o-absenteismo-sem-aumentar-a-pressao-sobre-as-equipes-1.ghtml",
    "resumo": "O Brasil concedeu 4,13 milhões de benefícios por incapacidade temporária em 2025, 15% a mais do que em 2024, segundo o Ministério da Previdência Social. O dado revela só uma parte do absenteísmo,…",
@@ -221,15 +293,6 @@
    "principal": false
   },
   {
-   "titulo": "Consórcio imobiliário não é investimento — e pode virar uma armadilha",
-   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/29/consorcio-imobiliario-nao-e-investimento-e-pode-virar-uma-armadilha-1.ghtml",
-   "resumo": "Por: Pedro Correa Gomes de Souza, OAB/SP 374.644 Anunciar consórcio imobiliário como alternativa de investimento tornou-se comum, mas uma análise jurídica rápida revela o oposto: Contrariamente às…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T19:56:20+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "Daniel Vorcaro, do Banco Master, é levado a hospital após sentir dores abdominais",
    "link": "https://valor.globo.com/financas/noticia/2026/12/29/daniel-vorcaro-do-banco-master-e-levado-a-hospital-apos-sentir-dores-abdominais.ghtml",
    "resumo": "O ex-banqueiro Daniel Vorcaro, do Banco Master, foi internado nesta segunda-feira (28) no Hospital DF Star para realização de exames após sentir dores abdominais em sua cela na Papudinha, em…",
@@ -248,48 +311,12 @@
    "principal": false
   },
   {
-   "titulo": "Na ONU, Brasil chama de 'ficção' justificativa dos EUA contra Cuba e critica interferência ampla na região",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/29/na-onu-brasil-chama-de-fico-justificativa-dos-eua-contra-cuba-e-critica-interferncia-ampla-na-regio.ghtml",
-   "resumo": "Em reunião de emergência do Conselho de Segurança da ONU nesta terça-feira (29), Sérgio Danese, representante permanente do Brasil junto à organização, chamou de \"ficção\" a justificativa dos Estados…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T18:57:59+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
    "resumo": "O governo federal teria alcançado superávit primário em 2026 se não fossem as medidas adotadas para conter a alta dos combustíveis provocada pela guerra no Oriente Médio. A afirmação foi feita nesta…",
    "fonte": "Agência Brasil",
    "data": "2026-12-29T17:33:00-03:00",
    "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "O que 2026 ensinou ao setor elétrico latino-americano e o que esperar de 2027",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-que-2026-ensinou-ao-setor-eletrico-latino-americano-e-o-que-esperar-de-2027",
-   "resumo": "Debate hoje é sobre como preparar as redes para operar um sistema mais descentralizado, digital, resiliente e com novas demandas de consumo",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-29T17:27:24+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Saiba quem é Marco Aurélio de Carvalho, escolhido por Lula para o Ministério da Justiça",
-   "link": "https://www.jota.info/executivo/saiba-quem-e-marco-aurelio-de-carvalho-escolhido-por-lula-para-o-ministerio-da-justica",
-   "resumo": "Advogado e militante petista terá como missões desenvolver a relação institucional com o STF e propor a reforma do Judiciário",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-29T17:25:10+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Em meio a crise institucional, CVM enfrenta disparada de afastamentos de servidores por licença médica",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/29/em-meio-a-crise-institucional-cvm-enfrenta-disparada-de-afastamentos-de-servidores-por-licena-mdica.ghtml",
-   "resumo": "Em meio a dificuldades orçamentárias, escassez de pessoal e suspeitas de interferência política na atuação da Comissão de Valores Mobiliários (CVM), o número de dias de afastamento dos servidores da…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T16:30:57+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -311,24 +338,6 @@
    "principal": false
   },
   {
-   "titulo": "Dívida chega a 92,1% do PIB em 2031 e recua nos anos seguintes, projeta Tesouro",
-   "link": "https://www.jota.info/executivo/divida-chega-a-921-do-pib-em-2031-e-recua-nos-anos-seguintes-projeta-tesouro",
-   "resumo": "Órgão do Ministério da Fazenda atriui recuo posterior à queda dos juros e aos superávits primários do governo federal",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-29T15:10:04+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Farpas, profecias, miopia, bate-boca e provocações: veja as frases do poder em 2026",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/coluna-do-bombig/farpas-profecias-miopia-bate-boca-e-provocacoes-veja-as-frases-do-poder-em-2026",
-   "resumo": "Entre acertos e erros, ano foi marcado por declarações públicas que viralizaram nas redes sociais e até viraram bordão",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-29T15:00:54+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Regime tributário: quem pode optar por cada modelo?",
    "link": "https://www.contabeis.com.br/noticias/81542/regime-tributario-quem-pode-optar-por-cada-modelo/",
    "resumo": "Entenda os limites de faturamento, as atividades permitidas e as regras para escolher entre Simples Nacional , Lucro Presumido e Lucro Real . Leia mais em…",
@@ -336,15 +345,6 @@
    "data": "2026-12-29T15:00:01-03:00",
    "categoria": "Tributário",
    "principal": true
-  },
-  {
-   "titulo": "Mercado de trabalho aponta para acomodação em 2027 e desemprego seguirá nas mínimas, diz FGV Ibre",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/29/mercado-de-trabalho-aponta-para-acomodacao-em-2027-e-desemprego-seguira-nas-minimas-diz-fgv-ibre.ghtml",
-   "resumo": "O mercado de trabalho brasileiro apresenta sinais de acomodação que devem se intensificar ao longo de 2027, na avaliação de Janaína Feijó, economista do Instituto Brasileiro de Economia da Fundação…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-29T14:54:06+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
   },
   {
    "titulo": "Anuidade CFC 2027 pode ser parcelada em até cinco vezes. Confira!",
@@ -609,7 +609,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-30T07:28:36.039928+00:00",
+  "atualizado": "2026-12-30T10:01:37.178624+00:00",
   "meses": [
    {
     "ano": 2026,
