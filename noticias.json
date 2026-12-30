@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T16:01:48.717384+00:00",
+ "atualizado": "2026-12-30T19:09:26.408976+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -27,7 +27,7 @@
   },
   "Jornal Contábil": {
    "lidas": 50,
-   "no_tema": 39,
+   "no_tema": 40,
    "origem": "https://jornalcontabil.com.br/feed/ + mei (10) + simples-nacional (10) + abertura-de-empresa (10) + cnpj (10) + falhou: https://jornalcontabil.com.br/tag/baixa-de-empresa/feed/",
    "publicadas": 12
   },
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 6
+   "publicadas": 4
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,22 +69,58 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 14,
+   "no_tema": 21,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 10
+   "publicadas": 14
   }
  },
  "categorias": {
-  "Trabalhista": 7,
-  "MEI": 5,
-  "Reforma Tributária": 5,
-  "Contabilidade": 14,
-  "Tributário": 12,
+  "Trabalhista": 9,
+  "Contabilidade": 16,
+  "Tributário": 10,
   "Economia": 5,
-  "Legalização": 4,
+  "Legalização": 5,
+  "Reforma Tributária": 4,
+  "MEI": 5,
   "Simples Nacional": 4
  },
  "itens": [
+  {
+   "titulo": "Banco de horas exige revisão após mudança na jornada de trabalho",
+   "link": "https://jornalcontabil.com.br/noticia/banco-de-horas-exige-revisao-apos-mudanca-na-jornada-de-trabalho/",
+   "resumo": "Empresas devem separar os saldos acumulados antes e depois de 16 de dezembro e conferir prazos de compensação e acordos O post Banco de horas exige revisão após mudança na jornada de trabalho…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-30T18:45:42+00:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "Abono salarial muda critério de renda e terá pagamentos em fevereiro",
+   "link": "https://jornalcontabil.com.br/noticia/abono-salarial-muda-criterio-de-renda-e-tera-pagamentos-em-fevereiro/",
+   "resumo": "Novo limite considera a remuneração recebida em 2025. Trabalhadores também precisam ficar atentos ao prazo final de saque de 2026 O post Abono salarial muda critério de renda e terá pagamentos em…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-30T18:04:28+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Distribuição de lucros exige planejamento após regra do IR",
+   "link": "https://jornalcontabil.com.br/noticia/distribuicao-de-lucros-exige-planejamento-apos-regra-do-ir/",
+   "resumo": "Lei estabelece retenção de 10% sobre dividendos acima de R$ 50 mil por mês e exige atenção de empresas e sócios O post Distribuição de lucros exige planejamento após regra do IR apareceu primeiro em…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-30T17:11:47+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Lei cria contrato de primeiro emprego com prazo de até dois anos",
+   "link": "https://jornalcontabil.com.br/noticia/lei-cria-contrato-de-primeiro-emprego-com-prazo-de-ate-dois-anos/",
+   "resumo": "Nova modalidade permite contratar jovens de 18 a 29 anos e prevê redução de encargos para empresas que cumprirem os requisitos O post Lei cria contrato de primeiro emprego com prazo de até dois anos…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-30T16:14:32+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
   {
    "titulo": "INSS começa a pagar benefícios em 25 de janeiro. Veja o calendário",
    "link": "https://jornalcontabil.com.br/noticia/inss-comeca-a-pagar-beneficios-em-25-de-janeiro-veja-o-calendario/",
@@ -95,6 +131,168 @@
    "principal": true
   },
   {
+   "titulo": "Inventário de estoque: veja por que fazer antes do fim do ano",
+   "link": "https://www.contabeis.com.br/noticias/81552/inventario-de-estoque-veja-por-que-fazer-antes-do-fim-do-ano/",
+   "resumo": "Contagem de estoque ajuda a identificar divergências, ajustar registros contábeis e fiscais e preparar a empresa para o fechamento anual. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-30T15:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "França e Itália vivem avalanche de ciberataques turbinados por agentes de IA",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/30/franca-e-italia-vivem-avalanche-de-ciberataques-turbinados-por-agentes-de-ia.ghtml",
+   "resumo": "Hacker, cibercriminoso Pete Linforth/Pixabay A França está enfrentando uma onda sem precedentes de ataques cibernéticos, que ganham intensidade por meio de ferramentas de inteligência artificial. O…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T18:52:15+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Moraes rejeita reduzir pena de Jair Bolsonaro após lei da dosimetria",
+   "link": "https://www.jota.info/stf/do-supremo/moraes-rejeita-reduzir-pena-de-jair-bolsonaro-apos-lei-da-dosimetria",
+   "resumo": "Pena do ex-presidente, atualmente em prisão domiciliar, em Brasília, foi mantida em 27 anos e 3 meses",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-30T18:43:18+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "BNDES libera R$ 11,5 milhões para projetos que fiscalizam atividade de mineração",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/30/bndes-libera-r-115-milhes-para-projetos-que-fiscalizam-atividade-de-minerao.ghtml",
+   "resumo": "O Banco Nacional de Desenvolvimento Econômico e Social (BNDES) liberou R$ 11,56 milhões para dois projetos coordenados pelo Ministério de Minas e Energia (MME), que visam o fortalecimento da…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T18:11:50+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Dívida Pública Federal alcança R$ 9,674 trilhões em novembro, alta de 1,82% em relação a outubro",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/30/divida-publica-federal-alcanca-r-9674-trilhoes-em-novembro-alta-de-182percent-em-relacao-a-outubro.ghtml",
+   "resumo": "A Dívida Pública Federal (DPF) terminou novembro em R$ 9,674 trilhões, conforme divulgado nesta quarta-feira (30) pelo Tesouro Nacional no Relatório Mensal da Dívida (RMD). O número representa alta…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T17:59:17+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Cleitinho pede ao TCU para barrar aumento de 90% em auxílio do Senado",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/30/cleitinho-pede-ao-tcu-para-barrar-aumento-de-90-pontos-percentuais-em-auxlio-do-senado.ghtml",
+   "resumo": "O governador eleito de Minas Gerais, senador Cleitinho Azevedo (Republicanos), acionou o Tribunal de Contas da União (TCU) contra o aumento de 90% no auxílio-moradia no Senado. O reajuste foi…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T17:45:40+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Santander vence licitação e pagará R$ 800 milhões pela folha de pagamentos da Prefeitura do Rio",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/30/santander-vence-licitao-e-pagar-r-800-milhes-pela-folha-de-pagamentos-da-prefeitura-do-rio.ghtml",
+   "resumo": "O Santander venceu a licitação para administrar a folha de pagamento da Prefeitura do Rio de Janeiro e vai pagar R$ 800 milhões. O resultado do pregão foi divulgado nesta quarta-feira no Diário…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T17:42:36+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "IA mais inteligente que humanos, explosão de ataques cibernéticos e 100 mil robôs: 15 previsões de executivo da Microsoft para 2027",
+   "link": "https://valor.globo.com/inovacao/noticia/2026/12/30/ia-superara-capacidade-humana-ate-o-fim-de-2027-preve-executivo-da-microsoft.ghtml",
+   "resumo": "Até o final de 2027, a inteligência artificial se tornará mais inteligente e capaz do que qualquer ser humano, de acordo com Mustafa Suleyman, CEO da Microsoft AI. “Estamos vivenciando a chegada de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T17:02:37+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "AGU fixa regras para atuar em novo procedimento que avalia fraude em precatórios no CNJ",
+   "link": "https://www.jota.info/executivo/agu-fixa-regras-para-atuar-em-novo-procedimento-que-avalia-fraude-em-precatorios-no-cnj",
+   "resumo": "Incidente deve ser fundamentado com ‘indícios concretos e individualizados’ de irregularidades",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-30T17:00:14+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "GPA fecha acordo de R$ 10 bi com PGFN, com aval do Assaí e encerramento de arbitragem",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/30/gpa-fecha-acordo-de-r-10-bi-com-pgfn-com-aval-do-assai-e-encerramento-de-arbitragem.ghtml",
+   "resumo": "Credores pedem impugnação de plano do GPA Divulgação O GPA e o Assaí informaram a formalização de um acordo com a Procuradoria-Geral da Fazenda Nacional (PGFN) e a Receita Federal que envolve cerca…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T16:57:34+00:00",
+   "categoria": "Legalização",
+   "principal": false
+  },
+  {
+   "titulo": "Interesse da classe C por ações e fundos cresce três vezes em dez anos",
+   "link": "https://www.jota.info/tributos-e-empresas/mercado/interesse-da-classe-c-por-acoes-e-fundos-cresce-tres-vezes-em-dez-anos",
+   "resumo": "Fatia dos brasileiros desse grupo que buscam realizar investimentos passou de 17% para 51%, diz estudo",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-30T16:50:23+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Camilo Santana anuncia nomes para secretarias do PAC e de análise governamental da Casa Civil",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/30/camilo-santana-anuncia-nomes-para-secretarias-do-pac-e-de-anlise-governamental-da-casa-civil.ghtml",
+   "resumo": "O senador e futuro ministro da Casa Civil, Camilo Santana (PT-CE), anunciou nesta quarta-feira (30) a advogada Fernanda Pacobahyba para comandar a Secretaria Especial de Análise Governamental e o…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T16:08:39+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Bancos de todo o mundo reforçam defesas cibernéticas em meio a onda de ataques de fim de ano",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/30/bancos-de-todo-o-mundo-reforam-defesas-cibernticas-em-meio-a-onda-de-ataques-de-fim-de-ano.ghtml",
+   "resumo": "Bancos em todo o mundo estão reforçando a segurança cibernética após uma onda de ataques que interrompeu os serviços financeiros durante os feriados de fim de ano. As medidas adotadas na Ásia e na…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T16:06:08+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Fim da escala 6x1 tem 'zero' relação com fechamento de vagas de trabalho em novembro, diz Marinho",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/30/fim-da-escala-6x1-tem-zero-relao-com-fechamento-de-vagas-de-trabalho-em-novembro-diz-marinho.ghtml",
+   "resumo": "O ministro do Trabalho e Emprego, Luiz Marinho, afirmou nesta quarta-feira (30) que o fim da escala de trabalho 6x1 não teve influência sobre o fechamento líquido de 12.751 vagas com carteira…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T15:03:11+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Gestão financeira em 2027: IA passa a ter orçamento e dono",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/30/gestao-financeira-em-2027-ia-passa-a-ter-orcamento-e-dono-1.ghtml",
+   "resumo": "Em 2026, a pergunta que dominou as áreas financeiras foi onde aplicar inteligência artificial. Em 2027, ela muda de natureza: quanto a tecnologia custa, quanto devolve e quem responde por ela. É o…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T14:40:54+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Ferramenta reúne dados públicos de emissores de renda fixa",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/30/ferramenta-reune-dados-publicos-de-emissores-de-renda-fixa-1.ghtml",
+   "resumo": "No primeiro semestre de 2026, 1.099 empresas entraram em processos de recuperação judicial no Brasil, segundo o indicador da Serasa Experian. O número é menor que o do mesmo período de 2025, de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T14:23:22+00:00",
+   "categoria": "Legalização",
+   "principal": false
+  },
+  {
+   "titulo": "Roraima lidera Ranking Nacional de Liberdade para Trabalhar",
+   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/30/roraima-lidera-ranking-nacional-de-liberdade-para-trabalhar-1.ghtml",
+   "resumo": "Com 1.213 atividades econômicas dispensadas de alvarás e licenças estaduais, Roraima ultrapassou o Paraná e assumiu a liderança do Ranking Nacional de Liberdade para Trabalhar, elaborado pelo…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T14:14:43+00:00",
+   "categoria": "Legalização",
+   "principal": false
+  },
+  {
+   "titulo": "XML da nota fiscal: entenda o que é e por que armazenar",
+   "link": "https://www.contabeis.com.br/noticias/81327/xml-da-nota-fiscal-entenda-o-que-e-e-por-que-armazenar/",
+   "resumo": "Saiba para que serve o XML da NF-e, quanto tempo o arquivo deve ser guardado e quais são as obrigações das empresas. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-30T14:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
    "titulo": "Professor particular pode ser MEI em 2027? Veja como calcular o limite",
    "link": "https://jornalcontabil.com.br/noticia/professor-particular-pode-ser-mei-em-2027-veja-como-calcular-o-limite/",
    "resumo": "Dez mensalidades por ano e aulas extras nas férias exigem planejamento para não ultrapassar o faturamento O post Professor particular pode ser MEI em 2027? Veja como calcular o limite apareceu…",
@@ -102,6 +300,33 @@
    "data": "2026-12-30T13:57:58+00:00",
    "categoria": "MEI",
    "principal": true
+  },
+  {
+   "titulo": "BC abre concurso e adota medida que amplia participação feminina",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-abre-concurso-e-adota-medida-que-amplia-participacao-feminina",
+   "resumo": "O Banco Central (BC) anunciou novo concurso público com 150 vagas, além da formação de cadastro de reserva. São 100 vagas para auditor, cargo que exige nível superior em qualquer área de formação, e…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-30T13:15:00-03:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra",
+   "resumo": "A remuneração de trabalhadores contratados por safra não será considerada no cálculo da renda familiar mensal para manutenção de benefícios sociais, como o Bolsa Família. A medida está prevista na…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-30T12:54:00-03:00",
+   "categoria": "MEI",
+   "principal": false
+  },
+  {
+   "titulo": "Proibição de redes sociais para menores de 15 anos entra em vigor na Grécia no Ano Novo",
+   "link": "https://valor.globo.com/inovacao/noticia/2026/12/30/proibicao-de-redes-sociais-para-menores-de-15-anos-entra-em-vigor-na-grecia-no-ano-novo.ghtml",
+   "resumo": "Crianças menores de 15 anos na Grécia não poderão mais ter contas em redes sociais a partir de 1º de janeiro, com o país prestes a se tornar o primeiro da União Europeia a implementar uma proibição…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T12:48:12+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
    "titulo": "Benefícios trabalhistas: descubra os 10 mais oferecidos em 2026",
@@ -140,105 +365,6 @@
    "principal": true
   },
   {
-   "titulo": "Fim da escala 6x1 tem 'zero' relação com fechamento de vagas de trabalho em novembro, diz Marinho",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/30/fim-da-escala-6x1-tem-zero-relao-com-fechamento-de-vagas-de-trabalho-em-novembro-diz-marinho.ghtml",
-   "resumo": "O ministro do Trabalho e Emprego, Luiz Marinho, afirmou nesta quarta-feira (30) que o fim da escala de trabalho 6x1 não teve influência sobre o fechamento líquido de 12.751 vagas com carteira…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T15:03:11+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Quem é Guilherme Boulos, que seguirá na Secretaria-Geral da Presidência no Lula 4",
-   "link": "https://www.jota.info/executivo/quem-e-guilherme-boulos-que-seguira-na-secretaria-geral-da-presidencia-no-lula-4",
-   "resumo": "Ministro construiu trajetória no MTST, disputou a Presidência e se aproximou do presidente nos últimos anos",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-30T13:03:47+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "BC espera normatizar distribuição de produtos de captação no 1º semestre de 2027",
-   "link": "https://www.jota.info/tributos-e-empresas/mercado/bc-espera-normatizar-distribuicao-de-produtos-de-captacao-no-1o-semestre-de-2027",
-   "resumo": "Texto proposto pelo resultado está em consulta pública, aberta para contribuições até 24 de janeiro",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-30T13:00:00+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra",
-   "resumo": "A remuneração de trabalhadores contratados por safra não será considerada no cálculo da renda familiar mensal para manutenção de benefícios sociais, como o Bolsa Família. A medida está prevista na…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-30T12:54:00-03:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "Proibição de redes sociais para menores de 15 anos entra em vigor na Grécia no Ano Novo",
-   "link": "https://valor.globo.com/inovacao/noticia/2026/12/30/proibicao-de-redes-sociais-para-menores-de-15-anos-entra-em-vigor-na-grecia-no-ano-novo.ghtml",
-   "resumo": "Crianças menores de 15 anos na Grécia não poderão mais ter contas em redes sociais a partir de 1º de janeiro, com o país prestes a se tornar o primeiro da União Europeia a implementar uma proibição…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T12:48:12+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Fachin autoriza repasse de R$ 3 bi a sete estados em antecipação de precatórios do Fundef",
-   "link": "https://www.jota.info/stf/do-supremo/fachin-autoriza-repasse-de-r-3-bi-a-sete-estados-em-antecipacao-de-precatorios-do-fundef",
-   "resumo": "Presidente do STF determina transferência após Luiz Fux ter homologado pedido da União e estados",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-30T12:39:41+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Brasil parte para o ataque e aciona reciprocidade contra a União Europeia",
-   "link": "https://www.jota.info/internacional/brasil-parte-para-o-ataque-e-aciona-reciprocidade-contra-a-uniao-europeia",
-   "resumo": "Iniciativa se dá após tentativa de negociar desde setembro saída para as restrições às exportações brasileiras de carnes, mel e pescados",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-30T12:32:33+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Incerteza com economia recua 7 pontos em dezembro, diz FGV",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/30/incerteza-com-economia-recua-7-pontos-em-dezembro-diz-fgv.ghtml",
-   "resumo": "O Indicador de Incerteza da Economia (IIE-Br) da Fundação Getulio Vargas (FGV) encerrou o ano em 112,6 pontos. O resultado representa um recuo de 7 pontos em relação a novembro, que ficou em 119,6…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T12:16:00+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Setor público consolidado registra déficit primário de R$ 12,407 bi em novembro",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/30/setor-publico-consolidado-registra-deficit-primario-de-r-12407-bi-em-novembro.ghtml",
-   "resumo": "O setor público consolidado fechou novembro com déficit primário de R$ 12,407 bilhões, conforme divulgou o Banco Central (BC) nesta quarta-feira (30). Em novembro do ano passado, o resultado havia…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T11:55:41+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Agenda do dia: Ata do Fed e Caged são destaques",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/30/agenda-do-dia-ata-do-fed-e-caged-sao-destaques.ghtml",
-   "resumo": "A agenda desta quarta-feira (30) que marca o último pregão nos mercados brasileiros de 2026 tem como destaque a divulgação da ata da última reunião do Comitê Federal de Mercado Aberto (Fomc) do…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T11:11:54+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Bolsas da Europa avançam e devem registrar melhor mês desde abril; ata do Fed em foco",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/30/bolsas-da-europa-avanam-e-devem-registrar-melhor-ms-desde-abril-ata-do-fed-em-foco.ghtml",
-   "resumo": "As bolsas da Europa operam em alta nesta quarta-feira, impulsionadas pelos setores de saúde e produtos químicos, caminhando para o seu maior ganho mensal desde abril, enquanto os investidores…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T11:02:31+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "ASO de retorno ao trabalho é obrigatório?",
    "link": "https://www.contabeis.com.br/noticias/81297/aso-de-retorno-ao-trabalho-e-obrigatorio/",
    "resumo": "Entenda quando o ASO de retorno ao trabalho deve ser realizado após afastamento por saúde e quais cuidados empresas e profissionais de RH precisam observar. Leia mais em…",
@@ -275,15 +401,6 @@
    "principal": true
   },
   {
-   "titulo": "Carf nega alíquota zero de PIS/Cofins sobre venda de cosméticos por farmacêutica",
-   "link": "https://www.jota.info/tributos/carf-nega-aliquota-zero-de-pis-cofins-sobre-venda-de-cosmeticos-por-farmaceutica",
-   "resumo": "Veto à alíquota zero para industriais e importadores também vale para as vendas de produtos que eles não industrializam ou importam",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-30T09:34:47+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Contabilidade ganha destaque e oferece oportunidades em 2027",
    "link": "https://www.contabeis.com.br/noticias/81434/contabilidade-ganha-destaque-e-oferece-oportunidades-em-2027/",
    "resumo": "Guia Salarial 2027 aponta salários de até R$ 93.550 para CFOs e destaca competências e oportunidades para profissionais da contabilidade . Leia mais em…",
@@ -302,42 +419,6 @@
    "principal": false
   },
   {
-   "titulo": "Renda fixa predomina em 2026 e gestores armam mais defesa para 2027",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/30/renda-fixa-predomina-em-2026-e-gestores-armam-mais-defesa-para-2027.ghtml",
-   "resumo": "Leichsenring: “O consumidor está claramente afogado nas suas obrigações” Rogerio Vieira/Valor Em um ano de instabilidade e pouca disposição de investidores para assumir riscos, juros e inflação deram…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T08:00:01+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Tributária é legado, mas ganhos demorarão a aparecer",
-   "link": "https://valor.globo.com/brasil/coluna/tributaria-e-legado-mas-ganhos-demorarao-a-aparecer.ghtml",
-   "resumo": "Possivelmente o maior legado do terceiro mandato de Luiz Inácio Lula da Silva na economia, a reforma tributária terá dificuldades em ganhar corações e mentes dos brasileiros. Matéria exclusiva para…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T08:00:01+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Aumento de custas federais pode reduzir judicialização",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/30/aumento-de-custas-federais-pode-reduzir-judicializacao.ghtml",
-   "resumo": "Levar um caso à Justiça Federal ou recorrer ao Superior Tribunal de Justiça (STJ) vai ficar muito mais caro em 2027. A partir de 1º de janeiro, o teto das custas judiciais passa de R$ 1,9 mil para R$…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T08:00:01+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "PL 2.564/25 e o poder de polícia por satélite",
-   "link": "https://valor.globo.com/legislacao/coluna/pl-2-564-25-e-o-poder-de-policia-por-satelite.ghtml",
-   "resumo": "O avanço do sensoriamento remoto alterou significativamente a fiscalização ambiental no Brasil. Ferramentas de satélite ampliaram a capacidade de órgãos como o Ibama de identificar desmatamentos com…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T08:00:01+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "Abono salarial: prazo para saque termina nesta quarta-feira",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira",
    "resumo": "Os trabalhadores com direito ao abono salarial 2026, referente ao ano-base 2024, têm até esta quarta-feira (30) para sacar o benefício. Segundo a Caixa Econômica Federal , ainda existem…",
@@ -345,42 +426,6 @@
    "data": "2026-12-30T07:27:00-03:00",
    "categoria": "Trabalhista",
    "principal": false
-  },
-  {
-   "titulo": "Receita paga lote da malha fina do Imposto de Renda nesta quarta",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta",
-   "resumo": "Cerca de 141 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco acertarão as contas com o Leão. A Receita Federal paga nesta quarta-feira (30) o lote da malha fina…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-30T07:14:00-03:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Lista de casamento com Pix ou presentes físicos? Veja como escolher",
-   "link": "https://jornalcontabil.com.br/noticia/lista-de-casamento-com-pix-ou-presentes-fisicos-veja-como-escolher/",
-   "resumo": "Quem já tem a casa montada pode preferir cotas para a lua de mel. Para quem vai morar junto pela primeira vez, a entrega de produtos pode resolver parte da mudança. O post Lista de casamento com Pix…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-29T23:26:45+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Retenção de impostos 2027: quem paga deve recolher",
-   "link": "https://jornalcontabil.com.br/noticia/retencao-de-impostos-2027-quem-paga-deve-recolher/",
-   "resumo": "Nova norma da Receita Federal determina que documentos de cobrança informem valores brutos e tributos retidos; contratante deve pagar apenas o valor líquido O post Retenção de impostos 2027: quem…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-29T20:10:27+00:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Reforma Tributária: falta de definições técnicas preocupa contadores",
-   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-falta-de-definicoes-tecnicas-preocupa-contadores/",
-   "resumo": "Entidades de tecnologia cobram soluções para falhas em sistemas, regras e ambientes de testes. Contadores também podem sentir os efeitos O post Reforma Tributária: falta de definições técnicas…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-29T19:12:42+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": true
   },
   {
    "titulo": "MEI que passou do limite de faturamento pode voltar ao regime em janeiro?",
@@ -455,15 +500,6 @@
    "principal": true
   },
   {
-   "titulo": "Carreira em 2027: escolhas para novos resultados",
-   "link": "https://www.contabeis.com.br/noticias/81366/carreira-em-2027-escolhas-para-novos-resultados/",
-   "resumo": "Marta Pierina aborda prioridades e decisões para uma trajetória profissional alinhada aos objetivos Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-29T10:30:12-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
    "titulo": "Exame de Suficiência 2027: inclua a conquista do registro profissional nos seus planos para o próximo ano",
    "link": "https://cfc.org.br/noticias/exame-de-suficiencia-2027-inclua-a-conquista-do-registro-profissional-nos-seus-planos-para-o-proximo-ano/",
    "resumo": "Com três edições previstas, estudantes e bacharéis em Ciências Contábeis já podem organizar a preparação para o certame A chegada de um novo ano é uma oportunidade para estabelecer metas e planejar…",
@@ -473,30 +509,12 @@
    "principal": false
   },
   {
-   "titulo": "CNPJ baixado, inapto, nulo ou ativo? Entenda as diferenças",
-   "link": "https://www.contabeis.com.br/noticias/81325/cnpj-baixado-inapto-nulo-ou-ativo-entenda-as-diferencas/",
-   "resumo": "Situação cadastral indica se a inscrição da empresa está ativa, irregular ou encerrada; veja o que cada status significa e como consultar o registro. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-27T10:00:01-03:00",
-   "categoria": "Legalização",
-   "principal": true
-  },
-  {
    "titulo": "Como Abrir Empresa: Etapas, Escolha do CNAE, Fator R e Regime Tributário em 2027",
    "link": "https://jornalcontabil.com.br/noticia/como-abrir-empresa-cnae-fator-r/",
    "resumo": "Resumo executivo Este artigo aprofunda o tema Como Abrir Empresa, CNAE e Fator R para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades públicas…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-24T17:24:27+00:00",
    "categoria": "Simples Nacional",
-   "principal": true
-  },
-  {
-   "titulo": "CNPJ Técnico e Reforma Tributária: Cronograma, Riscos, Governança e Transição 2027",
-   "link": "https://jornalcontabil.com.br/noticia/cnpj-tecnico-reforma-tributaria-2027/",
-   "resumo": "Resumo executivo Este artigo aprofunda o tema CNPJ Técnico e Reforma Tributária (CBS/IBS) para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-24T17:02:47+00:00",
-   "categoria": "Legalização",
    "principal": true
   },
   {
@@ -591,7 +609,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-30T16:02:14.174746+00:00",
+  "atualizado": "2026-12-30T19:09:54.031033+00:00",
   "meses": [
    {
     "ano": 2026,
