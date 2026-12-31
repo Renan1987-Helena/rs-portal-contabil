@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T16:00:01.888059+00:00",
+ "atualizado": "2026-12-31T19:00:34.463367+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 5
+   "publicadas": 4
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,75 +69,120 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 25,
+   "no_tema": 26,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 12
+   "publicadas": 11
   }
  },
  "categorias": {
-  "Reforma Tributária": 5,
   "Contabilidade": 16,
-  "Trabalhista": 8,
+  "MEI": 5,
+  "Reforma Tributária": 4,
   "Tributário": 10,
-  "MEI": 4,
-  "Economia": 6,
+  "Trabalhista": 8,
+  "Economia": 4,
   "Simples Nacional": 4,
   "Legalização": 4
  },
  "itens": [
   {
-   "titulo": "Resolução CGSN nº 200 mantém tabelas do Simples até fevereiro e confirma fim do regime de caixa em janeiro",
-   "link": "https://www.contabeis.com.br/noticias/82031/resolucao-cgsn-no-200-mantem-tabelas-do-simples-ate-fevereiro-e-confirma-fim-do-regime-de-caixa-em-janeiro/",
-   "resumo": "Resolução CGSN nº 200 mantém as tabelas do Simples em janeiro e fevereiro de 2027. Confira quando termina o regime de caixa e o que muda para o IBS e a CBS . Leia mais em…",
+   "titulo": "Vai empreender em 2027? Saiba quanto reservar para começar",
+   "link": "https://jornalcontabil.com.br/noticia/vai-empreender-em-2027-saiba-quanto-reservar-para-comecar/",
+   "resumo": "Novos empresários precisam prever despesas operacionais, capital de giro e recursos para enfrentar os primeiros meses O post Vai empreender em 2027? Saiba quanto reservar para começar apareceu…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-31T16:58:59+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Mega da Virada: o que fazer com R$ 1 bi e quanto o prêmio pode render",
+   "link": "https://jornalcontabil.com.br/noticia/mega-da-virada-o-que-fazer-com-r-1-bi-e-quanto-o-premio-pode-render/",
+   "resumo": "Um único prêmio pode transformar o ganhador em proprietário de imóveis, empresas e investimentos capazes de gerar milhões de reais por mês O post Mega da Virada: o que fazer com R$ 1 bi e quanto o…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-31T16:46:20+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Crédito pessoal: como acessar quando você precisa",
+   "link": "https://jornalcontabil.com.br/noticia/credito-pessoal-como-acessar-quando-voce-precisa/",
+   "resumo": "Quando surge uma emergência ou uma oportunidade que exige recursos financeiros imediatos, saber como aumentar o score de crédito para conseguir empréstimo pode fazer toda a diferença na aprovação e…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-31T16:38:52+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Empréstimo pessoal: como simular e escolher a melhor taxa",
+   "link": "https://jornalcontabil.com.br/noticia/emprestimo-pessoal-como-simular-e-escolher-a-melhor-taxa/",
+   "resumo": "Quando surge uma necessidade financeira inesperada ou você planeja realizar um projeto importante, o empréstimo pessoal pode ser uma solução prática e acessível. Antes de contratar qualquer crédito,…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-31T16:33:30+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Conta digital: como abrir a sua em poucos minutos",
+   "link": "https://jornalcontabil.com.br/noticia/conta-digital-como-abrir-a-sua-em-poucos-minutos/",
+   "resumo": "Abrir uma conta digital é uma das formas mais práticas e rápidas de começar a organizar sua vida financeira sem sair de casa. Esse tipo de conta oferece acesso a diversos serviços bancários pelo…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-31T16:27:05+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "MEI em 2027: confira as mudanças antes de começar o ano",
+   "link": "https://www.contabeis.com.br/noticias/81551/mei-em-2027-confira-as-mudancas-antes-de-comecar-o-ano/",
+   "resumo": "Novo teto de faturamento, contratação de dois empregados, emissão de notas e perdão de dívidas estão entre os pontos de atenção para o MEI . Leia mais em…",
    "fonte": "Contábeis",
-   "data": "2026-12-31T12:30:01-03:00",
+   "data": "2026-12-31T15:00:01-03:00",
+   "categoria": "MEI",
+   "principal": true
+  },
+  {
+   "titulo": "Fachin prega ‘choque republicano’ e foco na contenção de poderes em mensagem de fim de ano",
+   "link": "https://www.jota.info/stf/do-supremo/fachin-prega-choque-republicano-e-foco-na-contencao-de-poderes-em-mensagem-de-fim-de-ano",
+   "resumo": "Presidente do STF diz que reforma do Judiciário deve atender população e que confiança na Justiça depende da conduta dos magistrados",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-31T18:58:56+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Quem é Moses Rodrigues, deputado federal que irá assumir o Ministério do Turismo de Lula",
+   "link": "https://www.jota.info/executivo/quem-e-moses-rodrigues-deputado-federal-que-ira-assumir-o-ministerio-do-turismo-de-lula",
+   "resumo": "Nomeação mantém o espaço do União Brasil na Esplanada, mesmo após turbulências na relação com o Planalto",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-31T18:25:46+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Quem é Aguinaldo Ribeiro, escolhido para comandar o MDIC no Lula 4",
+   "link": "https://www.jota.info/executivo/quem-e-aguinaldo-ribeiro-escolhido-para-comandar-o-mdic-no-lula-4",
+   "resumo": "Deputado do PP-PB foi ministro das Cidades no governo Dilma, líder de Michel Temer na Câmara e relator da reforma tributária e do PL da IA",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-31T17:00:00+00:00",
    "categoria": "Reforma Tributária",
-   "principal": true
+   "principal": false
   },
   {
-   "titulo": "Concursos para contadores em 2027: veja oportunidades",
-   "link": "https://www.contabeis.com.br/noticias/81359/concursos-para-contadores-em-2027-veja-oportunidades/",
-   "resumo": "Concursos para contadores em 2027 podem abrir vagas em conselhos, secretarias da Fazenda, tribunais de contas e INSS . Veja previsões e requisitos. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-31T12:00:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Fim de 2026: confira as obrigações empresariais de dezembro",
-   "link": "https://www.contabeis.com.br/noticias/81560/fim-de-2026-confira-as-obrigacoes-empresariais-de-dezembro/",
-   "resumo": "Empresas precisam observar vencimentos até 31 de dezembro, incluindo declarações, tributos, folha e ajustes para o fechamento do exercício. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-31T11:00:01-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "ICMS-ST: SP retira produtos do regime a partir de abril de 2027",
-   "link": "https://www.contabeis.com.br/noticias/81319/icms-st-sp-retira-produtos-do-regime-a-partir-de-abril-de-2027/",
-   "resumo": "São Paulo anunciou redução na lista do ICMS - ST para abril de 2027. Entenda os possíveis impactos na apuração, nos estoques e na rotina fiscal. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-31T10:30:13-03:00",
+   "titulo": "Na última sessão do ano, Accioly se despede e CVM começa 2027 com dois a menos na diretoria",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/31/na-ltima-sesso-do-ano-accioly-se-despede-e-cvm-comea-2027-com-dois-a-menos-na-diretoria.ghtml",
+   "resumo": "O colegiado da Comissão de Valores Mobiliários (CVM) fez nesta quinta-feira (31) sua última sessão do ano, em reunião virtual que marcou a despedida de João Accioly da diretoria. Com uma vaga…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-31T16:48:29+00:00",
    "categoria": "Tributário",
-   "principal": true
+   "principal": false
   },
   {
-   "titulo": "Ano Novo: veja o que abre e o que fecha hoje (31) e dia 1º de janeiro",
-   "link": "https://www.contabeis.com.br/noticias/81448/ano-novo-veja-o-que-abre-e-o-que-fecha-hoje-31-e-dia-1o-de-janeiro/",
-   "resumo": "Confira o funcionamento de bancos, comércio, supermercados, transporte e repartições públicas na véspera de Ano Novo (31) e no feriado de 1º de janeiro de 2027 Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-31T10:00:04-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Feriados 2027: confira o calendário completo e folgas em dias úteis",
-   "link": "https://www.contabeis.com.br/noticias/81328/feriados-2027-confira-o-calendario-completo-e-folgas-em-dias-uteis/",
-   "resumo": "Foto: Towfiqu barbhuiya / Unsplash · Licença Unsplash Confira os feriados de 2027, os pontos facultativos e os impactos no trabalho, na folha de pagamento e no planejamento das empresas. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-31T09:00:02-03:00",
+   "titulo": "Mais ricos do mundo ampliam fortuna pelo quarto ano consecutivo em 2026",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/31/mais-ricos-do-mundo-ampliam-fortuna-pelo-quarto-ano-consecutivo-em-2026.ghtml",
+   "resumo": "Foi mais um ano excepcional para os mais ricos do mundo. As 500 pessoas mais abastadas acrescentaram coletivamente US$ 617 bilhões às suas fortunas coletivas em 2026. Embora esse valor pareça modesto…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-31T16:14:18+00:00",
    "categoria": "Trabalhista",
-   "principal": true
+   "principal": false
   },
   {
    "titulo": "Cerca de 4 milhões de MEI terão as dívidas com a União perdoadas nesta sexta-feira (1º)",
@@ -158,12 +203,12 @@
    "principal": false
   },
   {
-   "titulo": "Quem é Domingos Neto, novo ministro da Agricultura e Pecuária no Lula 4",
-   "link": "https://www.jota.info/executivo/quem-e-domingos-neto-novo-ministro-da-agricultura-e-pecuaria-no-lula-4",
-   "resumo": "Com trajetória em uma família de políticos cearenses, parlamentar do PSD tem atuação no setor agropecuário",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-31T15:00:06+00:00",
-   "categoria": "Contabilidade",
+   "titulo": "Prazo para exigência de biometria em benefícios sociais é ampliado",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado",
+   "resumo": "O governo federal ampliou até 30 de junho de 2027 o prazo de dispensa da exigência de cadastro biométrico para a concessão, manutenção e renovação de benefícios sociais e previdenciários. Em nota, o…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-31T15:47:00-03:00",
+   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -174,6 +219,24 @@
    "data": "2026-12-31T14:59:35+00:00",
    "categoria": "Tributário",
    "principal": false
+  },
+  {
+   "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+   "resumo": "Microempreendedores Individuais (MEIs) com dívidas de Previdência com a União poderão ter os débitos perdoados automaticamente a partir desta sexta-feira, 1º de janeiro. Prevista em lei complementar…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-31T14:06:00-03:00",
+   "categoria": "MEI",
+   "principal": false
+  },
+  {
+   "titulo": "1º de janeiro: saiba quem deve trabalhar e veja as regras da CLT",
+   "link": "https://www.contabeis.com.br/noticias/81449/1o-de-janeiro-saiba-quem-deve-trabalhar-e-veja-as-regras-da-clt/",
+   "resumo": "Confira quais categorias podem trabalhar no feriado de 1º de janeiro de 2027, como funciona o pagamento em dobro ou folga compensatória e as regras para o comércio. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-31T14:00:02-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
   },
   {
    "titulo": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
@@ -221,49 +284,22 @@
    "principal": false
   },
   {
-   "titulo": "CNJ abre primeiro procedimento para apurar fraude em precatório e suspende R$ 1,2 bi",
-   "link": "https://www.jota.info/justica/cnj-abre-primeiro-procedimento-para-apurar-fraude-em-precatorio-e-suspende-r-12-bi",
-   "resumo": "Decisão do ministro Edson Fachin atende pedido da AGU, que apontou expedição antes do encerramento do processo",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-31T12:34:54+00:00",
+   "titulo": "Resolução CGSN nº 200 mantém tabelas do Simples até fevereiro e confirma fim do regime de caixa em janeiro",
+   "link": "https://www.contabeis.com.br/noticias/82031/resolucao-cgsn-no-200-mantem-tabelas-do-simples-ate-fevereiro-e-confirma-fim-do-regime-de-caixa-em-janeiro/",
+   "resumo": "Resolução CGSN nº 200 mantém as tabelas do Simples em janeiro e fevereiro de 2027. Confira quando termina o regime de caixa e o que muda para o IBS e a CBS . Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-31T12:30:01-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Concursos para contadores em 2027: veja oportunidades",
+   "link": "https://www.contabeis.com.br/noticias/81359/concursos-para-contadores-em-2027-veja-oportunidades/",
+   "resumo": "Concursos para contadores em 2027 podem abrir vagas em conselhos, secretarias da Fazenda, tribunais de contas e INSS . Veja previsões e requisitos. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-31T12:00:01-03:00",
    "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Quem é João Campos, novo ministro da Ciência, Tecnologia e Inovação",
-   "link": "https://www.jota.info/executivo/quem-e-joao-campos-novo-ministro-da-ciencia-tecnologia-e-inovacao",
-   "resumo": "O presidente do PSB e ex-prefeito de Recife foi confirmado por Lula nesta quarta-feira (30/12)",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-31T12:28:10+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Quem passará a faixa presidencial para Lula?",
-   "link": "https://www.jota.info/executivo/quem-passara-a-faixa-presidencial-para-lula",
-   "resumo": "Sem antecessor, Lula pode receber das mãos de representantes da sociedade, como em 2023, ou subir a rampa já vestindo a faixa",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-31T12:25:02+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Governo federal prorroga desoneração da gasolina até 31 de janeiro",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/31/governo-federal-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro.ghtml",
-   "resumo": "O governo federal decidiu prorrogar até 31 de janeiro a desoneração dos tributos federais sobre a gasolina, mas houve uma redução no desconto, que agora passa a ser R$ 0,79 por litro - antes era de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-31T12:16:05+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Novas regras da aposentadoria pelo INSS começam a valer em 2027. Veja o que muda",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/12/31/novas-regras-da-aposentadoria-pelo-inss-comecam-a-valer-em-2027-veja-o-que-mudou.ghtml",
-   "resumo": "As regras de transição da aposentadoria do Instituto Nacional do Seguro Social (INSS) terão novos critérios a partir de amanhã (1º de janeiro). As mudanças estão previstas na emenda constitucional…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-31T12:00:01+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
+   "principal": true
   },
   {
    "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
@@ -282,6 +318,42 @@
    "data": "2026-12-31T11:22:00-03:00",
    "categoria": "Trabalhista",
    "principal": false
+  },
+  {
+   "titulo": "Fim de 2026: confira as obrigações empresariais de dezembro",
+   "link": "https://www.contabeis.com.br/noticias/81560/fim-de-2026-confira-as-obrigacoes-empresariais-de-dezembro/",
+   "resumo": "Empresas precisam observar vencimentos até 31 de dezembro, incluindo declarações, tributos, folha e ajustes para o fechamento do exercício. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-31T11:00:01-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "ICMS-ST: SP retira produtos do regime a partir de abril de 2027",
+   "link": "https://www.contabeis.com.br/noticias/81319/icms-st-sp-retira-produtos-do-regime-a-partir-de-abril-de-2027/",
+   "resumo": "São Paulo anunciou redução na lista do ICMS - ST para abril de 2027. Entenda os possíveis impactos na apuração, nos estoques e na rotina fiscal. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-31T10:30:13-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "Ano Novo: veja o que abre e o que fecha hoje (31) e dia 1º de janeiro",
+   "link": "https://www.contabeis.com.br/noticias/81448/ano-novo-veja-o-que-abre-e-o-que-fecha-hoje-31-e-dia-1o-de-janeiro/",
+   "resumo": "Confira o funcionamento de bancos, comércio, supermercados, transporte e repartições públicas na véspera de Ano Novo (31) e no feriado de 1º de janeiro de 2027 Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-31T10:00:04-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Feriados 2027: confira o calendário completo e folgas em dias úteis",
+   "link": "https://www.contabeis.com.br/noticias/81328/feriados-2027-confira-o-calendario-completo-e-folgas-em-dias-uteis/",
+   "resumo": "Foto: Towfiqu barbhuiya / Unsplash · Licença Unsplash Confira os feriados de 2027, os pontos facultativos e os impactos no trabalho, na folha de pagamento e no planejamento das empresas. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-31T09:00:02-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
   },
   {
    "titulo": "Por que uma alta em Wall Street pode render pouco para o investidor brasileiro",
@@ -311,15 +383,6 @@
    "principal": false
   },
   {
-   "titulo": "Indicado ao MDIC, Aguinaldo Ribeiro é próximo à equipe econômica e ao setor produtivo",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/30/indicado-ao-mdic-aguinaldo-ribeiro-prximo-equipe-econmica-e-ao-setor-produtivo.ghtml",
-   "resumo": "Confirmado como titular do Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) na quarta gestão do governo de Luiz Inácio Lula da Silva (PT), o deputado Aguinaldo Ribeiro (PP-PB) é…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T23:56:11+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
    "titulo": "‘Garimpeiro de dinheiro perdido’, Moretti vence resistências e segue no Planejamento",
    "link": "https://valor.globo.com/politica/noticia/2026/12/30/garimpeiro-de-dinheiro-perdido-moretti-vence-resistncias-e-segue-no-planejamento.ghtml",
    "resumo": "Bruno Moretti Reprodução/Canal.gov Mantido como ministro do Planejamento e Orçamento no quarto mandato do presidente Luiz Inácio Lula da Silva, Bruno Moretti sempre teve um bom trânsito no Palácio do…",
@@ -338,66 +401,12 @@
    "principal": false
   },
   {
-   "titulo": "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao",
-   "resumo": "A Advocacia-Geral da União (AGU) e a Caixa esclareceram nesta quarta-feira (30) que a Medida Provisória (MP) 1.407 de 2026 não vai impactar no valor do prêmio da Mega da Virada, estimado em R$ 1…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-30T19:51:00-03:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "A Fatura do Clima: Como o Verão Extremo e o El Niño Vão Pesar no Bolso do Brasileiro em 2027",
    "link": "https://jornalcontabil.com.br/noticia/a-fatura-do-clima-como-o-verao-extremo-e-o-el-nino-vao-pesar-no-bolso-do-brasileiro-em-2027/",
    "resumo": "À medida que 2026 chega ao fim, uma preocupação que vai além das previsões meteorológicas domina o orçamento das famílias e as mesas dos economistas: em 2027, o clima deixará de ser apenas assunto de…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-30T19:10:36+00:00",
    "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Banco de horas exige revisão após mudança na jornada de trabalho",
-   "link": "https://jornalcontabil.com.br/noticia/banco-de-horas-exige-revisao-apos-mudanca-na-jornada-de-trabalho/",
-   "resumo": "Empresas devem separar os saldos acumulados antes e depois de 16 de dezembro e conferir prazos de compensação e acordos O post Banco de horas exige revisão após mudança na jornada de trabalho…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-30T18:45:42+00:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Abono salarial muda critério de renda e terá pagamentos em fevereiro",
-   "link": "https://jornalcontabil.com.br/noticia/abono-salarial-muda-criterio-de-renda-e-tera-pagamentos-em-fevereiro/",
-   "resumo": "Novo limite considera a remuneração recebida em 2025. Trabalhadores também precisam ficar atentos ao prazo final de saque de 2026 O post Abono salarial muda critério de renda e terá pagamentos em…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-30T18:04:28+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Distribuição de lucros exige planejamento após regra do IR",
-   "link": "https://jornalcontabil.com.br/noticia/distribuicao-de-lucros-exige-planejamento-apos-regra-do-ir/",
-   "resumo": "Lei estabelece retenção de 10% sobre dividendos acima de R$ 50 mil por mês e exige atenção de empresas e sócios O post Distribuição de lucros exige planejamento após regra do IR apareceu primeiro em…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-30T17:11:47+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Lei cria contrato de primeiro emprego com prazo de até dois anos",
-   "link": "https://jornalcontabil.com.br/noticia/lei-cria-contrato-de-primeiro-emprego-com-prazo-de-ate-dois-anos/",
-   "resumo": "Nova modalidade permite contratar jovens de 18 a 29 anos e prevê redução de encargos para empresas que cumprirem os requisitos O post Lei cria contrato de primeiro emprego com prazo de até dois anos…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-30T16:14:32+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "INSS começa a pagar benefícios em 25 de janeiro. Veja o calendário",
-   "link": "https://jornalcontabil.com.br/noticia/inss-comeca-a-pagar-beneficios-em-25-de-janeiro-veja-o-calendario/",
-   "resumo": "Aposentados e pensionistas terão datas diferentes conforme o valor recebido e o número final do benefício O post INSS começa a pagar benefícios em 25 de janeiro. Veja o calendário apareceu primeiro…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-30T15:06:36+00:00",
-   "categoria": "Trabalhista",
    "principal": true
   },
   {
@@ -428,30 +437,12 @@
    "principal": true
   },
   {
-   "titulo": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra",
-   "resumo": "A remuneração de trabalhadores contratados por safra não será considerada no cálculo da renda familiar mensal para manutenção de benefícios sociais, como o Bolsa Família. A medida está prevista na…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-30T12:54:00-03:00",
-   "categoria": "MEI",
-   "principal": false
-  },
-  {
    "titulo": "Benefícios trabalhistas: descubra os 10 mais oferecidos em 2026",
    "link": "https://www.contabeis.com.br/noticias/81370/beneficios-trabalhistas-descubra-os-10-mais-oferecidos-em-2026/",
    "resumo": "Vale-transporte e alimentação lideram os benefícios trabalhistas mais citados em vagas de emprego; veja o ranking e compare com as preferências dos profissionais. Leia mais em…",
    "fonte": "Contábeis",
    "data": "2026-12-30T12:00:01-03:00",
    "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Nota fiscal: veja o que muda para empresas em 2027",
-   "link": "https://www.contabeis.com.br/noticias/81562/nota-fiscal-veja-o-que-muda-para-empresas-em-2027/",
-   "resumo": "Reforma Tributária altera prazos e exigências para emissão de notas fiscais. Veja o que empresas devem revisar antes da virada do ano. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-30T11:00:02-03:00",
-   "categoria": "Reforma Tributária",
    "principal": true
   },
   {
@@ -473,15 +464,6 @@
    "principal": true
   },
   {
-   "titulo": "Contratação pelos pequenos negócios contribui para desemprego cair a 5%, menor taxa da série histórica",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/contratacao-pelos-pequenos-negocios-contribui-para-desemprego-cair-a-5-menor-taxa-da-serie-historica/",
-   "resumo": "Os pequenos negócios, que representam mais de 96% das empresas ativas no país, contribuíram para que o Brasil atingisse a menor taxa de desemprego da história. É o que mostra a Pesquisa Nacional por…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-29T16:18:55+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "Exame de Suficiência 2027: inclua a conquista do registro profissional nos seus planos para o próximo ano",
    "link": "https://cfc.org.br/noticias/exame-de-suficiencia-2027-inclua-a-conquista-do-registro-profissional-nos-seus-planos-para-o-proximo-ano/",
    "resumo": "Com três edições previstas, estudantes e bacharéis em Ciências Contábeis já podem organizar a preparação para o certame A chegada de um novo ano é uma oportunidade para estabelecer metas e planejar…",
@@ -489,15 +471,6 @@
    "data": "2026-12-28T11:18:00+00:00",
    "categoria": "Contabilidade",
    "principal": false
-  },
-  {
-   "titulo": "CNPJ baixado, inapto, nulo ou ativo? Entenda as diferenças",
-   "link": "https://www.contabeis.com.br/noticias/81325/cnpj-baixado-inapto-nulo-ou-ativo-entenda-as-diferencas/",
-   "resumo": "Situação cadastral indica se a inscrição da empresa está ativa, irregular ou encerrada; veja o que cada status significa e como consultar o registro. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-27T10:00:01-03:00",
-   "categoria": "Legalização",
-   "principal": true
   },
   {
    "titulo": "Como Abrir Empresa: Etapas, Escolha do CNAE, Fator R e Regime Tributário em 2027",
@@ -554,6 +527,15 @@
    "principal": true
   },
   {
+   "titulo": "Número de pequenos negócios em atividade no Brasil cresce e alcança 24,6 milhões",
+   "link": "https://agenciasebrae.com.br/dados/numero-de-pequenos-negocios-em-atividade-no-brasil-cresce-e-alcanca-246-milhoes/",
+   "resumo": "O Brasil alcançou, no terceiro trimestre de 2026, a marca de 24,6 milhões de pequenos negócios com CNPJ ativo. Isso representa um crescimento de 2,3% (+553,6 mil empreendimentos), na comparação com o…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-18T12:23:19+00:00",
+   "categoria": "Legalização",
+   "principal": false
+  },
+  {
    "titulo": "Prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular termina no domingo (20)",
    "link": "https://agenciasebrae.com.br/economia-e-politica/prazo-para-cancelar-a-opcao-pelo-simples-nacional-ou-pelo-regime-regular-termina-no-domingo-20/",
    "resumo": "Atenção, microempresas (ME) e empresas de pequeno porte (EPP)! Termina no próximo domingo (20) o prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular de recolhimento do Imposto…",
@@ -600,7 +582,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-31T16:00:36.845807+00:00",
+  "atualizado": "2026-12-31T19:01:14.994917+00:00",
   "meses": [
    {
     "ano": 2026,
