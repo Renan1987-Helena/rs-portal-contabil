@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T19:00:34.463367+00:00",
+ "atualizado": "2026-12-31T21:52:31.402208+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 4
+   "publicadas": 5
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,13 +69,13 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 26,
+   "no_tema": 25,
    "origem": "https://pox.globo.com/rss/valor/",
    "publicadas": 11
   }
  },
  "categorias": {
-  "Contabilidade": 16,
+  "Contabilidade": 17,
   "MEI": 5,
   "Reforma Tributária": 4,
   "Tributário": 10,
@@ -138,6 +138,24 @@
    "data": "2026-12-31T15:00:01-03:00",
    "categoria": "MEI",
    "principal": true
+  },
+  {
+   "titulo": "Receita divulga cartilhas de orientação sobre reforma tributária",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/31/receita-divulga-cartilhas-de-orientao-sobre-reforma-tributria.ghtml",
+   "resumo": "A Receita Federal divulgou nesta quinta-feira (31) duas cartilhas de orientação para contribuintes sobre a reforma tributária do consumo, uma versão completa e outra adaptada para celular, para…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-31T21:36:35+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Quem é Gleisi Hoffmann, escolhida por Lula para Ministério do Desenvolvimento Social",
+   "link": "https://www.jota.info/executivo/quem-e-gleisi-hoffmann-escolhida-por-lula-para-ministerio-do-desenvolvimento-social",
+   "resumo": "Derrotada na disputa ao Senado e recém-saída de tratamento contra tumor no intestino, deputada volta à Esplanada em pasta responsável pelo Bolsa Família",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-31T20:31:40+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
   },
   {
    "titulo": "Fachin prega ‘choque republicano’ e foco na contenção de poderes em mensagem de fim de ano",
@@ -374,15 +392,6 @@
    "principal": false
   },
   {
-   "titulo": "Relator do arcabouço, PEC da blindagem e pacote fiscal, Cajado assume Ministério do Esporte",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/30/relator-do-arcabouco-pec-da-blindagem-e-pacote-fiscal-cajado-assume-ministerio-do-esporte.ghtml",
-   "resumo": "Anunciado para assumir o Ministério do Esporte no próximo governo do presidente Luiz Inácio Lula da Silva (PT), o deputado Claudio Cajado (PP-BA), de 63 anos, tem mais de três décadas de atuação na…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-31T00:16:27+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
    "titulo": "‘Garimpeiro de dinheiro perdido’, Moretti vence resistências e segue no Planejamento",
    "link": "https://valor.globo.com/politica/noticia/2026/12/30/garimpeiro-de-dinheiro-perdido-moretti-vence-resistncias-e-segue-no-planejamento.ghtml",
    "resumo": "Bruno Moretti Reprodução/Canal.gov Mantido como ministro do Planejamento e Orçamento no quarto mandato do presidente Luiz Inácio Lula da Silva, Bruno Moretti sempre teve um bom trânsito no Palácio do…",
@@ -582,7 +591,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-31T19:01:14.994917+00:00",
+  "atualizado": "2026-12-31T21:53:22.885824+00:00",
   "meses": [
    {
     "ano": 2026,
