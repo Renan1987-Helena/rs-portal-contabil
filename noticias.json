@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T10:01:57.273092+00:00",
+ "atualizado": "2026-12-31T13:13:44.946539+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -53,7 +53,7 @@
    "lidas": 10,
    "no_tema": 4,
    "origem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/atom.xml",
-   "publicadas": 2
+   "publicadas": 4
   },
   "Agência Sebrae": {
    "lidas": 40,
@@ -69,22 +69,40 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 30,
+   "no_tema": 27,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 16
+   "publicadas": 14
   }
  },
  "categorias": {
-  "Contabilidade": 17,
-  "Trabalhista": 9,
-  "Tributário": 9,
+  "Contabilidade": 18,
+  "Trabalhista": 8,
   "Economia": 6,
-  "Reforma Tributária": 6,
+  "Tributário": 10,
+  "Reforma Tributária": 5,
   "Simples Nacional": 4,
-  "Legalização": 4,
-  "MEI": 5
+  "MEI": 5,
+  "Legalização": 4
  },
  "itens": [
+  {
+   "titulo": "Ano Novo: veja o que abre e o que fecha hoje (31) e dia 1º de janeiro",
+   "link": "https://www.contabeis.com.br/noticias/81448/ano-novo-veja-o-que-abre-e-o-que-fecha-hoje-31-e-dia-1o-de-janeiro/",
+   "resumo": "Confira o funcionamento de bancos, comércio, supermercados, transporte e repartições públicas na véspera de Ano Novo (31) e no feriado de 1º de janeiro de 2027 Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-31T10:00:04-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Feriados 2027: confira o calendário completo e folgas em dias úteis",
+   "link": "https://www.contabeis.com.br/noticias/81328/feriados-2027-confira-o-calendario-completo-e-folgas-em-dias-uteis/",
+   "resumo": "Foto: Towfiqu barbhuiya / Unsplash · Licença Unsplash Confira os feriados de 2027, os pontos facultativos e os impactos no trabalho, na folha de pagamento e no planejamento das empresas. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-31T09:00:02-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
   {
    "titulo": "Por que uma alta em Wall Street pode render pouco para o investidor brasileiro",
    "link": "https://jornalcontabil.com.br/noticia/por-que-uma-alta-em-wall-street-pode-render-pouco-para-o-investidor-brasileiro/",
@@ -122,22 +140,85 @@
    "principal": true
   },
   {
-   "titulo": "Distribuição de lucros exige planejamento após regra do IR",
-   "link": "https://jornalcontabil.com.br/noticia/distribuicao-de-lucros-exige-planejamento-apos-regra-do-ir/",
-   "resumo": "Lei estabelece retenção de 10% sobre dividendos acima de R$ 50 mil por mês e exige atenção de empresas e sócios O post Distribuição de lucros exige planejamento após regra do IR apareceu primeiro em…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-30T17:11:47+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
+   "titulo": "Brasil segue atrativo para o ‘carry’ apesar do ‘risco Lula’, diz gestora alemã",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/31/brasil-segue-atrativo-para-o-carry-apesar-do-risco-lula-diz-gestora-alema.ghtml",
+   "resumo": "O real permanece entre as moedas mais interessantes para as estratégias de “carry trade”. Com a Selic ainda em patamar elevado, a moeda brasileira se destaca entre os gestores globais, mas a questão…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-31T13:00:00+00:00",
+   "categoria": "Economia",
+   "principal": false
   },
   {
-   "titulo": "Lei cria contrato de primeiro emprego com prazo de até dois anos",
-   "link": "https://jornalcontabil.com.br/noticia/lei-cria-contrato-de-primeiro-emprego-com-prazo-de-ate-dois-anos/",
-   "resumo": "Nova modalidade permite contratar jovens de 18 a 29 anos e prevê redução de encargos para empresas que cumprirem os requisitos O post Lei cria contrato de primeiro emprego com prazo de até dois anos…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-30T16:14:32+00:00",
+   "titulo": "Bolsa Família e BPC: governo prorroga até junho de 2027 prazo para cadastro de biometria",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/31/bolsa-famlia-e-bpc-governo-prorroga-at-junho-de-2027-prazo-para-cadastro-de-biometria.ghtml",
+   "resumo": "O governo federal prorrogou por seis meses, até 30 de junho de 2027, o prazo para que os beneficiários de programas sociais como o Bolsa Família e o Benefício de Prestação Continuada (BPC) façam o…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-31T12:58:06+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "CNJ abre primeiro procedimento para apurar fraude em precatório e suspende R$ 1,2 bi",
+   "link": "https://www.jota.info/justica/cnj-abre-primeiro-procedimento-para-apurar-fraude-em-precatorio-e-suspende-r-12-bi",
+   "resumo": "Decisão do ministro Edson Fachin atende pedido da AGU, que apontou expedição antes do encerramento do processo",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-31T12:34:54+00:00",
    "categoria": "Contabilidade",
-   "principal": true
+   "principal": false
+  },
+  {
+   "titulo": "Quem é João Campos, novo ministro da Ciência, Tecnologia e Inovação",
+   "link": "https://www.jota.info/executivo/quem-e-joao-campos-novo-ministro-da-ciencia-tecnologia-e-inovacao",
+   "resumo": "O presidente do PSB e ex-prefeito de Recife foi confirmado por Lula nesta quarta-feira (30/12)",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-31T12:28:10+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Quem passará a faixa presidencial para Lula?",
+   "link": "https://www.jota.info/executivo/quem-passara-a-faixa-presidencial-para-lula",
+   "resumo": "Sem antecessor, Lula pode receber das mãos de representantes da sociedade, como em 2023, ou subir a rampa já vestindo a faixa",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-31T12:25:02+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Governo federal prorroga desoneração da gasolina até 31 de janeiro",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/31/governo-federal-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro.ghtml",
+   "resumo": "O governo federal decidiu prorrogar até 31 de janeiro a desoneração dos tributos federais sobre a gasolina, mas houve uma redução no desconto, que agora passa a ser R$ 0,79 por litro - antes era de…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-31T12:16:05+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Novas regras da aposentadoria pelo INSS começam a valer em 2027. Veja o que mudou",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/12/31/novas-regras-da-aposentadoria-pelo-inss-comecam-a-valer-em-2027-veja-o-que-mudou.ghtml",
+   "resumo": "As regras de transição da aposentadoria do Instituto Nacional do Seguro Social (INSS) terão novos critérios a partir de amanhã (1º de janeiro). As mudanças estão previstas na emenda constitucional…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-31T12:00:01+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "De saída da Susep, Octaviani defende expansão do seguro e fortalecimento da fiscalização",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/31/de-sada-da-susep-octaviani-defende-expanso-do-seguro-e-fortalecimento-da-fiscalizao.ghtml",
+   "resumo": "A entrada de novos participantes no mercado segurador, o incentivo a produtos voltados a públicos antes pouco atendidos e a aproximação do setor de agendas como a proteção contra catástrofes…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-31T11:18:31+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Lula inicia quarto mandato com recalibragem da política externa brasileira",
+   "link": "https://www.jota.info/executivo/lula-inicia-quarto-mandato-com-recalibragem-da-politica-externa-brasileira",
+   "resumo": "A ideia é reagir de forma firme e pragmática, dentro da letra da lei e das convenções internacionais, evitando os arroubos",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-31T10:30:21+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
   },
   {
    "titulo": "O apocalipse tributário",
@@ -158,42 +239,6 @@
    "principal": false
   },
   {
-   "titulo": "Cessão de precatórios e colaboração notarial",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/cessao-de-precatorios-e-colaboracao-notarial",
-   "resumo": "Nova resolução do CNJ exige escritura pública nas cessões e reforça o papel do tabelião no controle de fraudes",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-31T08:30:42+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Que internet a América Latina está criando para suas crianças?",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/que-internet-a-america-latina-esta-criando-para-suas-criancas",
-   "resumo": "Estudo da Derechos Digitales mapeia, em 11 países, leis e propostas para proteger crianças e adolescentes",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-31T08:20:09+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Asseguração: quando uma declaração passa a ser informação confiável?",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/asseguracao-quando-uma-declaracao-passa-a-ser-informacao-confiavel",
-   "resumo": "Como a verificação independente transforma compromissos ambientais e sociais em dados confiáveis",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-31T08:10:58+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "O Sistema S também é da saúde. Só esqueceram de avisar",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-sistema-s-tambem-e-da-saude-so-esqueceram-de-avisar",
-   "resumo": "Faz pouco sentido que o setor de saúde siga entregando R$ 1,2 bilhão por ano a uma estrutura onde não tem assento nem informação",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-31T08:00:34+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Fachin suspende R$ 1,2 bi em precatórios com base em previsão do pacote do ajuste fiscal",
    "link": "https://valor.globo.com/politica/noticia/2026/12/30/fachin-suspende-r-12-bi-em-precatrios-com-base-em-previso-do-pacote-do-ajuste-fiscal.ghtml",
    "resumo": "O presidente do Conselho Nacional de Justiça (CNJ), Edson Fachin, suspendeu nesta quarta-feira (30) R$ 1,2 bilhão em precatórios da Fundação Nacional dos Povos Indígenas (Funai). A decisão atende a…",
@@ -209,15 +254,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-31T00:16:27+00:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Ambientalista de viés pragmático, Jorge Viana estreia no ministério com capital político que faltou a Marina",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/30/ambientalista-de-vis-pragmtico-jorge-viana-estreia-no-ministrio-com-capital-poltico-que-faltou-a-marina.ghtml",
-   "resumo": "Uma das lideranças do PT, mais próximas do presidente Luiz Inácio Lula da Silva, o futuro ministro do Meio Ambiente, Jorge Viana, retorna ao palco principal da cena política no quarto mandato do…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T23:59:13+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -248,15 +284,6 @@
    "principal": false
   },
   {
-   "titulo": "Lula oficializa lista final de ministros do novo governo; veja os nomes",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/30/lula-oficializa-lista-final-de-ministros-do-novo-governo-veja-os-nomes.ghtml",
-   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) anunciou a lista fechada de todos os 41 ministros que irão compor o quarto mandato. A lista foi divulgada pelo Palácio do Planalto, enquanto o petista…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T22:14:46+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
    "titulo": "CMN reduz juros do Fundo Social para parte das famílias da Faixa 3 do Minha Casa, Minha Vida",
    "link": "https://valor.globo.com/brasil/noticia/2026/12/30/cmn-reduz-juros-do-fundo-social-para-parte-das-famlias-da-faixa-3-do-minha-casa-minha-vida.ghtml",
    "resumo": "O Conselho Monetário Nacional (CMN) reduziu os juros dos financiamentos do Programa Minha Casa, Minha Vida com recursos do Fundo Social para famílias da Faixa 3 com renda bruta mensal de R$ 5.000,01…",
@@ -281,24 +308,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-30T21:23:28+00:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Como acervos pedagógicos prontos reduzem custos e horas de planejamento nas escolas privadas",
-   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/30/como-acervos-pedagogicos-prontos-reduzem-custos-e-horas-de-planejamento-nas-escolas-privadas-1.ghtml",
-   "resumo": "Na gestão de escolas privadas de educação infantil, boa parte do orçamento de folha de pagamento é consumida fora da sala de aula. Horas semanais dedicadas à busca dispersa de exercícios, formatação…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T21:12:27+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Dólar avança no último pregão do ano e sobe 4,39% contra o real em 2026",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/30/dolar-avanca-no-ultimo-pregao-do-ano-e-sobe-439percent-contra-o-real-em-2026.ghtml",
-   "resumo": "O dólar comercial encerrou a última sessão de 2026 em alta, após ter sido negociado próximo da estabilidade durante boa parte do pregão. Participantes do mercado notam que o movimento de valorização…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T20:22:31+00:00",
-   "categoria": "Economia",
    "principal": false
   },
   {
@@ -329,31 +338,22 @@
    "principal": false
   },
   {
-   "titulo": "GPA fecha acordo de R$ 10 bi com PGFN, com aval do Assaí e encerramento de arbitragem",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/30/gpa-fecha-acordo-de-r-10-bi-com-pgfn-com-aval-do-assai-e-encerramento-de-arbitragem.ghtml",
-   "resumo": "Credores pedem impugnação de plano do GPA Divulgação O GPA e o Assaí informaram a formalização de um acordo com a Procuradoria-Geral da Fazenda Nacional (PGFN) e a Receita Federal que envolve cerca…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T16:57:34+00:00",
-   "categoria": "Legalização",
-   "principal": false
+   "titulo": "Distribuição de lucros exige planejamento após regra do IR",
+   "link": "https://jornalcontabil.com.br/noticia/distribuicao-de-lucros-exige-planejamento-apos-regra-do-ir/",
+   "resumo": "Lei estabelece retenção de 10% sobre dividendos acima de R$ 50 mil por mês e exige atenção de empresas e sócios O post Distribuição de lucros exige planejamento após regra do IR apareceu primeiro em…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-30T17:11:47+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
-   "titulo": "Dívida pública federal sobre 1,82% em novembro e vai a R$ 9,67 tri",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-sobre-182-em-novembro-e-vai-r-967-tri",
-   "resumo": "Novas emissões de títulos públicos e a incorporação de juros ao valor principal elevaram a dívida pública federal (DPF) em 1,82% em novembro, para R$ 9,67 trilhões, mostra o Relatório Mensal da…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-30T16:51:00-03:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Projeto do Brasil é premiado como um dos 6 melhores do mundo",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/30/projeto-do-brasil-e-premiado-como-um-dos-6-melhores-do-mundo-1.ghtml",
-   "resumo": "O projeto Liberdade para Trabalhar, do Instituto Liberal de São Paulo (ILISP), foi um dos seis premiados na edição de 2026 do Templeton Freedom Award, em 12 de novembro, em Nova York. A Atlas Network…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T15:56:18+00:00",
-   "categoria": "Legalização",
-   "principal": false
+   "titulo": "Lei cria contrato de primeiro emprego com prazo de até dois anos",
+   "link": "https://jornalcontabil.com.br/noticia/lei-cria-contrato-de-primeiro-emprego-com-prazo-de-ate-dois-anos/",
+   "resumo": "Nova modalidade permite contratar jovens de 18 a 29 anos e prevê redução de encargos para empresas que cumprirem os requisitos O post Lei cria contrato de primeiro emprego com prazo de até dois anos…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-30T16:14:32+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "INSS começa a pagar benefícios em 25 de janeiro. Veja o calendário",
@@ -372,15 +372,6 @@
    "data": "2026-12-30T15:00:01-03:00",
    "categoria": "Contabilidade",
    "principal": true
-  },
-  {
-   "titulo": "Ferramenta reúne dados públicos de emissores de renda fixa",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/30/ferramenta-reune-dados-publicos-de-emissores-de-renda-fixa-1.ghtml",
-   "resumo": "No primeiro semestre de 2026, 1.099 empresas entraram em processos de recuperação judicial no Brasil, segundo o indicador da Serasa Experian. O número é menor que o do mesmo período de 2025, de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T14:23:22+00:00",
-   "categoria": "Legalização",
-   "principal": false
   },
   {
    "titulo": "XML da nota fiscal: entenda o que é e por que armazenar",
@@ -416,15 +407,6 @@
    "fonte": "Contábeis",
    "data": "2026-12-30T12:00:01-03:00",
    "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Reforma Tributária: veja o que muda em janeiro e em março de 2027",
-   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-veja-o-que-muda-em-janeiro-e-em-marco-de-2027/",
-   "resumo": "Empresas terão novas exigências para documentos eletrônicos e apuração do Simples Nacional O post Reforma Tributária: veja o que muda em janeiro e em março de 2027 apareceu primeiro em Jornal…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-30T11:46:02+00:00",
-   "categoria": "Reforma Tributária",
    "principal": true
   },
   {
@@ -473,6 +455,15 @@
    "principal": true
   },
   {
+   "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
+   "resumo": "A partir desta sexta-feira (1º), quem investir em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa terá de pagar 5% de Imposto de Renda…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-30T08:06:00-03:00",
+   "categoria": "Legalização",
+   "principal": false
+  },
+  {
    "titulo": "MEI que passou do limite de faturamento pode voltar ao regime em janeiro?",
    "link": "https://jornalcontabil.com.br/noticia/mei-que-passou-do-limite-de-faturamento-pode-voltar-ao-regime-em-janeiro/",
    "resumo": "Prazo para solicitar o reenquadramento termina em janeiro O post MEI que passou do limite de faturamento pode voltar ao regime em janeiro? apareceu primeiro em Jornal Contábil .",
@@ -509,24 +500,6 @@
    "principal": true
   },
   {
-   "titulo": "Lei nº 15.601 entra em vigor e fixa FGTS de 2% a 6% no contrato de primeiro emprego",
-   "link": "https://www.contabeis.com.br/noticias/82020/lei-no-15-601-entra-em-vigor-e-fixa-fgts-de-2-a-6-no-contrato-de-primeiro-emprego/",
-   "resumo": "Lei nº 15.601 define o FGTS no contrato de primeiro emprego e limita as vagas pela média da folha. Confira os percentuais e a exceção para MEI e Simples. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-29T12:30:01-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
-   "titulo": "Benefícios trabalhistas: confira os mais desejados para 2027",
-   "link": "https://www.contabeis.com.br/noticias/81368/beneficios-trabalhistas-confira-os-mais-desejados-para-2027/",
-   "resumo": "Foto: Sasun Bughdaryan / Unsplash · Licença Unsplash Pesquisa com 500 brasileiros aponta os benefícios trabalhistas mais desejados para 2027, com destaque para plano de saúde, flexibilidade e bônus.…",
-   "fonte": "Contábeis",
-   "data": "2026-12-29T12:00:01-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
    "titulo": "MEI: confira o que muda em 2027 e conheça os principais prazos",
    "link": "https://agenciasebrae.com.br/economia-e-politica/mei-confira-o-que-muda-em-2027-e-conheca-os-principais-prazos/",
    "resumo": "O ano de 2027 será marcado por importantes mudanças para os microempreendedores individuais (MEI), categoria que já soma quase 18 milhões de empreendedores no Brasil, segundo dados da Receita Federal…",
@@ -534,15 +507,6 @@
    "data": "2026-12-29T11:44:25+00:00",
    "categoria": "MEI",
    "principal": false
-  },
-  {
-   "titulo": "Crédito para empresas: opções para reforçar o caixa em 2027",
-   "link": "https://www.contabeis.com.br/noticias/81543/credito-para-empresas-opcoes-para-reforcar-o-caixa-em-2027/",
-   "resumo": "Conheça linhas como Pronampe , ProCred 360 e BNDES, além de alternativas bancárias para financiar o capital de giro no início de 2027. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-29T11:00:02-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
   },
   {
    "titulo": "Exame de Suficiência 2027: inclua a conquista do registro profissional nos seus planos para o próximo ano",
@@ -554,12 +518,30 @@
    "principal": false
   },
   {
+   "titulo": "CNPJ baixado, inapto, nulo ou ativo? Entenda as diferenças",
+   "link": "https://www.contabeis.com.br/noticias/81325/cnpj-baixado-inapto-nulo-ou-ativo-entenda-as-diferencas/",
+   "resumo": "Situação cadastral indica se a inscrição da empresa está ativa, irregular ou encerrada; veja o que cada status significa e como consultar o registro. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-27T10:00:01-03:00",
+   "categoria": "Legalização",
+   "principal": true
+  },
+  {
    "titulo": "Como Abrir Empresa: Etapas, Escolha do CNAE, Fator R e Regime Tributário em 2027",
    "link": "https://jornalcontabil.com.br/noticia/como-abrir-empresa-cnae-fator-r/",
    "resumo": "Resumo executivo Este artigo aprofunda o tema Como Abrir Empresa, CNAE e Fator R para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades públicas…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-24T17:24:27+00:00",
    "categoria": "Simples Nacional",
+   "principal": true
+  },
+  {
+   "titulo": "CNPJ Técnico e Reforma Tributária: Cronograma, Riscos, Governança e Transição 2027",
+   "link": "https://jornalcontabil.com.br/noticia/cnpj-tecnico-reforma-tributaria-2027/",
+   "resumo": "Resumo executivo Este artigo aprofunda o tema CNPJ Técnico e Reforma Tributária (CBS/IBS) para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-24T17:02:47+00:00",
+   "categoria": "Legalização",
    "principal": true
   },
   {
@@ -624,10 +606,28 @@
    "data": "2026-09-02T22:40:02-03:00",
    "categoria": "Tributário",
    "principal": true
+  },
+  {
+   "titulo": "Receita Federal disponibilizará a versão web da DITR 2026",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-disponibilizara-a-versao-web-da-ditr-2026",
+   "resumo": "Serviço permite preencher, transmitir, retificar e consultar a Declaração do Imposto sobre a Propriedade Territorial Rural de forma on-line.",
+   "fonte": "Receita Federal",
+   "data": "2026-07-22T13:51:56-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "Receita Federal informa parada programada do Sistema de Leilão Eletrônico",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-informa-parada-programada-do-sistema-de-leilao-eletronico",
+   "resumo": "Serviço ficará indisponível no dia 23 de julho de 2026, das 6h às 16h, para implantação do CNPJ Alfanumérico",
+   "fonte": "Receita Federal",
+   "data": "2026-07-20T16:54:16-03:00",
+   "categoria": "Tributário",
+   "principal": true
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-31T10:02:20.221335+00:00",
+  "atualizado": "2026-12-31T13:17:20.961457+00:00",
   "meses": [
    {
     "ano": 2026,
@@ -1598,165 +1598,6 @@
       ]
      },
      {
-      "data": "2026-12-23",
-      "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-23-12-2026",
-      "tributos": [
-       {
-        "grupo": "IOF",
-        "regimes": [],
-        "itens": [
-         {
-          "codigo": "1150",
-          "descricao": "Operações de Crédito - Pessoa Jurídica",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "7893",
-          "descricao": "Operações de Crédito - Pessoa Física",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "4290",
-          "descricao": "Operações de Câmbio - Entrada de moeda",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5220",
-          "descricao": "Operações de Câmbio - Saída de moeda",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "6854",
-          "descricao": "Aplicações Financeiras",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "6895",
-          "descricao": "Factoring",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "3467",
-          "descricao": "Seguros",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "4028",
-          "descricao": "Ouro, Ativo Financeiro",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         }
-        ]
-       },
-       {
-        "grupo": "IRRF",
-        "regimes": [
-         "simples",
-         "presumido",
-         "real"
-        ],
-        "itens": [
-         {
-          "codigo": "8053",
-          "descricao": "Rendimentos de Capital - Títulos de renda fixa - Pessoa Física",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "3426",
-          "descricao": "Rendimentos de Capital - Títulos de renda fixa - Pessoa Jurídica",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "6800",
-          "descricao": "Rendimentos de Capital - Fundo de Investimento sujeito à tributação periódica",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "6813",
-          "descricao": "Rendimentos de Capital - Fundo de Investimento em Ações",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5273",
-          "descricao": "Rendimentos de Capital - Operações de swap",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "8468",
-          "descricao": "Rendimentos de Capital - Day-Trade - Operações em Bolsas",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5557",
-          "descricao": "Rendimentos de Capital - Ganhos líquidos em operações em bolsas e assemelhados",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5706",
-          "descricao": "Rendimentos de Capital - Juros remuneratórios do capital próprio",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5232",
-          "descricao": "Rendimentos de Capital - Fundos de Investimento Imobiliário (FII) e Fundos de Investimento nas Cadeias Produtivas do Agronegócio (Fiagro) - Resgate ou amortização de cotas ou distribuição de rendimentos",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "0924",
-          "descricao": "Rendimentos de Capital - Demais rendimentos de capital",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "3699",
-          "descricao": "Rendimentos de Capital - Aplicações financeiras em ativos de infraestrutura - Tributação Exclusiva",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5029",
-          "descricao": "Rendimentos de Capital - Ganho de Capital - Integralização de Cotas com Ativos",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5035",
-          "descricao": "Rendimentos de Capital - Fundos de Investimento",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "1605",
-          "descricao": "Rendimentos de Capital - Fundo de Investimento em Participações (FIP), Fundo de Investimento em Índice de Mercado (Exchange Traded Fund - ETF), Fundo de Investimento em Direitos Creditórios (FIDC) e Fundo Multimercado (FIM)",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "5286",
-          "descricao": "Rendimentos de Residentes ou Domiciliados no Exterior - Aplicações Financeiras",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "9453",
-          "descricao": "Rendimentos de Residentes ou Domiciliados no Exterior - Juros remuneratórios de capital próprio",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "0916",
-          "descricao": "Outros Rendimentos - Prêmios obtidos em concursos e sorteios",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "8673",
-          "descricao": "Outros Rendimentos - Prêmios obtidos em bingos",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         },
-         {
-          "codigo": "9385",
-          "descricao": "Outros Rendimentos - Multas e vantagens",
-          "periodo": "2º decêndio mês atual (20/12/2026)"
-         }
-        ]
-       }
-      ],
-      "declaracoes": [],
-      "calculados": []
-     },
-     {
       "data": "2026-12-24",
       "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-24-12-2026",
       "tributos": [
@@ -2443,60 +2284,6 @@
     "nome": "Janeiro de 2027",
     "receita_mes": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro",
     "dias": [
-     {
-      "data": "2027-01-05",
-      "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/dia-05-01-2027",
-      "tributos": [
-       {
-        "grupo": "CPSS",
-        "regimes": [],
-        "itens": [
-         {
-          "codigo": "1661",
-          "descricao": "CPSS - Servidor Civil Ativo",
-          "periodo": "3º decêndio mês anterior (31/12/2026)"
-         },
-         {
-          "codigo": "1700",
-          "descricao": "CPSS - Servidor Civil Inativo",
-          "periodo": "3º decêndio mês anterior (31/12/2026)"
-         },
-         {
-          "codigo": "1717",
-          "descricao": "CPSS - Pensionista Civil",
-          "periodo": "3º decêndio mês anterior (31/12/2026)"
-         },
-         {
-          "codigo": "1769",
-          "descricao": "CPSS - Patronal - Servidor Civil Ativo - Operação Intra-Orçamentária",
-          "periodo": "3º decêndio mês anterior (31/12/2026)"
-         },
-         {
-          "codigo": "1814",
-          "descricao": "CPSS - Patronal - Servidor no Exterior - Operação Intra-Orçamentária",
-          "periodo": "3º decêndio mês anterior (31/12/2026)"
-         },
-         {
-          "codigo": "1723",
-          "descricao": "CPSS - Servidor Civil Ativo - Precatório Judicial e Requisição de Pequeno Valor",
-          "periodo": "3º decêndio mês anterior (31/12/2026)"
-         },
-         {
-          "codigo": "1730",
-          "descricao": "CPSS - Servidor Civil Inativo - Precatório Judicial e Requisição de Pequeno Valor",
-          "periodo": "3º decêndio mês anterior (31/12/2026)"
-         },
-         {
-          "codigo": "1752",
-          "descricao": "CPSS - Pensionista - Precatório Judicial e Requisição de Pequeno Valor",
-          "periodo": "3º decêndio mês anterior (31/12/2026)"
-         }
-        ]
-       }
-      ],
-      "declaracoes": [],
-      "calculados": []
-     },
      {
       "data": "2027-01-06",
       "receita": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/dia-06-01-2027",
