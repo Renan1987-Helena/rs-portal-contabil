@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T01:18:08.719065+00:00",
+ "atualizado": "2026-12-31T04:08:54.245142+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -77,14 +77,23 @@
  "categorias": {
   "Contabilidade": 18,
   "Trabalhista": 9,
+  "Economia": 6,
   "Reforma Tributária": 6,
   "Tributário": 8,
-  "Economia": 5,
   "Simples Nacional": 4,
-  "Legalização": 5,
+  "Legalização": 4,
   "MEI": 5
  },
  "itens": [
+  {
+   "titulo": "Por que uma alta em Wall Street pode render pouco para o investidor brasileiro",
+   "link": "https://jornalcontabil.com.br/noticia/por-que-uma-alta-em-wall-street-pode-render-pouco-para-o-investidor-brasileiro/",
+   "resumo": "Por décadas, a cotação do dólar ocupou um espaço privilegiado nos telejornais brasileiros. Em períodos de instabilidade econômica, a moeda americana servia de referência para empresários que…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-31T02:45:47+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
   {
    "titulo": "A Fatura do Clima: Como o Verão Extremo e o El Niño Vão Pesar no Bolso do Brasileiro em 2027",
    "link": "https://jornalcontabil.com.br/noticia/a-fatura-do-clima-como-o-verao-extremo-e-o-el-nino-vao-pesar-no-bolso-do-brasileiro-em-2027/",
@@ -131,13 +140,13 @@
    "principal": true
   },
   {
-   "titulo": "INSS começa a pagar benefícios em 25 de janeiro. Veja o calendário",
-   "link": "https://jornalcontabil.com.br/noticia/inss-comeca-a-pagar-beneficios-em-25-de-janeiro-veja-o-calendario/",
-   "resumo": "Aposentados e pensionistas terão datas diferentes conforme o valor recebido e o número final do benefício O post INSS começa a pagar benefícios em 25 de janeiro. Veja o calendário apareceu primeiro…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-30T15:06:36+00:00",
-   "categoria": "Trabalhista",
-   "principal": true
+   "titulo": "Fachin suspende R$ 1,2 bi em precatórios com base em previsão do pacote do ajuste fiscal",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/30/fachin-suspende-r-12-bi-em-precatrios-com-base-em-previso-do-pacote-do-ajuste-fiscal.ghtml",
+   "resumo": "O presidente do Conselho Nacional de Justiça (CNJ), Edson Fachin, suspendeu nesta quarta-feira (30) R$ 1,2 bilhão em precatórios da Fundação Nacional dos Povos Indígenas (Funai). A decisão atende a…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-31T01:23:17+00:00",
+   "categoria": "Economia",
+   "principal": false
   },
   {
    "titulo": "Relator do arcabouço, PEC da blindagem e pacote fiscal, Cajado assume Ministério do Esporte",
@@ -356,6 +365,15 @@
    "principal": false
   },
   {
+   "titulo": "INSS começa a pagar benefícios em 25 de janeiro. Veja o calendário",
+   "link": "https://jornalcontabil.com.br/noticia/inss-comeca-a-pagar-beneficios-em-25-de-janeiro-veja-o-calendario/",
+   "resumo": "Aposentados e pensionistas terão datas diferentes conforme o valor recebido e o número final do benefício O post INSS começa a pagar benefícios em 25 de janeiro. Veja o calendário apareceu primeiro…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-30T15:06:36+00:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
    "titulo": "Inventário de estoque: veja por que fazer antes do fim do ano",
    "link": "https://www.contabeis.com.br/noticias/81552/inventario-de-estoque-veja-por-que-fazer-antes-do-fim-do-ano/",
    "resumo": "Contagem de estoque ajuda a identificar divergências, ajustar registros contábeis e fiscais e preparar a empresa para o fechamento anual. Leia mais em…",
@@ -370,15 +388,6 @@
    "resumo": "No primeiro semestre de 2026, 1.099 empresas entraram em processos de recuperação judicial no Brasil, segundo o indicador da Serasa Experian. O número é menor que o do mesmo período de 2025, de…",
    "fonte": "Valor Econômico",
    "data": "2026-12-30T14:23:22+00:00",
-   "categoria": "Legalização",
-   "principal": false
-  },
-  {
-   "titulo": "Roraima lidera Ranking Nacional de Liberdade para Trabalhar",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/30/roraima-lidera-ranking-nacional-de-liberdade-para-trabalhar-1.ghtml",
-   "resumo": "Com 1.213 atividades econômicas dispensadas de alvarás e licenças estaduais, Roraima ultrapassou o Paraná e assumiu a liderança do Ranking Nacional de Liberdade para Trabalhar, elaborado pelo…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T14:14:43+00:00",
    "categoria": "Legalização",
    "principal": false
   },
@@ -425,15 +434,6 @@
    "fonte": "Jornal Contábil",
    "data": "2026-12-30T11:46:02+00:00",
    "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "Pix terá novas regras para empréstimos e pagamentos em 2027",
-   "link": "https://jornalcontabil.com.br/noticia/pix-tera-novas-regras-para-emprestimos-e-pagamentos-em-2027/",
-   "resumo": "Bancos terão de reforçar informações sobre empréstimos, obter autorização dos clientes e oferecer mais controle sobre pagamentos O post Pix terá novas regras para empréstimos e pagamentos em 2027…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-30T11:36:42+00:00",
-   "categoria": "Contabilidade",
    "principal": true
   },
   {
@@ -627,7 +627,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-31T01:18:36.598257+00:00",
+  "atualizado": "2026-12-31T04:09:39.305779+00:00",
   "meses": [
    {
     "ano": 2026,
