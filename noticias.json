@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T07:30:08.888108+00:00",
+ "atualizado": "2026-12-31T10:01:57.273092+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 4
+   "publicadas": 6
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -53,7 +53,7 @@
    "lidas": 10,
    "no_tema": 4,
    "origem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/atom.xml",
-   "publicadas": 1
+   "publicadas": 2
   },
   "Agência Sebrae": {
    "lidas": 40,
@@ -71,15 +71,15 @@
    "lidas": 100,
    "no_tema": 30,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 19
+   "publicadas": 16
   }
  },
  "categorias": {
-  "Contabilidade": 18,
+  "Contabilidade": 17,
   "Trabalhista": 9,
+  "Tributário": 9,
   "Economia": 6,
   "Reforma Tributária": 6,
-  "Tributário": 8,
   "Simples Nacional": 4,
   "Legalização": 4,
   "MEI": 5
@@ -140,6 +140,60 @@
    "principal": true
   },
   {
+   "titulo": "O apocalipse tributário",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/radar-reforma-tributaria/o-apocalipse-tributario",
+   "resumo": "O que os acontecimentos de dezembro de 2026 revelam sobre o futuro do sistema tributário brasileiro",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-31T10:00:18+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Carf afasta contribuição previdenciária sobre abono por adesão a plano de carreira",
+   "link": "https://www.jota.info/tributos/carf-afasta-contribuicao-previdenciaria-sobre-abono-por-adesao-a-plano-de-carreira",
+   "resumo": "Em decisão favorável à Petrobras, conselho conclui que pagamento foi não habitual e sem vinculação ao salário",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-31T09:02:32+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Cessão de precatórios e colaboração notarial",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/cessao-de-precatorios-e-colaboracao-notarial",
+   "resumo": "Nova resolução do CNJ exige escritura pública nas cessões e reforça o papel do tabelião no controle de fraudes",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-31T08:30:42+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Que internet a América Latina está criando para suas crianças?",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/que-internet-a-america-latina-esta-criando-para-suas-criancas",
+   "resumo": "Estudo da Derechos Digitales mapeia, em 11 países, leis e propostas para proteger crianças e adolescentes",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-31T08:20:09+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Asseguração: quando uma declaração passa a ser informação confiável?",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/asseguracao-quando-uma-declaracao-passa-a-ser-informacao-confiavel",
+   "resumo": "Como a verificação independente transforma compromissos ambientais e sociais em dados confiáveis",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-31T08:10:58+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "O Sistema S também é da saúde. Só esqueceram de avisar",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-sistema-s-tambem-e-da-saude-so-esqueceram-de-avisar",
+   "resumo": "Faz pouco sentido que o setor de saúde siga entregando R$ 1,2 bilhão por ano a uma estrutura onde não tem assento nem informação",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-31T08:00:34+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
    "titulo": "Fachin suspende R$ 1,2 bi em precatórios com base em previsão do pacote do ajuste fiscal",
    "link": "https://valor.globo.com/politica/noticia/2026/12/30/fachin-suspende-r-12-bi-em-precatrios-com-base-em-previso-do-pacote-do-ajuste-fiscal.ghtml",
    "resumo": "O presidente do Conselho Nacional de Justiça (CNJ), Edson Fachin, suspendeu nesta quarta-feira (30) R$ 1,2 bilhão em precatórios da Fundação Nacional dos Povos Indígenas (Funai). A decisão atende a…",
@@ -194,24 +248,6 @@
    "principal": false
   },
   {
-   "titulo": "Confirmação de Viana encerra disputa acirrada pelo comando do MMA; Marina fica fora da Esplanada",
-   "link": "https://www.jota.info/executivo/confirmacao-de-viana-encerra-disputa-acirrada-pelo-comando-do-mma-marina-fica-fora-da-esplanada",
-   "resumo": "Petista comandará o Meio Ambiente após ter enfrentado resistências de seu próprio partido e do grupo da ex-ministra",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-30T22:34:20+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Planalto anuncia novos ministros e fecha time para o Lula 4",
-   "link": "https://www.jota.info/executivo/planalto-anuncia-novos-ministros-e-fecha-time-para-o-lula-4",
-   "resumo": "A partir do dia 5 de janeiro, a Esplanada contará com 41 ministérios, o maior número desde a redemocratização",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-30T22:23:22+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Lula oficializa lista final de ministros do novo governo; veja os nomes",
    "link": "https://valor.globo.com/politica/noticia/2026/12/30/lula-oficializa-lista-final-de-ministros-do-novo-governo-veja-os-nomes.ghtml",
    "resumo": "O presidente Luiz Inácio Lula da Silva (PT) anunciou a lista fechada de todos os 41 ministros que irão compor o quarto mandato. A lista foi divulgada pelo Palácio do Planalto, enquanto o petista…",
@@ -221,39 +257,12 @@
    "principal": false
   },
   {
-   "titulo": "Rubio conversou com neto de Raúl Castro depois dos ataques a Cuba",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/30/rubio-conversou-com-neto-de-ral-castro-depois-dos-ataques-a-cuba.ghtml",
-   "resumo": "O secretário de Estado americano, Marco Rubio Annabelle Gordon/Reuters Em meio a dúvidas sobre os próximos passos da crise entre os EUA e Cuba, depois dos bombardeios americanos à ilha, o secretário…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T22:13:14+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "CMN reduz juros do Fundo Social para parte das famílias da Faixa 3 do Minha Casa, Minha Vida",
    "link": "https://valor.globo.com/brasil/noticia/2026/12/30/cmn-reduz-juros-do-fundo-social-para-parte-das-famlias-da-faixa-3-do-minha-casa-minha-vida.ghtml",
    "resumo": "O Conselho Monetário Nacional (CMN) reduziu os juros dos financiamentos do Programa Minha Casa, Minha Vida com recursos do Fundo Social para famílias da Faixa 3 com renda bruta mensal de R$ 5.000,01…",
    "fonte": "Valor Econômico",
    "data": "2026-12-30T22:03:32+00:00",
    "categoria": "Simples Nacional",
-   "principal": false
-  },
-  {
-   "titulo": "CVM absolve Planner e dois ex-diretores em caso de fraude com recursos da Fundação Carlos Chagas",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/30/cvm-absolve-planner-e-dois-ex-diretores-em-caso-de-fraude-com-recursos-da-fundao-carlos-chagas.ghtml",
-   "resumo": "O colegiado da Comissão de Valores Mobiliários (CVM) condenou nesta quarta-feira (30) a DMI Investimentos e Gestão de Recursos, seu ex-diretor Andrey Alexandre Pedra Dantas, o empresário Arquimedes…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T22:01:19+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Falta de energia no Rio causa prejuízos a comércio, hotéis, bares e restaurantes",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/30/falta-de-energia-no-rio-causa-prejuizos-a-comercio-hoteis-bares-e-restaurantes.ghtml",
-   "resumo": "A falta de energia elétrica em diversos pontos do Rio de Janeiro nos últimos dias tem causado prejuízos milionários para o comércio, bares, restaurantes e hospedagem, justamente em um período próximo…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T21:48:48+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -293,30 +302,12 @@
    "principal": false
   },
   {
-   "titulo": "Brasil tem o pior novembro para geração de empregos desde 2020, diz Caged",
-   "link": "https://www.jota.info/tributos-e-empresas/mercado/brasil-tem-o-pior-novembro-para-geracao-de-empregos-desde-2020-diz-caged",
-   "resumo": "País fechou 12.751 novos postos de trabalho formais; número é o resultado de 1.909.758 admissões e 1.922.509 desligamentos",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-30T20:19:32+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao",
    "resumo": "A Advocacia-Geral da União (AGU) e a Caixa esclareceram nesta quarta-feira (30) que a Medida Provisória (MP) 1.407 de 2026 não vai impactar no valor do prêmio da Mega da Virada, estimado em R$ 1…",
    "fonte": "Agência Brasil",
    "data": "2026-12-30T19:51:00-03:00",
    "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Moraes rejeita reduzir pena de Jair Bolsonaro após lei da dosimetria",
-   "link": "https://www.jota.info/stf/do-supremo/moraes-rejeita-reduzir-pena-de-jair-bolsonaro-apos-lei-da-dosimetria",
-   "resumo": "Pena do ex-presidente, atualmente em prisão domiciliar, em Brasília, foi mantida em 27 anos e 3 meses; defesa diz que irá recorrer",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-30T18:43:18+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -624,10 +615,19 @@
    "data": "2026-12-10T16:10:40-03:00",
    "categoria": "Tributário",
    "principal": true
+  },
+  {
+   "titulo": "Notícias da Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
+   "resumo": "Últimas notícias da Receita Federal.",
+   "fonte": "Receita Federal",
+   "data": "2026-09-02T22:40:02-03:00",
+   "categoria": "Tributário",
+   "principal": true
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-31T07:31:03.307377+00:00",
+  "atualizado": "2026-12-31T10:02:20.221335+00:00",
   "meses": [
    {
     "ano": 2026,
