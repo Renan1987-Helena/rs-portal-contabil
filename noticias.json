@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T21:55:57.993099+00:00",
+ "atualizado": "2026-12-31T01:18:08.719065+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -53,36 +53,36 @@
    "lidas": 10,
    "no_tema": 4,
    "origem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/atom.xml",
-   "publicadas": 4
+   "publicadas": 1
   },
   "Agência Sebrae": {
    "lidas": 40,
-   "no_tema": 31,
+   "no_tema": 30,
    "origem": "https://agenciasebrae.com.br/tag/mei/feed/ + simples-nacional (10) + formalizacao (10) + agenciasebrae.com.br (10)",
    "publicadas": 4
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 8,
+   "no_tema": 7,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 4
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 24,
+   "no_tema": 30,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 16
+   "publicadas": 19
   }
  },
  "categorias": {
-  "Contabilidade": 17,
+  "Contabilidade": 18,
   "Trabalhista": 9,
-  "Reforma Tributária": 5,
-  "Tributário": 10,
+  "Reforma Tributária": 6,
+  "Tributário": 8,
   "Economia": 5,
+  "Simples Nacional": 4,
   "Legalização": 5,
-  "MEI": 5,
-  "Simples Nacional": 4
+  "MEI": 5
  },
  "itens": [
   {
@@ -140,6 +140,123 @@
    "principal": true
   },
   {
+   "titulo": "Relator do arcabouço, PEC da blindagem e pacote fiscal, Cajado assume Ministério do Esporte",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/30/relator-do-arcabouco-pec-da-blindagem-e-pacote-fiscal-cajado-assume-ministerio-do-esporte.ghtml",
+   "resumo": "Anunciado para assumir o Ministério do Esporte no próximo governo do presidente Luiz Inácio Lula da Silva (PT), o deputado Claudio Cajado (PP-BA), de 63 anos, tem mais de três décadas de atuação na…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-31T00:16:27+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Ambientalista de viés pragmático, Jorge Viana estreia no ministério com capital político que faltou a Marina",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/30/ambientalista-de-vis-pragmtico-jorge-viana-estreia-no-ministrio-com-capital-poltico-que-faltou-a-marina.ghtml",
+   "resumo": "Uma das lideranças do PT, mais próximas do presidente Luiz Inácio Lula da Silva, o futuro ministro do Meio Ambiente, Jorge Viana, retorna ao palco principal da cena política no quarto mandato do…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T23:59:13+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Indicado ao MDIC, Aguinaldo Ribeiro é próximo à equipe econômica e ao setor produtivo",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/30/indicado-ao-mdic-aguinaldo-ribeiro-prximo-equipe-econmica-e-ao-setor-produtivo.ghtml",
+   "resumo": "Confirmado como titular do Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) na quarta gestão do governo de Luiz Inácio Lula da Silva (PT), o deputado Aguinaldo Ribeiro (PP-PB) é…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T23:56:11+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Bonificações por resultado marcam gestão de Fonteles na Educação",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/30/bonificaes-por-resultado-marcam-gesto-de-fonteles-na-educao.ghtml",
+   "resumo": "Em \"live\" no dia 22 dezembro, Rafael Fonteles anunciou o vice, Washington Bandeira (PT), como \"primeiro-ministro do Piauí\". Segundo o anúncio do governador, o vice será coordenador de todos os…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T23:50:28+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "‘Garimpeiro de dinheiro perdido’, Moretti vence resistências e segue no Planejamento",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/30/garimpeiro-de-dinheiro-perdido-moretti-vence-resistncias-e-segue-no-planejamento.ghtml",
+   "resumo": "Bruno Moretti Reprodução/Canal.gov Mantido como ministro do Planejamento e Orçamento no quarto mandato do presidente Luiz Inácio Lula da Silva, Bruno Moretti sempre teve um bom trânsito no Palácio do…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T23:45:19+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Confirmação de Viana encerra disputa acirrada pelo comando do MMA; Marina fica fora da Esplanada",
+   "link": "https://www.jota.info/executivo/confirmacao-de-viana-encerra-disputa-acirrada-pelo-comando-do-mma-marina-fica-fora-da-esplanada",
+   "resumo": "Petista comandará o Meio Ambiente após ter enfrentado resistências de seu próprio partido e do grupo da ex-ministra",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-30T22:34:20+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Planalto anuncia novos ministros e fecha time para o Lula 4",
+   "link": "https://www.jota.info/executivo/planalto-anuncia-novos-ministros-e-fecha-time-para-o-lula-4",
+   "resumo": "A partir do dia 5 de janeiro, a Esplanada contará com 41 ministérios, o maior número desde a redemocratização",
+   "fonte": "JOTA Tributos",
+   "data": "2026-12-30T22:23:22+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Lula oficializa lista final de ministros do novo governo; veja os nomes",
+   "link": "https://valor.globo.com/politica/noticia/2026/12/30/lula-oficializa-lista-final-de-ministros-do-novo-governo-veja-os-nomes.ghtml",
+   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) anunciou a lista fechada de todos os 41 ministros que irão compor o quarto mandato. A lista foi divulgada pelo Palácio do Planalto, enquanto o petista…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T22:14:46+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Rubio conversou com neto de Raúl Castro depois dos ataques a Cuba",
+   "link": "https://valor.globo.com/mundo/noticia/2026/12/30/rubio-conversou-com-neto-de-ral-castro-depois-dos-ataques-a-cuba.ghtml",
+   "resumo": "O secretário de Estado americano, Marco Rubio Annabelle Gordon/Reuters Em meio a dúvidas sobre os próximos passos da crise entre os EUA e Cuba, depois dos bombardeios americanos à ilha, o secretário…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T22:13:14+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "CMN reduz juros do Fundo Social para parte das famílias da Faixa 3 do Minha Casa, Minha Vida",
+   "link": "https://valor.globo.com/brasil/noticia/2026/12/30/cmn-reduz-juros-do-fundo-social-para-parte-das-famlias-da-faixa-3-do-minha-casa-minha-vida.ghtml",
+   "resumo": "O Conselho Monetário Nacional (CMN) reduziu os juros dos financiamentos do Programa Minha Casa, Minha Vida com recursos do Fundo Social para famílias da Faixa 3 com renda bruta mensal de R$ 5.000,01…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T22:03:32+00:00",
+   "categoria": "Simples Nacional",
+   "principal": false
+  },
+  {
+   "titulo": "CVM absolve Planner e dois ex-diretores em caso de fraude com recursos da Fundação Carlos Chagas",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/30/cvm-absolve-planner-e-dois-ex-diretores-em-caso-de-fraude-com-recursos-da-fundao-carlos-chagas.ghtml",
+   "resumo": "O colegiado da Comissão de Valores Mobiliários (CVM) condenou nesta quarta-feira (30) a DMI Investimentos e Gestão de Recursos, seu ex-diretor Andrey Alexandre Pedra Dantas, o empresário Arquimedes…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T22:01:19+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Falta de energia no Rio causa prejuízos a comércio, hotéis, bares e restaurantes",
+   "link": "https://valor.globo.com/empresas/noticia/2026/12/30/falta-de-energia-no-rio-causa-prejuizos-a-comercio-hoteis-bares-e-restaurantes.ghtml",
+   "resumo": "A falta de energia elétrica em diversos pontos do Rio de Janeiro nos últimos dias tem causado prejuízos milionários para o comércio, bares, restaurantes e hospedagem, justamente em um período próximo…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T21:48:48+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Ibovespa termina último pregão do ano estável e registra pior variação anual desde 2024",
+   "link": "https://valor.globo.com/financas/noticia/2026/12/30/ibovespa-termina-ultimo-pregao-do-ano-estavel-e-registra-pior-variacao-anual-desde-2024.ghtml",
+   "resumo": "Em um dia de liquidez extremamente reduzida, o Ibovespa oscilou entre perdas e ganhos antes de encerrar estável (-0,07%), aos 168.104 pontos, no último pregão do ano. Na máxima intradiária, o índice…",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-30T21:34:13+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
    "titulo": "Receita e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027",
    "link": "https://valor.globo.com/legislacao/noticia/2026/12/30/receita-e-comit-gestor-do-ibs-anunciam-implementao-gradual-do-split-payment-a-partir-de-2027.ghtml",
    "resumo": "A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) informaram, em nota, que a primeira etapa de implementação do split payment ocorrerá gradualmente, a partir de 2027, com…",
@@ -155,15 +272,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-30T21:12:27+00:00",
    "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Assaí diz que aceitou ser fiador do GPA para evitar anos de incerteza jurídica",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/30/assa-diz-que-aceitou-ser-fiador-do-gpa-para-evitar-anos-de-incerteza-jurdica.ghtml",
-   "resumo": "Em apresentação a investidores nesta quarta-feira (30), o diretor-presidente do Assaí, Belmiro Gomes, justificou a entrada da rede como fiadora do acordo tributário do GPA com a União, alegando que o…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T20:42:36+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -185,12 +293,12 @@
    "principal": false
   },
   {
-   "titulo": "França e Itália vivem avalanche de ciberataques turbinados por agentes de IA",
-   "link": "https://valor.globo.com/mundo/noticia/2026/12/30/franca-e-italia-vivem-avalanche-de-ciberataques-turbinados-por-agentes-de-ia.ghtml",
-   "resumo": "Hacker, cibercriminoso Pete Linforth/Pixabay A França está enfrentando uma onda sem precedentes de ataques cibernéticos, que ganham intensidade por meio de ferramentas de inteligência artificial. O…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T18:52:15+00:00",
-   "categoria": "Tributário",
+   "titulo": "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao",
+   "resumo": "A Advocacia-Geral da União (AGU) e a Caixa esclareceram nesta quarta-feira (30) que a Medida Provisória (MP) 1.407 de 2026 não vai impactar no valor do prêmio da Mega da Virada, estimado em R$ 1…",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-30T19:51:00-03:00",
+   "categoria": "Economia",
    "principal": false
   },
   {
@@ -212,66 +320,12 @@
    "principal": false
   },
   {
-   "titulo": "BNDES libera R$ 11,5 milhões para projetos que fiscalizam atividade de mineração",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/30/bndes-libera-r-115-milhes-para-projetos-que-fiscalizam-atividade-de-minerao.ghtml",
-   "resumo": "O Banco Nacional de Desenvolvimento Econômico e Social (BNDES) liberou R$ 11,56 milhões para dois projetos coordenados pelo Ministério de Minas e Energia (MME), que visam o fortalecimento da…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T18:11:50+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Dívida Pública Federal alcança R$ 9,674 trilhões em novembro, alta de 1,82% em relação a outubro",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/30/divida-publica-federal-alcanca-r-9674-trilhoes-em-novembro-alta-de-182percent-em-relacao-a-outubro.ghtml",
-   "resumo": "A Dívida Pública Federal (DPF) terminou novembro em R$ 9,674 trilhões, conforme divulgado nesta quarta-feira (30) pelo Tesouro Nacional no Relatório Mensal da Dívida (RMD). O número representa alta…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T17:59:17+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Cleitinho pede ao TCU para barrar aumento de 90% em auxílio do Senado",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/30/cleitinho-pede-ao-tcu-para-barrar-aumento-de-90-pontos-percentuais-em-auxlio-do-senado.ghtml",
-   "resumo": "O governador eleito de Minas Gerais, senador Cleitinho Azevedo (Republicanos), acionou o Tribunal de Contas da União (TCU) contra o aumento de 90% no auxílio-moradia no Senado. O reajuste foi…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T17:45:40+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Santander vence licitação e pagará R$ 800 milhões pela folha de pagamentos da Prefeitura do Rio",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/30/santander-vence-licitao-e-pagar-r-800-milhes-pela-folha-de-pagamentos-da-prefeitura-do-rio.ghtml",
-   "resumo": "O Santander venceu a licitação para administrar a folha de pagamento da Prefeitura do Rio de Janeiro e vai pagar R$ 800 milhões. O resultado do pregão foi divulgado nesta quarta-feira no Diário…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T17:42:36+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
    "titulo": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil",
    "resumo": "Entrou em vigor, nesta quarta-feira (30), as regras da Lei Antidesmatamento da União Europeia (EUDR, na sigla em inglês). A legislação exige dos exportadores a comprovação de que os produtos não…",
    "fonte": "Agência Brasil",
    "data": "2026-12-30T17:25:00-03:00",
    "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "IA mais inteligente que humanos, explosão de ataques cibernéticos e 100 mil robôs: 15 previsões de executivo da Microsoft para 2027",
-   "link": "https://valor.globo.com/inovacao/noticia/2026/12/30/ia-superara-capacidade-humana-ate-o-fim-de-2027-preve-executivo-da-microsoft.ghtml",
-   "resumo": "Até o final de 2027, a inteligência artificial se tornará mais inteligente e capaz do que qualquer ser humano, de acordo com Mustafa Suleyman, CEO da Microsoft AI. “Estamos vivenciando a chegada de…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T17:02:37+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "AGU fixa regras para atuar em novo procedimento que avalia fraude em precatórios no CNJ",
-   "link": "https://www.jota.info/executivo/agu-fixa-regras-para-atuar-em-novo-procedimento-que-avalia-fraude-em-precatorios-no-cnj",
-   "resumo": "Incidente deve ser fundamentado com ‘indícios concretos e individualizados’ de irregularidades",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-30T17:00:14+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -293,15 +347,6 @@
    "principal": false
   },
   {
-   "titulo": "Interesse da classe C por ações e fundos cresce três vezes em dez anos",
-   "link": "https://www.jota.info/tributos-e-empresas/mercado/interesse-da-classe-c-por-acoes-e-fundos-cresce-tres-vezes-em-dez-anos",
-   "resumo": "Fatia dos brasileiros desse grupo que buscam realizar investimentos passou de 17% para 51%, diz estudo",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-30T16:50:23+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Projeto do Brasil é premiado como um dos 6 melhores do mundo",
    "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/30/projeto-do-brasil-e-premiado-como-um-dos-6-melhores-do-mundo-1.ghtml",
    "resumo": "O projeto Liberdade para Trabalhar, do Instituto Liberal de São Paulo (ILISP), foi um dos seis premiados na edição de 2026 do Templeton Freedom Award, em 12 de novembro, em Nova York. A Atlas Network…",
@@ -318,15 +363,6 @@
    "data": "2026-12-30T15:00:01-03:00",
    "categoria": "Contabilidade",
    "principal": true
-  },
-  {
-   "titulo": "Gestão financeira em 2027: IA passa a ter orçamento e dono",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/30/gestao-financeira-em-2027-ia-passa-a-ter-orcamento-e-dono-1.ghtml",
-   "resumo": "Em 2026, a pergunta que dominou as áreas financeiras foi onde aplicar inteligência artificial. Em 2027, ela muda de natureza: quanto a tecnologia custa, quanto devolve e quem responde por ela. É o…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T14:40:54+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
   },
   {
    "titulo": "Ferramenta reúne dados públicos de emissores de renda fixa",
@@ -365,15 +401,6 @@
    "principal": true
   },
   {
-   "titulo": "BC abre concurso e adota medida que amplia participação feminina",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-abre-concurso-e-adota-medida-que-amplia-participacao-feminina",
-   "resumo": "O Banco Central (BC) anunciou novo concurso público com 150 vagas, além da formação de cadastro de reserva. São 100 vagas para auditor, cargo que exige nível superior em qualquer área de formação, e…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-30T13:15:00-03:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
    "titulo": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra",
    "resumo": "A remuneração de trabalhadores contratados por safra não será considerada no cálculo da renda familiar mensal para manutenção de benefícios sociais, como o Bolsa Família. A medida está prevista na…",
@@ -398,6 +425,15 @@
    "fonte": "Jornal Contábil",
    "data": "2026-12-30T11:46:02+00:00",
    "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Pix terá novas regras para empréstimos e pagamentos em 2027",
+   "link": "https://jornalcontabil.com.br/noticia/pix-tera-novas-regras-para-emprestimos-e-pagamentos-em-2027/",
+   "resumo": "Bancos terão de reforçar informações sobre empréstimos, obter autorização dos clientes e oferecer mais controle sobre pagamentos O post Pix terá novas regras para empréstimos e pagamentos em 2027…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-30T11:36:42+00:00",
+   "categoria": "Contabilidade",
    "principal": true
   },
   {
@@ -581,15 +617,6 @@
    "principal": false
   },
   {
-   "titulo": "PGDAS-D muda em 2027: Receita libera documentação para adaptação",
-   "link": "https://jornalcontabil.com.br/noticia/pgdas-d-muda-em-2027-receita-libera-documentacao-para-adaptacao/",
-   "resumo": "Contadores e desenvolvedores já podem consultar as especificações técnicas e preparar as adaptações para a Reforma O post PGDAS-D muda em 2027: Receita libera documentação para adaptação apareceu…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-16T17:51:36+00:00",
-   "categoria": "Simples Nacional",
-   "principal": true
-  },
-  {
    "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-viabiliza-destinacao-de-mais-de-7-mil-itens-para-acoes-sociais-da-ufpe-em-parceria-com-a-seap",
    "resumo": "A Receita Federal e a Secretaria de Administração Penitenciária e Ressocialização de Pernambuco (Seap/PE) realizaram ontem (9) a destinação de mais de 7 mil itens à Universidade Federal de Pernambuco…",
@@ -597,37 +624,10 @@
    "data": "2026-12-10T16:10:40-03:00",
    "categoria": "Tributário",
    "principal": true
-  },
-  {
-   "titulo": "Notícias da Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
-   "resumo": "Últimas notícias da Receita Federal.",
-   "fonte": "Receita Federal",
-   "data": "2026-09-02T22:40:02-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Receita Federal disponibilizará a versão web da DITR 2026",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-disponibilizara-a-versao-web-da-ditr-2026",
-   "resumo": "Serviço permite preencher, transmitir, retificar e consultar a Declaração do Imposto sobre a Propriedade Territorial Rural de forma on-line.",
-   "fonte": "Receita Federal",
-   "data": "2026-07-22T13:51:56-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Receita Federal informa parada programada do Sistema de Leilão Eletrônico",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-informa-parada-programada-do-sistema-de-leilao-eletronico",
-   "resumo": "Serviço ficará indisponível no dia 23 de julho de 2026, das 6h às 16h, para implantação do CNPJ Alfanumérico",
-   "fonte": "Receita Federal",
-   "data": "2026-07-20T16:54:16-03:00",
-   "categoria": "Tributário",
-   "principal": true
   }
  ],
  "agenda": {
-  "atualizado": "2026-12-30T21:56:27.626856+00:00",
+  "atualizado": "2026-12-31T01:18:36.598257+00:00",
   "meses": [
    {
     "ano": 2026,
