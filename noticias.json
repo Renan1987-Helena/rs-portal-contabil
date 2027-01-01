@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T19:03:48.973195+00:00",
+ "atualizado": "2027-01-01T21:51:48.312301+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -20,9 +20,9 @@
    "publicadas": 0
   },
   "ContNews": {
-   "lidas": 3,
+   "lidas": 0,
    "no_tema": 0,
-   "origem": "https://www.contnews.com.br/feed/",
+   "origem": "falhou (URLError)",
    "publicadas": 0
   },
   "Jornal Contábil": {
@@ -69,13 +69,13 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 24,
+   "no_tema": 25,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 12
+   "publicadas": 13
   }
  },
  "categorias": {
-  "Tributário": 10,
+  "Tributário": 11,
   "Contabilidade": 13,
   "Reforma Tributária": 6,
   "Legalização": 4,
@@ -138,6 +138,24 @@
    "data": "2027-01-01T10:00:02-03:00",
    "categoria": "Trabalhista",
    "principal": true
+  },
+  {
+   "titulo": "Trabalhador cai durante montagem de estrutura para a posse de Lula e é hospitalizado",
+   "link": "https://valor.globo.com/politica/noticia/2027/01/01/trabalhador-cai-durante-montagem-de-estrutura-para-a-posse-de-lula-e-e-hospitalizado.ghtml",
+   "resumo": "Um trabalhador sofreu uma queda no início da noite de quinta-feira (31) durante a montagem da estrutura no Palácio do Planalto para a cerimônia de posse do presidente Lula (PT). Segundo a Secom…",
+   "fonte": "Valor Econômico",
+   "data": "2027-01-01T21:17:44+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "União recusa ações da Cemig, MGI e Codemge para abater dívida de MG no âmbito do Propag",
+   "link": "https://valor.globo.com/brasil/noticia/2027/01/01/unio-recusa-aes-da-cemig-mgi-e-codemge-para-abater-dvida-de-mg-no-mbito-do-propag.ghtml",
+   "resumo": "A Secretaria do Tesouro Nacional (STN) enviou um ofício ao governo de Minas Gerais, na quinta-feira (31/12), afirmando que a União não vai aceitar as participações societárias da Companhia Energética…",
+   "fonte": "Valor Econômico",
+   "data": "2027-01-01T20:05:57+00:00",
+   "categoria": "Economia",
+   "principal": false
   },
   {
    "titulo": "Lula veta regra do Orçamento que pouparia Congresso e Judiciário de cortes para cumprir meta fiscal",
@@ -212,6 +230,15 @@
    "principal": false
   },
   {
+   "titulo": "TJSC suspende processos de créditos de ICMS sobre produtos intermediários",
+   "link": "https://www.jota.info/coberturas-especiais/jurisprudente/tjsc-suspende-processos-de-creditos-de-icms-sobre-produtos-intermediarios",
+   "resumo": "Tribunal catarinense optou pela suspensão para aguardar a decisão do STF no RE 1.424.015, que discute o assunto",
+   "fonte": "JOTA Tributos",
+   "data": "2027-01-01T13:10:00+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
    "titulo": "Começam a valer as novas regras para licença-paternidade. Entenda",
    "link": "https://valor.globo.com/legislacao/noticia/2027/01/01/comecam-a-valer-as-novas-regras-para-licenca-paternidade-entenda.ghtml",
    "resumo": "Já estão valendo, neste mês de janeiro, as novas regras para a ampliação gradual da licença-paternidade, que passou de cinco para dez dias e poderá chegar a 20 dias em 2029. A nova legislação também…",
@@ -248,15 +275,6 @@
    "principal": false
   },
   {
-   "titulo": "Quem é Paulo Pimenta, novo ministro da Previdência do Lula 4",
-   "link": "https://www.jota.info/executivo/quem-e-paulo-pimenta-novo-ministro-da-previdencia-do-lula-4",
-   "resumo": "Deputado gaúcho e ex-ministro da Secom não se elegeu senador e terá como desafio lidar com o escândalo do INSS",
-   "fonte": "JOTA Tributos",
-   "data": "2027-01-01T10:30:07+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
    "titulo": "Prazo para envio da Declaração de Não Ocorrência ao CFC vai de 1º a 31 de janeiro",
    "link": "https://cfc.org.br/noticias/prazo-para-envio-da-declaracao-de-nao-ocorrencia-ao-cfc-vai-de-1o-a-31-de-janeiro/",
    "resumo": "Os profissionais da contabilidade e as organizações contábeis abrangidos pela Resolução CFC nº 1.721/2024 terão de 1º a 31 de janeiro de 2027 para encaminhar ao Conselho Federal de Contabilidade…",
@@ -272,15 +290,6 @@
    "fonte": "Agência Brasil",
    "data": "2027-01-01T10:00:00-03:00",
    "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Trabuco é peça-chave para valorização do real em 2027, dizem gigantes gestoras globais",
-   "link": "https://valor.globo.com/financas/intraday/post/2027/01/trabuco-e-peca-chave-para-valorizacao-do-real-em-2027-dizem-gigantes-gestoras-globais.ghtml",
-   "resumo": "Luiz Carlos Trabuco é o nome mais citado por grandes gestoras globais e bancos internacionais nos comentários sobre a perspectiva do câmbio brasileiro em 2027. Segundo as casas, o calcanhar de…",
-   "fonte": "Valor Econômico",
-   "data": "2027-01-01T10:00:00+00:00",
-   "categoria": "Economia",
    "principal": false
   },
   {
@@ -591,7 +600,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2027-01-01T19:04:13.185270+00:00",
+  "atualizado": "2027-01-01T21:52:13.904176+00:00",
   "meses": [
    {
     "ano": 2027,
