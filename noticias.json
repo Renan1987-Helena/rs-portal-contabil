@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T07:30:46.819643+00:00",
+ "atualizado": "2027-01-01T10:01:07.789037+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 5
+   "publicadas": 7
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,15 +69,15 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 24,
+   "no_tema": 23,
    "origem": "https://pox.globo.com/rss/valor/",
    "publicadas": 13
   }
  },
  "categorias": {
-  "Contabilidade": 17,
+  "Contabilidade": 18,
   "MEI": 5,
-  "Reforma Tributária": 5,
+  "Reforma Tributária": 6,
   "Tributário": 10,
   "Trabalhista": 8,
   "Economia": 5,
@@ -140,6 +140,42 @@
    "principal": true
   },
   {
+   "titulo": "Quem vai pagar a IA dos escritórios jurídicos em 2027",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/quem-vai-pagar-a-ia-dos-escritorios-juridicos-em-2027",
+   "resumo": "Com só 23% medindo o retorno da inteligência artificial, operação invisível ao cliente pode financiar a transição",
+   "fonte": "JOTA Tributos",
+   "data": "2027-01-01T08:30:44+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "O mercado de carbono entre a política climática e a reforma tributária",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-mercado-de-carbono-entre-a-politica-climatica-e-a-reforma-tributaria",
+   "resumo": "Os caminhos para desoneração dos créditos de carbono",
+   "fonte": "JOTA Tributos",
+   "data": "2027-01-01T08:20:11+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
+  },
+  {
+   "titulo": "Economia digital: o maior risco é ficar para trás",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/economia-digital-o-maior-risco-e-ficar-para-tras",
+   "resumo": "Enquanto o debate mira os riscos da IA, Brasil arrisca ficar fora das cadeias globais de inovação",
+   "fonte": "JOTA Tributos",
+   "data": "2027-01-01T08:10:31+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "O Tema 1.396 do STJ e o risco de um pedágio processual ao consumidor",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-tema-1-396-do-stj-e-o-risco-de-um-pedagio-processual-ao-consumidor",
+   "resumo": "Corte Especial debate se o consumidor deve comprovar tentativa extrajudicial antes de acionar o Judiciário",
+   "fonte": "JOTA Tributos",
+   "data": "2027-01-01T08:00:46+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
    "titulo": "Receita divulga cartilhas de orientação sobre reforma tributária",
    "link": "https://valor.globo.com/legislacao/noticia/2026/12/31/receita-divulga-cartilhas-de-orientao-sobre-reforma-tributria.ghtml",
    "resumo": "A Receita Federal divulgou nesta quinta-feira (31) duas cartilhas de orientação para contribuintes sobre a reforma tributária do consumo, uma versão completa e outra adaptada para celular, para…",
@@ -154,24 +190,6 @@
    "resumo": "Derrotada na disputa ao Senado e recém-saída de tratamento contra tumor no intestino, deputada volta à Esplanada em pasta responsável pelo Bolsa Família",
    "fonte": "JOTA Tributos",
    "data": "2026-12-31T20:31:40+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Fachin prega ‘choque republicano’ e foco na contenção de poderes em mensagem de fim de ano",
-   "link": "https://www.jota.info/stf/do-supremo/fachin-prega-choque-republicano-e-foco-na-contencao-de-poderes-em-mensagem-de-fim-de-ano",
-   "resumo": "Presidente do STF diz que reforma do Judiciário deve atender população e que confiança na Justiça depende da conduta dos magistrados",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-31T18:58:56+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Quem é Moses Rodrigues, deputado federal que irá assumir o Ministério do Turismo de Lula",
-   "link": "https://www.jota.info/executivo/quem-e-moses-rodrigues-deputado-federal-que-ira-assumir-o-ministerio-do-turismo-de-lula",
-   "resumo": "Nomeação mantém o espaço do União Brasil na Esplanada, mesmo após turbulências na relação com o Planalto",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-31T18:25:46+00:00",
    "categoria": "Contabilidade",
    "principal": false
   },
@@ -609,7 +627,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2027-01-01T07:31:03.762356+00:00",
+  "atualizado": "2027-01-01T10:01:29.904035+00:00",
   "meses": [
    {
     "ano": 2027,
