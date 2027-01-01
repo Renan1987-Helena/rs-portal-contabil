@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T15:59:38.050031+00:00",
+ "atualizado": "2027-01-01T19:03:48.973195+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 8
+   "publicadas": 4
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,22 +69,49 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 23,
+   "no_tema": 24,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 10
+   "publicadas": 12
   }
  },
  "categorias": {
+  "Tributário": 10,
+  "Contabilidade": 13,
   "Reforma Tributária": 6,
   "Legalização": 4,
   "Trabalhista": 8,
-  "Tributário": 10,
-  "Contabilidade": 15,
   "Economia": 5,
   "Simples Nacional": 4,
   "MEI": 6
  },
  "itens": [
+  {
+   "titulo": "Agenda tributária de janeiro: confira os prazos do 1º mês do ano",
+   "link": "https://jornalcontabil.com.br/noticia/agenda-tributaria-de-janeiro-confira-os-prazos-do-1o-mes-do-ano/",
+   "resumo": "Confira as datas para entrega das obrigações acessórias e evite multas O post Agenda tributária de janeiro: confira os prazos do 1º mês do ano apareceu primeiro em Jornal Contábil .",
+   "fonte": "Jornal Contábil",
+   "data": "2027-01-01T17:50:23+00:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "Cuidados fiscais para empresas em janeiro de 2027",
+   "link": "https://www.contabeis.com.br/noticias/81555/cuidados-fiscais-para-empresas-em-janeiro-de-2027/",
+   "resumo": "Veja os principais prazos de janeiro de 2027 e as mudanças tributárias que exigem atenção das empresas no início do ano. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2027-01-01T15:00:01-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
+  {
+   "titulo": "Contabilidade consultiva: o que é e como funciona na prática",
+   "link": "https://www.contabeis.com.br/noticias/81461/contabilidade-consultiva-o-que-e-e-como-funciona-na-pratica/",
+   "resumo": "Entenda como funciona a contabilidade consultiva, quais serviços envolve e como o contador utiliza dados financeiros para orientar empresas. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2027-01-01T14:00:01-03:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
   {
    "titulo": "Carreira contábil em 2027: áreas em alta e principais desafios",
    "link": "https://www.contabeis.com.br/noticias/81299/carreira-contabil-em-2027-areas-em-alta-e-principais-desafios/",
@@ -113,31 +140,40 @@
    "principal": true
   },
   {
-   "titulo": "RFB libera agenda tributária de janeiro de 2027; organize o começo de ano",
-   "link": "https://www.contabeis.com.br/noticias/81409/rfb-libera-agenda-tributaria-de-janeiro-de-2027-organize-o-comeco-de-ano/",
-   "resumo": "Confira os prazos da agenda tributária de janeiro de 2027 para pessoas jurídicas, incluindo declarações, vencimentos e opções pelo Simples Nacional . Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2027-01-01T09:00:02-03:00",
+   "titulo": "Lula veta regra do Orçamento que pouparia Congresso e Judiciário de cortes para cumprir meta fiscal",
+   "link": "https://valor.globo.com/politica/noticia/2027/01/01/lula-veta-regra-do-oramento-que-pouparia-congresso-e-judicirio-de-cortes-para-cumprir-meta-fiscal.ghtml",
+   "resumo": "O presidente Lula vetou trecho da Lei de Diretrizes Orçamentárias (LDO) de 2027 que, na prática, poupava os poderes Legislativo e Judiciário de contigenciarem gastos para garantir o cumprimento da…",
+   "fonte": "Valor Econômico",
+   "data": "2027-01-01T18:40:51+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "LCIs e LCAs passam a pagar IR de 5% a partir desta sexta-feira",
+   "link": "https://valor.globo.com/financas/noticia/2027/01/01/lcis-e-lcas-passam-a-pagar-ir-de-5-pontos-percentuais-a-partir-desta-sexta-feira.ghtml",
+   "resumo": "As letras de crédito imobiliário (LCIs) e do agronegócio (LCAs) emitidas a partir desta sexta-feira (1º) deixam de ter isenção do Imposto de Renda (IR). Além de LCI e LCA, o pacote do governo prevê a…",
+   "fonte": "Valor Econômico",
+   "data": "2027-01-01T17:57:11+00:00",
    "categoria": "Tributário",
-   "principal": true
+   "principal": false
   },
   {
-   "titulo": "Vai empreender em 2027? Saiba quanto reservar para começar",
-   "link": "https://jornalcontabil.com.br/noticia/vai-empreender-em-2027-saiba-quanto-reservar-para-comecar/",
-   "resumo": "Novos empresários precisam prever despesas operacionais, capital de giro e recursos para enfrentar os primeiros meses O post Vai empreender em 2027? Saiba quanto reservar para começar apareceu…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-31T16:58:59+00:00",
+   "titulo": "Light superou limite da Aneel para duração de apagões em seis de dez meses durante 2026",
+   "link": "https://valor.globo.com/brasil/noticia/2027/01/01/light-superou-limite-da-aneel-para-durao-de-apages-em-seis-de-dez-meses-durante-2026.ghtml",
+   "resumo": "Um dos principais indicadores de qualidade da Light, a duração dos cortes de energia, ficou acima dos limites estabelecidos pela Agência Nacional de Energia Elétrica (Aneel), que regula o serviço de…",
+   "fonte": "Valor Econômico",
+   "data": "2027-01-01T17:32:53+00:00",
    "categoria": "Contabilidade",
-   "principal": true
+   "principal": false
   },
   {
-   "titulo": "Mega da Virada: o que fazer com R$ 1 bi e quanto o prêmio pode render",
-   "link": "https://jornalcontabil.com.br/noticia/mega-da-virada-o-que-fazer-com-r-1-bi-e-quanto-o-premio-pode-render/",
-   "resumo": "Um único prêmio pode transformar o ganhador em proprietário de imóveis, empresas e investimentos capazes de gerar milhões de reais por mês O post Mega da Virada: o que fazer com R$ 1 bi e quanto o…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-31T16:46:20+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
+   "titulo": "Indústria de eletrodomésticos projeta alta de até 10% em 2027, apesar dos juros",
+   "link": "https://valor.globo.com/empresas/noticia/2027/01/01/indstria-de-eletrodomsticos-projeta-alta-de-at-10-pontos-percentuais-em-2027-apesar-dos-juros.ghtml",
+   "resumo": "A indústria de eletrodomésticos e eletrônicos projeta crescer de 5% a 10% no país em 2027, com investimentos na produção local e lançamento de produtos. O avanço, porém, dependerá da capacidade de…",
+   "fonte": "Valor Econômico",
+   "data": "2027-01-01T17:00:46+00:00",
+   "categoria": "Reforma Tributária",
+   "principal": false
   },
   {
    "titulo": "Trump anuncia tarifas de 35% sobre automóveis do Canadá",
@@ -173,15 +209,6 @@
    "fonte": "Valor Econômico",
    "data": "2027-01-01T13:37:36+00:00",
    "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "TJSC suspende processos de créditos de ICMS sobre produtos intermediários",
-   "link": "https://www.jota.info/coberturas-especiais/jurisprudente/tjsc-suspende-processos-de-creditos-de-icms-sobre-produtos-intermediarios",
-   "resumo": "Tribunal catarinense optou pela suspensão para aguardar a decisão do STF no RE 1.424.015, que discute o assunto",
-   "fonte": "JOTA Tributos",
-   "data": "2027-01-01T13:10:00+00:00",
-   "categoria": "Tributário",
    "principal": false
   },
   {
@@ -230,15 +257,6 @@
    "principal": false
   },
   {
-   "titulo": "Carf derruba contribuições previdenciárias sobre cessão de jovem aprendiz",
-   "link": "https://www.jota.info/tributos/carf-derruba-contribuicoes-previdenciarias-sobre-cessao-de-jovem-aprendiz",
-   "resumo": "Caso envolve receitas decorrentes de cessão de mão de obra por entidade beneficente de assistência social",
-   "fonte": "JOTA Tributos",
-   "data": "2027-01-01T10:11:29+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Prazo para envio da Declaração de Não Ocorrência ao CFC vai de 1º a 31 de janeiro",
    "link": "https://cfc.org.br/noticias/prazo-para-envio-da-declaracao-de-nao-ocorrencia-ao-cfc-vai-de-1o-a-31-de-janeiro/",
    "resumo": "Os profissionais da contabilidade e as organizações contábeis abrangidos pela Resolução CFC nº 1.721/2024 terão de 1º a 31 de janeiro de 2027 para encaminhar ao Conselho Federal de Contabilidade…",
@@ -257,7 +275,7 @@
    "principal": false
   },
   {
-   "titulo": "Trabuco é peça chave para valorização do real em 2027, dizem gigantes gestoras globais",
+   "titulo": "Trabuco é peça-chave para valorização do real em 2027, dizem gigantes gestoras globais",
    "link": "https://valor.globo.com/financas/intraday/post/2027/01/trabuco-e-peca-chave-para-valorizacao-do-real-em-2027-dizem-gigantes-gestoras-globais.ghtml",
    "resumo": "Luiz Carlos Trabuco é o nome mais citado por grandes gestoras globais e bancos internacionais nos comentários sobre a perspectiva do câmbio brasileiro em 2027. Segundo as casas, o calcanhar de…",
    "fonte": "Valor Econômico",
@@ -275,13 +293,13 @@
    "principal": false
   },
   {
-   "titulo": "Quem vai pagar a IA dos escritórios jurídicos em 2027",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/quem-vai-pagar-a-ia-dos-escritorios-juridicos-em-2027",
-   "resumo": "Com só 23% medindo o retorno da inteligência artificial, operação invisível ao cliente pode financiar a transição",
-   "fonte": "JOTA Tributos",
-   "data": "2027-01-01T08:30:44+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
+   "titulo": "RFB libera agenda tributária de janeiro de 2027; organize o começo de ano",
+   "link": "https://www.contabeis.com.br/noticias/81409/rfb-libera-agenda-tributaria-de-janeiro-de-2027-organize-o-comeco-de-ano/",
+   "resumo": "Confira os prazos da agenda tributária de janeiro de 2027 para pessoas jurídicas, incluindo declarações, vencimentos e opções pelo Simples Nacional . Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2027-01-01T09:00:02-03:00",
+   "categoria": "Tributário",
+   "principal": true
   },
   {
    "titulo": "O mercado de carbono entre a política climática e a reforma tributária",
@@ -290,15 +308,6 @@
    "fonte": "JOTA Tributos",
    "data": "2027-01-01T08:20:11+00:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Economia digital: o maior risco é ficar para trás",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/economia-digital-o-maior-risco-e-ficar-para-tras",
-   "resumo": "Enquanto o debate mira os riscos da IA, Brasil arrisca ficar fora das cadeias globais de inovação",
-   "fonte": "JOTA Tributos",
-   "data": "2027-01-01T08:10:31+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -311,13 +320,22 @@
    "principal": false
   },
   {
-   "titulo": "O que vai pesar no caixa dos condomínios em 2027",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/31/o-que-vai-pesar-no-caixa-dos-condominios-em-2027-1.ghtml",
-   "resumo": "Os condomínios brasileiros começam 2027 diante de um ano imprevisível, com pressão sobre as duas pontas do orçamento. Do lado das despesas, a nova jornada de trabalho e o salário-mínimo maior…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-31T17:16:34+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
+   "titulo": "Vai empreender em 2027? Saiba quanto reservar para começar",
+   "link": "https://jornalcontabil.com.br/noticia/vai-empreender-em-2027-saiba-quanto-reservar-para-comecar/",
+   "resumo": "Novos empresários precisam prever despesas operacionais, capital de giro e recursos para enfrentar os primeiros meses O post Vai empreender em 2027? Saiba quanto reservar para começar apareceu…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-31T16:58:59+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Mega da Virada: o que fazer com R$ 1 bi e quanto o prêmio pode render",
+   "link": "https://jornalcontabil.com.br/noticia/mega-da-virada-o-que-fazer-com-r-1-bi-e-quanto-o-premio-pode-render/",
+   "resumo": "Um único prêmio pode transformar o ganhador em proprietário de imóveis, empresas e investimentos capazes de gerar milhões de reais por mês O post Mega da Virada: o que fazer com R$ 1 bi e quanto o…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-31T16:46:20+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Crédito pessoal: como acessar quando você precisa",
@@ -353,15 +371,6 @@
    "fonte": "Agência Sebrae",
    "data": "2026-12-31T15:55:02+00:00",
    "categoria": "MEI",
-   "principal": false
-  },
-  {
-   "titulo": "Fachin defende colegialidade e modernização do Judiciário em mensagem de fim de ano",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/31/fachin-defende-colegialidade-e-modernizao-do-judicirio-em-mensagem-de-fim-de-ano.ghtml",
-   "resumo": "O presidente do Supremo Tribunal Federal (STF) e do Conselho Nacional de Justiça (CNJ), ministro Edson Fachin, divulgou nesta quinta-feira (31) mensagem de fim de ano do Poder Judiciário em que…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-31T15:47:05+00:00",
-   "categoria": "Economia",
    "principal": false
   },
   {
@@ -437,38 +446,11 @@
    "principal": true
   },
   {
-   "titulo": "ICMS-ST: SP retira produtos do regime a partir de abril de 2027",
-   "link": "https://www.contabeis.com.br/noticias/81319/icms-st-sp-retira-produtos-do-regime-a-partir-de-abril-de-2027/",
-   "resumo": "São Paulo anunciou redução na lista do ICMS - ST para abril de 2027. Entenda os possíveis impactos na apuração, nos estoques e na rotina fiscal. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-31T10:30:13-03:00",
-   "categoria": "Tributário",
-   "principal": true
-  },
-  {
-   "titulo": "Ano Novo: veja o que abre e o que fecha hoje (31) e dia 1º de janeiro",
-   "link": "https://www.contabeis.com.br/noticias/81448/ano-novo-veja-o-que-abre-e-o-que-fecha-hoje-31-e-dia-1o-de-janeiro/",
-   "resumo": "Confira o funcionamento de bancos, comércio, supermercados, transporte e repartições públicas na véspera de Ano Novo (31) e no feriado de 1º de janeiro de 2027 Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-31T10:00:04-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
    "titulo": "Por que uma alta em Wall Street pode render pouco para o investidor brasileiro",
    "link": "https://jornalcontabil.com.br/noticia/por-que-uma-alta-em-wall-street-pode-render-pouco-para-o-investidor-brasileiro/",
    "resumo": "Por décadas, a cotação do dólar ocupou um espaço privilegiado nos telejornais brasileiros. Em períodos de instabilidade econômica, a moeda americana servia de referência para empresários que…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-31T02:45:47+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "A Fatura do Clima: Como o Verão Extremo e o El Niño Vão Pesar no Bolso do Brasileiro em 2027",
-   "link": "https://jornalcontabil.com.br/noticia/a-fatura-do-clima-como-o-verao-extremo-e-o-el-nino-vao-pesar-no-bolso-do-brasileiro-em-2027/",
-   "resumo": "À medida que 2026 chega ao fim, uma preocupação que vai além das previsões meteorológicas domina o orçamento das famílias e as mesas dos economistas: em 2027, o clima deixará de ser apenas assunto de…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-30T19:10:36+00:00",
    "categoria": "Contabilidade",
    "principal": true
   },
@@ -609,7 +591,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2027-01-01T15:59:58.063900+00:00",
+  "atualizado": "2027-01-01T19:04:13.185270+00:00",
   "meses": [
    {
     "ano": 2027,
