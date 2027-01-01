@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T13:12:47.566849+00:00",
+ "atualizado": "2027-01-01T15:59:38.050031+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 9
+   "publicadas": 8
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,22 +69,40 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 22,
+   "no_tema": 23,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 8
+   "publicadas": 10
   }
  },
  "categorias": {
+  "Reforma Tributária": 6,
+  "Legalização": 4,
   "Trabalhista": 8,
-  "Tributário": 9,
-  "Contabilidade": 16,
+  "Tributário": 10,
+  "Contabilidade": 15,
   "Economia": 5,
   "Simples Nacional": 4,
-  "Reforma Tributária": 6,
-  "MEI": 5,
-  "Legalização": 4
+  "MEI": 6
  },
  "itens": [
+  {
+   "titulo": "Carreira contábil em 2027: áreas em alta e principais desafios",
+   "link": "https://www.contabeis.com.br/noticias/81299/carreira-contabil-em-2027-areas-em-alta-e-principais-desafios/",
+   "resumo": "Reforma Tributária , inteligência artificial e uso de dados devem transformar a carreira contábil em 2027; veja oportunidades e competências exigidas. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2027-01-01T12:00:01-03:00",
+   "categoria": "Reforma Tributária",
+   "principal": true
+  },
+  {
+   "titulo": "Abrir empresa em 2027: o que avaliar antes do CNPJ",
+   "link": "https://www.contabeis.com.br/noticias/81559/abrir-empresa-em-2027-o-que-avaliar-antes-do-cnpj/",
+   "resumo": "Veja o que considerar antes de abrir uma empresa em 2027, desde o regime tributário até os custos, registros e licenças necessários. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2027-01-01T11:00:01-03:00",
+   "categoria": "Legalização",
+   "principal": true
+  },
   {
    "titulo": "Afastamento pelo INSS: o que a empresa precisa fazer",
    "link": "https://www.contabeis.com.br/noticias/81329/afastamento-pelo-inss-o-que-a-empresa-precisa-fazer/",
@@ -122,22 +140,40 @@
    "principal": true
   },
   {
-   "titulo": "Crédito pessoal: como acessar quando você precisa",
-   "link": "https://jornalcontabil.com.br/noticia/credito-pessoal-como-acessar-quando-voce-precisa/",
-   "resumo": "Quando surge uma emergência ou uma oportunidade que exige recursos financeiros imediatos, saber como aumentar o score de crédito para conseguir empréstimo pode fazer toda a diferença na aprovação e…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-31T16:38:52+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
+   "titulo": "Trump anuncia tarifas de 35% sobre automóveis do Canadá",
+   "link": "https://valor.globo.com/mundo/noticia/2027/01/01/trump-anuncia-tarifas-de-35-pontos-percentuais-sobre-automveis-do-canad.ghtml",
+   "resumo": "O presidente dos Estados Unidos, Donald Trump, afirmou que aumentará as tarifas sobre carros e autopeças canadenses, uma decisão que pressionará ainda mais a indústria e reacenderá a guerra comercial…",
+   "fonte": "Valor Econômico",
+   "data": "2027-01-01T15:33:23+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
-   "titulo": "Empréstimo pessoal: como simular e escolher a melhor taxa",
-   "link": "https://jornalcontabil.com.br/noticia/emprestimo-pessoal-como-simular-e-escolher-a-melhor-taxa/",
-   "resumo": "Quando surge uma necessidade financeira inesperada ou você planeja realizar um projeto importante, o empréstimo pessoal pode ser uma solução prática e acessível. Antes de contratar qualquer crédito,…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-31T16:33:30+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
+   "titulo": "Salário mínimo de R$ 1.743 passa a valer a partir desta sexta-feira",
+   "link": "https://valor.globo.com/brasil/noticia/2027/01/01/salario-minimo-de-r-1743-passa-a-valer-a-partir-desta-sexta-feira.ghtml",
+   "resumo": "O salário mínimo a partir desta sexta-feira (1º) passa a ser R$ 1.743. O valor representa um aumento de R$ 122 em relação ao piso atual, de R$ 1.621, uma alta de 7,53% (em termos nominais). O decreto…",
+   "fonte": "Valor Econômico",
+   "data": "2027-01-01T15:27:20+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Primeira manhã de 2027 no Rio tem quase 40 mil clientes da Light sem energia",
+   "link": "https://valor.globo.com/brasil/noticia/2027/01/01/primeira-manh-de-2027-no-rio-tem-quase-40-mil-clientes-da-light-sem-energia.ghtml",
+   "resumo": "Na primeira manhã de 2027, quase 40 mil clientes da Light no Rio estão sem energia, de acordo com mapa de ocorrências da distribuidora, às 11h13, dado mais recente disponível. Segundo a empresa,…",
+   "fonte": "Valor Econômico",
+   "data": "2027-01-01T15:05:10+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Aneel marca fiscalização presencial no Rio de Janeiro após quedas de energia",
+   "link": "https://valor.globo.com/brasil/noticia/2027/01/01/aneel-marca-fiscalizao-presencial-no-rio-de-janeiro-aps-quedas-de-energia.ghtml",
+   "resumo": "A Agência Nacional de Energia Elétrica (Aneel) informou que realizará fiscalização presencial no Rio de Janeiro entre 5 e 7 de janeiro. A decisão foi tomada depois de problemas no fornecimento na…",
+   "fonte": "Valor Econômico",
+   "data": "2027-01-01T13:37:36+00:00",
+   "categoria": "Economia",
+   "principal": false
   },
   {
    "titulo": "TJSC suspende processos de créditos de ICMS sobre produtos intermediários",
@@ -154,6 +190,15 @@
    "resumo": "Já estão valendo, neste mês de janeiro, as novas regras para a ampliação gradual da licença-paternidade, que passou de cinco para dez dias e poderá chegar a 20 dias em 2029. A nova legislação também…",
    "fonte": "Valor Econômico",
    "data": "2027-01-01T13:00:00+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+   "resumo": "A partir desta sexta-feira (1º) está valendo o novo valor do salário mínimo de R$ 1.743. O reajuste em relação ao salário de 2026 é de 7,53% ou R$ 122. Apesar de começar a valer hoje, os…",
+   "fonte": "Agência Brasil",
+   "data": "2027-01-01T11:17:00-03:00",
    "categoria": "Trabalhista",
    "principal": false
   },
@@ -275,13 +320,22 @@
    "principal": false
   },
   {
-   "titulo": "Quem é Aguinaldo Ribeiro, escolhido para comandar o MDIC no Lula 4",
-   "link": "https://www.jota.info/executivo/quem-e-aguinaldo-ribeiro-escolhido-para-comandar-o-mdic-no-lula-4",
-   "resumo": "Deputado do PP-PB foi ministro das Cidades no governo Dilma, líder de Michel Temer na Câmara e relator da reforma tributária e do PL da IA",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-31T17:00:00+00:00",
-   "categoria": "Reforma Tributária",
-   "principal": false
+   "titulo": "Crédito pessoal: como acessar quando você precisa",
+   "link": "https://jornalcontabil.com.br/noticia/credito-pessoal-como-acessar-quando-voce-precisa/",
+   "resumo": "Quando surge uma emergência ou uma oportunidade que exige recursos financeiros imediatos, saber como aumentar o score de crédito para conseguir empréstimo pode fazer toda a diferença na aprovação e…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-31T16:38:52+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
+  },
+  {
+   "titulo": "Empréstimo pessoal: como simular e escolher a melhor taxa",
+   "link": "https://jornalcontabil.com.br/noticia/emprestimo-pessoal-como-simular-e-escolher-a-melhor-taxa/",
+   "resumo": "Quando surge uma necessidade financeira inesperada ou você planeja realizar um projeto importante, o empréstimo pessoal pode ser uma solução prática e acessível. Antes de contratar qualquer crédito,…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-31T16:33:30+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Conta digital: como abrir a sua em poucos minutos",
@@ -308,15 +362,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-31T15:47:05+00:00",
    "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Prazo para exigência de biometria em benefícios sociais é ampliado",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado",
-   "resumo": "O governo federal ampliou até 30 de junho de 2027 o prazo de dispensa da exigência de cadastro biométrico para a concessão, manutenção e renovação de benefícios sociais e previdenciários. Em nota, o…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-31T15:47:00-03:00",
-   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -353,15 +398,6 @@
    "fonte": "CFC",
    "data": "2026-12-31T13:39:22+00:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Brasil segue atrativo para o ‘carry’ apesar do ‘risco Lula’, diz gestora alemã",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/31/brasil-segue-atrativo-para-o-carry-apesar-do-risco-lula-diz-gestora-alema.ghtml",
-   "resumo": "O real permanece entre as moedas mais interessantes para as estratégias de “carry trade”. Com a Selic ainda em patamar elevado, a moeda brasileira se destaca entre os gestores globais, mas a questão…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-31T13:00:00+00:00",
-   "categoria": "Economia",
    "principal": false
   },
   {
@@ -419,15 +455,6 @@
    "principal": true
   },
   {
-   "titulo": "Feriados 2027: confira o calendário completo e folgas em dias úteis",
-   "link": "https://www.contabeis.com.br/noticias/81328/feriados-2027-confira-o-calendario-completo-e-folgas-em-dias-uteis/",
-   "resumo": "Foto: Towfiqu barbhuiya / Unsplash · Licença Unsplash Confira os feriados de 2027, os pontos facultativos e os impactos no trabalho, na folha de pagamento e no planejamento das empresas. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-31T09:00:02-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
-  },
-  {
    "titulo": "Por que uma alta em Wall Street pode render pouco para o investidor brasileiro",
    "link": "https://jornalcontabil.com.br/noticia/por-que-uma-alta-em-wall-street-pode-render-pouco-para-o-investidor-brasileiro/",
    "resumo": "Por décadas, a cotação do dólar ocupou um espaço privilegiado nos telejornais brasileiros. Em períodos de instabilidade econômica, a moeda americana servia de referência para empresários que…",
@@ -437,29 +464,11 @@
    "principal": true
   },
   {
-   "titulo": "Fachin suspende R$ 1,2 bi em precatórios com base em previsão do pacote do ajuste fiscal",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/30/fachin-suspende-r-12-bi-em-precatrios-com-base-em-previso-do-pacote-do-ajuste-fiscal.ghtml",
-   "resumo": "O presidente do Conselho Nacional de Justiça (CNJ), Edson Fachin, suspendeu nesta quarta-feira (30) R$ 1,2 bilhão em precatórios da Fundação Nacional dos Povos Indígenas (Funai). A decisão atende a…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-31T01:23:17+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
    "titulo": "A Fatura do Clima: Como o Verão Extremo e o El Niño Vão Pesar no Bolso do Brasileiro em 2027",
    "link": "https://jornalcontabil.com.br/noticia/a-fatura-do-clima-como-o-verao-extremo-e-o-el-nino-vao-pesar-no-bolso-do-brasileiro-em-2027/",
    "resumo": "À medida que 2026 chega ao fim, uma preocupação que vai além das previsões meteorológicas domina o orçamento das famílias e as mesas dos economistas: em 2027, o clima deixará de ser apenas assunto de…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-30T19:10:36+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Inventário de estoque: veja por que fazer antes do fim do ano",
-   "link": "https://www.contabeis.com.br/noticias/81552/inventario-de-estoque-veja-por-que-fazer-antes-do-fim-do-ano/",
-   "resumo": "Contagem de estoque ajuda a identificar divergências, ajustar registros contábeis e fiscais e preparar a empresa para o fechamento anual. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-30T15:00:01-03:00",
    "categoria": "Contabilidade",
    "principal": true
   },
@@ -497,6 +506,15 @@
    "fonte": "Agência Sebrae",
    "data": "2026-12-29T16:18:55+00:00",
    "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "MEI: confira o que muda em 2027 e conheça os principais prazos",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/mei-confira-o-que-muda-em-2027-e-conheca-os-principais-prazos/",
+   "resumo": "O ano de 2027 será marcado por importantes mudanças para os microempreendedores individuais (MEI), categoria que já soma quase 18 milhões de empreendedores no Brasil, segundo dados da Receita Federal…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-29T11:44:25+00:00",
+   "categoria": "MEI",
    "principal": false
   },
   {
@@ -554,15 +572,6 @@
    "principal": true
   },
   {
-   "titulo": "Número de pequenos negócios em atividade no Brasil cresce e alcança 24,6 milhões",
-   "link": "https://agenciasebrae.com.br/dados/numero-de-pequenos-negocios-em-atividade-no-brasil-cresce-e-alcanca-246-milhoes/",
-   "resumo": "O Brasil alcançou, no terceiro trimestre de 2026, a marca de 24,6 milhões de pequenos negócios com CNPJ ativo. Isso representa um crescimento de 2,3% (+553,6 mil empreendimentos), na comparação com o…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-18T12:23:19+00:00",
-   "categoria": "Legalização",
-   "principal": false
-  },
-  {
    "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-viabiliza-destinacao-de-mais-de-7-mil-itens-para-acoes-sociais-da-ufpe-em-parceria-com-a-seap",
    "resumo": "A Receita Federal e a Secretaria de Administração Penitenciária e Ressocialização de Pernambuco (Seap/PE) realizaram ontem (9) a destinação de mais de 7 mil itens à Universidade Federal de Pernambuco…",
@@ -600,7 +609,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2027-01-01T13:13:02.738812+00:00",
+  "atualizado": "2027-01-01T15:59:58.063900+00:00",
   "meses": [
    {
     "ano": 2027,
