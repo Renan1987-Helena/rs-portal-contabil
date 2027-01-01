@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T10:01:07.789037+00:00",
+ "atualizado": "2027-01-01T13:12:47.566849+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 7
+   "publicadas": 9
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -69,22 +69,40 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 23,
+   "no_tema": 22,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 13
+   "publicadas": 8
   }
  },
  "categorias": {
-  "Contabilidade": 18,
-  "MEI": 5,
-  "Reforma Tributária": 6,
-  "Tributário": 10,
   "Trabalhista": 8,
+  "Tributário": 9,
+  "Contabilidade": 16,
   "Economia": 5,
   "Simples Nacional": 4,
+  "Reforma Tributária": 6,
+  "MEI": 5,
   "Legalização": 4
  },
  "itens": [
+  {
+   "titulo": "Afastamento pelo INSS: o que a empresa precisa fazer",
+   "link": "https://www.contabeis.com.br/noticias/81329/afastamento-pelo-inss-o-que-a-empresa-precisa-fazer/",
+   "resumo": "Veja quem paga os primeiros 15 dias, como informar o afastamento no eSocial , quando emitir CAT e quais obrigações a empresa deve cumprir. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2027-01-01T10:00:02-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "RFB libera agenda tributária de janeiro de 2027; organize o começo de ano",
+   "link": "https://www.contabeis.com.br/noticias/81409/rfb-libera-agenda-tributaria-de-janeiro-de-2027-organize-o-comeco-de-ano/",
+   "resumo": "Confira os prazos da agenda tributária de janeiro de 2027 para pessoas jurídicas, incluindo declarações, vencimentos e opções pelo Simples Nacional . Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2027-01-01T09:00:02-03:00",
+   "categoria": "Tributário",
+   "principal": true
+  },
   {
    "titulo": "Vai empreender em 2027? Saiba quanto reservar para começar",
    "link": "https://jornalcontabil.com.br/noticia/vai-empreender-em-2027-saiba-quanto-reservar-para-comecar/",
@@ -122,22 +140,94 @@
    "principal": true
   },
   {
-   "titulo": "Conta digital: como abrir a sua em poucos minutos",
-   "link": "https://jornalcontabil.com.br/noticia/conta-digital-como-abrir-a-sua-em-poucos-minutos/",
-   "resumo": "Abrir uma conta digital é uma das formas mais práticas e rápidas de começar a organizar sua vida financeira sem sair de casa. Esse tipo de conta oferece acesso a diversos serviços bancários pelo…",
-   "fonte": "Jornal Contábil",
-   "data": "2026-12-31T16:27:05+00:00",
-   "categoria": "Contabilidade",
-   "principal": true
+   "titulo": "TJSC suspende processos de créditos de ICMS sobre produtos intermediários",
+   "link": "https://www.jota.info/coberturas-especiais/jurisprudente/tjsc-suspende-processos-de-creditos-de-icms-sobre-produtos-intermediarios",
+   "resumo": "Tribunal catarinense optou pela suspensão para aguardar a decisão do STF no RE 1.424.015, que discute o assunto",
+   "fonte": "JOTA Tributos",
+   "data": "2027-01-01T13:10:00+00:00",
+   "categoria": "Tributário",
+   "principal": false
   },
   {
-   "titulo": "MEI em 2027: confira as mudanças antes de começar o ano",
-   "link": "https://www.contabeis.com.br/noticias/81551/mei-em-2027-confira-as-mudancas-antes-de-comecar-o-ano/",
-   "resumo": "Novo teto de faturamento, contratação de dois empregados, emissão de notas e perdão de dívidas estão entre os pontos de atenção para o MEI . Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-31T15:00:01-03:00",
-   "categoria": "MEI",
-   "principal": true
+   "titulo": "Começam a valer as novas regras para licença-paternidade. Entenda",
+   "link": "https://valor.globo.com/legislacao/noticia/2027/01/01/comecam-a-valer-as-novas-regras-para-licenca-paternidade-entenda.ghtml",
+   "resumo": "Já estão valendo, neste mês de janeiro, as novas regras para a ampliação gradual da licença-paternidade, que passou de cinco para dez dias e poderá chegar a 20 dias em 2029. A nova legislação também…",
+   "fonte": "Valor Econômico",
+   "data": "2027-01-01T13:00:00+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Quem é Cláudio Cajado, deputado que vai comandar o Ministério do Esporte no Lula 4",
+   "link": "https://www.jota.info/executivo/quem-e-claudio-cajado-deputado-que-vai-comandar-o-ministerio-do-esporte-no-lula-4",
+   "resumo": "No Congresso há mais 30 anos, Cajado foi relator do projeto do novo arcabouço fiscal e da PEC da Blindagem",
+   "fonte": "JOTA Tributos",
+   "data": "2027-01-01T10:30:24+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Que horas começa a posse do quarto mandato de Lula? Veja a programação",
+   "link": "https://www.jota.info/executivo/que-horas-comeca-a-posse-do-quarto-mandato-de-lula-veja-a-programacao",
+   "resumo": "Esplanada dos Ministério será aberta ao público às 6h, e cerimônia oficial começará às 10h no Congresso Nacional",
+   "fonte": "JOTA Tributos",
+   "data": "2027-01-01T10:30:18+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Quem é Paulo Pimenta, novo ministro da Previdência do Lula 4",
+   "link": "https://www.jota.info/executivo/quem-e-paulo-pimenta-novo-ministro-da-previdencia-do-lula-4",
+   "resumo": "Deputado gaúcho e ex-ministro da Secom não se elegeu senador e terá como desafio lidar com o escândalo do INSS",
+   "fonte": "JOTA Tributos",
+   "data": "2027-01-01T10:30:07+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Carf derruba contribuições previdenciárias sobre cessão de jovem aprendiz",
+   "link": "https://www.jota.info/tributos/carf-derruba-contribuicoes-previdenciarias-sobre-cessao-de-jovem-aprendiz",
+   "resumo": "Caso envolve receitas decorrentes de cessão de mão de obra por entidade beneficente de assistência social",
+   "fonte": "JOTA Tributos",
+   "data": "2027-01-01T10:11:29+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Prazo para envio da Declaração de Não Ocorrência ao CFC vai de 1º a 31 de janeiro",
+   "link": "https://cfc.org.br/noticias/prazo-para-envio-da-declaracao-de-nao-ocorrencia-ao-cfc-vai-de-1o-a-31-de-janeiro/",
+   "resumo": "Os profissionais da contabilidade e as organizações contábeis abrangidos pela Resolução CFC nº 1.721/2024 terão de 1º a 31 de janeiro de 2027 para encaminhar ao Conselho Federal de Contabilidade…",
+   "fonte": "CFC",
+   "data": "2027-01-01T10:02:00+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-paternidade-pode-ser-pedido-partir-desta-sexta-entenda",
+   "resumo": "A partir desta sexta-feira, 1º de janeiro, segurados do Instituto Nacional do Seguro Social (INSS) poderão pedir o salário-paternidade pelos canais de atendimento da Previdência Social. O benefício…",
+   "fonte": "Agência Brasil",
+   "data": "2027-01-01T10:00:00-03:00",
+   "categoria": "Trabalhista",
+   "principal": false
+  },
+  {
+   "titulo": "Trabuco é peça chave para valorização do real em 2027, dizem gigantes gestoras globais",
+   "link": "https://valor.globo.com/financas/intraday/post/2027/01/trabuco-e-peca-chave-para-valorizacao-do-real-em-2027-dizem-gigantes-gestoras-globais.ghtml",
+   "resumo": "Luiz Carlos Trabuco é o nome mais citado por grandes gestoras globais e bancos internacionais nos comentários sobre a perspectiva do câmbio brasileiro em 2027. Segundo as casas, o calcanhar de…",
+   "fonte": "Valor Econômico",
+   "data": "2027-01-01T10:00:00+00:00",
+   "categoria": "Economia",
+   "principal": false
+  },
+  {
+   "titulo": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
+   "resumo": "O ano de 2027 começa com novas regras para o controle das contas públicas federais. As mudanças fazem parte de três medidas aprovadas pelo Congresso Nacional no fim de 2026: a Lei Complementar…",
+   "fonte": "Agência Brasil",
+   "data": "2027-01-01T09:31:00-03:00",
+   "categoria": "Simples Nacional",
+   "principal": false
   },
   {
    "titulo": "Quem vai pagar a IA dos escritórios jurídicos em 2027",
@@ -167,30 +257,12 @@
    "principal": false
   },
   {
-   "titulo": "O Tema 1.396 do STJ e o risco de um pedágio processual ao consumidor",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-tema-1-396-do-stj-e-o-risco-de-um-pedagio-processual-ao-consumidor",
-   "resumo": "Corte Especial debate se o consumidor deve comprovar tentativa extrajudicial antes de acionar o Judiciário",
-   "fonte": "JOTA Tributos",
-   "data": "2027-01-01T08:00:46+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "Receita divulga cartilhas de orientação sobre reforma tributária",
    "link": "https://valor.globo.com/legislacao/noticia/2026/12/31/receita-divulga-cartilhas-de-orientao-sobre-reforma-tributria.ghtml",
    "resumo": "A Receita Federal divulgou nesta quinta-feira (31) duas cartilhas de orientação para contribuintes sobre a reforma tributária do consumo, uma versão completa e outra adaptada para celular, para…",
    "fonte": "Valor Econômico",
    "data": "2026-12-31T21:36:35+00:00",
    "categoria": "Reforma Tributária",
-   "principal": false
-  },
-  {
-   "titulo": "Quem é Gleisi Hoffmann, escolhida por Lula para Ministério do Desenvolvimento Social",
-   "link": "https://www.jota.info/executivo/quem-e-gleisi-hoffmann-escolhida-por-lula-para-ministerio-do-desenvolvimento-social",
-   "resumo": "Derrotada na disputa ao Senado e recém-saída de tratamento contra tumor no intestino, deputada volta à Esplanada em pasta responsável pelo Bolsa Família",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-31T20:31:40+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -212,22 +284,13 @@
    "principal": false
   },
   {
-   "titulo": "Na última sessão do ano, Accioly se despede e CVM começa 2027 com dois a menos na diretoria",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/31/na-ltima-sesso-do-ano-accioly-se-despede-e-cvm-comea-2027-com-dois-a-menos-na-diretoria.ghtml",
-   "resumo": "O colegiado da Comissão de Valores Mobiliários (CVM) fez nesta quinta-feira (31) sua última sessão do ano, em reunião virtual que marcou a despedida de João Accioly da diretoria. Com uma vaga…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-31T16:48:29+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Mais ricos do mundo ampliam fortuna pelo quarto ano consecutivo em 2026",
-   "link": "https://valor.globo.com/financas/noticia/2026/12/31/mais-ricos-do-mundo-ampliam-fortuna-pelo-quarto-ano-consecutivo-em-2026.ghtml",
-   "resumo": "Foi mais um ano excepcional para os mais ricos do mundo. As 500 pessoas mais abastadas acrescentaram coletivamente US$ 617 bilhões às suas fortunas coletivas em 2026. Embora esse valor pareça modesto…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-31T16:14:18+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
+   "titulo": "Conta digital: como abrir a sua em poucos minutos",
+   "link": "https://jornalcontabil.com.br/noticia/conta-digital-como-abrir-a-sua-em-poucos-minutos/",
+   "resumo": "Abrir uma conta digital é uma das formas mais práticas e rápidas de começar a organizar sua vida financeira sem sair de casa. Esse tipo de conta oferece acesso a diversos serviços bancários pelo…",
+   "fonte": "Jornal Contábil",
+   "data": "2026-12-31T16:27:05+00:00",
+   "categoria": "Contabilidade",
+   "principal": true
   },
   {
    "titulo": "Cerca de 4 milhões de MEI terão as dívidas com a União perdoadas nesta sexta-feira (1º)",
@@ -257,13 +320,13 @@
    "principal": false
   },
   {
-   "titulo": "Indústria química brasileira adia investimentos e prevê margens pressionadas em 2027",
-   "link": "https://valor.globo.com/empresas/noticia/2026/12/31/industria-quimica-brasileira-adia-investimentos-e-preve-margens-pressionadas-em-2027.ghtml",
-   "resumo": "A indústria química brasileira deve atravessar 2027 com margens pressionadas, elevada ociosidade nas fábricas e novos investimentos postergados. Depois de um ano em que o aumento dos preços…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-31T14:59:35+00:00",
-   "categoria": "Tributário",
-   "principal": false
+   "titulo": "MEI em 2027: confira as mudanças antes de começar o ano",
+   "link": "https://www.contabeis.com.br/noticias/81551/mei-em-2027-confira-as-mudancas-antes-de-comecar-o-ano/",
+   "resumo": "Novo teto de faturamento, contratação de dois empregados, emissão de notas e perdão de dívidas estão entre os pontos de atenção para o MEI . Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2026-12-31T15:00:01-03:00",
+   "categoria": "MEI",
+   "principal": true
   },
   {
    "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
@@ -293,39 +356,12 @@
    "principal": false
   },
   {
-   "titulo": "Revista acadêmica estreia com estudos sobre agro e família",
-   "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/31/revista-academica-estreia-com-estudos-sobre-agro-e-familia-1.ghtml",
-   "resumo": "O Instituto Liberal de São Paulo (ILISP) lançou em 19 de dezembro de 2026, em São Paulo, a Audentior, revista acadêmica trimestral, digital e gratuita, que publica em português estudos brasileiros e…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-31T13:27:02+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "TJSP condena Booking e Gol por viagem com trecho inexistente para Fernando de Noronha perto do Réveillon",
-   "link": "https://www.jota.info/justica/tjsp-condena-booking-e-gol-por-venda-de-trecho-inexistente-para-fernando-de-noronha-proximo-ao-reveillon",
-   "resumo": "Tribunal também manteve multa aplicada à aérea por litigância de má-fé e empresas terão de indenizar casal por danos materiais e morais",
-   "fonte": "JOTA Tributos",
-   "data": "2026-12-31T13:20:48+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Brasil segue atrativo para o ‘carry’ apesar do ‘risco Lula’, diz gestora alemã",
    "link": "https://valor.globo.com/financas/noticia/2026/12/31/brasil-segue-atrativo-para-o-carry-apesar-do-risco-lula-diz-gestora-alema.ghtml",
    "resumo": "O real permanece entre as moedas mais interessantes para as estratégias de “carry trade”. Com a Selic ainda em patamar elevado, a moeda brasileira se destaca entre os gestores globais, mas a questão…",
    "fonte": "Valor Econômico",
    "data": "2026-12-31T13:00:00+00:00",
    "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "Bolsa Família e BPC: governo prorroga até junho de 2027 prazo para cadastro de biometria",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/31/bolsa-famlia-e-bpc-governo-prorroga-at-junho-de-2027-prazo-para-cadastro-de-biometria.ghtml",
-   "resumo": "O governo federal prorrogou por seis meses, até 30 de junho de 2027, o prazo para que os beneficiários de programas sociais como o Bolsa Família e o Benefício de Prestação Continuada (BPC) façam o…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-31T12:58:06+00:00",
-   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -353,24 +389,6 @@
    "fonte": "Valor Econômico",
    "data": "2026-12-31T11:52:31+00:00",
    "categoria": "Simples Nacional",
-   "principal": false
-  },
-  {
-   "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
-   "resumo": "O governo prorrogou até 31 de janeiro a desoneração dos tributos federais sobre a gasolina. De acordo com decreto publicado no Diário Oficial da União , o desconto teve redução de R$ 0,10 por litro.…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-31T11:52:00-03:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
-   "resumo": "O Conselho Monetário Nacional (CMN) reduziu os juros dos financiamentos do Programa Minha Casa, Minha Vida com recursos do Fundo Social para famílias da Faixa 3 com renda bruta mensal de R$ 5.000,01…",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-31T11:22:00-03:00",
-   "categoria": "Trabalhista",
    "principal": false
   },
   {
@@ -428,24 +446,6 @@
    "principal": false
   },
   {
-   "titulo": "‘Garimpeiro de dinheiro perdido’, Moretti vence resistências e segue no Planejamento",
-   "link": "https://valor.globo.com/politica/noticia/2026/12/30/garimpeiro-de-dinheiro-perdido-moretti-vence-resistncias-e-segue-no-planejamento.ghtml",
-   "resumo": "Bruno Moretti Reprodução/Canal.gov Mantido como ministro do Planejamento e Orçamento no quarto mandato do presidente Luiz Inácio Lula da Silva, Bruno Moretti sempre teve um bom trânsito no Palácio do…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T23:45:19+00:00",
-   "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "CMN reduz juros do Fundo Social para parte das famílias da Faixa 3 do Minha Casa, Minha Vida",
-   "link": "https://valor.globo.com/brasil/noticia/2026/12/30/cmn-reduz-juros-do-fundo-social-para-parte-das-famlias-da-faixa-3-do-minha-casa-minha-vida.ghtml",
-   "resumo": "O Conselho Monetário Nacional (CMN) reduziu os juros dos financiamentos do Programa Minha Casa, Minha Vida com recursos do Fundo Social para famílias da Faixa 3 com renda bruta mensal de R$ 5.000,01…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-30T22:03:32+00:00",
-   "categoria": "Simples Nacional",
-   "principal": false
-  },
-  {
    "titulo": "A Fatura do Clima: Como o Verão Extremo e o El Niño Vão Pesar no Bolso do Brasileiro em 2027",
    "link": "https://jornalcontabil.com.br/noticia/a-fatura-do-clima-como-o-verao-extremo-e-o-el-nino-vao-pesar-no-bolso-do-brasileiro-em-2027/",
    "resumo": "À medida que 2026 chega ao fim, uma preocupação que vai além das previsões meteorológicas domina o orçamento das famílias e as mesas dos economistas: em 2027, o clima deixará de ser apenas assunto de…",
@@ -464,30 +464,12 @@
    "principal": true
   },
   {
-   "titulo": "XML da nota fiscal: entenda o que é e por que armazenar",
-   "link": "https://www.contabeis.com.br/noticias/81327/xml-da-nota-fiscal-entenda-o-que-e-e-por-que-armazenar/",
-   "resumo": "Saiba para que serve o XML da NF-e, quanto tempo o arquivo deve ser guardado e quais são as obrigações das empresas. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-30T14:00:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
    "titulo": "Professor particular pode ser MEI em 2027? Veja como calcular o limite",
    "link": "https://jornalcontabil.com.br/noticia/professor-particular-pode-ser-mei-em-2027-veja-como-calcular-o-limite/",
    "resumo": "Dez mensalidades por ano e aulas extras nas férias exigem planejamento para não ultrapassar o faturamento O post Professor particular pode ser MEI em 2027? Veja como calcular o limite apareceu…",
    "fonte": "Jornal Contábil",
    "data": "2026-12-30T13:57:58+00:00",
    "categoria": "MEI",
-   "principal": true
-  },
-  {
-   "titulo": "Benefícios trabalhistas: descubra os 10 mais oferecidos em 2026",
-   "link": "https://www.contabeis.com.br/noticias/81370/beneficios-trabalhistas-descubra-os-10-mais-oferecidos-em-2026/",
-   "resumo": "Vale-transporte e alimentação lideram os benefícios trabalhistas mais citados em vagas de emprego; veja o ranking e compare com as preferências dos profissionais. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-30T12:00:01-03:00",
-   "categoria": "Trabalhista",
    "principal": true
   },
   {
@@ -563,15 +545,6 @@
    "principal": true
   },
   {
-   "titulo": "Lavagem de dinheiro: saiba reconhecer os sinais de alerta na atividade contábil",
-   "link": "https://cfc.org.br/noticias/lavagem-de-dinheiro-saiba-reconhecer-os-sinais-de-alerta/",
-   "resumo": "Conhecimento técnico e atenção às operações dos clientes ajudam a prevenir a utilização de empresas e serviços contábeis na ocultação de recursos ilícitos. Uma empresa recém-constituída que apresenta…",
-   "fonte": "CFC",
-   "data": "2026-12-23T11:00:00+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
    "titulo": "e-BEF: empresas têm até dia 31 para evitar suspensão do CNPJ",
    "link": "https://jornalcontabil.com.br/noticia/e-bef-empresas-tem-ate-dia-31-para-evitar-suspensao-do-cnpj/",
    "resumo": "Formulário identifica os verdadeiros beneficiários de empresas e entidades. É importante conferir as regras. O post e-BEF: empresas têm até dia 31 para evitar suspensão do CNPJ apareceu primeiro em…",
@@ -627,7 +600,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2027-01-01T10:01:29.904035+00:00",
+  "atualizado": "2027-01-01T13:13:02.738812+00:00",
   "meses": [
    {
     "ano": 2027,
