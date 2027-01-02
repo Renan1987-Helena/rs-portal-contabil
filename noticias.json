@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T21:51:48.312301+00:00",
+ "atualizado": "2027-01-02T01:18:41.598510+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -20,9 +20,9 @@
    "publicadas": 0
   },
   "ContNews": {
-   "lidas": 0,
+   "lidas": 3,
    "no_tema": 0,
-   "origem": "falhou (URLError)",
+   "origem": "https://www.contnews.com.br/feed/",
    "publicadas": 0
   },
   "Jornal Contábil": {
@@ -69,7 +69,7 @@
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 25,
+   "no_tema": 24,
    "origem": "https://pox.globo.com/rss/valor/",
    "publicadas": 13
   }
@@ -79,10 +79,10 @@
   "Contabilidade": 13,
   "Reforma Tributária": 6,
   "Legalização": 4,
-  "Trabalhista": 8,
+  "Trabalhista": 9,
   "Economia": 5,
   "Simples Nacional": 4,
-  "MEI": 6
+  "MEI": 5
  },
  "itens": [
   {
@@ -138,6 +138,15 @@
    "data": "2027-01-01T10:00:02-03:00",
    "categoria": "Trabalhista",
    "principal": true
+  },
+  {
+   "titulo": "Análise: Lula busca legado e blindagem contra a falta de perspectiva de poder em 2030",
+   "link": "https://valor.globo.com/politica/especial/analise-lula-busca-legado-e-blindagem-contra-a-falta-de-perspectiva-de-poder-em-2030.ghtml",
+   "resumo": "A quarta posse está por provar a capacidade de produzir uma imagem que supere as duas mais significativas desde a volta do presidente Luiz Inácio Lula da Silva ao poder, o transporte de idosos por…",
+   "fonte": "Valor Econômico",
+   "data": "2027-01-01T22:08:32+00:00",
+   "categoria": "Trabalhista",
+   "principal": false
   },
   {
    "titulo": "Trabalhador cai durante montagem de estrutura para a posse de Lula e é hospitalizado",
@@ -214,7 +223,7 @@
   {
    "titulo": "Primeira manhã de 2027 no Rio tem quase 40 mil clientes da Light sem energia",
    "link": "https://valor.globo.com/brasil/noticia/2027/01/01/primeira-manh-de-2027-no-rio-tem-quase-40-mil-clientes-da-light-sem-energia.ghtml",
-   "resumo": "Na primeira manhã de 2027, quase 40 mil clientes da Light no Rio estão sem energia, de acordo com mapa de ocorrências da distribuidora, às 11h13, dado mais recente disponível. Segundo a empresa,…",
+   "resumo": "Na primeira manhã de 2027, quase 40 mil clientes da Light no Rio estavam sem energia. De acordo com o mapa de ocorrências da distribuidora das 19h33, dado mais recente disponível, ainda há 36 mil…",
    "fonte": "Valor Econômico",
    "data": "2027-01-01T15:05:10+00:00",
    "categoria": "Economia",
@@ -437,15 +446,6 @@
    "principal": true
   },
   {
-   "titulo": "YIA lança agência de negócios e marketing especializada em corretores de planos de saúde e seguros",
-   "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/31/yia-lanca-agencia-de-negocios-e-marketing-especializada-em-corretores-de-planos-de-saude-e-seguros-1.ghtml",
-   "resumo": "A YIA, plataforma de aceleração para corretores de planos de saúde e seguros, anuncia o lançamento da MetodologYIA, agência de negócios e marketing especializada no desenvolvimento e na…",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-31T11:52:31+00:00",
-   "categoria": "Simples Nacional",
-   "principal": false
-  },
-  {
    "titulo": "Fim de 2026: confira as obrigações empresariais de dezembro",
    "link": "https://www.contabeis.com.br/noticias/81560/fim-de-2026-confira-as-obrigacoes-empresariais-de-dezembro/",
    "resumo": "Empresas precisam observar vencimentos até 31 de dezembro, incluindo declarações, tributos, folha e ajustes para o fechamento do exercício. Leia mais em…",
@@ -497,15 +497,6 @@
    "fonte": "Agência Sebrae",
    "data": "2026-12-29T16:18:55+00:00",
    "categoria": "Economia",
-   "principal": false
-  },
-  {
-   "titulo": "MEI: confira o que muda em 2027 e conheça os principais prazos",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/mei-confira-o-que-muda-em-2027-e-conheca-os-principais-prazos/",
-   "resumo": "O ano de 2027 será marcado por importantes mudanças para os microempreendedores individuais (MEI), categoria que já soma quase 18 milhões de empreendedores no Brasil, segundo dados da Receita Federal…",
-   "fonte": "Agência Sebrae",
-   "data": "2026-12-29T11:44:25+00:00",
-   "categoria": "MEI",
    "principal": false
   },
   {
@@ -563,6 +554,15 @@
    "principal": true
   },
   {
+   "titulo": "Prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular termina no domingo (20)",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/prazo-para-cancelar-a-opcao-pelo-simples-nacional-ou-pelo-regime-regular-termina-no-domingo-20/",
+   "resumo": "Atenção, microempresas (ME) e empresas de pequeno porte (EPP)! Termina no próximo domingo (20) o prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular de recolhimento do Imposto…",
+   "fonte": "Agência Sebrae",
+   "data": "2026-12-17T19:50:17+00:00",
+   "categoria": "Simples Nacional",
+   "principal": false
+  },
+  {
    "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-viabiliza-destinacao-de-mais-de-7-mil-itens-para-acoes-sociais-da-ufpe-em-parceria-com-a-seap",
    "resumo": "A Receita Federal e a Secretaria de Administração Penitenciária e Ressocialização de Pernambuco (Seap/PE) realizaram ontem (9) a destinação de mais de 7 mil itens à Universidade Federal de Pernambuco…",
@@ -600,7 +600,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2027-01-01T21:52:13.904176+00:00",
+  "atualizado": "2027-01-02T01:19:02.729250+00:00",
   "meses": [
    {
     "ano": 2027,
