@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-02T09:53:15.962695+00:00",
+ "atualizado": "2027-01-02T13:03:54.787909+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -63,28 +63,46 @@
   },
   "Agência Brasil": {
    "lidas": 10,
-   "no_tema": 7,
+   "no_tema": 6,
    "origem": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
    "publicadas": 4
   },
   "Valor Econômico": {
    "lidas": 100,
-   "no_tema": 23,
+   "no_tema": 19,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 12
+   "publicadas": 10
   }
  },
  "categorias": {
-  "Tributário": 10,
-  "Contabilidade": 14,
+  "Trabalhista": 7,
+  "Tributário": 11,
+  "Contabilidade": 13,
   "Reforma Tributária": 6,
-  "Legalização": 4,
-  "Trabalhista": 9,
   "Economia": 5,
+  "Legalização": 4,
   "Simples Nacional": 4,
   "MEI": 5
  },
  "itens": [
+  {
+   "titulo": "Volta das férias: como organizar equipes e manter a produtividade",
+   "link": "https://www.contabeis.com.br/noticias/81462/volta-das-ferias-como-organizar-equipes-e-manter-a-produtividade/",
+   "resumo": "Veja como empresas, escritórios contábeis e RH podem organizar o retorno dos funcionários após as férias e redistribuir demandas. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2027-01-02T10:00:03-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
+  {
+   "titulo": "Saque-aniversário do FGTS 2027: primeira rodada liberada nesta semana",
+   "link": "https://www.contabeis.com.br/noticias/81433/saque-aniversario-do-fgts-2027-primeira-rodada-liberada-nesta-semana/",
+   "resumo": "Veja o calendário do saque-aniversário do FGTS 2027, quem pode retirar, como calcular o valor e quais regras valem para a antecipação. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2027-01-02T09:00:02-03:00",
+   "categoria": "Trabalhista",
+   "principal": true
+  },
   {
    "titulo": "Agenda tributária de janeiro: confira os prazos do 1º mês do ano",
    "link": "https://jornalcontabil.com.br/noticia/agenda-tributaria-de-janeiro-confira-os-prazos-do-1o-mes-do-ano/",
@@ -122,22 +140,40 @@
    "principal": true
   },
   {
-   "titulo": "Abrir empresa em 2027: o que avaliar antes do CNPJ",
-   "link": "https://www.contabeis.com.br/noticias/81559/abrir-empresa-em-2027-o-que-avaliar-antes-do-cnpj/",
-   "resumo": "Veja o que considerar antes de abrir uma empresa em 2027, desde o regime tributário até os custos, registros e licenças necessários. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2027-01-01T11:00:01-03:00",
-   "categoria": "Legalização",
-   "principal": true
+   "titulo": "Quem é Fernanda Machiaveli, ministra do Desenvolvimento Agrário no Lula 4",
+   "link": "https://www.jota.info/executivo/quem-e-fernanda-machiaveli-ministra-do-desenvolvimento-agrario-no-lula-4",
+   "resumo": "Petista teve sua permanência à frente da pasta defendida por movimentos sociais do campo",
+   "fonte": "JOTA Tributos",
+   "data": "2027-01-02T10:30:37+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
   },
   {
-   "titulo": "Afastamento pelo INSS: o que a empresa precisa fazer",
-   "link": "https://www.contabeis.com.br/noticias/81329/afastamento-pelo-inss-o-que-a-empresa-precisa-fazer/",
-   "resumo": "Veja quem paga os primeiros 15 dias, como informar o afastamento no eSocial , quando emitir CAT e quais obrigações a empresa deve cumprir. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2027-01-01T10:00:02-03:00",
-   "categoria": "Trabalhista",
-   "principal": true
+   "titulo": "Carf mantém tributação de bônus por desempenho de membros da Orquestra Sinfônica",
+   "link": "https://www.jota.info/tributos/carf-mantem-tributacao-de-bonus-por-desempenho-de-membros-da-orquestra-sinfonica",
+   "resumo": "Pagamento por desempenho a músicos da Orquestra Sinfônica Brasileira é tratado como retribuição sujeita a contribuição",
+   "fonte": "JOTA Tributos",
+   "data": "2027-01-02T10:29:47+00:00",
+   "categoria": "Tributário",
+   "principal": false
+  },
+  {
+   "titulo": "Quais artistas vão participar dos shows da posse de Lula?",
+   "link": "https://www.jota.info/executivo/quais-artistas-vao-participar-dos-shows-da-posse-de-lula",
+   "resumo": "Com 77 atrações, posse terá shows de Ney Matogrosso, Pabllo Vittar, Zeca Pagodinho e Roger Waters; confira o lineup completo",
+   "fonte": "JOTA Tributos",
+   "data": "2027-01-02T10:20:54+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Nova regra muda destinação da poupança para imóveis",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-regra-muda-destinacao-da-poupanca-para-imoveis",
+   "resumo": "A partir deste ano, entra em vigor um novo modelo de destinação dos recursos captados em depósitos de poupança para o financiamento imobiliário . A mudança foi estabelecida por uma resolução do…",
+   "fonte": "Agência Brasil",
+   "data": "2027-01-02T09:15:00-03:00",
+   "categoria": "Contabilidade",
+   "principal": false
   },
   {
    "titulo": "Guerras e transição energética: o risco de o provisório virar política",
@@ -145,33 +181,6 @@
    "resumo": "Subsídios emergenciais aos combustíveis fósseis precisam de prazo, critério e porta de saída",
    "fonte": "JOTA Tributos",
    "data": "2027-01-02T08:30:55+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Um regime nacional de indenizações para frear os supersalários",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/um-regime-nacional-de-indenizacoes-para-frear-os-supersalarios",
-   "resumo": "Regulamentar Emenda Constitucional 135 é chance de frear indenizações usadas como complemento salarial",
-   "fonte": "JOTA Tributos",
-   "data": "2027-01-02T08:20:10+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "O dado de saúde fica na origem, não se vende e deixa rastro",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-dado-de-saude-fica-na-origem-nao-se-vende-e-deixa-rastro",
-   "resumo": "Lei aprovada da Rede Nacional de Dados em Saúde (RNDS) integra sistemas de informação públicos e privados",
-   "fonte": "JOTA Tributos",
-   "data": "2027-01-02T08:10:59+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Como provar o lugar do réu na hierarquia da facção?",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/como-provar-o-lugar-do-reu-na-hierarquia-da-faccao",
-   "resumo": "Regulamentação da EC 142 deve definir critérios para identificar posição hierárquica de integrantes de facções",
-   "fonte": "JOTA Tributos",
-   "data": "2027-01-02T08:00:39+00:00",
    "categoria": "Contabilidade",
    "principal": false
   },
@@ -239,15 +248,6 @@
    "principal": false
   },
   {
-   "titulo": "Salário mínimo de R$ 1.743 passa a valer a partir desta sexta-feira",
-   "link": "https://valor.globo.com/brasil/noticia/2027/01/01/salario-minimo-de-r-1743-passa-a-valer-a-partir-desta-sexta-feira.ghtml",
-   "resumo": "O salário mínimo a partir desta sexta-feira (1º) passa a ser R$ 1.743. O valor representa um aumento de R$ 122 em relação ao piso atual, de R$ 1.621, uma alta de 7,53% (em termos nominais). O decreto…",
-   "fonte": "Valor Econômico",
-   "data": "2027-01-01T15:27:20+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
    "titulo": "Primeira manhã de 2027 no Rio tem quase 40 mil clientes da Light sem energia",
    "link": "https://valor.globo.com/brasil/noticia/2027/01/01/primeira-manh-de-2027-no-rio-tem-quase-40-mil-clientes-da-light-sem-energia.ghtml",
    "resumo": "Na primeira manhã de 2027, quase 40 mil clientes da Light no Rio estavam sem energia. De acordo com o mapa de ocorrências da distribuidora das 19h33, dado mais recente disponível, ainda há 36 mil…",
@@ -266,15 +266,6 @@
    "principal": false
   },
   {
-   "titulo": "Começam a valer as novas regras para licença-paternidade. Entenda",
-   "link": "https://valor.globo.com/legislacao/noticia/2027/01/01/comecam-a-valer-as-novas-regras-para-licenca-paternidade-entenda.ghtml",
-   "resumo": "Já estão valendo, neste mês de janeiro, as novas regras para a ampliação gradual da licença-paternidade, que passou de cinco para dez dias e poderá chegar a 20 dias em 2029. A nova legislação também…",
-   "fonte": "Valor Econômico",
-   "data": "2027-01-01T13:00:00+00:00",
-   "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
    "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
    "resumo": "A partir desta sexta-feira (1º) está valendo o novo valor do salário mínimo de R$ 1.743. O reajuste em relação ao salário de 2026 é de 7,53% ou R$ 122. Apesar de começar a valer hoje, os…",
@@ -282,6 +273,15 @@
    "data": "2027-01-01T11:17:00-03:00",
    "categoria": "Trabalhista",
    "principal": false
+  },
+  {
+   "titulo": "Abrir empresa em 2027: o que avaliar antes do CNPJ",
+   "link": "https://www.contabeis.com.br/noticias/81559/abrir-empresa-em-2027-o-que-avaliar-antes-do-cnpj/",
+   "resumo": "Veja o que considerar antes de abrir uma empresa em 2027, desde o regime tributário até os custos, registros e licenças necessários. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2027-01-01T11:00:01-03:00",
+   "categoria": "Legalização",
+   "principal": true
   },
   {
    "titulo": "Prazo para envio da Declaração de Não Ocorrência ao CFC vai de 1º a 31 de janeiro",
@@ -293,13 +293,13 @@
    "principal": false
   },
   {
-   "titulo": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-paternidade-pode-ser-pedido-partir-desta-sexta-entenda",
-   "resumo": "A partir desta sexta-feira, 1º de janeiro, segurados do Instituto Nacional do Seguro Social (INSS) poderão pedir o salário-paternidade pelos canais de atendimento da Previdência Social. O benefício…",
-   "fonte": "Agência Brasil",
-   "data": "2027-01-01T10:00:00-03:00",
+   "titulo": "Afastamento pelo INSS: o que a empresa precisa fazer",
+   "link": "https://www.contabeis.com.br/noticias/81329/afastamento-pelo-inss-o-que-a-empresa-precisa-fazer/",
+   "resumo": "Veja quem paga os primeiros 15 dias, como informar o afastamento no eSocial , quando emitir CAT e quais obrigações a empresa deve cumprir. Leia mais em…",
+   "fonte": "Contábeis",
+   "data": "2027-01-01T10:00:02-03:00",
    "categoria": "Trabalhista",
-   "principal": false
+   "principal": true
   },
   {
    "titulo": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
@@ -434,24 +434,6 @@
    "fonte": "Contábeis",
    "data": "2026-12-31T12:30:01-03:00",
    "categoria": "Reforma Tributária",
-   "principal": true
-  },
-  {
-   "titulo": "Concursos para contadores em 2027: veja oportunidades",
-   "link": "https://www.contabeis.com.br/noticias/81359/concursos-para-contadores-em-2027-veja-oportunidades/",
-   "resumo": "Concursos para contadores em 2027 podem abrir vagas em conselhos, secretarias da Fazenda, tribunais de contas e INSS . Veja previsões e requisitos. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-31T12:00:01-03:00",
-   "categoria": "Contabilidade",
-   "principal": true
-  },
-  {
-   "titulo": "Fim de 2026: confira as obrigações empresariais de dezembro",
-   "link": "https://www.contabeis.com.br/noticias/81560/fim-de-2026-confira-as-obrigacoes-empresariais-de-dezembro/",
-   "resumo": "Empresas precisam observar vencimentos até 31 de dezembro, incluindo declarações, tributos, folha e ajustes para o fechamento do exercício. Leia mais em…",
-   "fonte": "Contábeis",
-   "data": "2026-12-31T11:00:01-03:00",
-   "categoria": "Trabalhista",
    "principal": true
   },
   {
@@ -600,7 +582,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2027-01-02T09:53:31.589638+00:00",
+  "atualizado": "2027-01-02T13:04:10.888458+00:00",
   "meses": [
    {
     "ano": 2027,
