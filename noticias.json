@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-02T07:15:36.477635+00:00",
+ "atualizado": "2027-01-02T09:53:15.962695+00:00",
  "fontes": {
   "Contábeis": {
    "lidas": 70,
@@ -41,7 +41,7 @@
    "lidas": 25,
    "no_tema": 25,
    "origem": "https://www.jota.info/feed",
-   "publicadas": 4
+   "publicadas": 5
   },
   "Portal da Reforma Tributária": {
    "lidas": 0,
@@ -71,12 +71,12 @@
    "lidas": 100,
    "no_tema": 23,
    "origem": "https://pox.globo.com/rss/valor/",
-   "publicadas": 13
+   "publicadas": 12
   }
  },
  "categorias": {
-  "Tributário": 11,
-  "Contabilidade": 13,
+  "Tributário": 10,
+  "Contabilidade": 14,
   "Reforma Tributária": 6,
   "Legalização": 4,
   "Trabalhista": 9,
@@ -140,6 +140,42 @@
    "principal": true
   },
   {
+   "titulo": "Guerras e transição energética: o risco de o provisório virar política",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/guerras-e-transicao-energetica-o-risco-de-o-provisorio-virar-politica",
+   "resumo": "Subsídios emergenciais aos combustíveis fósseis precisam de prazo, critério e porta de saída",
+   "fonte": "JOTA Tributos",
+   "data": "2027-01-02T08:30:55+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Um regime nacional de indenizações para frear os supersalários",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/um-regime-nacional-de-indenizacoes-para-frear-os-supersalarios",
+   "resumo": "Regulamentar Emenda Constitucional 135 é chance de frear indenizações usadas como complemento salarial",
+   "fonte": "JOTA Tributos",
+   "data": "2027-01-02T08:20:10+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "O dado de saúde fica na origem, não se vende e deixa rastro",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-dado-de-saude-fica-na-origem-nao-se-vende-e-deixa-rastro",
+   "resumo": "Lei aprovada da Rede Nacional de Dados em Saúde (RNDS) integra sistemas de informação públicos e privados",
+   "fonte": "JOTA Tributos",
+   "data": "2027-01-02T08:10:59+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
+   "titulo": "Como provar o lugar do réu na hierarquia da facção?",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/como-provar-o-lugar-do-reu-na-hierarquia-da-faccao",
+   "resumo": "Regulamentação da EC 142 deve definir critérios para identificar posição hierárquica de integrantes de facções",
+   "fonte": "JOTA Tributos",
+   "data": "2027-01-02T08:00:39+00:00",
+   "categoria": "Contabilidade",
+   "principal": false
+  },
+  {
    "titulo": "Análise: Lula busca legado e blindagem contra a falta de perspectiva de poder em 2030",
    "link": "https://valor.globo.com/politica/especial/analise-lula-busca-legado-e-blindagem-contra-a-falta-de-perspectiva-de-poder-em-2030.ghtml",
    "resumo": "A quarta posse está por provar a capacidade de produzir uma imagem que supere as duas mais significativas desde a volta do presidente Luiz Inácio Lula da Silva ao poder, o transporte de idosos por…",
@@ -182,15 +218,6 @@
    "fonte": "Valor Econômico",
    "data": "2027-01-01T17:57:11+00:00",
    "categoria": "Tributário",
-   "principal": false
-  },
-  {
-   "titulo": "Light superou limite da Aneel para duração de apagões em seis de dez meses durante 2026",
-   "link": "https://valor.globo.com/brasil/noticia/2027/01/01/light-superou-limite-da-aneel-para-durao-de-apages-em-seis-de-dez-meses-durante-2026.ghtml",
-   "resumo": "Um dos principais indicadores de qualidade da Light, a duração dos cortes de energia, ficou acima dos limites estabelecidos pela Agência Nacional de Energia Elétrica (Aneel), que regula o serviço de…",
-   "fonte": "Valor Econômico",
-   "data": "2027-01-01T17:32:53+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -239,15 +266,6 @@
    "principal": false
   },
   {
-   "titulo": "TJSC suspende processos de créditos de ICMS sobre produtos intermediários",
-   "link": "https://www.jota.info/coberturas-especiais/jurisprudente/tjsc-suspende-processos-de-creditos-de-icms-sobre-produtos-intermediarios",
-   "resumo": "Tribunal catarinense optou pela suspensão para aguardar a decisão do STF no RE 1.424.015, que discute o assunto",
-   "fonte": "JOTA Tributos",
-   "data": "2027-01-01T13:10:00+00:00",
-   "categoria": "Tributário",
-   "principal": false
-  },
-  {
    "titulo": "Começam a valer as novas regras para licença-paternidade. Entenda",
    "link": "https://valor.globo.com/legislacao/noticia/2027/01/01/comecam-a-valer-as-novas-regras-para-licenca-paternidade-entenda.ghtml",
    "resumo": "Já estão valendo, neste mês de janeiro, as novas regras para a ampliação gradual da licença-paternidade, que passou de cinco para dez dias e poderá chegar a 20 dias em 2029. A nova legislação também…",
@@ -263,24 +281,6 @@
    "fonte": "Agência Brasil",
    "data": "2027-01-01T11:17:00-03:00",
    "categoria": "Trabalhista",
-   "principal": false
-  },
-  {
-   "titulo": "Quem é Cláudio Cajado, deputado que vai comandar o Ministério do Esporte no Lula 4",
-   "link": "https://www.jota.info/executivo/quem-e-claudio-cajado-deputado-que-vai-comandar-o-ministerio-do-esporte-no-lula-4",
-   "resumo": "No Congresso há mais 30 anos, Cajado foi relator do projeto do novo arcabouço fiscal e da PEC da Blindagem",
-   "fonte": "JOTA Tributos",
-   "data": "2027-01-01T10:30:24+00:00",
-   "categoria": "Contabilidade",
-   "principal": false
-  },
-  {
-   "titulo": "Que horas começa a posse do quarto mandato de Lula? Veja a programação",
-   "link": "https://www.jota.info/executivo/que-horas-comeca-a-posse-do-quarto-mandato-de-lula-veja-a-programacao",
-   "resumo": "Esplanada dos Ministério será aberta ao público às 6h, e cerimônia oficial começará às 10h no Congresso Nacional",
-   "fonte": "JOTA Tributos",
-   "data": "2027-01-01T10:30:18+00:00",
-   "categoria": "Contabilidade",
    "principal": false
   },
   {
@@ -600,7 +600,7 @@
   }
  ],
  "agenda": {
-  "atualizado": "2027-01-02T07:15:58.607079+00:00",
+  "atualizado": "2027-01-02T09:53:31.589638+00:00",
   "meses": [
    {
     "ano": 2027,
